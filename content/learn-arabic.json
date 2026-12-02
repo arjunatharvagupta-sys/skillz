@@ -1,0 +1,548 @@
+{
+  "id": "learn-arabic",
+  "title": "Learn Arabic",
+  "tagline": "The single best video for every Arabic skill, sequenced into a real curriculum — from your first letter to your first conversation.",
+  "description": "Arabic looks impossible from the outside and is beautifully logical once you see the system — which is exactly why the right teacher matters at every step. This is a beginner-to-conversational course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll learn to read first (the alphabet, letter positions, and the harakat vowel system — the code that lets you sound out any word), then the sounds English doesn't have (the throat letters and the emphatic 'heavy' letters that make Arabic Arabic), then gender, the two sentence types, verb conjugation from the root system up, and numbers with their famous gender flip. Along the way you'll pick up greetings, questions, family and food vocabulary, and you'll finish by training your ear with real slow conversation — because everything before that exists to get you speaking. We teach Modern Standard Arabic (MSA), the shared formal language understood everywhere from Cairo to Casablanca; the final module explains how dialects fit in and which path matches your goal. Each video comes with a note on what to focus on and why it's the one. Expect to speak out loud from day one — Arabic is a language you sound out, and silent watching is how it stays a textbook language in your head.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["arabic", "language", "beginner", "msa", "alphabet", "reading", "grammar", "pronunciation", "verbs", "numbers", "vocabulary", "conversation"],
+  "modules": [
+    {
+      "id": "the-arabic-script",
+      "title": "The Arabic Script",
+      "description": "Arabic is written right to left, the letters connect, and most of them change shape depending on where they sit in a word. These two lessons give you the whole system.",
+      "lessons": [
+        {
+          "id": "the-alphabet",
+          "title": "The Alphabet: Names, Sounds & Order",
+          "description": "The 28 letters of the Arabic alphabet, their sounds, and the reading direction that flips everything you know about books.",
+          "duration": "29 min",
+          "videos": [
+            {
+              "title": "Lesson 1 Arabic from the Beginning",
+              "url": "https://www.youtube.com/watch?v=Qwdyx9kAPlU",
+              "channel": "Imran Alawiye",
+              "duration": "29 min",
+              "youtube_id": "Qwdyx9kAPlU",
+              "note": "The gold-standard first lesson for the Arabic script — this is the video r/learn_arabic recommends before any other. Imran Alawiye is a professional Arabic teacher, and he walks through all 28 letters with names, sounds, and the right-to-left reading direction, then immediately has you reading your first words. Focus on the letter SOUNDS — repeat each one out loud, especially the throat letters (kh, gh, q, the two h's) that English doesn't have. Don't stress about writing yet; letter positions come in the next lesson. Pause after each letter group and write the shapes once."
+            }
+          ]
+        },
+        {
+          "id": "letter-positions",
+          "title": "Letter Positions: How Letters Connect",
+          "description": "Most Arabic letters change shape in the initial, middle, or final position of a word — and six letters refuse to connect forward at all.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "STEP 3 - Letter Positions- HOW TO CONNECT LETTERS- Arabic for beginners #arabickhatawaat",
+              "url": "https://www.youtube.com/watch?v=YSR6p9TnIv4",
+              "channel": "Arabic Khatawaat",
+              "duration": "21 min",
+              "youtube_id": "YSR6p9TnIv4",
+              "note": "This is the video that makes 'joined-up' Arabic click. The trick of the script: a letter has four shapes — isolated, initial, middle, final — and only six letters (ا د ذ ر ز و) never connect to the letter after them. Arabic Khatawaat teaches the positions by reading real words, so you learn to see where one letter ends and the next begins. Watch with a pen and paper and write each word as she does. By the end you should be able to look at any printed Arabic word and parse it into letters — that skill is the entire point."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vowels-reading",
+      "title": "Vowels & Reading: Harakat",
+      "description": "Arabic writes its consonants and marks its vowels as tiny strokes above and below them. Master the marks and you can sound out any word you've never seen.",
+      "lessons": [
+        {
+          "id": "short-vowels",
+          "title": "Short Vowels: Fatha, Damma & Kasra",
+          "description": "The three short vowels — a, u, i — written as marks, not letters. Without them you can't read a single word aloud.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Introduction to short vowels in Arabic (Basic Arabic Course)",
+              "url": "https://www.youtube.com/watch?v=_WecxmCl2K8",
+              "channel": "LearnQuranicArabic",
+              "duration": "11 min",
+              "youtube_id": "_WecxmCl2K8",
+              "note": "The decoding ring for the whole language: the fatha (a), damma (u), and kasra (i) are the marks above and below letters that turn a skeleton of consonants into a spoken word. LearnQuranicArabic teaches reading accuracy for a living, and this lesson drills the three marks with practice words. Repeat every example out loud — the a/u/i distinction is what separates kataba (he wrote) from kutiba (it was written), so these tiny marks carry meaning. Drill until you read a fatha without thinking."
+            }
+          ]
+        },
+        {
+          "id": "long-vowels",
+          "title": "Long Vowels: Alif, Waw & Yaa",
+          "description": "Short vowel plus a long-vowel letter equals a stretched sound: aa, uu, ii. The difference between short and long changes word meanings constantly.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "STEP 6 - READ & WRITE ARABIC Words with LONG & SHORT Vowels #arabickhatawaat",
+              "url": "https://www.youtube.com/watch?v=4m3zC1emOvA",
+              "channel": "Arabic Khatawaat",
+              "duration": "6 min",
+              "youtube_id": "4m3zC1emOvA",
+              "note": "Six focused minutes: fatha + alif = 'aa', damma + waw = 'uu', kasra + yaa = 'ii' — the three long vowels that stretch the short ones. Khatawaat reads whole words with both short and long vowels side by side, so you hear the difference directly (kataba vs kaatib). The stretch matters: saara (he went) and sarra (he delighted) are different verbs separated by one beat. Read every word on screen out loud, holding the long vowel for the full beat."
+            }
+          ]
+        },
+        {
+          "id": "sukoon-shadda",
+          "title": "Sukoon & Shadda: The No-Vowel and the Doubled Letter",
+          "description": "The last two marks complete the system: sukoon says 'no vowel here', shadda says 'double this letter'. Together they unlock reading whole words.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Arabic for Beginners - Understanding Sukoon  - Lesson 9",
+              "url": "https://www.youtube.com/watch?v=WFh4HAE0RBE",
+              "channel": "Islamic Lessons Made Easy",
+              "duration": "3 min",
+              "youtube_id": "WFh4HAE0RBE",
+              "note": "Sukoon is the 'no vowel' mark — a little circle above a letter that means: stop, hold this consonant, don't add a vowel. It's how you read kalb (dog) instead of trying to insert vowels everywhere. Three minutes, the clearest explanation you'll find. The instinct to learn: a consonant with sukoon is a hard stop, like the 'd' in 'mad'."
+            },
+            {
+              "title": "What is the Shaddah - in LESS than 5 MINUTES - Lesson 2",
+              "url": "https://www.youtube.com/watch?v=saHb0bcVa7k",
+              "channel": "Arabic 101",
+              "duration": "5 min",
+              "youtube_id": "saHb0bcVa7k",
+              "note": "Shadda is the 'double it' mark — a small w written above a letter meaning the letter is pronounced twice, held and pushed through (kull = every, not kul). Arabic 101 explains what it looks like, why it exists, and reads practice words with it. Watch right after the sukoon video: together these two marks close the gap between sounding out letter-by-letter and reading real words. Repeat the example words out loud, holding the doubled letter."
+            }
+          ]
+        },
+        {
+          "id": "sun-moon-letters",
+          "title": "The Definite Article & Sun/Moon Letters",
+          "description": "The word for 'the' is al-, but before 14 letters its l melts into the next letter: al-shams becomes ash-shams. The other 14 letters keep it clean.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Beginners Arabic - Lesson 11 - Sun  and Moon Letters",
+              "url": "https://www.youtube.com/watch?v=0Mx30JjF8G4",
+              "channel": "Easy Arabic",
+              "duration": "14 min",
+              "youtube_id": "0Mx30JjF8G4",
+              "note": "The first rule of reading real Arabic: the definite article is 'al-' but it doesn't always sound like it. Before the 14 sun letters (t, th, d, dh, r, z, s, sh, s, d, t, z, l, n) the l disappears into the next letter — al-shams is pronounced ash-shams; before the 14 moon letters it stays — al-qamar. Easy Arabic's beginner series explains the split and gives you the memorization trick. You'll hit this assimilation on the first page of any Arabic text you read, so learn to expect it now."
+            }
+          ]
+        },
+        {
+          "id": "reading-practice",
+          "title": "Reading Practice: Your First Words & Sentences",
+          "description": "Everything so far comes together — letters, positions, vowels — as a professional teacher reads words with you, word by word.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Arabic Reading and Pronunciation for Beginners, Episode 1",
+              "url": "https://www.youtube.com/watch?v=AJ6bZadGhpw",
+              "channel": "Imran Alawiye",
+              "duration": "16 min",
+              "youtube_id": "AJ6bZadGhpw",
+              "note": "The payoff lesson: Imran Alawiye designed this series to get you reading real Arabic in just eight episodes, and Episode 1 walks you through actual words and short sentences letter by letter. This is where the alphabet, positions, and harakat stop being separate facts and become one skill. The non-negotiable habit: read OUT LOUD. Arabic is a language you sound out, and silent reading leaves your mouth untrained. Rewatch until you can read every word in the lesson without pausing to think."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sounds-of-arabic",
+      "title": "The Sounds of Arabic",
+      "description": "The sounds English doesn't have — the throat letters and the emphatic 'heavy' letters — are what make Arabic Arabic. Train them now; they only get harder later.",
+      "lessons": [
+        {
+          "id": "alphabet-pronunciation",
+          "title": "Pronouncing All 28 Letters",
+          "description": "A complete pronunciation pass over every letter, with the ones English speakers mangle shown on camera with mouth position.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Arabic Alphabet Pronunciation: All About Arabic Pronunciation ",
+              "url": "https://www.youtube.com/watch?v=8_60iWXl7dw",
+              "channel": "The Arabic Coach",
+              "duration": "9 min",
+              "youtube_id": "8_60iWXl7dw",
+              "note": "The best pronunciation teacher on YouTube does the complete pass: all 28 letters, focusing on the ones that break English speakers — the throaty kh (like 'loch'), the guttural gh, the deep q, the rolled r, the two different h's — with close-ups of the mouth. Watch it now that you've met the alphabet once, so you can zero in on the sounds you got wrong instead of learning them cold. Repeat every letter until it comes out without thinking; this is your pronunciation baseline for everything that follows."
+            }
+          ]
+        },
+        {
+          "id": "emphatic-letters",
+          "title": "The Emphatic Letters",
+          "description": "S, d, t, and dh come in 'light' and 'heavy' versions. The heavy ones are made deep in the mouth and pull the vowels around them down with them.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Master the EMPHATIC letters in ARABIC!",
+              "url": "https://www.youtube.com/watch?v=HdDGfozT-QM",
+              "channel": "School of Yalla",
+              "duration": "8 min",
+              "youtube_id": "HdDGfozT-QM",
+              "note": "The single most Arab feature of Arabic pronunciation: the emphatic letters ص ض ط ظ are 'heavy' — made with a lowered, bunched tongue that gives them a deep, dark quality and drags the vowels around them down (that's why Saad sounds thick, not like a light 's'). This is the video that makes the mechanism visible: what your tongue actually does, with minimal pairs (light s vs heavy s) so you can hear the difference. Getting heavy vs light wrong is the biggest tell of a foreign accent in Arabic, so drill the pairs out loud until the heavy ones feel like pushing through mud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns-gender-numbers",
+      "title": "Nouns, Gender & Numbers",
+      "description": "Every Arabic noun is masculine or feminine, plurals come in three flavors, and numbers flip their gender — one of the strangest rules in any language.",
+      "lessons": [
+        {
+          "id": "noun-gender",
+          "title": "Gender: Masculine & Feminine",
+          "description": "Unlike French, you can't always see the gender: most feminine nouns end in the 'taa marbuta' (ة), but many don't — and it flows into adjectives and verbs.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "Beginners Arabic - Lesson 12 - Nouns - Gender",
+              "url": "https://www.youtube.com/watch?v=z6tIcdhFhsE",
+              "channel": "Easy Arabic",
+              "duration": "26 min",
+              "youtube_id": "z6tIcdhFhsE",
+              "note": "The full gender system in one lesson: how to spot a feminine noun (the ة ending covers most), the exceptions you must simply know (yad 'hand', ard 'earth', and the paired body parts are feminine without the ending), and how gender flows into adjectives and verbs. Easy Arabic's beginner series is built for total newcomers, with slow, clear explanations. Build the habit now: always learn a noun with its article — 'al-bint', never just 'bint'. Gender is the root of agreement everywhere else in the language."
+            }
+          ]
+        },
+        {
+          "id": "plurals",
+          "title": "Plurals: Sound & Broken",
+          "description": "Arabic has three plural systems — and the strangest one, the 'broken plural', reshapes the word from the inside: kitab (book) becomes kutub (books).",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Arabic Plurals Made Easy | Masculine, Feminine, & Broken",
+              "url": "https://www.youtube.com/watch?v=5EHVMkHJxis",
+              "channel": "Arabic With Amina",
+              "duration": "13 min",
+              "youtube_id": "5EHVMkHJxis",
+              "note": "Plural in Arabic is not 'add an s'. There's the sound masculine (add -un/-in), the sound feminine (add -aat), and the broken plural, which breaks the word open and rebuilds it — kitab → kutub, walad → awlaad. Amina maps all three in one place with the patterns you'll actually meet, in a lesson paced for beginners. Don't memorize the pattern list today; the goal is recognition — when you see 'kutub' you should feel 'the plural of kitab'. The common broken patterns sink in by reading, not by flashcard."
+            }
+          ]
+        },
+        {
+          "id": "numbers",
+          "title": "Numbers 1–10,000",
+          "description": "Arabic numbers are famous for one thing: gender. 3–10 flip their gender depending on the noun, and 1–2 behave like adjectives.",
+          "duration": "31 min",
+          "videos": [
+            {
+              "title": "Learn to Use Arabic Numbers in Sentences Correctly (1-10,000)",
+              "url": "https://www.youtube.com/watch?v=3IKm0i9qxbQ",
+              "channel": "Yusuf Mullan",
+              "duration": "31 min",
+              "youtube_id": "3IKm0i9qxbQ",
+              "note": "The most complete numbers lesson on YouTube — and it teaches the rules by building real sentences, not flashcards, from 1 to 10,000. The famous trap: thalaatha kutub (three books) but thalaath banaat (three girls) — numbers 3–10 take the OPPOSITE gender of the noun, while 1 and 2 agree like adjectives. Watch the first 15 minutes (1–10 plus the gender rule) twice — that's the part that confuses everyone — then the teens, tens, and hundreds. Numbers are unforgiving: there's no context to guess from when you mishear one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns-sentences",
+      "title": "Pronouns & Building Sentences",
+      "description": "Pronouns attach to the end of words in Arabic, and sentences come in two flavors: noun-first and verb-first. Either way, there's no 'is'.",
+      "lessons": [
+        {
+          "id": "personal-pronouns",
+          "title": "Personal Pronouns",
+          "description": "Twelve pronouns, not nine: Arabic distinguishes 'you' (one man) from 'you' (one woman) from 'you two' from 'you all' — with a whole dual number English lacks.",
+          "duration": "46 min",
+          "videos": [
+            {
+              "title": "Beginners Arabic - Lesson 15 - Personal Pronouns",
+              "url": "https://www.youtube.com/watch?v=Obpt1BinnGE",
+              "channel": "Easy Arabic",
+              "duration": "46 min",
+              "youtube_id": "Obpt1BinnGE",
+              "note": "The complete pronoun table with example sentences: ana (I), anta/anti (you, m/f), huwa/hiya (he/she), nahnu (we), and the forms that surprise English speakers — antuma (you two), hum (they), and the feminine-plural forms. It's a long lesson, so split it: master the singulars today (ana, anta, anti, huwa, hiya — you'll use them in every sentence), the duals and plurals tomorrow. The dual is the biggest structural surprise in Arabic, and you'll meet it on the first page of anything you read."
+            }
+          ]
+        },
+        {
+          "id": "possessive-pronouns",
+          "title": "Possessive Pronouns: My, Your, His",
+          "description": "Possession isn't a separate word in Arabic — it's a suffix glued to the noun: kitaabii (my book), kitaabuka (your book), kitaabuhu (his book).",
+          "duration": "46 min",
+          "videos": [
+            {
+              "title": "Beginners Arabic - Lesson 16 - Possessive Pronouns",
+              "url": "https://www.youtube.com/watch?v=es69ic2BFAw",
+              "channel": "Easy Arabic",
+              "duration": "46 min",
+              "youtube_id": "es69ic2BFAw",
+              "note": "This lesson pays off the pronoun table: attach the pronoun to the end of a noun and you get 'my book' (kitaab-ii), 'your book' (kitaab-uka), 'his book' (kitaab-u-hu). The whole my/your/his/her/our/their system is a set of suffixes, and Easy Arabic walks the full chart with the noun endings that shift around them. Again, split it in half. The payoff is a permanent habit change: you'll stop looking for a word for 'my' because there isn't one — it's a tail on the noun."
+            }
+          ]
+        },
+        {
+          "id": "nominal-verbal-sentences",
+          "title": "The Two Sentence Types: Nominal & Verbal",
+          "description": "Every Arabic sentence is either nominal (starts with a noun) or verbal (starts with a verb) — and neither one needs a word for 'is'.",
+          "duration": "31 min",
+          "videos": [
+            {
+              "title": "NOMINAL AND VERBAL SENTENCES IN ARABIC 1",
+              "url": "https://www.youtube.com/watch?v=lxbys8IqFfY",
+              "channel": "ARABIC GUIDE 101",
+              "duration": "9 min",
+              "youtube_id": "lxbys8IqFfY",
+              "note": "The map of every sentence you'll ever build: a nominal sentence starts with a noun (al-bayt kabir — the house [is] big) and describes a state; a verbal sentence starts with a verb (kataba al-walad — the boy wrote) and reports an action. Nine minutes, clean examples, and the crucial observation: there's no 'is' in either one. Arabic has no present-tense 'to be' — the nominal sentence just places two nouns side by side. Watch this first to get the two-type map."
+            },
+            {
+              "title": "Arabic Nominal Sentences Made EASY in Simple Steps",
+              "url": "https://www.youtube.com/watch?v=BRhAxORh7_0",
+              "channel": "Arabic Grammar The Easy Way",
+              "duration": "22 min",
+              "youtube_id": "BRhAxORh7_0",
+              "note": "The deep dive into the nominal sentence, which is your default sentence in Arabic: the mubtada (subject) and khabar (predicate), agreement between them, and how definiteness works (the house is big vs a house is big). Slower and more thorough than the overview, with lots of example sentences translated piece by piece. Build your own: take five nouns you know and make five 'X is Y' sentences — you'll be writing real Arabic without ever saying 'is'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-conjugation",
+      "title": "Verbs & Conjugation",
+      "description": "Arabic verbs grow from three-letter roots, and the past and present tenses are formed by adding endings — no helper verbs, no 'I am -ing'.",
+      "lessons": [
+        {
+          "id": "root-system",
+          "title": "The Root System",
+          "description": "The secret engine of Arabic: most words grow from a 3-consonant root. From k-t-b you get kitab (book), kataba (he wrote), maktaba (library), kaatib (writer).",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "The Arabic Root System",
+              "url": "https://www.youtube.com/watch?v=RWtQO_dmlEo",
+              "channel": "Arabic for Beginners",
+              "duration": "5 min",
+              "youtube_id": "RWtQO_dmlEo",
+              "note": "The five-minute video that changes how you see the entire language: Arabic builds words from a three-letter root, and the vowels and affixes around it carry the grammar. K-t-b is 'writing': kitaab (book), kataba (he wrote), maktaba (library), kaatib (writer). Once you see the pattern, vocabulary stops being memorization and becomes math. The habit to start today: whenever you meet a new word, hunt for its root — that's the word's family, and it unlocks a dozen relatives."
+            }
+          ]
+        },
+        {
+          "id": "past-tense",
+          "title": "Past Tense",
+          "description": "One word, no helper verb: katabtu, katabta, katabat — 'I wrote, you wrote, she wrote' — built by adding endings to the root.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Arabic Grammar: Conjugating Past-Tense Verbs in Arabic الفعل الماضي",
+              "url": "https://www.youtube.com/watch?v=MkXqIUuEizA",
+              "channel": "FC LangMedia",
+              "duration": "4 min",
+              "youtube_id": "MkXqIUuEizA",
+              "note": "FC LangMedia is the Five College consortium's university-level Arabic program — rigorous and no-filler, which is exactly right for this pattern. Four minutes on the past tense: take the root, add the person endings (katabtu 'I wrote', katabta 'you wrote', katabat 'she wrote', katabnaa 'we wrote'). There are no helper verbs — the Arabic past tense is a single word carrying person, gender, and number in its ending. Watch twice, then write out the full conjugation of kataba from memory."
+            }
+          ]
+        },
+        {
+          "id": "present-tense",
+          "title": "Present Tense",
+          "description": "The present tense wraps the root in prefixes and endings: yaktubu (he writes), taktubu (you write), aktubu (I write).",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "How to Conjugate Arabic Verbs- Present Tense- Beginner Lessons",
+              "url": "https://www.youtube.com/watch?v=lHjTjCpqH6E",
+              "channel": "Arabic Khatawaat",
+              "duration": "16 min",
+              "youtube_id": "lHjTjCpqH6E",
+              "note": "The present tense adds prefixes (a-, ta-, ya-, na-) and endings to the root: yaktubu (he writes), taktubu (you write), aktubu (I write), naktubu (we write). Khatawaat teaches the full pattern table once, then drills it with many common verbs so the system, not the individual verb, is what sticks. Conjugate three verbs out loud — kataba (write), fataha (open), shanaba (drink) — until the prefixes and endings come automatically. Notice how the same root appears in the past and present; that's the root system paying rent."
+            }
+          ]
+        },
+        {
+          "id": "verb-to-be",
+          "title": "To Be: The Verb That Isn't There",
+          "description": "The biggest mindset shift for English speakers: 'is/am/are' don't exist in the Arabic present tense. The past has kana, and 'to have' uses prepositions.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "How to use Arabic (Verb to Be)",
+              "url": "https://www.youtube.com/watch?v=8hlgZG-JyZo",
+              "channel": "Arabic4NoNs",
+              "duration": "19 min",
+              "youtube_id": "8hlgZG-JyZo",
+              "note": "You've been building 'the house is big' as two nouns with no verb — now see the whole picture. Arabic has no present-tense 'to be': it simply doesn't exist, and hunting for it is how learners freeze mid-sentence. But the past tense has kana (was), and 'to have' is expressed with prepositions (li, ʿinda) instead of a verb. This lesson lays out all the ways 'to be' actually shows up, with the six patterns you'll meet. It resolves the confusion that trips up every English-speaking beginner — watch it before you try to say anything in the past."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-conversation",
+      "title": "Vocabulary & Conversation",
+      "description": "The words and phrases you'll actually say: greetings, questions, family, and food — learned the way real people use them.",
+      "lessons": [
+        {
+          "id": "greetings",
+          "title": "Greetings & Responses",
+          "description": "As-salamu alaikum, marhaba, ahlan — the greetings script from formal to street, and the responses that keep the exchange alive.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "10 phrases to greet someone in Arabic - Easy Egyptian Arabic Basic Phrases",
+              "url": "https://www.youtube.com/watch?v=vD5mmDP1G40",
+              "channel": "Easy Arabic",
+              "duration": "1 min",
+              "youtube_id": "vD5mmDP1G40",
+              "note": "A minute of real Egyptians greeting each other on the street with the ten phrases that open every conversation. This is your pronunciation drill: pause and repeat each phrase right after the speaker, copying the rhythm — greetings are where your accent is first judged, so make them clean. Street footage, subtitles, no filler."
+            },
+            {
+              "title": "10 Ways to Say Hello in Arabic",
+              "url": "https://www.youtube.com/watch?v=Ly2VlZSZR_U",
+              "channel": "Learn Arabic with ArabicPod101.com",
+              "duration": "11 min",
+              "youtube_id": "Ly2VlZSZR_U",
+              "note": "The full greetings system, from the classic as-salamu alaikum / wa alaikum as-salam exchange to marhaba, ahlan, and the informal spoken forms — with the register explained so you know which one fits a shopkeeper vs a friend. Watch this after the street video: together they give you the exchange as a script (greeting, response, 'how are you', reply) rather than isolated words. Learn the whole script as one unit; that's how conversation actually works."
+            }
+          ]
+        },
+        {
+          "id": "question-words",
+          "title": "Question Words",
+          "description": "Ma (what), man (who), ayna (where), mata (when), kayfa (how), limadha (why), kam (how many) — plus hal, the word that turns any statement into a question.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Arabic question words for beginners | أدوات الاستفهام في اللغة العربية للمبتدئين",
+              "url": "https://www.youtube.com/watch?v=IIFzgRgaoOw",
+              "channel": "Arabic Learners Online",
+              "duration": "4 min",
+              "youtube_id": "IIFzgRgaoOw",
+              "note": "The seven question words that unlock every conversation, with animated examples: ma (what), man (who), ayna (where), mata (when), kayfa (how), limadha (why), kam (how many). The structure to notice: Arabic questions keep the same word order as statements — you just drop in the question word, or use 'hal' at the front for yes/no. Four minutes, then your homework: ask yourself three questions a day in Arabic. You already have the pronouns to answer them."
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "title": "Family",
+          "description": "Family words are a grammar lab: they're gendered, and they take the possessive suffixes you just learned — abi (my father), akhi (my brother).",
+          "duration": "32 min",
+          "videos": [
+            {
+              "title": "3- Family- العائِلَة -Top Arabic Vocabulary Course for Beginners - Read Arabic Without Vowels",
+              "url": "https://www.youtube.com/watch?v=rrFWwyvuyG4",
+              "channel": "Learn Modern Standard Arabic",
+              "duration": "32 min",
+              "youtube_id": "rrFWwyvuyG4",
+              "note": "Family is one of the first topics you'll actually discuss with people, and it doubles as a grammar workout: every word is gendered and takes the possessive suffixes (abi 'my father', ummi 'my mother', akhi 'my brother'). This vocabulary lesson teaches the words with the vowel marks written in, so every word is also reading practice. Don't try to absorb 32 minutes at once — learn the immediate family (father, mother, brother, sister, son, daughter) and drill the possessive forms out loud: 'akhii, akhuka, akhuhu' (my brother, your brother, his brother)."
+            }
+          ]
+        },
+        {
+          "id": "food-drink",
+          "title": "Food & Drink",
+          "description": "Food vocabulary plus the sentences you'll need: expressing likes and dislikes, wants, and ordering — uhibbu, uridu, hal yumkinuni.",
+          "duration": "47 min",
+          "videos": [
+            {
+              "title": "4- Food & Drink- Part 1 -Top Arabic Vocabulary Course for Beginners - Read Arabic Without Vowels",
+              "url": "https://www.youtube.com/watch?v=f9N1AMX12T0",
+              "channel": "Learn Modern Standard Arabic",
+              "duration": "47 min",
+              "youtube_id": "f9N1AMX12T0",
+              "note": "The most complete food lesson on YouTube: the words for what you eat and drink, plus the sentence patterns you'll actually produce — uhibbu... (I like...), uridu... (I want...), hal yumkinuni... (can I...). It's long, so split it across a few days and learn the 30–40 words that match what you actually eat; you can always come back. The sentence skeletons are the real prize — combine them with the question words and food vocabulary and you can order food and small-talk about it anywhere in the Arab world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-comprehension",
+      "title": "Listening & Comprehension",
+      "description": "Understanding real Arabic at real speed is its own skill — and it's the half of language learning everyone skips. These videos are your immersion gym.",
+      "lessons": [
+        {
+          "id": "comprehensible-input",
+          "title": "Your First Story (Comprehensible Input)",
+          "description": "A simple story told with pictures, slow speech, and repetition — where understanding happens without translating.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Learn Arabic with a story for complete beginners -  (COMPREHENSIBLE INPUT) # learnArabic",
+              "url": "https://www.youtube.com/watch?v=jVxVpkJ1miI",
+              "channel": "Arabic comprehensible",
+              "duration": "10 min",
+              "youtube_id": "jVxVpkJ1miI",
+              "note": "This is comprehensible input in action: a story told in slow, simple Arabic with pictures carrying the meaning, so your brain starts connecting Arabic sounds to meaning directly instead of through English. Watch it once relaxed, just following along; then a second time, catching every word you recognize from earlier modules. Don't aim for 100% — aim for the feeling of following the story. This is your bridge from studying Arabic to experiencing it, and it's the single best habit you can add to this course."
+            }
+          ]
+        },
+        {
+          "id": "first-meeting",
+          "title": "First Meeting Conversation",
+          "description": "Real people meeting for the first time, slowed down for beginners with subtitles — the pronouns, greetings, and question words in the wild.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "First Meeting Conversation in Slow Arabic | Super Easy Egyptian Arabic 29",
+              "url": "https://www.youtube.com/watch?v=zrIp4n3PKdM",
+              "channel": "Easy Arabic",
+              "duration": "10 min",
+              "youtube_id": "zrIp4n3PKdM",
+              "note": "Everything from the grammar modules shows up here in a real conversation between two people meeting for the first time — greetings, names, where they're from, how they are. Easy Arabic's Super Easy series speaks slowly and clearly with subtitles, built exactly for this level. Watch once with subtitles, once without. Then shadow: pause, repeat the lines out loud, and copy the intonation. Ten minutes of shadowing like this beats an hour of grammar drills for your listening ear."
+            }
+          ]
+        },
+        {
+          "id": "slow-conversation",
+          "title": "A 10-Minute Slow Conversation",
+          "description": "A full-length conversation at a natural-but-slow pace — your stamina workout for keeping up even when you miss a word.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "10-Minute Conversation in Slow Egyptian Arabic | Super Easy Egyptian Arabic 27",
+              "url": "https://www.youtube.com/watch?v=fLDqdOE28p4",
+              "channel": "Easy Arabic",
+              "duration": "11 min",
+              "youtube_id": "fLDqdOE28p4",
+              "note": "The step up from the first-meeting video: a ten-minute conversation with longer exchanges, more topics, and real Egyptian rhythm — still slow enough to follow, but no longer handing you every word. This is your stamina workout; the goal is to keep understanding even when you miss a word, the way you do in your native language. Watch in two sittings if you need to, and replay the moments where you lost the thread until you catch them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-fluency",
+      "title": "Culture & Fluency",
+      "description": "Arabic is a language family, not one monolith — choose your path deliberately, then put everything together and introduce yourself like a human.",
+      "lessons": [
+        {
+          "id": "msa-vs-dialects",
+          "title": "MSA vs Dialects: Which Should You Learn?",
+          "description": "Everything you've learned is Modern Standard Arabic — the shared formal language. On the street, Egyptians, Levantines, and Moroccans speak very different dialects. Choose deliberately.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Modern Standard Arabic vs. Dialects | What’s Best for Beginners?",
+              "url": "https://www.youtube.com/watch?v=7EUw2viwcxE",
+              "channel": "Learn Arabic",
+              "duration": "7 min",
+              "youtube_id": "7EUw2viwcxE",
+              "note": "The strategic decision this course has been pointing toward: MSA is the language of news, books, and formal speech, understood everywhere but spoken by no one at home — while Egyptian, Levantine, and Moroccan dialects are what you'll hear on the street, and they differ substantially. This video lays out the trade-offs for a beginner: when MSA gets you further (reading, media, travel almost anywhere, Quran) and when a dialect matters (living in one country, casual conversation). Decide your goal now, not after a year of study — the choice shapes everything after this course."
+            }
+          ]
+        },
+        {
+          "id": "capstone-introduce-yourself",
+          "title": "Capstone: Introduce Yourself",
+          "description": "Put the whole course into one script: your name, where you're from, and the questions to ask back — then record yourself doing it.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Learn Arabic - How to Introduce Yourself in Arabic | Arabic Learners Online",
+              "url": "https://www.youtube.com/watch?v=pMM1qm0YHD4",
+              "channel": "Arabic Learners Online",
+              "duration": "3 min",
+              "youtube_id": "pMM1qm0YHD4",
+              "note": "The capstone: a model introduction with the phrases that carry it — ismii... (my name is), ana min... (I'm from), plus the questions to ask back. Three minutes of model phrases, then the real work is yours: write your own introduction using your own name and country, record yourself saying it, and compare with the speaker. If you can introduce yourself and ask about the other person, you've crossed from 'learning Arabic' to 'speaking Arabic'. That's the finish line for this course — and the starting line for the next one."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

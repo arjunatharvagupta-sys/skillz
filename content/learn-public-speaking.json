@@ -1,0 +1,730 @@
+{
+  "id": "learn-public-speaking",
+  "title": "Learn Public Speaking",
+  "tagline": "The single best YouTube video for every speaking skill — from stage fright to storytelling to Q&A — sequenced into a curriculum you'll actually deliver.",
+  "description": "Public speaking is the most valuable skill most people never practice — and the barrier is usually a bad first experience, not a lack of talent. This is a complete beginner-to-confident curriculum built the Skillz way: for every skill — nerves, voice, body language, structure, storytelling, slides, impromptu speaking, persuasion, Q&A, and rehearsal — we hunted down the single best YouTube video on the internet and sequenced it into an order that actually builds. The picks come from world-champion speakers (Dananjaya Hettiarachchi, Ramona Smith, Darren LaCroix), Stanford's communication faculty (Matt Abrahams), the firm that designed Steve Jobs' and Al Gore's presentations (Duarte), and the world's largest speaking organization (Toastmasters) — each video chosen on its own merit, not because it's famous or part of a series. Every lesson carries a note on what to focus on and why it's the one. You'll finish by writing, rehearsing, recording, and delivering a real talk of your own. You'll need a phone or camera for the final module, and a willingness to speak out loud — watching is only the first step.",
+  "category": "communication",
+  "difficulty": "beginner",
+  "estimated_time": "12–15 hours",
+  "prerequisites": [],
+  "tags": ["public speaking", "communication", "presentation", "confidence", "storytelling", "career"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "What great speaking actually is, who you're speaking to, and how to prepare — the mindset you need before you open your mouth.",
+      "lessons": [
+        {
+          "id": "what-makes-a-great-talk",
+          "title": "What Makes a Great Talk",
+          "description": "The TED curator's definition of a great talk — one idea, a throughline, and real connection. This reframes everything that follows.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "TED's secret to great public speaking | Chris Anderson | TED",
+              "url": "https://www.youtube.com/watch?v=-FOCpMAww28",
+              "channel": "TED",
+              "duration": "8 min",
+              "youtube_id": "-FOCpMAww28",
+              "note": "Chris Anderson has watched thousands of talks — he runs TED — so he knows exactly where they succeed and fail. The throughline (one connective idea that holds the whole talk together) is the single most useful concept in this course. Focus on the three building blocks — idea, throughline, connection — and skip the production talk about TED itself."
+            }
+          ]
+        },
+        {
+          "id": "know-your-audience",
+          "title": "Know Your Audience",
+          "description": "Every great speech is built for a specific audience. Learn to analyze who they are, what they care about, and what they already believe.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Analyze an Audience for Public Speaking",
+              "url": "https://www.youtube.com/watch?v=hYLo4xcBy6c",
+              "channel": "Communication Coach Alexander Lyon",
+              "duration": "8 min",
+              "youtube_id": "hYLo4xcBy6c",
+              "note": "A communication professor's practical framework for audience analysis — demographics, attitudes, context — and how to adapt your message to them. Most videos treat 'know your audience' as common sense; this one gives you actual questions to answer. Before every speech, write down three things about your audience that you couldn't have guessed by default."
+            }
+          ]
+        },
+        {
+          "id": "prepare-a-speech",
+          "title": "Prepare a Speech in Minutes",
+          "description": "The core-message shortcut: what do you want the audience to take away, and what's the one sentence your whole talk hangs on?",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Prepare a Speech in 5 Minutes - Jason Hewlett",
+              "url": "https://www.youtube.com/watch?v=18X-TIE1hqk",
+              "channel": "Jason Hewlett",
+              "duration": "6 min",
+              "youtube_id": "18X-TIE1hqk",
+              "note": "Jason Hewlett has delivered thousands of keynotes, and this is his stripped-down prep process: start with what the audience wants to take away, then write your core message. It's deliberately simple because that's the point — most speakers over-prepare the structure and under-prepare the message. Do this before you touch an outline or a slide."
+            }
+          ]
+        },
+        {
+          "id": "the-complete-presentation",
+          "title": "The Complete Presentation, End to End",
+          "description": "A big-picture tour of a successful presentation — the walk-on, the delivery, and the finish — so you can see where the rest of this course fits.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Give a Presentation: Tips & Techniques",
+              "url": "https://www.youtube.com/watch?v=cNlHKlJOTLc",
+              "channel": "Rule The Room",
+              "duration": "10 min",
+              "youtube_id": "cNlHKlJOTLc",
+              "note": "Jason Teteak has trained thousands of presenters, and this is his whole system in ten minutes: prepare, open, deliver, close. Watch it once now as a map of the course — every later module deep-dives into one piece of it. Re-watch it at the very end as your pre-delivery checklist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conquering-nerves",
+      "title": "Conquering Nerves",
+      "description": "Stage fright is the #1 reason people avoid speaking — and the most fixable problem in this course. Understand it, manage it, and build a ritual.",
+      "lessons": [
+        {
+          "id": "the-science-of-stage-fright",
+          "title": "The Science of Stage Fright",
+          "description": "What actually happens in your brain and body when you're nervous — and why that reframe matters.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "The science of stage fright (and how to overcome it) - Mikael Cho",
+              "url": "https://www.youtube.com/watch?v=K93fMnFKwfI",
+              "channel": "TED-Ed",
+              "duration": "4 min",
+              "youtube_id": "K93fMnFKwfI",
+              "note": "The go-to video universities assign on stage fright, and for good reason: it converts vague dread into biology you can work with — the amygdala, the stress response, and the concrete implications (practice where you'll perform, focus on what you control). Four minutes, zero fluff. Watch it the night before your first talk."
+            }
+          ]
+        },
+        {
+          "id": "anxiety-behavioral-tips",
+          "title": "Six Behavioral Tips for Speaking Anxiety",
+          "description": "Not mindset platitudes — six specific behaviors that physically lower your anxiety before and during a speech.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Public Speaking Anxiety Tips: 6 BEHAVIORAL Tips",
+              "url": "https://www.youtube.com/watch?v=r47cctUxUzM",
+              "channel": "Communication Coach Alexander Lyon",
+              "duration": "7 min",
+              "youtube_id": "r47cctUxUzM",
+              "note": "A communication professor who studies anxiety gives six things you can do today — arrive early, warm up, breathe, slow down. We picked this behavioral video over his mindset one on purpose: behaviors change your state faster than affirmations. Do all six before your next talk and watch the difference."
+            }
+          ]
+        },
+        {
+          "id": "the-five-minute-ritual",
+          "title": "The Five-Minute Pre-Speech Ritual",
+          "description": "A repeatable routine that converts nervous energy into excitement in the minutes before you walk on stage.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to Eliminate Public Speaking Fear (Even If You've Failed Before)",
+              "url": "https://www.youtube.com/watch?v=0qM83MX_ggg",
+              "channel": "Vinh Giang",
+              "duration": "9 min",
+              "youtube_id": "0qM83MX_ggg",
+              "note": "Vinh Giang speaks for a living and used to be terrified on stage. His five-minute ritual is built on one simple trick: relabel the adrenaline spike as excitement instead of fear. The key is to stop trying to calm down and instead redirect the energy. Build your own version of this ritual and use it every single time — routine is what makes it work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "voice-and-delivery",
+      "title": "Voice & Vocal Delivery",
+      "description": "Your voice is the instrument — pace, pitch, volume, silence, and clarity. Nobody is born with a great speaking voice; it's trained.",
+      "lessons": [
+        {
+          "id": "the-seven-vocal-tools",
+          "title": "The Seven Vocal Tools",
+          "description": "The complete toolkit for vocal delivery: the seven elements of a compelling voice and the four vocal habits to kill.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Speak So That People Want to Listen | Julian Treasure | TED",
+              "url": "https://www.youtube.com/watch?v=eIho2S0ZahI",
+              "channel": "TED",
+              "duration": "10 min",
+              "youtube_id": "eIho2S0ZahI",
+              "note": "Julian Treasure is a sound expert, and this is the most-watched voice talk in the world — it earns that. He names the four vocal habits that make people tune out (gossip, negativity, excuses, complaints) and teaches the seven tools: register, timbre, prosody, pace, pitch, volume, and silence. Pick ONE tool per week and do his exercises (HA-HA-HA, and the pitch drill) out loud."
+            }
+          ]
+        },
+        {
+          "id": "the-power-of-the-pause",
+          "title": "The Power of the Pause",
+          "description": "Silence is a tool, not a failure. How top speakers use the pause for emphasis, control, and authority.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Public Speaking Tip The Power of the Pause",
+              "url": "https://www.youtube.com/watch?v=WkS67oiei78",
+              "channel": "Brian Tracy",
+              "duration": "4 min",
+              "youtube_id": "WkS67oiei78",
+              "note": "Brian Tracy has trained more speakers than almost anyone alive, and this short video makes the strongest case for the pause you'll find: the drama of a speech lives in its silences, not its words. The counterintuitive part — pause before a key point AND after it, and don't rush to fill silence — is what beginners get wrong. Mark your pauses on a script and practice them."
+            }
+          ]
+        },
+        {
+          "id": "speak-10x-clearer",
+          "title": "Speak 10X Clearer: Three Vocal Exercises",
+          "description": "Three daily exercises — articulation drills, breath support, and resonance — that make every word land.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Speak 10X Clearer: Do These 3 Vocal Exercises Every Day",
+              "url": "https://www.youtube.com/watch?v=BEuwA7Cbbuc",
+              "channel": "Vinh Giang",
+              "duration": "11 min",
+              "youtube_id": "BEuwA7Cbbuc",
+              "note": "Vinh's most-watched voice video, and it beats the alternatives because it's not theory — it's three exercises you do for ten minutes a day, with the reason each one works. Do them out loud (they don't work silently). The tongue-twister progression is the one that will change how people hear you fastest."
+            }
+          ]
+        },
+        {
+          "id": "vocal-warm-ups",
+          "title": "Vocal Warm-Ups Before You Speak",
+          "description": "A five-exercise warm-up that wakes up your voice, loosens your articulators, and protects you from a shaky delivery.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "5 Vocal Warm Up Exercises Before Meetings, Speeches and Presentations",
+              "url": "https://www.youtube.com/watch?v=7eDcHZZn7hU",
+              "channel": "Dr. Grace Lee",
+              "duration": "8 min",
+              "youtube_id": "7eDcHZZn7hU",
+              "note": "Dr. Grace Lee is a USC professor and speech coach, and this is the warm-up she gives her own students before they present: loosen, trill, hum, chant, and articulate. It's about five minutes and it's the difference between a tight, thin voice and a resonant one. Do it backstage, in the bathroom, or in the car — anywhere before you walk out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "body-language-and-presence",
+      "title": "Body Language & Stage Presence",
+      "description": "What you do with your body before you say a word — stance, movement, eyes, and hands. The audience reads all of it.",
+      "lessons": [
+        {
+          "id": "stage-presence",
+          "title": "Stage Presence: Working the Stage",
+          "description": "How to use the physical space — movement, anchoring, and audience coverage — to hold a room.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Improve Your Stage Presence and Win the Crowd",
+              "url": "https://www.youtube.com/watch?v=ZmM41c1F9s4",
+              "channel": "Science of People",
+              "duration": "10 min",
+              "youtube_id": "ZmM41c1F9s4",
+              "note": "Vanessa Van Edwards runs a behavior lab and has studied what stage movement does to audience attention. Her three 'zones' framework — and the advice to move with purpose, not pace — is the practical core. Most speakers stand frozen or wander aimlessly; this shows you the intentional middle. Try her anchoring move in your next talk."
+            }
+          ]
+        },
+        {
+          "id": "eye-contact",
+          "title": "Public Speaking Eye Contact",
+          "description": "Where to look, how long to hold, and why eye contact is the fastest way to build trust with a room.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Public Speaking Eye Contact",
+              "url": "https://www.youtube.com/watch?v=bHblBfPy5qU",
+              "channel": "Communication Coach Alexander Lyon",
+              "duration": "6 min",
+              "youtube_id": "bHblBfPy5qU",
+              "note": "The clearest treatment of eye contact we found — a professor explaining the 3–5 second rule, the difference between scanning and connecting, and how to handle a big room without a spotlight. The tip about landing on one friendly face at a time is the one that actually works. Eye contact is the cheapest credibility you'll ever buy."
+            }
+          ]
+        },
+        {
+          "id": "hand-gestures",
+          "title": "Hand Gestures for Influence and Impact",
+          "description": "The specific gestures that make you look credible — palms, steeples, and precision grips — and how to use them naturally.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Vinh Giang - Hand gestures for influence and impact",
+              "url": "https://www.youtube.com/watch?v=08DEVitOATM",
+              "channel": "Vinh Giang",
+              "duration": "11 min",
+              "youtube_id": "08DEVitOATM",
+              "note": "Vinh Giang is a former magician, so his hands are his instrument — this video breaks down the gesture vocabulary that commands attention (palms up vs. down, the steeple, the precision grip). The rule that matters: gesture above the waist and in front of you, where the audience can see it. Practice one gesture at a time; don't try all of them at once."
+            }
+          ]
+        },
+        {
+          "id": "body-language-world-champion",
+          "title": "Body Language from a World Champion",
+          "description": "The 2014 World Champion of Public Speaking on the four body-language habits that separate amateurs from pros.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "4 essential body language tips from a world champion public speaker",
+              "url": "https://www.youtube.com/watch?v=pLAHnS-2dX8",
+              "channel": "Business Insider",
+              "duration": "5 min",
+              "youtube_id": "pLAHnS-2dX8",
+              "note": "Dananjaya Hettiarachchi won the Toastmasters World Championship, and Business Insider asked him to distill what he does with his body — four concrete habits: stand still at the start, move at transitions, use the space, and keep your hands visible. Short, specific, and from someone who beat thousands of speakers. Check yourself against all four on your next recording."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "structure-and-content",
+      "title": "Structure & Content",
+      "description": "Audiences forgive a shaky voice; they don't forgive a shapeless talk. Open strong, organize the middle, write the outline, land the ending.",
+      "lessons": [
+        {
+          "id": "how-to-start-a-speech",
+          "title": "How to Start a Speech",
+          "description": "The first 60 seconds decide whether the room leans in or checks out — three opening patterns that work.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Start a Speech",
+              "url": "https://www.youtube.com/watch?v=w82a1FT5o88",
+              "channel": "Conor Neill",
+              "duration": "8 min",
+              "youtube_id": "w82a1FT5o88",
+              "note": "Conor Neill teaches at IESE Business School, and this opening video has been watched tens of millions of times because it names the three proven openings (story, question, bold statement) and shows how they connect to what follows. The key insight: open with something that makes the audience curious about YOUR topic, not a generic 'good morning.' Draft three openings and pick the best."
+            }
+          ]
+        },
+        {
+          "id": "how-to-organize-a-speech",
+          "title": "How to Organize a Speech or Presentation",
+          "description": "The introduction-body-conclusion skeleton, main points, and the signposting that keeps your audience oriented.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Organize a Speech or Presentation",
+              "url": "https://www.youtube.com/watch?v=4bwDr7WVBwo",
+              "channel": "Communication Coach Alexander Lyon",
+              "duration": "11 min",
+              "youtube_id": "4bwDr7WVBwo",
+              "note": "The organizing framework we'd give a first-timer: start with a clear thesis, arrange the body into a few main points using patterns (time, space, topic), and signpost as you go. It's the difference between a talk that feels like a journey and one that feels like a ramble. Outline your next speech with this structure and you'll feel the clarity immediately."
+            }
+          ]
+        },
+        {
+          "id": "speech-outline",
+          "title": "Write the Speech Outline",
+          "description": "The 2001 World Champion's outline method — opening, premise, three points, call to action, and a strong close.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to Write a Speech Outline",
+              "url": "https://www.youtube.com/watch?v=M4BkVmA0p6Y",
+              "channel": "Darren LaCroix",
+              "duration": "9 min",
+              "youtube_id": "M4BkVmA0p6Y",
+              "note": "Darren LaCroix won the 2001 World Championship, and this is his classic outline formula — the one he still uses for every speech: opening, premise, one-two-three points, call to action, strong close. It's the bridge between organizing your ideas and actually writing the words. Use his template for your final project and you'll never stare at a blank page again."
+            }
+          ]
+        },
+        {
+          "id": "how-to-end-a-speech",
+          "title": "How to End a Speech with Impact",
+          "description": "The last 30 seconds are what people remember — two techniques for endings that land.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To End A Speech With Impact",
+              "url": "https://www.youtube.com/watch?v=2AxIFl6SoUQ",
+              "channel": "Explearning",
+              "duration": "9 min",
+              "youtube_id": "2AxIFl6SoUQ",
+              "note": "Mary Daphne's ending framework beats the alternatives because it's concrete: bookend back to your opening and close with a call to action or a memorable final line. Beginners fade out with 'so, yeah, that's it' — this gives you a repeatable structure instead. Write your final line first, then build the speech backward toward it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "storytelling",
+      "title": "Storytelling",
+      "description": "Stories are the delivery mechanism for every idea worth remembering — here's the science, the structure, and a world champion showing you how it's done.",
+      "lessons": [
+        {
+          "id": "the-science-of-storytelling",
+          "title": "The Magical Science of Storytelling",
+          "description": "Why stories work on the brain, and the seven steps that make a story land — from a presentations researcher.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "The magical science of storytelling | David JP Phillips | TEDxStockholm",
+              "url": "https://www.youtube.com/watch?v=Nj-hdQMa3uA",
+              "channel": "TEDx Talks",
+              "duration": "17 min",
+              "youtube_id": "Nj-hdQMa3uA",
+              "note": "David JP Phillips has studied thousands of talks, and this TEDx turns storytelling into a teachable system: the seven steps of story structure, plus the neurochemistry (dopamine, oxytocin, endorphins) behind why stories persuade. The story arc he draws for presentations is the single most useful diagram in this course. Use it to plan your final project."
+            }
+          ]
+        },
+        {
+          "id": "the-clues-to-a-great-story",
+          "title": "The Clues to a Great Story",
+          "description": "The Pixar director's masterclass on what makes an audience care — promise, progress, and the 'make me care' principle.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "The clues to a great story | Andrew Stanton | TED",
+              "url": "https://www.youtube.com/watch?v=KxDwieKpawg",
+              "channel": "TED",
+              "duration": "19 min",
+              "youtube_id": "KxDwieKpawg",
+              "note": "Andrew Stanton wrote Toy Story and WALL-E, so he knows story structure from the inside. His two big ideas — 'make me care' is the storyteller's job, and 2+2 (give the audience the pieces, let them connect them) beats spoon-feeding — transfer directly to speaking. Watch the 'wonder' section closely; that's the emotional target you're aiming for."
+            }
+          ]
+        },
+        {
+          "id": "world-champion-speech",
+          "title": "Model: A World Championship Speech",
+          "description": "The full 2014 World Championship speech — watch a master weave a personal story into seven unforgettable minutes.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Dananjaya Hettiarachchi - World Champion of Public Speaking 2014 - Full Speech",
+              "url": "https://www.youtube.com/watch?v=bbz2boNSeL0",
+              "channel": "Dananjaya Hettiarachchi",
+              "duration": "8 min",
+              "youtube_id": "bbz2boNSeL0",
+              "note": "This is the speech that beat every speaker on earth in 2014, and studying it is worth more than a hundred tips. Watch it twice: once as an audience member, then again as a student — notice how every element of this course shows up (the opening hook, the pauses, the gestures, the repeated line 'I see something in you,' the emotional turn). Don't imitate Dananjaya; just see how many tools one speech can hold."
+            }
+          ]
+        },
+        {
+          "id": "how-to-tell-a-winning-story",
+          "title": "How to Tell a Winning Story",
+          "description": "The champion's own method for turning a personal experience into a story that moves people.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to Tell a Winning Story? - Dananjaya Hettiarachchi",
+              "url": "https://www.youtube.com/watch?v=rF_f7riovcQ",
+              "channel": "Dananjaya Hettiarachchi",
+              "duration": "9 min",
+              "youtube_id": "rF_f7riovcQ",
+              "note": "The same champion teaching his craft directly: how to pick a story worth telling, find its emotional core, and build toward the moment that changes the audience. His advice to identify the 'punch moment' and write everything else as a setup for it is the most transferable storytelling lesson in this course. Apply it to your own final-project story."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slides-and-visual-aids",
+      "title": "Slides & Visual Aids",
+      "description": "Slides should be a spotlight on you, not a wall between you and the audience. Design them like a pro, structure them like a story, and use them like a tool.",
+      "lessons": [
+        {
+          "id": "death-by-powerpoint",
+          "title": "How to Avoid Death by PowerPoint",
+          "description": "The five design principles that keep slides from killing your talk — and the mistakes almost every deck makes.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "How to avoid death By PowerPoint | David JP Phillips | TEDxStockholmSalon",
+              "url": "https://www.youtube.com/watch?v=Iwpi1Lm6dFo",
+              "channel": "TEDx Talks",
+              "duration": "17 min",
+              "youtube_id": "Iwpi1Lm6dFo",
+              "note": "David JP Phillips' second great TEDx: five cognitively-grounded design rules — one point per slide, the 6×6 rule, contrast, no reading out loud, and no racing through slides. What makes it the best is that every rule is backed by why the brain fails otherwise. After this video you'll never write a paragraph on a slide again. Apply the 6×6 rule to your final project's deck."
+            }
+          ]
+        },
+        {
+          "id": "structure-your-talk-like-a-story",
+          "title": "Structure Your Talk Like a Story",
+          "description": "The presentation-design legend on why your content needs a story arc — and how to build the deck around it.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Nancy Duarte: How to Tell a Story",
+              "url": "https://www.youtube.com/watch?v=9JrRQ1oQWQk",
+              "channel": "Stanford Graduate School of Business",
+              "duration": "17 min",
+              "youtube_id": "9JrRQ1oQWQk",
+              "note": "Nancy Duarte's firm designed the visuals for Al Gore's An Inconvenient Truth and Steve Jobs' keynotes, so this is the authority on talk structure. Here she shows how to map your content onto a story arc: introduce the problem, build contrast, resolve. The 'sparkline' idea — oscillating between what is and what could be — will rewire how you plan any deck. Plan your final talk's arc before you open any slide software."
+            }
+          ]
+        },
+        {
+          "id": "using-visual-aids",
+          "title": "Using Visual Aids",
+          "description": "The delivery side of slides: how to actually use visual aids so they support you instead of competing with you.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Toastmasters Tips – Visual Aids",
+              "url": "https://www.youtube.com/watch?v=i2of4_ZnqS8",
+              "channel": "Toastmasters International",
+              "duration": "3 min",
+              "youtube_id": "i2of4_ZnqS8",
+              "note": "Toastmasters International's short, no-nonsense guide to the physical side of visual aids: don't talk to the screen, don't block your own slide, and reveal points as you go. It's the rare video that covers the moment-by-moment mechanics of presenting with visuals, which is where most people's delivery breaks. Practice your next talk pointing at slides you can actually see."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "impromptu-speaking",
+      "title": "Impromptu Speaking",
+      "description": "The meeting check-in, the surprise toast, the question you didn't prepare for — off-the-cuff speaking is a skill with frameworks, not magic.",
+      "lessons": [
+        {
+          "id": "think-fast-talk-smart",
+          "title": "Think Fast, Talk Smart",
+          "description": "The Stanford lecture that launched a podcast: three structures for speaking on the spot, calmly and clearly.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Think Fast, Talk Smart: Communication Techniques",
+              "url": "https://www.youtube.com/watch?v=HAnw168huqA",
+              "channel": "Stanford Graduate School of Business",
+              "duration": "12 min",
+              "youtube_id": "HAnw168huqA",
+              "note": "Matt Abrahams teaches strategic communication at Stanford, and this lecture — the most-viewed Stanford GSB video ever — is the definitive introduction to spontaneous speaking. You get three frameworks: What/So What/Now What, Problem/Solution/Benefit, and PREP (Point, Reason, Example, Point). Memorize PREP first; it answers 80% of impromptu situations. Then answer one random question a day with PREP, out loud."
+            }
+          ]
+        },
+        {
+          "id": "speaking-without-a-net",
+          "title": "Speaking Without a Net",
+          "description": "Three Stanford faculty on mastering impromptu communication — the mindset and the advanced frameworks.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "1. Speaking Without a Net: How to Master Impromptu Communication",
+              "url": "https://www.youtube.com/watch?v=g3JRONajB7w",
+              "channel": "Stanford Graduate School of Business",
+              "duration": "25 min",
+              "youtube_id": "g3JRONajB7w",
+              "note": "Matt Abrahams in conversation with two more communication faculty, going deeper than any single-speaker video: how to buy time, how to structure answers under pressure, and how to handle the anxiety of the unknown. The best part is their demonstration of a past-present-future framing for any question. Listen for frameworks you can steal, then use them the next time you're put on the spot."
+            }
+          ]
+        },
+        {
+          "id": "think-and-speak-faster",
+          "title": "Think & Speak Faster",
+          "description": "Training your brain to generate ideas quickly — the random-word technique and other drills used by a pro.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Give me 14 minutes and I'll help you think & speak faster",
+              "url": "https://www.youtube.com/watch?v=DN5OnGxSWuY",
+              "channel": "Vinh Giang",
+              "duration": "14 min",
+              "youtube_id": "DN5OnGxSWuY",
+              "note": "Vinh Giang's most popular video for a reason: it attacks the actual bottleneck, which isn't speaking — it's generating ideas fast enough. His random-word association drill is the one to practice: pick a word, free-associate for 60 seconds, out loud. Ten minutes a day genuinely makes you quicker on your feet, which is why working speakers do it. Try it before your next meeting."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "persuasion-and-rhetoric",
+      "title": "Persuasion & Rhetoric",
+      "description": "The difference between being heard and being believed. Appeals, principles, structure, and the classic persuasive sequence.",
+      "lessons": [
+        {
+          "id": "how-to-use-rhetoric",
+          "title": "How to Use Rhetoric to Get What You Want",
+          "description": "Ethos, pathos, and logos — the three appeals that have driven persuasion for 2,000 years, in five animated minutes.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to use rhetoric to get what you want - Camille A. Langston",
+              "url": "https://www.youtube.com/watch?v=3klMM9BkW5o",
+              "channel": "TED-Ed",
+              "duration": "5 min",
+              "youtube_id": "3klMM9BkW5o",
+              "note": "The cleanest explanation of Aristotle's appeals you'll find, from TED-Ed's animators: when to lean on credibility, when to go for emotion, and when to hit logic — plus the honest caveat that rhetoric can be used for good or ill. It's short because it needs to be; you'll apply it immediately. For your final talk, decide which appeal is your primary engine."
+            }
+          ]
+        },
+        {
+          "id": "the-science-of-persuasion",
+          "title": "The Science of Persuasion",
+          "description": "Cialdini's six principles of influence — reciprocity, scarcity, authority, consistency, liking, social proof — with vivid examples.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Science Of Persuasion",
+              "url": "https://www.youtube.com/watch?v=cFdCzN7RYbw",
+              "channel": "Influence at Work",
+              "duration": "12 min",
+              "youtube_id": "cFdCzN7RYbw",
+              "note": "The official animated summary of Robert Cialdini's research — the most-cited work on persuasion in psychology. It's the best not because it's famous but because it's the actual researcher's principles, demonstrated with memorable examples. Use it honestly: the principles work when they're true. Pick one (consistency and social proof work best in speeches) and build it into your final project."
+            }
+          ]
+        },
+        {
+          "id": "the-secret-structure-of-great-talks",
+          "title": "The Secret Structure of Great Talks",
+          "description": "The presentation-design legend's TEDx on how King, Jobs, and other great communicators structure persuasion.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "TEDxEast - Nancy Duarte uncovers common structure of greatest communicators 11/11/2010",
+              "url": "https://www.youtube.com/watch?v=1nYFpuc2Umk",
+              "channel": "TEDx Talks",
+              "duration": "18 min",
+              "youtube_id": "1nYFpuc2Umk",
+              "note": "Nancy Duarte analyzed hundreds of great talks and found a pattern: the great ones oscillate between 'what is' and 'what could be,' building tension toward a call to action. She demonstrates it with MLK's 'I Have a Dream' and Jobs' iPhone launch — and that's why her structure beats generic 'three points' advice for persuasive talks. Sketch your final talk as a sparkline and see where the energy sits."
+            }
+          ]
+        },
+        {
+          "id": "monroes-motivated-sequence",
+          "title": "Monroe's Motivated Sequence",
+          "description": "The five-step persuasive pattern — attention, need, satisfaction, visualization, action — that great speeches share.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Monroe's Motivated Sequence | COMMUNICATION STUDIES",
+              "url": "https://www.youtube.com/watch?v=NdrJX5b4R-0",
+              "channel": "Eric Robertson",
+              "duration": "11 min",
+              "youtube_id": "NdrJX5b4R-0",
+              "note": "Eric Robertson is a college communication professor, and this is the standard academic treatment of Monroe's Motivated Sequence — the pattern behind most successful persuasive speeches and, yes, every good infomercial. It's the perfect capstone for this module because it packages everything: hook, problem, solution, picture the future, tell them exactly what to do. Build your final project's persuasive version on these five steps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa-and-tough-moments",
+      "title": "Q&A & Tough Moments",
+      "description": "The speech isn't over until the last question. Handle Q&A, difficult people, and your own mistakes without losing the room.",
+      "lessons": [
+        {
+          "id": "answer-any-question",
+          "title": "Answer Any Presentation Question",
+          "description": "The Q&A method from a presentation coach: listen, structure, and land answers with confidence.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Q & A Questions: How to Answer Any Presentation Question",
+              "url": "https://www.youtube.com/watch?v=lfiNFNTwFGU",
+              "channel": "Rule The Room",
+              "duration": "5 min",
+              "youtube_id": "lfiNFNTwFGU",
+              "note": "Jason Teteak's Q&A framework is the most repeatable we found: a simple sequence for turning any question into a confident, concise answer — including what to do when you genuinely don't know. The insight that most questions deserve a 30-second answer, not a lecture, is the one that will save you. Practice it: next time someone asks you something, answer in under 30 seconds with a structure."
+            }
+          ]
+        },
+        {
+          "id": "answer-difficult-questions",
+          "title": "Answer Difficult Questions from the Audience",
+          "description": "Tactics for the loaded question, the hostile question, and the question that's really an attack.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How To Answer Difficult Questions From The Audience",
+              "url": "https://www.youtube.com/watch?v=lI9d6jkZ7F8",
+              "channel": "Expert Academy (GLOBAL)",
+              "duration": "4 min",
+              "youtube_id": "lI9d6jkZ7F8",
+              "note": "Expert Academy's trainers have coached executives through hostile rooms, and their tactics — pause, rephrase, answer the underlying concern, stay calm — are the ones used in real media training. The key reframe: a difficult question is an opportunity to show you can't be rattled. Watch once for the tactics, then remember the reframe every time someone tries to corner you."
+            }
+          ]
+        },
+        {
+          "id": "recover-from-stumbles",
+          "title": "Let It Go: Recovering from Stumbles",
+          "description": "What to do when you forget your line, mispronounce a word, or the clicker dies — and why the audience barely notices.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Let It Go: How to Recover from Stumbles in a Presentation",
+              "url": "https://www.youtube.com/watch?v=oJ2WMhivEXM",
+              "channel": "Stanford Graduate School of Business",
+              "duration": "10 min",
+              "youtube_id": "oJ2WMhivEXM",
+              "note": "Matt Abrahams' guide to on-stage stumbles, from Stanford GSB's communication series. His central point — the audience doesn't know your script, so they don't know you missed it — is the most liberating idea in public speaking. The recovery moves (pause, breathe, restart, or acknowledge and move on) are all you need. Remember: if you don't make a big deal of it, neither will they."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rehearsal-and-growth",
+      "title": "Rehearsal & Getting Better",
+      "description": "Talent is practice, made visible. Rehearse right, memorize smart, record yourself, and deliver.",
+      "lessons": [
+        {
+          "id": "rehearsal-tips",
+          "title": "Rehearsal Tips for Great Speeches",
+          "description": "The world's largest speaking organization on how to rehearse — out loud, timed, and in the space.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Rehearsal Tips for Great Speeches",
+              "url": "https://www.youtube.com/watch?v=HfRJg_4Xqkw",
+              "channel": "Toastmasters International",
+              "duration": "3 min",
+              "youtube_id": "HfRJg_4Xqkw",
+              "note": "Toastmasters has seen a century of speeches, and their three rehearsal steps are the consensus of all of it: practice out loud, time every run-through, and rehearse in your actual environment. The video is short because the message is simple — most people 'prepare' by thinking, not by speaking aloud. Schedule three timed, out-loud run-throughs before your final project."
+            }
+          ]
+        },
+        {
+          "id": "memorize-your-speech",
+          "title": "How to Memorize a Speech",
+          "description": "Two memory systems for a speech — the memory-palace method and the keyword method — and which to use when.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to Memorize a Speech",
+              "url": "https://www.youtube.com/watch?v=rvBw__VNrsc",
+              "channel": "Memorize Academy",
+              "duration": "9 min",
+              "youtube_id": "rvBw__VNrsc",
+              "note": "Memorize Academy is a memory-training school, and this video teaches the two methods that work: the memory palace (for word-for-word) and the keyword method (for points). The smart move for most talks is usually NOT word-for-word memorization — but if you're learning a short toast or a scripted line, this is how. Use the keyword method for your final project; it's faster and leaves room to improvise."
+            }
+          ]
+        },
+        {
+          "id": "record-and-review",
+          "title": "Record & Review Yourself",
+          "description": "The single highest-leverage practice technique: record yourself, and know exactly what to watch and listen for.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to look & sound like a professional public speaker",
+              "url": "https://www.youtube.com/watch?v=HLMXVwmiiBU",
+              "channel": "storytelling with data",
+              "duration": "9 min",
+              "youtube_id": "HLMXVwmiiBU",
+              "note": "Cole Knaflic has coached presenters for years, and her whole method comes down to this: record yourself and review with specific eyes and ears — what your hands are doing, where your eyes go, how your voice lands. It's brutal and it's the fastest improvement you'll get per minute. Record your final-project rehearsal, review it with her checklist, then deliver the improved version."
+            }
+          ]
+        },
+        {
+          "id": "five-basic-tips",
+          "title": "Five Basic Public Speaking Tips",
+          "description": "The 2018 World Champion of Public Speaking's five reminders before you walk on stage — your final checklist.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Five Basic Public Speaking Tips",
+              "url": "https://www.youtube.com/watch?v=AykYRO5d_lI",
+              "channel": "Toastmasters International",
+              "duration": "4 min",
+              "youtube_id": "AykYRO5d_lI",
+              "note": "Ramona Smith won the 2018 World Championship, and these five tips are the distilled checklist she gives before every talk: breathe, slow down, be yourself, connect with your audience, and enjoy it. Use this video as the final pass before you deliver — watch it, then give your talk. That's the course; everything before this built the skills these five tips assume."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

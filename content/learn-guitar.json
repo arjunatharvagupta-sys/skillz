@@ -1,0 +1,827 @@
+{
+  "id": "learn-guitar",
+  "title": "Learn Guitar",
+  "tagline": "The single best YouTube video for every guitar skill, sequenced into a real practice curriculum.",
+  "description": "Guitar is learned with your hands, not from a book — which makes the *right* video matter more than on almost any other subject. This is a complete beginner-to-intermediate course built the Skillz way: for every skill — tuning, open chords, strumming, barre chords, power chords, scales, lead techniques, fingerpicking, blues, reading tabs, and practice habits — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one. You'll need a guitar (acoustic or electric), a tuner or tuning app, and a willingness to actually play — watching is only the first step. By the end you'll be strumming full songs, soloing over a 12-bar blues, and fingerpicking like it's nothing.",
+  "category": "guitar",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["guitar", "music", "beginner", "acoustic", "electric", "chords", "scales", "blues", "fingerpicking", "strumming"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Pick the right guitar, learn its parts, hold it properly, and get it in tune — your first day, before you play a chord.",
+      "lessons": [
+        {
+          "id": "choosing-first-guitar",
+          "title": "Choosing Your First Guitar",
+          "description": "Acoustic or electric, what size, what budget — the buying decisions that set you up for months of comfortable practice.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Choose Your First Guitar: Beginner's Buying Guide",
+              "url": "https://www.youtube.com/watch?v=yAdnqTNjhPc",
+              "channel": "Anything Acoustic",
+              "duration": "10 min",
+              "youtube_id": "yAdnqTNjhPc",
+              "note": "A shop owner who lives and breathes guitars walks you through body size, neck feel, and budget with zero hype. Focus on the sizing section — a guitar that's too big is the #1 beginner killer — and the 'try before you buy' checklist. If you're torn between acoustic and electric: acoustics are self-contained and build finger strength, electrics are easier on the fingers but need an amp."
+            }
+          ]
+        },
+        {
+          "id": "guitar-anatomy",
+          "title": "Anatomy of the Guitar",
+          "description": "Headstock, nut, neck, frets, soundhole, bridge — what every part is and why it matters.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Beginner Guide To Guitar Anatomy - Guitar Lesson Tutorial - Know Your Guitar",
+              "url": "https://www.youtube.com/watch?v=zpRoq0jcWfQ",
+              "channel": "JustinGuitar",
+              "duration": "12 min",
+              "youtube_id": "zpRoq0jcWfQ",
+              "note": "Justin walks the whole instrument and explains what each part DOES rather than just naming it. The two things to actually remember: the string numbers (1 = thinnest, 6 = thickest) and where the open strings sit. Knowing these names makes every later lesson in this course make sense."
+            }
+          ]
+        },
+        {
+          "id": "holding-the-guitar",
+          "title": "Holding the Guitar & Posture",
+          "description": "The sitting position, left-thumb placement, and arm angles that prevent bad habits before they start.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to (Really) Hold a Guitar When Playing",
+              "url": "https://www.youtube.com/watch?v=MlV6WhM9YhE",
+              "channel": "JustinGuitar",
+              "duration": "12 min",
+              "youtube_id": "MlV6WhM9YhE",
+              "note": "Justin explains why the classical sitting position beats the casual couch slouch — stability, comfort, and a free strumming arm. Pay attention to the left-thumb placement and keeping the neck angled up. Bad posture now becomes bad technique forever, so spend one full practice session getting this exactly right."
+            }
+          ]
+        },
+        {
+          "id": "tuning",
+          "title": "Tuning: Standard Tuning",
+          "description": "Tune to E-A-D-G-B-E with a tuner, and learn to get out of trouble by ear when you have no tuner.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to Tune Your Guitar For Beginners",
+              "url": "https://www.youtube.com/watch?v=X2EmpWr9vUc",
+              "channel": "JustinGuitar",
+              "duration": "8 min",
+              "youtube_id": "X2EmpWr9vUc",
+              "note": "The clearest tuner-based tuning lesson on YouTube. Learn the string names (E A D G B E) and tune with a clip-on tuner or a phone app before EVERY practice — never practice on an out-of-tune guitar, it trains your ear wrong."
+            },
+            {
+              "title": "No Tuner? Learn How to Tune Your Guitar by Ear (using Harmonics!)",
+              "url": "https://www.youtube.com/watch?v=ihlDFZjNM6g",
+              "channel": "JustinGuitar",
+              "duration": "7 min",
+              "youtube_id": "ihlDFZjNM6g",
+              "note": "For when the tuner dies mid-session (or you want to train your ear): tune relative to the 6th string using harmonics. Don't stress the harmonic technique — just follow along and it clicks. This is the skill that keeps you playing when a clip-on tuner gives up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-chords-strumming",
+      "title": "First Chords & Strumming",
+      "description": "Read chord diagrams, play your first open chords, and get your picking hand moving — the two hands working together for the first time.",
+      "lessons": [
+        {
+          "id": "reading-chord-diagrams",
+          "title": "Reading Chord Diagrams",
+          "description": "Chord boxes are the language of every song you'll ever learn — decode them in four minutes.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How To Read Chord Boxes | Guitar for Beginners",
+              "url": "https://www.youtube.com/watch?v=8gcjbOBWpSA",
+              "channel": "JustinGuitar",
+              "duration": "4 min",
+              "youtube_id": "8gcjbOBWpSA",
+              "note": "Chord boxes are how every song chart and every lesson in this course communicates — this four-minute video teaches you to read them. Understand the grid (vertical lines = strings, horizontal = frets), the dots (finger placement), and the X/O marks (muted vs open strings). Pause and decode a diagram yourself before moving on."
+            }
+          ]
+        },
+        {
+          "id": "first-chords-em-e-am",
+          "title": "First Chords: Em, E & Am",
+          "description": "Your first four shapes — E minor, Asus2, A minor, and E major — and your first real strumming.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Beginner Acoustic Lesson 1 - Your Very First Guitar Lesson (E Minor + Asus2)",
+              "url": "https://www.youtube.com/watch?v=HNSaXAe8tyg",
+              "channel": "Marty Music",
+              "duration": "10 min",
+              "youtube_id": "HNSaXAe8tyg",
+              "note": "Marty's famous first lesson — you're strumming a real chord within minutes. Focus on the two-finger E minor shape and Asus2 (the easy stand-in for A). Don't rush the chord change; clean placement comes before speed, always."
+            },
+            {
+              "title": "Beginner Lesson 5 A minor and E Major Chords",
+              "url": "https://www.youtube.com/watch?v=W1nFxdPFJ-0",
+              "channel": "Marty Music",
+              "duration": "9 min",
+              "youtube_id": "W1nFxdPFJ-0",
+              "note": "Adds the real A minor and E major — completing your basic toolkit. Watch how Marty builds each shape finger by finger, then practice switching between all four shapes slowly. The 'place all fingers at once' habit starts right here."
+            }
+          ]
+        },
+        {
+          "id": "chords-c-g-d",
+          "title": "First Chords: C, G & D",
+          "description": "The three chords of a thousand folk and pop songs — and the G chord trick that saves beginners weeks.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "How to Play the C Chord | Guitar for Beginners",
+              "url": "https://www.youtube.com/watch?v=f18EV2dr008",
+              "channel": "JustinGuitar",
+              "duration": "7 min",
+              "youtube_id": "f18EV2dr008",
+              "note": "The C chord is the first one that asks your fingers to spread out. Justin shows the shape plus the two classic beginner mistakes (buzzing on the 1st string, thumb creeping over the top). C builds finger strength — treat it as a gym exercise, not a race."
+            },
+            {
+              "title": "How to Play the G Chord... HACKED! | Guitar For Beginners",
+              "url": "https://www.youtube.com/watch?v=i0G69vCTv4s",
+              "channel": "JustinGuitar",
+              "duration": "7 min",
+              "youtube_id": "i0G69vCTv4s",
+              "note": "The G chord is where many beginners hit a wall — Justin's 'hacked' two-finger version keeps it in reach without teaching bad habits. Learn the easy G now; you can upgrade to the full three-finger G later. Skip nothing here: this one genuinely saves weeks of frustration."
+            },
+            {
+              "title": "How to Play the D Chord on Guitar",
+              "url": "https://www.youtube.com/watch?v=QkrIZBLZEXw",
+              "channel": "JustinGuitar",
+              "duration": "6 min",
+              "youtube_id": "QkrIZBLZEXw",
+              "note": "The D chord — three fingers in a tidy cluster. Watch for the muting trick (the 5th and 6th strings shouldn't ring) and practice the A–D switch Justin demonstrates, since it's the most common chord pair in folk and rock."
+            }
+          ]
+        },
+        {
+          "id": "strumming-fundamentals",
+          "title": "Strumming Fundamentals",
+          "description": "Hold the pick right and move your wrist loose — the two skills every strumming pattern builds on.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "How to Hold a Guitar Pick & Best Guitar Picks",
+              "url": "https://www.youtube.com/watch?v=-04Et5qIoa4",
+              "channel": "JustinGuitar",
+              "duration": "5 min",
+              "youtube_id": "-04Et5qIoa4",
+              "note": "How to hold the pick — the angle, the grip pressure, and which pick to buy. A two-minute fix that prevents a lifetime of thin, clicky tone. Get the grip right before you strum a single chord."
+            },
+            {
+              "title": "How to Strum a Guitar WITHOUT a Pick",
+              "url": "https://www.youtube.com/watch?v=j-ljksb6oIY",
+              "channel": "JustinGuitar",
+              "duration": "9 min",
+              "youtube_id": "j-ljksb6oIY",
+              "note": "Strumming with your fingers is a fully legitimate alternative — and the technique here (loose wrist, brushing from the elbow) transfers directly to pick strumming. Focus on the relaxed wrist; tension is the #1 strumming problem at every level."
+            }
+          ]
+        },
+        {
+          "id": "changing-chords",
+          "title": "Changing Chords Smoothly",
+          "description": "Three drills that turn slow, fumbly chord changes into smooth ones — including the one-minute challenge.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "TOP 3 EXERCISES For Faster Chord Changes in 1 Month",
+              "url": "https://www.youtube.com/watch?v=UeSEjyYzSpE",
+              "channel": "Lauren Bateman",
+              "duration": "11 min",
+              "youtube_id": "UeSEjyYzSpE",
+              "note": "Three concrete exercises that fix slow chord changes: the anchor finger (find the shared finger first), the lift-and-place drill, and the 1-minute change challenge. The 1-minute drill — counting clean changes in 60 seconds — is the single best practice habit for a beginner. Track your number daily."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhythm-and-feel",
+      "title": "Rhythm & Feel",
+      "description": "Strumming patterns, counting time, and the muting and dynamics that turn mechanical strumming into music.",
+      "lessons": [
+        {
+          "id": "strumming-patterns",
+          "title": "Strumming Patterns",
+          "description": "Learn to read any pattern, then master the five patterns that appear in most of the music you hear.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "Learn ANY Strumming Patterns with this Guitar Exercise",
+              "url": "https://www.youtube.com/watch?v=CjM5fyXoV8w",
+              "channel": "JustinGuitar",
+              "duration": "8 min",
+              "youtube_id": "CjM5fyXoV8w",
+              "note": "Teaches you to read and play ANY strumming pattern instead of memorizing one — the down/up mapping and the 'keep the arm always moving' rule. This is the meta-skill that makes every pattern you meet after this easy."
+            },
+            {
+              "title": "Must Know Strumming Patterns for Acoustic Guitar",
+              "url": "https://www.youtube.com/watch?v=xSO4nfewpJU",
+              "channel": "Lauren Bateman",
+              "duration": "15 min",
+              "youtube_id": "xSO4nfewpJU",
+              "note": "Five real-world patterns you'll hear in actual songs, each demonstrated over a chord progression. Skip the country pattern if it's not your style, but master the alternating-bass and muting patterns — they're the two that make strumming sound musical instead of metronomic."
+            }
+          ]
+        },
+        {
+          "id": "timing-and-counting",
+          "title": "Timing & Counting",
+          "description": "Count quarter, 8th, and 16th notes, and use a metronome to build a sense of time that never rushes or drags.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "How To Count Rhythm on Guitar for Beginners",
+              "url": "https://www.youtube.com/watch?v=SxNh6gKD3aU",
+              "channel": "Lauren Bateman",
+              "duration": "13 min",
+              "youtube_id": "SxNh6gKD3aU",
+              "note": "Learn to count quarter, 8th, and 16th notes OUT LOUD while you play — the skill that fixes rushing and dragging at the root. Count '1 & 2 &' the whole time; if you can't count it, you can't play it."
+            },
+            {
+              "title": "Using a Metronome | Beginner Guitar Tips",
+              "url": "https://www.youtube.com/watch?v=QmX6r_1aapM",
+              "channel": "Guitar Center",
+              "duration": "6 min",
+              "youtube_id": "QmX6r_1aapM",
+              "note": "How to actually use a metronome without hating it — two starter exercises that build rock-solid time. Start at a slow tempo (60–70 bpm) and only speed up when you're clean. A metronome is a mirror: it shows exactly where your time falls apart."
+            }
+          ]
+        },
+        {
+          "id": "strumming-feel",
+          "title": "Strumming Feel, Muting & Dynamics",
+          "description": "Eleven small fixes — accents, muting, and dynamics — that make your strumming swing.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "11 Tips to Help You Strum Better!",
+              "url": "https://www.youtube.com/watch?v=kmzS-7KiNlw",
+              "channel": "JustinGuitar",
+              "duration": "7 min",
+              "youtube_id": "kmzS-7KiNlw",
+              "note": "Eleven small fixes that turn stiff strumming into something with feel — string muting, dynamics (quiet vs loud), accent placement, and the loose-wrist reminders. Watch once, then pick the 2–3 tips that match YOUR weakness and drill them for a week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "power-chords-rock",
+      "title": "Power Chords & Rock",
+      "description": "The two-note chord that powers all of rock — plus palm muting, riffs, and your first real songs.",
+      "lessons": [
+        {
+          "id": "power-chords",
+          "title": "Power Chords",
+          "description": "The movable root-fifth shape that rocks harder than anything else — and why it's so easy.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Your Ultimate Power Chords Guide for Beginners",
+              "url": "https://www.youtube.com/watch?v=ZBYoI7e3v5Y",
+              "channel": "JustinGuitar",
+              "duration": "7 min",
+              "youtube_id": "ZBYoI7e3v5Y",
+              "note": "Power chords are the entire rock/pop toolkit — root, fifth, root again — and Justin explains the shape, the string muting, and why it works in about seven minutes. The two-string version (index + ring) is what you want now; add the pinky later. The whole trick is sliding the shape up and down the neck."
+            }
+          ]
+        },
+        {
+          "id": "power-chord-riffs",
+          "title": "Power Chord Riffs & Progressions",
+          "description": "Ten real riffs that show how one shape makes completely different music — through rhythm.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Top 10 POWER CHORD Songs - How many can YOU play?",
+              "url": "https://www.youtube.com/watch?v=61-gDhfCL6c",
+              "channel": "Andy Guitar",
+              "duration": "12 min",
+              "youtube_id": "61-gDhfCL6c",
+              "note": "Ten real power-chord riffs from beginner to intermediate. The point isn't the songs — it's hearing the SAME shape do completely different things through rhythm and timing. Pick two riffs and get them clean; rhythm, not the chord itself, is what makes a riff recognizable."
+            }
+          ]
+        },
+        {
+          "id": "palm-muting",
+          "title": "Palm Muting",
+          "description": "The defining rock technique — rest your palm on the bridge and turn power chords into a chugging machine.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "This Is How Rock Guitar Players Palm Mute",
+              "url": "https://www.youtube.com/watch?v=5H7Q6dSxuQc",
+              "channel": "JustinGuitar",
+              "duration": "4 min",
+              "youtube_id": "5H7Q6dSxuQc",
+              "note": "Palm muting in four minutes: rest the picking-hand palm on the bridge to choke the strings into a percussive chug. The key is placement (palm ON the bridge, not over the strings) and pressure (too hard = dead, too light = nothing). It transforms every power chord you play."
+            }
+          ]
+        },
+        {
+          "id": "first-rock-songs",
+          "title": "First Rock Songs",
+          "description": "Ten super-easy electric songs built from power chords and simple riffs — finish two or three end to end.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Easy Electric Guitar Songs EVERYONE Should Know How to Play!",
+              "url": "https://www.youtube.com/watch?v=m3dYOsXbWII",
+              "channel": "Marty Music",
+              "duration": "16 min",
+              "youtube_id": "m3dYOsXbWII",
+              "note": "Ten super-easy electric songs built from power chords and simple riffs — AC/DC, Nirvana, Green Day territory. Learn 2–3 START TO FINISH rather than the first riff of all ten. Finishing a full song is the confidence boost beginners need most."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "barre-chords",
+      "title": "Barre Chords",
+      "description": "The index-finger bar that turns five open shapes into every chord in music — and the CAGED map that ties it together.",
+      "lessons": [
+        {
+          "id": "first-barre-chords",
+          "title": "First Barre Chords (E-Shape)",
+          "description": "Build the movable E-shape barre chord from the open E you already know.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Easy Barre Chords For Beginners",
+              "url": "https://www.youtube.com/watch?v=ZYbxYoG6Mo0",
+              "channel": "JustinGuitar",
+              "duration": "10 min",
+              "youtube_id": "ZYbxYoG6Mo0",
+              "note": "The definitive 'barre chords aren't scary' lesson. Justin builds the E-shape barre from the open E chord, shows the thumb position, and — critically — tells you which strings MUST ring cleanly before you move on. Practice the barre in short bursts; your hand muscles are learning, not just your fingers."
+            }
+          ]
+        },
+        {
+          "id": "a-shape-barre-chords",
+          "title": "A-Shape Barre Chords",
+          "description": "The second essential grip — major and minor — completing your movable chord toolkit.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "A Shape Major Barre Chords on Guitar (my best tricks and exercises)",
+              "url": "https://www.youtube.com/watch?v=C7k0CWgI-xI",
+              "channel": "JustinGuitar",
+              "duration": "12 min",
+              "youtube_id": "C7k0CWgI-xI",
+              "note": "The A-shape barre is the grip everyone finds awkward at first. Justin's tricks: roll the index finger slightly onto its side and let the fingertip mute the low E string. Take it fret by fret up the neck — every position is a different chord."
+            },
+            {
+              "title": "A Shape Barre Chords: Minor (easy as pie!)",
+              "url": "https://www.youtube.com/watch?v=noNKHcnSZQg",
+              "channel": "JustinGuitar",
+              "duration": "9 min",
+              "youtube_id": "noNKHcnSZQg",
+              "note": "The A-shape minor — the same shape with one finger lifted. This completes the movable major/minor toolkit: E-shape and A-shape, both major and minor. From here, any chord in music is a position on the neck, not a new shape to memorize."
+            }
+          ]
+        },
+        {
+          "id": "barre-chord-tips",
+          "title": "Barre Chord Tips & Troubleshooting",
+          "description": "When barre chords buzz, it's almost never strength — it's mechanics. Here are the fixes.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Have Cleaner & Buzz Free Barre Chords - Tips for Beginners!",
+              "url": "https://www.youtube.com/watch?v=EMerE4R8gW8",
+              "channel": "Lauren Bateman",
+              "duration": "11 min",
+              "youtube_id": "EMerE4R8gW8",
+              "note": "When barre chords buzz or die out, the cause is usually mechanics, not a lack of squeeze. Lauren's fixes: thumb position, the finger roll, and where your elbow goes. Re-watch this whenever a barre chord sounds dead — the fix is usually a small adjustment, not more strength."
+            }
+          ]
+        },
+        {
+          "id": "movable-shapes-caged",
+          "title": "Movable Shapes & the CAGED System",
+          "description": "The map that connects your five open chord shapes into one connected fretboard.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "The CAGED System For Complete Beginners - Guitar Lesson",
+              "url": "https://www.youtube.com/watch?v=WwQU7Drcn0A",
+              "channel": "Andrew Clarke Guitar",
+              "duration": "15 min",
+              "youtube_id": "WwQU7Drcn0A",
+              "note": "The CAGED system is the map that connects everything you've learned: the five open shapes (C-A-G-E-D) become movable positions up the neck that overlap and chain together. Don't try to master it today — just get the big idea. You'll meet CAGED again when you learn scales, and it will make the fretboard feel small."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fretboard-and-scales",
+      "title": "Fretboard & Scales",
+      "description": "Learn where the notes are, then build the two scales that unlock melody and soloing: the pentatonic and the major scale.",
+      "lessons": [
+        {
+          "id": "fretboard-notes",
+          "title": "Notes on the Fretboard",
+          "description": "A no-nonsense method to memorize the notes — one insight that cuts the work in half, plus a daily drill.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How To MEMORIZE Your Guitar FRETBOARD: The No-Nonsense Exercise That Actually Works",
+              "url": "https://www.youtube.com/watch?v=PJddQ6Q0UDo",
+              "channel": "MusicTheoryForGuitar",
+              "duration": "12 min",
+              "youtube_id": "PJddQ6Q0UDo",
+              "note": "A no-nonsense memorization method, not a parlor trick — the octave-pattern insight that cuts the work in half, plus the 5-minute daily drill that makes it stick. Start with the notes on the low E and A strings; that's where barre chords and scales live."
+            }
+          ]
+        },
+        {
+          "id": "minor-pentatonic",
+          "title": "The Minor Pentatonic Scale",
+          "description": "Five notes that power 90% of rock and blues solos — and your first improvising, today.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Beginner's Guide to the Minor Pentatonic Scale: Essential Lesson for Blues Guitar",
+              "url": "https://www.youtube.com/watch?v=0zE_VkM8fI8",
+              "channel": "Good Guitarist",
+              "duration": "11 min",
+              "youtube_id": "0zE_VkM8fI8",
+              "note": "The most important scale in guitar — five notes, one shape, and 90% of rock and blues solos. Good Guitarist teaches the A minor pentatonic slowly and shows you how to improvise with it right away. Play it over an A minor backing track and you're soloing on day one."
+            }
+          ]
+        },
+        {
+          "id": "major-scale",
+          "title": "The Major Scale",
+          "description": "The scale behind almost all melody and harmony — in open position first, then as a movable pattern.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "Scale for Beginners. Start Here.",
+              "url": "https://www.youtube.com/watch?v=i4zGDoRvn5o",
+              "channel": "JustinGuitar",
+              "duration": "8 min",
+              "youtube_id": "i4zGDoRvn5o",
+              "note": "The C major scale in open position — the first scale most players learn and the key to melody and theory. Learn it ascending and descending with the correct fingerings, then play it slowly to a metronome. This is the scale that makes every other scale make sense."
+            },
+            {
+              "title": "How to Play Pattern 1 of Major Scales",
+              "url": "https://www.youtube.com/watch?v=YLJPjrcoBp8",
+              "channel": "JustinGuitar",
+              "duration": "14 min",
+              "youtube_id": "YLJPjrcoBp8",
+              "note": "Pattern 1 of the major scale — the movable two-octave shape that starts on your 2nd finger. This is the pattern that unlocks playing the major scale in ANY key. Learn it in one position, then slide the whole shape up and down the neck."
+            }
+          ]
+        },
+        {
+          "id": "pentatonic-positions",
+          "title": "Pentatonic Positions & Connecting Them",
+          "description": "See the five pentatonic positions as one connected shape across the whole fretboard.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The Pentatonic Scale (EASY GUITAR starting point)",
+              "url": "https://www.youtube.com/watch?v=uuraAIKyPiQ",
+              "channel": "Scott Paul Johnson",
+              "duration": "13 min",
+              "youtube_id": "uuraAIKyPiQ",
+              "note": "The five pentatonic positions presented visually over the whole fretboard — Scott's graphics make the pattern click in a way static diagrams can't. The goal isn't memorizing five boxes; it's seeing that they all connect into one long shape. Learn positions 1 and 5 first, then link them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lead-techniques",
+      "title": "Lead Techniques",
+      "description": "The expressive toolbox of soloing: bending, vibrato, hammer-ons and pull-offs, slides, and harmonics.",
+      "lessons": [
+        {
+          "id": "string-bending",
+          "title": "String Bending",
+          "description": "The most expressive technique in rock and blues — and how to bend in tune, not just bend.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "How To BEND the RIGHT WAY on Guitar",
+              "url": "https://www.youtube.com/watch?v=7yQLHM5H10c",
+              "channel": "Marty Music",
+              "duration": "10 min",
+              "youtube_id": "7yQLHM5H10c",
+              "note": "Bending is the sound of expression. Marty shows the right way: use two fingers, pivot from the wrist (not the fingers), and aim for the target note's pitch. The trick to bending in tune: play the target note first, then bend up to match it."
+            },
+            {
+              "title": "Bending Strings - Technique Series - How To Play IF Stage 4 - Guitar Lesson [IM-144]",
+              "url": "https://www.youtube.com/watch?v=xGl0urYSuug",
+              "channel": "JustinGuitar",
+              "duration": "12 min",
+              "youtube_id": "xGl0urYSuug",
+              "note": "Justin's deep-dive on the mechanics — exact hand position, which strings bend which direction, and exercises that get your bends in tune. The 'bend up and release slowly' exercise is the one to drill daily until every bend lands on pitch."
+            }
+          ]
+        },
+        {
+          "id": "vibrato",
+          "title": "Vibrato",
+          "description": "The technique that separates a guitarist from someone holding a guitar — wrist-driven, controlled, musical.",
+          "duration": "28 min",
+          "videos": [
+            {
+              "title": "Vibrato on Guitar | 6 Techniques & Mechanics",
+              "url": "https://www.youtube.com/watch?v=i9yDenSMpJk",
+              "channel": "JustinGuitar",
+              "duration": "28 min",
+              "youtube_id": "i9yDenSMpJk",
+              "note": "The complete vibrato lesson — every type, with the wrist-rotation mechanic front and center. Focus ONLY on the hand/wrist vibrato in the first chapter; that's the one used in 90% of rock and blues. Practice it on one sustained note for a few minutes every day — it takes time, and it's worth it."
+            }
+          ]
+        },
+        {
+          "id": "hammer-ons-pull-offs",
+          "title": "Hammer-Ons & Pull-Offs",
+          "description": "Two or three notes from a single pick stroke — the legato technique that makes your playing fluid and fast.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Hammer-Ons Explained + Exercise For Beginners",
+              "url": "https://www.youtube.com/watch?v=7hDdZAjKBjY",
+              "channel": "JustinGuitar",
+              "duration": "5 min",
+              "youtube_id": "7hDdZAjKBjY",
+              "note": "Hammer-ons: pick once, then drop a finger onto a higher fret to sound a second note — no picking needed. Justin's beginner exercise builds the finger strength the technique requires. Slow and clean beats fast and sloppy, always."
+            },
+            {
+              "title": "Fast Rock Legato Primer 2: Flick-Offs | Technique Guitar Lesson",
+              "url": "https://www.youtube.com/watch?v=yQxpSFeAZYw",
+              "channel": "JustinGuitar",
+              "duration": "5 min",
+              "youtube_id": "yQxpSFeAZYw",
+              "note": "Pull-offs (Justin calls them flick-offs): the reverse — pick once, then flick the finger off the fret to sound the lower note. Pair hammer-ons and pull-offs and you get legato: several notes from a single pick stroke, which is how lead lines get fast and smooth."
+            }
+          ]
+        },
+        {
+          "id": "slides-and-harmonics",
+          "title": "Slides & Harmonics",
+          "description": "The easy-to-learn extras that make your playing sound fluid and add bell-like sparkle.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Easy Guitar Techniques Lesson - Legato Slide - Notewize",
+              "url": "https://www.youtube.com/watch?v=cWHm9-8sPcA",
+              "channel": "Notewize",
+              "duration": "4 min",
+              "youtube_id": "cWHm9-8sPcA",
+              "note": "Slides are the fastest way to sound fluid: pick once and glide to the target fret without letting the note die. Notewize keeps it short — the legato slide and the shift slide, plus when each is used. Five minutes of practice and you'll never play a scale without one."
+            },
+            {
+              "title": "How to Play Harmonics on the Acoustic Guitar | Beginner Guitar Tips",
+              "url": "https://www.youtube.com/watch?v=UXC8B3Gv06g",
+              "channel": "Guitar Center",
+              "duration": "6 min",
+              "youtube_id": "UXC8B3Gv06g",
+              "note": "Harmonics — the bell-like notes at the 5th, 7th, and 12th frets. Nicholas shows exactly where to rest your finger and how to release it. Learn the three natural-harmonic sweet spots and end a song with one for an instant 'wow'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fingerpicking",
+      "title": "Fingerpicking",
+      "description": "Trade the pick for your fingers: the basics, the Travis-picking pattern that powers folk and blues, and your first fingerstyle song.",
+      "lessons": [
+        {
+          "id": "fingerpicking-basics",
+          "title": "Fingerpicking Basics",
+          "description": "Which finger plays which string, and the pattern that starts everything.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Finger Style For Beginners. Start Here.",
+              "url": "https://www.youtube.com/watch?v=2WB8otOcz78",
+              "channel": "JustinGuitar",
+              "duration": "7 min",
+              "youtube_id": "2WB8otOcz78",
+              "note": "Your fingers have names: thumb (T) for the top three strings, index/middle/ring for the bottom three. Justin's lesson on the basic pattern and where each finger belongs — the foundation of every fingerstyle song. Keep it slow; independence takes days, not minutes."
+            }
+          ]
+        },
+        {
+          "id": "travis-picking",
+          "title": "Travis Picking",
+          "description": "The alternating-thumb pattern that powers folk, country, and blues — broken down from zero.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "A Total Beginners Guide To Travis Picking",
+              "url": "https://www.youtube.com/watch?v=XQiaCSabQaE",
+              "channel": "Andy Guitar",
+              "duration": "13 min",
+              "youtube_id": "XQiaCSabQaE",
+              "note": "Travis picking — the alternating-thumb pattern behind countless folk and blues songs. Andy's total-beginners guide starts with the thumb alone, then adds fingers one at a time. The alternating bass (thumb on the 6th, 5th, and 4th strings) is the heart of it — drill the thumb before adding anything else."
+            }
+          ]
+        },
+        {
+          "id": "fingerstyle-patterns",
+          "title": "Fingerstyle Patterns",
+          "description": "Five 4/4 fingerpicking patterns — the vocabulary you'll hear in hundreds of songs.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "5 Fingerstyle Patterns You Need to Know",
+              "url": "https://www.youtube.com/watch?v=jF0RduFSyHg",
+              "channel": "JustinGuitar",
+              "duration": "12 min",
+              "youtube_id": "jF0RduFSyHg",
+              "note": "Five fingerpicking patterns in 4/4 time — the vocabulary of hundreds of songs. Learn them in order; each builds on the previous one. The 'anchor thumb' idea (thumb keeps a steady bass) is the thing to lock in — it's what keeps fingerstyle patterns grooving."
+            }
+          ]
+        },
+        {
+          "id": "first-fingerstyle-song",
+          "title": "First Fingerstyle Song",
+          "description": "'Dust in the Wind' — the rite of passage that proves you can fingerpick for real.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Dust in the Wind Kansas Guitar Lesson + Tutorial",
+              "url": "https://www.youtube.com/watch?v=tvwsFfmKw6A",
+              "channel": "Marty Music",
+              "duration": "13 min",
+              "youtube_id": "tvwsFfmKw6A",
+              "note": "The rite of passage: 'Dust in the Wind' — the song that made fingerpicking famous and the first fingerstyle song most players learn. Marty breaks down the picking pattern and the chords in manageable sections. It's harder than it looks: take the intro alone, then add the rest. Finish it end-to-end and you're officially a fingerpicker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blues",
+      "title": "Blues",
+      "description": "The 12-bar form, the shuffle groove, and your first soloing — everything you need to play and improvise the blues.",
+      "lessons": [
+        {
+          "id": "12-bar-blues",
+          "title": "The 12-Bar Blues",
+          "description": "The most important chord progression in popular music — the I-IV-V map that never changes.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "12 Bar Blues Lesson For Beginners",
+              "url": "https://www.youtube.com/watch?v=XFuXLSIYH7s",
+              "channel": "Marty Music",
+              "duration": "13 min",
+              "youtube_id": "XFuXLSIYH7s",
+              "note": "The 12-bar blues is the most important progression in popular music — I-IV-V spread over 12 bars. Marty teaches it with the 7th chords (E7, A7, B7) that give it the bluesy color. Learn the FORM itself by heart — it's the map you'll use for every blues song, rhythm part, and solo from here on."
+            }
+          ]
+        },
+        {
+          "id": "blues-shuffle",
+          "title": "The Blues Shuffle",
+          "description": "The long-short groove that makes blues swing instead of march.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Play the Blues Shuffle | Beginner Guitar Tips",
+              "url": "https://www.youtube.com/watch?v=H7vCMvUyWpA",
+              "channel": "Guitar Center",
+              "duration": "6 min",
+              "youtube_id": "H7vCMvUyWpA",
+              "note": "The shuffle is the blues groove — the long-short rhythm that makes blues swing instead of march. Nicholas demonstrates the muted-strum shuffle and how to keep it locked to the beat. Get the right-hand motion (relaxed and bouncing) and the rest follows."
+            }
+          ]
+        },
+        {
+          "id": "blues-soloing",
+          "title": "Blues Soloing & Phrasing",
+          "description": "Your first real blues solo: eight licks in A minor pentatonic over a slow backing track.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Play your 1st Blues Solo - Guitar Lesson with 8 licks in A minor pentatonic",
+              "url": "https://www.youtube.com/watch?v=hAuPpjcpZSU",
+              "channel": "Marc Guitar",
+              "duration": "19 min",
+              "youtube_id": "hAuPpjcpZSU",
+              "note": "Your first real blues solo: eight licks in A minor pentatonic played over a slow backing track. The real lesson is phrasing — the licks are simple, but learning WHEN to play them (and when to stay silent) is what makes it sound like music. Copy the licks exactly, then start mixing and matching."
+            }
+          ]
+        },
+        {
+          "id": "blues-licks",
+          "title": "Blues Licks & Building a Vocabulary",
+          "description": "Twenty blues-rock licks with tabs — the raw material for your own solos.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "20 Blues Rock Guitar Licks for Beginner-Intermediate Players",
+              "url": "https://www.youtube.com/watch?v=HiSaMX45AMw",
+              "channel": "Swiftlessons",
+              "duration": "13 min",
+              "youtube_id": "HiSaMX45AMw",
+              "note": "Twenty blues-rock licks with tabs on screen — a vocabulary bank for your blues playing. Don't learn all 20; pick 4–5 that feel good under your fingers. Then spend a practice session connecting your favorites over a 12-bar backing track — that's how a vocabulary becomes improvising."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-practice-first-songs",
+      "title": "Reading, Practice & Your First Songs",
+      "description": "Read tabs like a pro, build a daily practice routine, and finish the course with a full song.",
+      "lessons": [
+        {
+          "id": "reading-tabs",
+          "title": "Reading Tabs",
+          "description": "Tabs are how guitarists share music — six lines, six strings, and a handful of symbols.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "How to Read Guitar TABs made EASY for Beginners!",
+              "url": "https://www.youtube.com/watch?v=9xsG7n4Jalo",
+              "channel": "JustinGuitar",
+              "duration": "9 min",
+              "youtube_id": "9xsG7n4Jalo",
+              "note": "Tabs are how guitarists share music — six lines for six strings, numbers for frets. Justin's 9-minute explainer gets you reading in one sitting. Learn the string order (top line = thinnest string) and the basic symbols; the rest is vocabulary."
+            },
+            {
+              "title": "How to Read Guitar TAB - A Better Way To Read Music",
+              "url": "https://www.youtube.com/watch?v=qR0O0bUl5_A",
+              "channel": "Lauren Bateman",
+              "duration": "16 min",
+              "youtube_id": "qR0O0bUl5_A",
+              "note": "The full tab symbol dictionary — slides, bends, vibrato, hammer-ons, palm muting, and reading rhythm inside tab. Keep this as the reference video to come back to whenever a tab throws a symbol you don't recognize."
+            }
+          ]
+        },
+        {
+          "id": "reading-notation",
+          "title": "Reading Rhythm & Standard Notation",
+          "description": "Optional but powerful: notes on the staff, rhythm values, and time signatures — explained with guitar in hand.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Sheet Music Made Easy - Beginner Lesson",
+              "url": "https://www.youtube.com/watch?v=GoQ60ujMU4M",
+              "channel": "Beatrix Kovács",
+              "duration": "12 min",
+              "youtube_id": "GoQ60ujMU4M",
+              "note": "Reading standard notation — notes on the staff, rhythm values, key and time signatures — explained by a concert guitarist with the guitar in her hands. Don't force it if tabs are working for you; but if you ever want to read music, play classical or advanced fingerstyle, this is the foundation."
+            }
+          ]
+        },
+        {
+          "id": "practice-routine",
+          "title": "Building a Practice Routine",
+          "description": "A 15-minute daily routine that covers everything you've learned — and why daily beats heroic.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Essential Daily Guitar Practice For Beginners",
+              "url": "https://www.youtube.com/watch?v=tVW9pFXHEI4",
+              "channel": "Good Guitarist",
+              "duration": "15 min",
+              "youtube_id": "tVW9pFXHEI4",
+              "note": "A 15-minute daily routine covering warm-up, chord changes, strumming, scales, and a song. The core idea: 15 focused minutes every day beats 2 hours once a week, every time. Steal this exact structure and swap in your own material as you grow."
+            }
+          ]
+        },
+        {
+          "id": "final-project",
+          "title": "Final Project: Learn a Full Song",
+          "description": "'Knockin' on Heaven's Door' — four chords you know, a simple pattern, and the end-to-end process that IS the skill.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Knocking on Heaven's Door - Super Easy Acoustic Songs for Guitar",
+              "url": "https://www.youtube.com/watch?v=mMnla7_Ipr4",
+              "channel": "Marty Music",
+              "duration": "8 min",
+              "youtube_id": "mMnla7_Ipr4",
+              "note": "The perfect final project: 'Knockin' on Heaven's Door' uses four open chords you already know (G, D, Am, C) and one simple strumming pattern. Learn it section by section, play it all the way through — then do the same process with a song you love. That habit — section by section, end to end — is the whole course in one line."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,771 @@
+{
+  "id": "learn-baseball",
+  "title": "Learn Baseball",
+  "tagline": "The single best YouTube video for every baseball skill, sequenced into a real on-field curriculum.",
+  "description": "Baseball is a game of fundamentals — and every fundamental has a right way to do it. This is a complete beginner-to-intermediate course built the Skillz way: for throwing, hitting, pitching, fielding, baserunning, and every position, we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one — from former pros and MLB players, not just popular channels. From your first glove to turning double plays and the mental game, this is the whole sport, in the right order. You'll need a glove, a bat, a ball, and a wall or a patient friend — watching is only the first step.",
+  "category": "baseball",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["baseball", "sport", "beginner", "hitting", "pitching", "fielding", "baserunning", "position play"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Gear, the rules, and the lay of the land — your first days in the game, before you throw a pitch.",
+      "lessons": [
+        {
+          "id": "choosing-a-glove",
+          "title": "Choosing & Sizing Your Glove",
+          "description": "The one piece of equipment that has to fit: how to pick a glove by age, hand size, and position.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "GLOVE BUYING GUIDE:  How to pick the right size glove  [Baseball Glove Sizing Tips]",
+              "url": "https://www.youtube.com/watch?v=HeSX6ZhY5t8",
+              "channel": "YouGoProBaseball",
+              "duration": "13 min",
+              "youtube_id": "HeSX6ZhY5t8",
+              "note": "From one of the best fundamentals channels on YouTube. Focus on the sizing-by-position section: infielders want a smaller, quicker glove, outfielders a bigger one. The golden rule — buy a glove that fits your hand now, not one you'll 'grow into' — is the takeaway that saves you from a season of clunky play."
+            }
+          ]
+        },
+        {
+          "id": "choosing-a-bat",
+          "title": "Choosing Your Bat: Length, Weight & Drop",
+          "description": "Swing a bat that fits you: length, weight, and the 'drop' ratio — and why league rules decide some of it for you.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "How To Choose The Right Size Bat | JustBats.com Buying Guide",
+              "url": "https://www.youtube.com/watch?v=Uq0dNdER5Jc",
+              "channel": "JustBats.com",
+              "duration": "3 min",
+              "youtube_id": "Uq0dNdER5Jc",
+              "note": "The bat retailer that teaches instead of just selling. Short and to the point: measure to your sternum for length, then test weight with the 'knob-up' trick. The only number you really need to remember is drop — length minus weight — and that league rules (Little League, BBCOR) lock you into certain drops."
+            }
+          ]
+        },
+        {
+          "id": "rules-of-baseball",
+          "title": "The Rules of Baseball",
+          "description": "Innings, outs, balls and strikes, scoring, and the lingo — everything you need to watch or play your first game.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "A Pro Player Explains The Rules Of Baseball",
+              "url": "https://www.youtube.com/watch?v=tEckJtLgPIs",
+              "channel": "Coach Dan Blewett",
+              "duration": "23 min",
+              "youtube_id": "tEckJtLgPIs",
+              "note": "The rare rules video taught by someone who actually pitched professionally. Dan Blewett explains the rules, the lingo, and — crucially — the strategy behind them, so you understand why the rules exist, not just what they say. Watch it once now, then again before your first real game."
+            }
+          ]
+        },
+        {
+          "id": "field-and-positions",
+          "title": "The Field & All Nine Positions",
+          "description": "Where everyone stands and what each position is for — including the position numbers you'll see on every scorecard.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "All Nine Baseball Positions Explained",
+              "url": "https://www.youtube.com/watch?v=v4Ppw-2rgb0",
+              "channel": "Coach Dan Blewett",
+              "duration": "11 min",
+              "youtube_id": "v4Ppw-2rgb0",
+              "note": "Same pro as the rules lesson, and the most complete positions overview out there: each position's number, skills, body type, and why it's played there. Memorize the numbers (1 = pitcher, 2 = catcher, 6 = shortstop…) — announcers and coaches use them constantly, and they make every later lesson easier to follow."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "throwing",
+      "title": "Throwing",
+      "description": "The skill behind every play: proper mechanics, accuracy, long toss, and the arm-care habits that keep you healthy.",
+      "lessons": [
+        {
+          "id": "throwing-mechanics",
+          "title": "Throwing Mechanics: The Full Motion",
+          "description": "The complete throwing motion, phase by phase — from grip to follow-through.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Develop The Perfect Throwing Motion: Baseball Throwing Tips",
+              "url": "https://www.youtube.com/watch?v=-aO9KtcUQCo",
+              "channel": "Ultimate Baseball Training",
+              "duration": "9 min",
+              "youtube_id": "-aO9KtcUQCo",
+              "note": "Breaks the throw into its phases so you can fix one part at a time. The sequence to internalize: grip the ball across the seams, break hands together, point your glove shoulder at the target, and finish with your throwing hand down by your opposite knee. Slow it down — accuracy first, velocity later."
+            }
+          ]
+        },
+        {
+          "id": "throwing-accuracy",
+          "title": "Throwing Accuracy & Footwork",
+          "description": "Accurate throws come from the feet, not the arm — the exchange and footwork that put throws on target.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Throw Accurately EVERY TIME from the Infield [How To Tuesday Ep.3]",
+              "url": "https://www.youtube.com/watch?v=zLmflgxxsq8",
+              "channel": "YouGoProBaseball",
+              "duration": "4 min",
+              "youtube_id": "zLmflgxxsq8",
+              "note": "Short, focused, and it nails the real secret of accuracy: get your feet and shoulders pointed at the target before you throw. It's taught from the infield, but the exact same exchange — catch, move your feet, throw — applies at every position. Drill the footwork without a ball first."
+            }
+          ]
+        },
+        {
+          "id": "long-toss",
+          "title": "Long Toss & Arm Care",
+          "description": "The structured long-toss program that builds arm strength and health — taught by the man who invented it.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Jaeger Sports Baseball Long Toss Throwing Program -- Condensed",
+              "url": "https://www.youtube.com/watch?v=9xKQQchxR00",
+              "channel": "Alan Jaeger",
+              "duration": "4 min",
+              "youtube_id": "9xKQQchxR00",
+              "note": "The production is 18 years old and it doesn't matter — Alan Jaeger originated structured long toss, and every team that throws it today is using his method. The principles: start short, work out to max distance with a high arc, then 'pull down' back to short. Add this once a week and your arm gets stronger and healthier, not just tired."
+            }
+          ]
+        },
+        {
+          "id": "throwing-mistakes",
+          "title": "Common Throwing Mistakes & Fixes",
+          "description": "The five throwing flaws almost everyone develops — and the drills that correct each one.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "5 Baseball Throwing Flaws and 11 Drills That Fix Them",
+              "url": "https://www.youtube.com/watch?v=7etK76LFcUM",
+              "channel": "Coach Dan Blewett",
+              "duration": "9 min",
+              "youtube_id": "7etK76LFcUM",
+              "note": "A former pro pitcher diagnosing the flaws he sees most — dropping the elbow, opening up early, throwing across the body. You almost certainly have at least one; find yours and do the matching drill. Revisit this list whenever your throws start sailing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catching-fielding",
+      "title": "Catching & Fielding",
+      "description": "Soft hands, ground balls, fly balls, and the footwork that turns a catch into an out.",
+      "lessons": [
+        {
+          "id": "catching-basics",
+          "title": "Catching a Baseball: The 3 Types of Catches",
+          "description": "How to receive the ball with soft hands — below the waist, at the chest, and above the head.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Catch a Baseball // Best Tips for 3 Types of Catches",
+              "url": "https://www.youtube.com/watch?v=4iVUe9Vk4ok",
+              "channel": "Building Better Baseball",
+              "duration": "10 min",
+              "youtube_id": "4iVUe9Vk4ok",
+              "note": "Organized by the three heights you actually face, with the correct glove position for each: fingers down for low balls, fingers up for high ones. The core idea — give with the ball and let it 'die' in your glove, two hands whenever possible — is the difference between catching and stabbing."
+            }
+          ]
+        },
+        {
+          "id": "ground-balls",
+          "title": "Fielding Ground Balls",
+          "description": "The three-step recipe for grounders: athletic ready position, field out front, funnel to the chest.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Field a Ground Ball in 3 Easy Steps",
+              "url": "https://www.youtube.com/watch?v=OTP9eUBsqmk",
+              "channel": "Dominate The Diamond",
+              "duration": "8 min",
+              "youtube_id": "OTP9eUBsqmk",
+              "note": "Coach Duke Baxter keeps it to three steps so it's actually learnable: get low and athletic, field the ball out in front of your body, and funnel it up into your chest. The most common beginner error — waiting back and fielding beside the body — is fixed by the first step. Practice on a knee until it feels automatic."
+            }
+          ]
+        },
+        {
+          "id": "fly-balls",
+          "title": "Catching Fly Balls",
+          "description": "Read the ball off the bat, get behind it, and catch it with two hands — the outfield basics done right.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Catch a Fly Ball | Baseball Outfield Tips",
+              "url": "https://www.youtube.com/watch?v=WdbqY-glNxA",
+              "channel": "Ultimate Baseball Training",
+              "duration": "11 min",
+              "youtube_id": "WdbqY-glNxA",
+              "note": "Covers the whole skill: getting a read off the bat, the drop step for balls over your head, and catching on the throwing side with two hands. Don't camp under the ball with your glove already up — get there early, then settle. This video is why outfielders who look effortless are actually just early."
+            }
+          ]
+        },
+        {
+          "id": "fielding-footwork",
+          "title": "Fielding Footwork: 2-Step & 4-Step Patterns",
+          "description": "The two footwork patterns that cover nearly every ground ball — and get you ready to throw.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "2-Step and 4-Step Infield Footwork",
+              "url": "https://www.youtube.com/watch?v=kM3mo5fgJYU",
+              "channel": "Antonelli Baseball",
+              "duration": "4 min",
+              "youtube_id": "kM3mo5fgJYU",
+              "note": "Former MLB player Matt Antonelli distills infield footwork into two patterns: the quick 2-step for balls hit right at you, and the 4-step for balls you have to range to. The mantra is 'right-left-field, right-left-throw' — field on the last step, throw on the first. Short video, huge payoff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hitting",
+      "title": "Hitting",
+      "description": "The hardest skill in sports, sequenced properly: stance and grip first, then the swing, timing, and tee work.",
+      "lessons": [
+        {
+          "id": "stance-and-grip",
+          "title": "The Batting Stance & Grip",
+          "description": "A stance that balances you and a grip that lets the bat whip — the foundation of every swing.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Baseball Hitting Stance",
+              "url": "https://www.youtube.com/watch?v=tMTN49A_MHY",
+              "channel": "YouGoProBaseball",
+              "duration": "3 min",
+              "youtube_id": "tMTN49A_MHY",
+              "note": "Coach John Madden keeps the stance simple: feet shoulder-width, knees flexed, weight balanced on the balls of your feet, hands by your back shoulder. Don't copy a favorite player's stance — build a comfortable, balanced one and make it yours. Check this against a mirror every time you practice."
+            }
+          ]
+        },
+        {
+          "id": "swing-mechanics",
+          "title": "Swing Mechanics: Back to Basics",
+          "description": "The whole swing, step by step — from load and stride to contact and finish.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "How To Hit A Baseball (BACK TO BASICS!)",
+              "url": "https://www.youtube.com/watch?v=YY9tErIBVQw",
+              "channel": "Ultimate Baseball Training",
+              "duration": "21 min",
+              "youtube_id": "YY9tErIBVQw",
+              "note": "The clearest full-swing breakdown for a beginner: it walks each step — load, stride, hip turn, hands to the ball, extension — with the contact-point checklist as the anchor. Don't try to swing hard yet; swing slow and correct. Shadow swings in front of a mirror before you ever pick up a bat."
+            }
+          ]
+        },
+        {
+          "id": "timing-and-rhythm",
+          "title": "Timing & Rhythm at the Plate",
+          "description": "The load and stride that time the pitch — most swings are late or early, not broken.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How To Improve Your Timing When Hitting",
+              "url": "https://www.youtube.com/watch?v=bot4OoQMue8",
+              "channel": "Antonelli Baseball",
+              "duration": "15 min",
+              "youtube_id": "bot4OoQMue8",
+              "note": "Matt Antonelli explains timing as a separate skill from mechanics — because it is. The key: start your load and stride as the pitcher releases, not when the ball is halfway here. If you're swinging at good pitches but missing them, your mechanics are fine and your timing is off — and this video shows how to fix exactly that."
+            }
+          ]
+        },
+        {
+          "id": "tee-drills",
+          "title": "Tee Work & Hitting Drills",
+          "description": "The solo drill library that builds your swing when no one else is around — 14 drills, most with no partner.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Top 10 Baseball Tee Drills  [No Partner Needed!]",
+              "url": "https://www.youtube.com/watch?v=6N-vQqTdrOM",
+              "channel": "YouGoProBaseball",
+              "duration": "8 min",
+              "youtube_id": "6N-vQqTdrOM",
+              "note": "Actually 14 drills, and the perfect answer to 'how do I practice alone?' Pick three — one for bat path, one for contact point, one for power — and rotate them every session. Tee work feels boring and is non-negotiable: every pro still does it, because it's where the swing gets rebuilt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pitching",
+      "title": "Pitching",
+      "description": "From the full delivery to a three-pitch arsenal — fastball, curveball, slider, changeup — taught by a former pro.",
+      "lessons": [
+        {
+          "id": "pitching-mechanics",
+          "title": "Pitching Mechanics: The Complete Breakdown",
+          "description": "The entire delivery explained step by step — the reference video you'll come back to for years.",
+          "duration": "39 min",
+          "videos": [
+            {
+              "title": "Complete Pitching Mechanics Breakdown: Every Step Explained",
+              "url": "https://www.youtube.com/watch?v=sAwnsBi-54A",
+              "channel": "Coach Dan Blewett",
+              "duration": "39 min",
+              "youtube_id": "sAwnsBi-54A",
+              "note": "The definitive mechanics video, from a former pro pitcher. It's long on purpose — watch it in three 13-minute chunks. The mental model to take away: the pitch is a kinetic chain from the legs up through the hips and trunk to the arm, so power comes from the ground, never the arm. Bookmark it; you'll rewatch sections forever."
+            }
+          ]
+        },
+        {
+          "id": "fastball",
+          "title": "The Fastball: Grips & Spin",
+          "description": "Four-seam and two-seam grips, plus the spin tips that make a fastball move — and how to command it.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to throw a great fastball - grip and spin tips",
+              "url": "https://www.youtube.com/watch?v=t82tKENmxig",
+              "channel": "Coach Dan Blewett",
+              "duration": "9 min",
+              "youtube_id": "t82tKENmxig",
+              "note": "Four-seam for maximum velocity and straightness, two-seam for sink and arm-side run — shown from a pro who threw both. Learn the four-seam first and throw it until you can hit a target consistently; a fastball you can locate beats a faster one you can't. Spin tips are the bonus that turn a straight throw into a pitch."
+            }
+          ]
+        },
+        {
+          "id": "the-curveball",
+          "title": "The Curveball",
+          "description": "The downer break: grips, spin, and the release that makes the ball tumble — without wrecking your arm.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How to Throw a Curveball (Same Way The Pros Do)",
+              "url": "https://www.youtube.com/watch?v=YjPIjQwFBWI",
+              "channel": "Coach Dan Blewett",
+              "duration": "7 min",
+              "youtube_id": "YjPIjQwFBWI",
+              "note": "Demystifies the curve: common grips (knuckle-curve, index-finger-off), the spin that creates the downer break, and the release that protects your arm. The myth it kills: you do not snap your wrist. Throw it at half speed and watch the spin before you chase movement."
+            }
+          ]
+        },
+        {
+          "id": "the-slider",
+          "title": "The Slider",
+          "description": "The late, horizontal bite that makes hitters look foolish — spin, hand action, and the learning progression.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Throw a Slider, Explained Simply",
+              "url": "https://www.youtube.com/watch?v=AWWz_5393as",
+              "channel": "Coach Dan Blewett",
+              "duration": "6 min",
+              "youtube_id": "AWWz_5393as",
+              "note": "The slider explained simply — spin, hand action, and the learning progression. The key image: keep your fingers on top of the ball so it rolls off the side with late, horizontal bite instead of a big loop. Learn it after the curveball, so you can feel the difference between the two breaks."
+            }
+          ]
+        },
+        {
+          "id": "the-changeup",
+          "title": "The Changeup",
+          "description": "Same arm speed, slower ball — the pitch that makes your fastball look ten mph faster.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "The New Way to Throw a Changeup - Grips, Strategy & More",
+              "url": "https://www.youtube.com/watch?v=ANHhVqgECkE",
+              "channel": "Coach Dan Blewett",
+              "duration": "15 min",
+              "youtube_id": "ANHhVqgECkE",
+              "note": "Covers hand action, spin, arm speed, and a modern hybrid grip beyond the circle change. The one rule that matters: throw it with the exact same arm action as your fastball — the deception is the pitch. A changeup you can throw for strikes in any count is the single best pitch a developing pitcher can have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baserunning",
+      "title": "Base Running",
+      "description": "Run the bases like it's a skill, not just sprinting: leads, steals, slides, and the decisions in between.",
+      "lessons": [
+        {
+          "id": "leads-and-stealing",
+          "title": "Leads & Stealing From First Base",
+          "description": "The primary and secondary lead, reading the pitcher, and when to go for the steal.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Base-Running Tips: Leading and Stealing From First Base",
+              "url": "https://www.youtube.com/watch?v=qqLmtYQ38Qk",
+              "channel": "Dominate The Diamond",
+              "duration": "4 min",
+              "youtube_id": "qqLmtYQ38Qk",
+              "note": "Coach Duke Baxter and Coach Steve Nikorak on the lead, the steal, and reading the pitcher's move. The order of learning matters: get a consistent primary lead and a good secondary lead first — the steal is mostly won before the pitcher even delivers. A bigger jump beats a faster sprint every time."
+            }
+          ]
+        },
+        {
+          "id": "sliding",
+          "title": "Sliding Into Bases",
+          "description": "The bent-leg slide in four easy steps — and when sliding is the right call at all.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How To Slide In Baseball (PROPERLY!)",
+              "url": "https://www.youtube.com/watch?v=_IqNFzu34b4",
+              "channel": "Ultimate Baseball Training",
+              "duration": "6 min",
+              "youtube_id": "_IqNFzu34b4",
+              "note": "The classic bent-leg slide taught in four steps, with the safety detail that matters: slide on the back of the thigh and butt, never on a straight leg. Practice on a sliding mat or grass first — a wet slip-and-slide works too. Remember the decision rule: slide to avoid a tag, not because it looks cool."
+            }
+          ]
+        },
+        {
+          "id": "rounding-bases",
+          "title": "Rounding Bases & Running Through First",
+          "description": "The three rounding techniques — first, second, and third — that turn singles into doubles.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How To Be A Better Base Runner | 3 “Rounding” Techniques",
+              "url": "https://www.youtube.com/watch?v=pCIyH-2lWLw",
+              "channel": "Ultimate Baseball Training",
+              "duration": "6 min",
+              "youtube_id": "pCIyH-2lWLw",
+              "note": "Three techniques in one video: run through first base (never slide, never slow down), round first with a banana arc toward second, and round second toward third reading the coach. The banana route is the big lesson — straight-line running to a base is slower, not faster."
+            }
+          ]
+        },
+        {
+          "id": "baserunning-decisions",
+          "title": "Baserunning Decisions: Tag or Halfway?",
+          "description": "The decision framework for fly balls: when to tag up, when to go halfway, and how to read the play.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Base Running - Tag or Halfway?",
+              "url": "https://www.youtube.com/watch?v=15X_vUYM_DQ",
+              "channel": "Antonelli Baseball",
+              "duration": "7 min",
+              "youtube_id": "15X_vUYM_DQ",
+              "note": "Matt Antonelli answers the baserunning question everyone gets wrong: with a runner on second and a fly ball, do you tag or take a lead-off? The answer depends on how deep the ball is and how many outs there are — and this video gives you the rule to decide in the moment. Decision-making like this is what separates smart runners from fast ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunting-small-ball",
+      "title": "Bunting & Small Ball",
+      "description": "The lost arts that win close games: the sacrifice, the drag, the squeeze, and the hit-and-run.",
+      "lessons": [
+        {
+          "id": "sacrifice-bunt",
+          "title": "The Sacrifice Bunt",
+          "description": "Square up, deaden the ball, and move the runner — bunting as a skill, not a guess.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Teach Your Players to Bunt Like a PRO",
+              "url": "https://www.youtube.com/watch?v=jQ155czytTU",
+              "channel": "Dominate The Diamond",
+              "duration": "6 min",
+              "youtube_id": "jQ155czytTU",
+              "note": "Coach Duke Baxter on bunting as a game-changer rather than a giveaway out. Focus on the two things that decide every bunt: get the bat out in front (barrel above the hands, angled down the lines) and let the ball hit the bat — never swing at it. Bunt fifty balls a week and you'll be the guy coaches trust with the game on the line."
+            }
+          ]
+        },
+        {
+          "id": "drag-bunt",
+          "title": "The Drag Bunt",
+          "description": "Bunt for a hit: a running start, a late show, and the placement that beats the defense.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Drag Bunt (Easy as 1,2,3!)",
+              "url": "https://www.youtube.com/watch?v=0af_Ngp2Czg",
+              "channel": "Ultimate Baseball Training",
+              "duration": "11 min",
+              "youtube_id": "0af_Ngp2Czg",
+              "note": "Coach Justin's three-step drag: get a head start toward first, show the bunt late so the defense can't react, and steer the ball down the first-base line. The reveal timing is everything — a drag bunt you telegraph is a double play. Practice it right-handed and left-handed if you can; it's a weapon for speed hitters."
+            }
+          ]
+        },
+        {
+          "id": "suicide-squeeze",
+          "title": "The Suicide Squeeze",
+          "description": "The most aggressive play in baseball: the runner breaks on the pitch and the batter must get the bunt down.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Clutch Plays - The Suicide Squeeze",
+              "url": "https://www.youtube.com/watch?v=9CvK1C_eHLQ",
+              "channel": "Ripken Baseball",
+              "duration": "2 min",
+              "youtube_id": "9CvK1C_eHLQ",
+              "note": "Bill Ripken — World Series champion and one of baseball's great baseball minds — explains the suicide squeeze in two minutes. The lesson: the runner breaks on the pitch and the batter must bunt it no matter where it is, so timing and commitment beat everything. Don't show the bunt early or you tip the play."
+            }
+          ]
+        },
+        {
+          "id": "safety-squeeze",
+          "title": "The Safety Squeeze",
+          "description": "The safer cousin: bunt it down first, then the runner breaks for home — with proper bunting mechanics to back it.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Bunting mechanics and the safety squeeze",
+              "url": "https://www.youtube.com/watch?v=X88tvp4L5_Q",
+              "channel": "MLB Network",
+              "duration": "5 min",
+              "youtube_id": "X88tvp4L5_Q",
+              "note": "Joe Girardi and Harold Reynolds — a manager and a former player — demonstrate proper bunting mechanics and when the safety squeeze works. The safety variant is the smart one to try first: the runner waits to see the bunt down before breaking for home. Together with the suicide-squeeze lesson you now know both halves of the play."
+            }
+          ]
+        },
+        {
+          "id": "hit-and-run",
+          "title": "The Hit-and-Run",
+          "description": "The high-risk, high-reward play: runner goes on the pitch, hitter protects him by putting the ball on the ground.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "The BEST Techniques for Teaching the Hit and Run",
+              "url": "https://www.youtube.com/watch?v=0JKeF9btiHE",
+              "channel": "Dominate The Diamond",
+              "duration": "9 min",
+              "youtube_id": "0JKeF9btiHE",
+              "note": "Breaks the hit-and-run into the two jobs it really has: the runner must get a great jump, and the hitter's only job is to make contact and keep the ball on the ground. Watch for when to call it — hitters' counts and a fast runner — and why the runner's jump is actually the more important half of the play."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "position-play",
+      "title": "Position Play",
+      "description": "The five specialist positions, one lesson each: first base, middle infield, third base, outfield, and catcher.",
+      "lessons": [
+        {
+          "id": "first-base",
+          "title": "First Base",
+          "description": "The three secret keys to first base: footwork on the bag, stretching for throws, and scooping short hops.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Play First Base // 3 Secret Keys to Being a Top Level First Baseman",
+              "url": "https://www.youtube.com/watch?v=fMWUdAcRyH4",
+              "channel": "Building Better Baseball",
+              "duration": "13 min",
+              "youtube_id": "fMWUdAcRyH4",
+              "note": "The three keys that separate real first basemen from outfielders hiding at first: never take your foot off the bag early, stretch toward the throw with your glove-side foot on the corner, and scoop balls out of the dirt with two hands. The scooping section alone is worth it — it saves infielders' throwing errors every game."
+            }
+          ]
+        },
+        {
+          "id": "middle-infield",
+          "title": "Middle Infield & Turning Double Plays",
+          "description": "Shortstop and second base — the feeds, footwork, and turns that make the 6-4-3 the prettiest play in baseball.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "EVERYTHING You Need to Know To TURN 2 From SHORTSTOP Like A Pro!  [The Double Play from SS]",
+              "url": "https://www.youtube.com/watch?v=KjNsTs7TTxg",
+              "channel": "YouGoProBaseball",
+              "duration": "7 min",
+              "youtube_id": "KjNsTs7TTxg",
+              "note": "Former MLB middle infielder Nick Shaw teaches the double play from shortstop: the feed to second, the footwork at the bag, and the turn to first. The core idea: catch the ball, get your feet set, and throw — in that order, under control. The same footwork mirrors for second basemen, and it's the skill that defines the position."
+            }
+          ]
+        },
+        {
+          "id": "third-base",
+          "title": "Third Base: The Hot Corner",
+          "description": "Reaction over range: fielding screaming line drives, slow rollers, and the long throw across the diamond.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How To Teach Third Base Like A Pro",
+              "url": "https://www.youtube.com/watch?v=eW-Zu0BqroM",
+              "channel": "Dominate The Diamond",
+              "duration": "12 min",
+              "youtube_id": "eW-Zu0BqroM",
+              "note": "Coach Duke Baxter on owning the hot corner with confidence. Third base is the position of reaction — balls arrive fastest there — so the lessons center on playing balls out front, handling the short hop, and making the longest throw on the field with a crow-hop. Charge slow rollers rather than waiting on them; the extra step is everything."
+            }
+          ]
+        },
+        {
+          "id": "outfield",
+          "title": "Outfield",
+          "description": "A Gold Glover's approach to the outfield: stance, reading the ball, routes, and throwing from the grass.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How To Play the Outfield with Gold Glover Jason Heyward",
+              "url": "https://www.youtube.com/watch?v=TFaCkLLUKJA",
+              "channel": "Chicago Cubs",
+              "duration": "6 min",
+              "youtube_id": "TFaCkLLUKJA",
+              "note": "A five-time Gold Glove winner walking you through the outfield — reading the ball off the bat, taking efficient routes, and setting up to throw. Watch how early Heyward is to every ball: that's the whole game. If you can't be the fastest outfielder, be the one who never takes a bad angle."
+            }
+          ]
+        },
+        {
+          "id": "catcher",
+          "title": "Catcher",
+          "description": "The field general: stance, receiving, blocking, and the fundamentals that begin every pitch.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Catcher fundamentals for beginning catchers: Next Level Catching Academy",
+              "url": "https://www.youtube.com/watch?v=pulh3ER0gM4",
+              "channel": "Next Level Catching Academy",
+              "duration": "4 min",
+              "youtube_id": "pulh3ER0gM4",
+              "note": "A channel dedicated only to catching, starting you on the fundamentals: the crouch, presenting a target, receiving with soft hands, and the first blocking basics. Start with receiving — it's the skill you use on every single pitch. Catcher is the hardest position to learn late, so start early and start right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "strategy-game-iq",
+      "title": "Strategy & Game IQ",
+      "description": "Think the game: where to stand, who to throw to, what to throw, and how to hit in the moment.",
+      "lessons": [
+        {
+          "id": "defensive-positioning",
+          "title": "Defensive Positioning & Shifts",
+          "description": "Standard depth, double-play depth, infield in, no doubles — the alignments that change with the situation.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Intro to Baseball: Defensive Positioning and Shifting",
+              "url": "https://www.youtube.com/watch?v=lis5N4-KwWk",
+              "channel": "TheOnDeckCircle",
+              "duration": "2 min",
+              "youtube_id": "lis5N4-KwWk",
+              "note": "A quick, graphic overview of the common defensive alignments and why teams use them. Short enough to rewatch right before a game. The core rule to remember: more outs or a runner on first means double-play depth; a runner on third with less than two outs means the infield comes in. Positioning is free defense — use it."
+            }
+          ]
+        },
+        {
+          "id": "cutoffs-relays",
+          "title": "Cutoffs & Relays",
+          "description": "Who the cutoff man is in every situation, and how a relay turns a double into an out at the plate.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Basic Cutoffs and Relays in Baseball",
+              "url": "https://www.youtube.com/watch?v=wIU9NdCBBkE",
+              "channel": "ELITE YOUTH BASEBALL",
+              "duration": "11 min",
+              "youtube_id": "wIU9NdCBBkE",
+              "note": "The best plain-language explanation of cutoffs and relays, with MLB examples showing why the system works. The mental model: the outfielder throws to the relay man, who either cuts the ball or lets it fly — and everyone yells the call. This is team defense, and it's how 'no doubles' turns into outs at the plate."
+            }
+          ]
+        },
+        {
+          "id": "pitch-calling",
+          "title": "Pitch Calling & Sequencing",
+          "description": "The philosophy of getting batters out: work the fastball, set up off-speed, and never let them guess.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How To Call Pitches [That Get Batters Out!]",
+              "url": "https://www.youtube.com/watch?v=CdBILI84Uds",
+              "channel": "YouGoProBaseball",
+              "duration": "7 min",
+              "youtube_id": "CdBILI84Uds",
+              "note": "For pitchers, catchers, and coaches: the philosophy of sequencing. The takeaway that changes how you pitch — hitters are reacting to patterns, so first-pitch fastballs for strikes, then off-speed in fastball counts, and never fall into a rhythm the hitter can time. Calling a game is pattern-making; make it a pattern that works for you."
+            }
+          ]
+        },
+        {
+          "id": "situational-hitting",
+          "title": "Situational Hitting",
+          "description": "The approach that scores runs: know the situation, know the count, and give yourself up when it wins.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Win More Games with These Situational Hitting Techniques",
+              "url": "https://www.youtube.com/watch?v=jrIP81AJo4s",
+              "channel": "Dominate The Diamond",
+              "duration": "8 min",
+              "youtube_id": "jrIP81AJo4s",
+              "note": "Coach Duke Baxter on the situational approach that wins close games: with a runner on third and less than two outs, your job is contact that scores him — a fly ball to the outfield, a ground ball to the right side. The lesson is knowing the situation before you step in the box, then adjusting your swing to the job. Productive outs win championships."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice-game-day",
+      "title": "Practice & Game Day",
+      "description": "How to train when no one else is around, get faster and more athletic, and show up on game day ready.",
+      "lessons": [
+        {
+          "id": "solo-drills",
+          "title": "Solo Drills: Practice by Yourself",
+          "description": "Five drills covering hitting, fielding, and throwing — no partner, no cage, no excuses.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "5 Baseball Drills You Can Do BY YOURSELF, AT HOME, ANYWHERE, ANYTIME! (hitting, fielding, throwing)",
+              "url": "https://www.youtube.com/watch?v=0ryqETo5ZN8",
+              "channel": "YouGoProBaseball",
+              "duration": "5 min",
+              "youtube_id": "0ryqETo5ZN8",
+              "note": "Coach Justin's five solo drills span all three core skills — soft toss into a net, wall-ball fielding, towel drills for the swing — with nothing but a ball and a wall. The real lesson is the mindset: ten focused minutes alone most days beats two lazy hours at a team practice. Build a short daily routine from these and your improvement compounds."
+            }
+          ]
+        },
+        {
+          "id": "conditioning",
+          "title": "Conditioning: Speed & Agility",
+          "description": "Baseball is bursts, not marathons — train first-step quickness, lateral movement, and change of direction.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Agility Training For Baseball",
+              "url": "https://www.youtube.com/watch?v=7cBJsX4XeoQ",
+              "channel": "overtimeathletes",
+              "duration": "9 min",
+              "youtube_id": "7cBJsX4XeoQ",
+              "note": "From a training channel that works with real baseball players: agility work built around the movements the game actually demands — lateral shuffles, crossover steps, deceleration, and first-step explosion. Baseball is five seconds of all-out followed by rest, so train it that way. Two short agility sessions a week make you faster on the bases and in the field."
+            }
+          ]
+        },
+        {
+          "id": "pre-game-routine",
+          "title": "The Pre-Game Routine",
+          "description": "A structured infield-outfield routine that gets you — and your team — ready before the first pitch.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Structure Your Infield-Outfield Pre-Game Routine",
+              "url": "https://www.youtube.com/watch?v=OjcCGY-oywQ",
+              "channel": "Figure It Out Baseball",
+              "duration": "6 min",
+              "youtube_id": "OjcCGY-oywQ",
+              "note": "College coach Ross Trachtenberg shows how to structure the pre-game infield-outfield routine so every player gets the right reps before first pitch. The lesson for you: arrive early, do the same routine every game, and let the routine settle your nerves. Consistency before the game is what makes the first inning feel normal."
+            }
+          ]
+        },
+        {
+          "id": "mental-game",
+          "title": "The Mental Game: Confidence & Slumps",
+          "description": "The confidence method MLB players use — because baseball is a game where everyone fails most of the time.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "MLB Players Use THIS Method to Build Unshakable Confidence (Even in a Slump)",
+              "url": "https://www.youtube.com/watch?v=9399Dp0KE8s",
+              "channel": "Jermaine Curtis",
+              "duration": "12 min",
+              "youtube_id": "9399Dp0KE8s",
+              "note": "Former MLB player Jermaine Curtis on the confidence method big leaguers actually use — built on routine, breathing, and reframing failure as data. Baseball is a game of frequent failure (even .300 hitters fail 70% of the time), so the mental game isn't optional, it's the game. Save this one for your first slump; you'll need it."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

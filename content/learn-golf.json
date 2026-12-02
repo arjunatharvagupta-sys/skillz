@@ -1,0 +1,731 @@
+{
+  "id": "learn-golf",
+  "title": "Learn Golf",
+  "tagline": "The single best YouTube video for every golf skill, sequenced into a real course — from your first grip to your first round.",
+  "description": "Golf is the only sport where the ball sits still — which means everything depends on what you do before you swing. This is a complete beginner-to-intermediate course built the Skillz way: for the grip, the setup, the iron swing, the driver, wedges, putting, chipping, bunkers, course management, and the etiquette that keeps you invited back, we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one — from 3D motion-capture analysis and PGA Tour champions to the course-management guru behind the 'break 100' playbook. From your first practice swing to playing a full round without embarrassing yourself, this is the whole game, in the right order. You'll need a club or two, some balls, a practice green or range, and a willingness to swing badly before you swing well — watching is only the first step.",
+  "category": "golf",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["golf", "sport", "beginner", "driver", "irons", "putting", "chipping", "short game", "bunker", "course management"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "The roadmap, the tools, the course, and the rules — everything you need before you ever hit a ball.",
+      "lessons": [
+        {
+          "id": "the-five-basics",
+          "title": "The 5 Basics: Your Roadmap",
+          "description": "Grip, setup, swing, short game, putting — the five pillars every golfer builds, previewed in one video so you know what's coming.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Beginner Golf Guide - The 5 Basics You Must Learn First",
+              "url": "https://www.youtube.com/watch?v=t33CC-YLOYw",
+              "channel": "Meandmygolf",
+              "duration": "9 min",
+              "youtube_id": "t33CC-YLOYw",
+              "note": "The perfect first video: Piers and Andy preview the five fundamentals — grip, setup, swing, short game, putting — that the whole course will build. Watch it as a roadmap, not a lesson: don't try to fix anything yet, just learn the lay of the land. You'll recognize each of these five pillars when you reach its module."
+            }
+          ]
+        },
+        {
+          "id": "the-course-layout",
+          "title": "The Course: Layout & Lingo",
+          "description": "Tee box, fairway, rough, hazards, and the green — the parts of a hole, plus the par/birdie/bogey language you'll hear all day.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Learn About the Different Parts of a Golf Course | Golf",
+              "url": "https://www.youtube.com/watch?v=9v3R86sBtwE",
+              "channel": "SIKANA English",
+              "duration": "3 min",
+              "youtube_id": "9v3R86sBtwE",
+              "note": "A crisp animated tour of a golf hole from the educational channel SIKANA: tee box, fairway, rough, hazards, and green, each with its purpose. It's deliberately short — pair it with the lingo in this lesson's description (par is the score a good player should make, birdie is one under, bogey one over) and you'll never be lost on the first tee. Rewatch it the night before your first round."
+            }
+          ]
+        },
+        {
+          "id": "first-clubs",
+          "title": "Your First Clubs & Bag Setup",
+          "description": "What to actually put in a beginner bag — and what to leave at the store. You need fewer clubs than you think.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "What Clubs Do Beginners Need? (Beginner Bag Set-up)",
+              "url": "https://www.youtube.com/watch?v=D-0CUbcQ_oM",
+              "channel": "Your Golf NCG",
+              "duration": "11 min",
+              "youtube_id": "D-0CUbcQ_oM",
+              "note": "A beginner-bag setup from the team at National Club Golfer, one of the UK's most-read golf titles. Focus on the half-set logic: a driver, a hybrid or two, mid-irons, a wedge, and a putter cover every situation a new player faces. Ignore the 14-club limit until you're shooting better than 100 — a lean bag makes club choice easy and that's worth more than any extra club."
+            }
+          ]
+        },
+        {
+          "id": "rules-of-golf",
+          "title": "The Rules of Golf",
+          "description": "The official rules body explains the rules beginners actually meet — out of bounds, hazards, and scoring — in plain language.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Think you know the Rules of Golf? | A quick guide to the rules",
+              "url": "https://www.youtube.com/watch?v=qyoeL_pMJzI",
+              "channel": "The R&A",
+              "duration": "13 min",
+              "youtube_id": "qyoeL_pMJzI",
+              "note": "The R&A — the governing body that writes the rules — explaining them in plain English, voiced by golf commentators Iona Stephen and Kit Alexander. Focus on the everyday situations: out of bounds, lost balls, hazards, and how to take a drop. Skip the fine-print sections on your first pass; the goal is to survive a round without guessing, not to pass a rules exam."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-setup",
+      "title": "The Setup",
+      "description": "Everything you do before the swing starts: grip, stance, posture, alignment, and ball position. Golf is won and lost here.",
+      "lessons": [
+        {
+          "id": "the-grip",
+          "title": "The Grip",
+          "description": "The only contact you have with the club. Hold it right and the swing has a chance; hold it wrong and nothing else matters.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "BEST VIDEO ON GRIP EVER - Wisdom in Golf - Shawn Clement",
+              "url": "https://www.youtube.com/watch?v=77VUKIPkMMg",
+              "channel": "Shawn Clement's Wisdom in Golf Lessons",
+              "duration": "11 min",
+              "youtube_id": "77VUKIPkMMg",
+              "note": "The title is not hype — this is the most-watched grip lesson on the internet, and 700,000 views later it's still the one instructors recommend. Clement's 'club rests in the fingers' model and his take on grip strength give you a neutral position that fixes more slices than any swing change. Focus on hand placement, not pressure, and revisit it every few weeks — grip faults creep back quietly."
+            }
+          ]
+        },
+        {
+          "id": "stance-and-posture",
+          "title": "Stance & Posture",
+          "description": "The athletic address position: how far to stand from the ball, how much to bend, and the spine tilt that sets up a real swing.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Pros vs Ams | GOLF SET UP and ADDRESSING THE BALL!",
+              "url": "https://www.youtube.com/watch?v=FP7IwhJbIBw",
+              "channel": "Athletic Motion Golf",
+              "duration": "14 min",
+              "youtube_id": "FP7IwhJbIBw",
+              "note": "Athletic Motion Golf films tour pros with 3D motion capture, so when they show you what pros do differently at address it's measured, not opinion. Focus on the athletic posture — straight-ish spine, soft knees, arms hanging — and the spine tilt away from the target that every full swing needs. You'll check your setup against this video for years."
+            }
+          ]
+        },
+        {
+          "id": "alignment",
+          "title": "Alignment: Aiming Correctly",
+          "description": "Most 'bad aim' is actually misalignment — a routine that points your clubface and body at the target every single time.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Use THIS Simple Alignment Routine for More Accurate Golf Shots",
+              "url": "https://www.youtube.com/watch?v=VSV90FYp4bk",
+              "channel": "Kerrod Gray Golf",
+              "duration": "5 min",
+              "youtube_id": "VSV90FYp4bk",
+              "note": "Kerrod Gray and Titleist staff coach Sam Cyr give you a routine, not just a principle: pick a spot a few feet in front of the ball, aim the clubface at it, then build your stance and shoulders to the clubface. Practice it with an alignment stick or a spare club laid on the ground — once it's automatic, your 'aim' improves by more than any equipment change could deliver."
+            }
+          ]
+        },
+        {
+          "id": "ball-position",
+          "title": "Ball Position",
+          "description": "Where the ball sits in your stance changes the shot: back for wedges, center for irons, forward for the driver.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Master Ball Position for Every Club: Setup Fundamentals for Consistent Contact",
+              "url": "https://www.youtube.com/watch?v=0l90w6dA2_I",
+              "channel": "GOLFTEC",
+              "duration": "4 min",
+              "youtube_id": "0l90w6dA2_I",
+              "note": "GOLFTEC's coaches answer the question every beginner asks — where does the ball go in my stance? — with the simple rule: wedges back of center, mid-irons center, driver off the inside of the lead heel. Short and visual; watch it once, then lay a club on the ground at the range and check your ball position on every shot until it's automatic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-iron-swing",
+      "title": "The Iron Swing",
+      "description": "The full swing, built in order: fundamentals, backswing, downswing, and the ball-first contact that makes irons sing — then the mistakes that undo it all.",
+      "lessons": [
+        {
+          "id": "full-swing-fundamentals",
+          "title": "Full Swing Fundamentals",
+          "description": "The five fundamentals of a rotational swing — grip, setup, pivot, arm swing, and wrist action — the reference video for everything that follows.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "5 Fundamentals Every Beginner Golfer NEEDS For The Full Swing! (Step By Step)",
+              "url": "https://www.youtube.com/watch?v=RBm97rgofbk",
+              "channel": "Milo Lines Golf",
+              "duration": "10 min",
+              "youtube_id": "RBm97rgofbk",
+              "note": "Milo Lines is one of the most technical coaches teaching for free, and this video sequences the five fundamentals of the swing he teaches tour players: grip, setup, pivot, arm swing, and wrist action. Don't chase all five at once — pick one per practice session and let it settle. This is the video to bookmark and return to after every module that follows."
+            }
+          ]
+        },
+        {
+          "id": "the-backswing",
+          "title": "The Backswing",
+          "description": "The takeaway, the shoulder turn, and where the hands end up at the top — build a repeatable wind-up and the rest of the swing gets easier.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "HOW TO MAKE THE PERFECT BACKSWING!",
+              "url": "https://www.youtube.com/watch?v=7Tw0ShKfSJc",
+              "channel": "Scratch Golf Academy",
+              "duration": "6 min",
+              "youtube_id": "7Tw0ShKfSJc",
+              "note": "A tight, no-nonsense look at the backswing from Adam Bazalgette's Scratch Golf Academy: the takeaway, the shoulder turn, and where the hands finish at the top. The cue to keep — turn your shoulders around a braced trail leg instead of lifting or swaying — fixes the 'armsy' backswing that makes beginners overswing. If your swing feels long and unstable, this is the video."
+            }
+          ]
+        },
+        {
+          "id": "the-downswing",
+          "title": "The Downswing & Transition",
+          "description": "The move that separates amateurs from pros: the lower body starts down first, the arms follow — that's where lag and power come from.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "DO THIS to Lead With Your Hips In The Downswing! (Pros Do It But Amateurs Don't)",
+              "url": "https://www.youtube.com/watch?v=2EoujA_Cz4c",
+              "channel": "Eric Cogorno Golf",
+              "duration": "15 min",
+              "youtube_id": "2EoujA_Cz4c",
+              "note": "Eric Cogorno works with a student on the single most common amateur flaw: starting the downswing with the hands instead of the hips. The sequence — hips lead, arms follow, club lags — is the engine of every good swing. Expect it to feel completely unnatural at first; drill it slowly with half swings before you ever try it at full speed."
+            }
+          ]
+        },
+        {
+          "id": "ball-first-contact",
+          "title": "Ball-First Contact & Compression",
+          "description": "The low point of your swing belongs past the ball. Hit ball, then turf — and your fat shots, thin shots, and tops all disappear.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Strike Your Irons Pure - Do This Before You Swing",
+              "url": "https://www.youtube.com/watch?v=Q5RllnmsZbQ",
+              "channel": "Danny Maude",
+              "duration": "12 min",
+              "youtube_id": "Q5RllnmsZbQ",
+              "note": "The lesson that cracks 'hitting down on the ball': Danny Maude's setup change produces ball-first contact and a divot in front of the ball. The key image is your swing's low point — it must be past the ball, not at it. This one video is the cure for the beginner's big three misses: fat, thin, and topped. Do the setup check before every iron shot until it's automatic."
+            }
+          ]
+        },
+        {
+          "id": "common-swing-mistakes",
+          "title": "Common Swing Mistakes & Fixes",
+          "description": "The five swing faults that hold almost every amateur back — with a specific drill to fix each one. Find yours.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Top 5 GOLF SWING Mistakes | ME AND MY GOLF",
+              "url": "https://www.youtube.com/watch?v=llAKTgaugXY",
+              "channel": "Meandmygolf",
+              "duration": "20 min",
+              "youtube_id": "llAKTgaugXY",
+              "note": "Piers and Andy walk through the five most common swing faults with a drill for each — you almost certainly have at least one. Watch it all the way through once, then rewatch and identify YOUR fault; fixing one thing properly beats dabbling in all five. Bookmark it: this is the video to return to whenever your swing quietly goes off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-driver",
+      "title": "The Driver",
+      "description": "The club everyone wants to hit. Learn the different swing it needs, tee it up right, and fix the slice that's been robbing you.",
+      "lessons": [
+        {
+          "id": "driver-fundamentals",
+          "title": "Driver Fundamentals: Do's & Don'ts",
+          "description": "The driver is the only club you hit on the upswing — that one fact changes your setup, your swing, and your results.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "TOP 5 DRIVER GOLF TIPS - IMPORTANT DO'S & DON'TS!",
+              "url": "https://www.youtube.com/watch?v=r5u52YuNVG8",
+              "channel": "Rick Shiels Golf",
+              "duration": "6 min",
+              "youtube_id": "r5u52YuNVG8",
+              "note": "From Rick Shiels, the most-subscribed golf instructor on YouTube: the do's and don'ts of the driver in six minutes. The mental model that fixes most beginners — swing UP at the ball, because it's teed up — is why a descending strike tops and slices drives. Watch this before your first range session with a driver, then check yourself against it every time."
+            }
+          ]
+        },
+        {
+          "id": "tee-height-and-setup",
+          "title": "Tee Height & Driver Setup",
+          "description": "Tee it high enough that half the ball sits above the crown, and set up with the ball forward and your spine tilted away.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How High should you Tee up the Golf ball?",
+              "url": "https://www.youtube.com/watch?v=VwUWRR-9PRo",
+              "channel": "Rick Shiels Golf",
+              "duration": "9 min",
+              "youtube_id": "VwUWRR-9PRo",
+              "note": "Rick answers the tee-height question every beginner asks with the 'half the ball above the driver crown' rule, then shows the setup that supports it: ball forward in the stance, feet wider, spine tilted away from the target. The one idea to remember — the driver is the only club you hit on the way up — explains every setup difference you see here."
+            }
+          ]
+        },
+        {
+          "id": "fix-the-slice",
+          "title": "Stop the Slice",
+          "description": "The beginner's default miss, fixed in order: grip first, clubface second, path third. Do the steps in sequence, not all at once.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "5 Easy ways to STOP your Golf Slice (FOREVER)",
+              "url": "https://www.youtube.com/watch?v=xG66WXfnCTg",
+              "channel": "Rick Shiels Golf",
+              "duration": "8 min",
+              "youtube_id": "xG66WXfnCTg",
+              "note": "The slice is the most common miss in golf and Rick gives five fixes ordered by likelihood — grip first, then clubface, then swing path. The discipline matters: do the first fix, hit balls, and only move to the next if the ball still curves. For most amateurs the grip and setup sections alone kill the slice, so don't skip ahead to the swing changes."
+            }
+          ]
+        },
+        {
+          "id": "draw-and-fade",
+          "title": "The Draw & The Fade",
+          "description": "Shot shaping, demystified: clubface and path, nothing heroic. Learn the fade first — it's the safer shape for most amateurs.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to SHAPE any GOLF SHOT - How to hit a DRAW | Hit a Fade | Hit it Straight | Hit it High or Low",
+              "url": "https://www.youtube.com/watch?v=P2cVTtKsirM",
+              "channel": "Danny Maude",
+              "duration": "12 min",
+              "youtube_id": "P2cVTtKsirM",
+              "note": "Danny demystifies shaping the ball: a draw or fade is mostly clubface and swing path, not heroic manipulation. Learn the fade first — it's the higher-percentage shape for most amateurs and it's your answer when trouble sits on the left. Skip the high/low section on your first watch and come back to it the day you need to keep a ball under tree branches."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wedges-and-approach",
+      "title": "Wedges & Approach Shots",
+      "description": "The scoring zone: understand your wedges, learn the pitch, control your distances, and own the 50–100 yard shots that decide your score.",
+      "lessons": [
+        {
+          "id": "wedge-types",
+          "title": "Wedges Explained: Lofts & Bounce",
+          "description": "Pitching, gap, sand, and lob wedges — what each is for, the loft ranges, and the bounce that saves you from digging.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "The Beginner's Guide to Golf Wedges",
+              "url": "https://www.youtube.com/watch?v=x-37IjK7hvk",
+              "channel": "US GOLF TV",
+              "duration": "9 min",
+              "youtube_id": "x-37IjK7hvk",
+              "note": "A complete tour of the four wedge types — pitching, gap, sand, and lob — including loft ranges and what bounce actually does. Focus on the 'which wedge for which distance' section and ignore the gear talk beyond the basics. You'll play most of your short shots with a pitching wedge for the first couple of years; learn to love it."
+            }
+          ]
+        },
+        {
+          "id": "pitching-technique",
+          "title": "Pitching: The 30–80 Yard Shot",
+          "description": "The repeatable pitch: narrow stance, ball slightly back, hands ahead — the setup that makes partial shots crisp instead of flubbed.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The Fastest Way To Improve Your Pitching from 30 - 80 Yards",
+              "url": "https://www.youtube.com/watch?v=Z4jFeHrBwGc",
+              "channel": "Danny Maude",
+              "duration": "12 min",
+              "youtube_id": "Z4jFeHrBwGc",
+              "note": "The fastest scoring improvement available to a beginner: Danny's pitch-shot setup — narrow stance, ball slightly back of center, hands ahead — makes 30–80 yard shots repeatable. The hands-ahead-at-impact concept is the entire game here; it's the difference between a crisp pitch and a chunk. Master one distance before you add variety."
+            }
+          ]
+        },
+        {
+          "id": "wedge-distance-control",
+          "title": "Wedge Distance Control",
+          "description": "The speed-based system for controlling wedge distances — one stock swing, learned at three-quarter pace, dialed in with each wedge.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "The Easiest Way to Control Wedge Distance!",
+              "url": "https://www.youtube.com/watch?v=3ysjcVRLYWo",
+              "channel": "Athletic Motion Golf",
+              "duration": "7 min",
+              "youtube_id": "3ysjcVRLYWo",
+              "note": "Athletic Motion Golf's speed-based distance system — the same swing with more or less speed — instead of the confusing clock method. Make the three-quarter swing your stock wedge shot, learn how far it carries with each wedge, and you've replaced guesswork with data. This is the skill that turns 'close to the green' into 'on the green.'"
+            }
+          ]
+        },
+        {
+          "id": "approach-shots",
+          "title": "Approach Shots: The 50–100 Yard Zone",
+          "description": "A three-time major champion on the scoring zone: setup, swing length, and mastering one trusted distance.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "HOW TO MASTER PITCH SHOTS (50-100 Yards) | Paddy's Golf Top #26 | Padraig Harrington",
+              "url": "https://www.youtube.com/watch?v=rUsw-HLaFJc",
+              "channel": "Padraig Harrington",
+              "duration": "18 min",
+              "youtube_id": "rUsw-HLaFJc",
+              "note": "Padraig Harrington — three-time major champion — teaching the shots that decide your score. His 'master one distance' advice is the gold: most amateurs would score better from 80 yards with one trusted swing than from ten untrusted ones. Take notes, and treat this as the final project of the wedge module: it's the most valuable 18 minutes in the course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "putting",
+      "title": "Putting",
+      "description": "Almost half your strokes happen on the green. Setup, stroke, speed, and reading the break — taught by some of the best putters who ever lived.",
+      "lessons": [
+        {
+          "id": "putting-setup",
+          "title": "Putting Setup: Grip, Stance & Posture",
+          "description": "Eyes over the ball, hands under the shoulders, light grip pressure — the setup that makes the putter swing itself.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Brad Faxon Explains How to Set Up for Putting | Golf Tips | Titleist",
+              "url": "https://www.youtube.com/watch?v=0ofAp2uO8yU",
+              "channel": "Titleist",
+              "duration": "6 min",
+              "youtube_id": "0ofAp2uO8yU",
+              "note": "Brad Faxon — one of the greatest putters in Tour history — explaining the setup that precedes every stroke: eyes over the ball, hands under the shoulders, light grip pressure. Watch the grip section twice: the putter grip is genuinely different from the full-swing grip, and most beginners hold it wrong. Setup is the one thing you control before the putter moves."
+            }
+          ]
+        },
+        {
+          "id": "putting-stroke",
+          "title": "The Putting Stroke",
+          "description": "The pendulum: shoulders rock, wrists stay quiet, the putter stays low. A simple stroke you can repeat under pressure.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "The Best Putters Use This Putting Stroke Technique",
+              "url": "https://www.youtube.com/watch?v=zYp1sbrKB4k",
+              "channel": "US GOLF TV",
+              "duration": "6 min",
+              "youtube_id": "zYp1sbrKB4k",
+              "note": "The pendulum stroke in one clean lesson: the shoulders do the work, the wrists stay quiet, and the putter stays low through impact. Focus on the 'rock the shoulders' feel — the putter should swing itself. The gate drill shown is the standard fix for pushed and pulled putts; do it before you ever worry about reading a line."
+            }
+          ]
+        },
+        {
+          "id": "putting-speed",
+          "title": "Putting Speed & Distance Control",
+          "description": "Speed beats line on long putts: a ball hit with perfect speed always has a chance. The drills that kill three-putts.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "AimPoint Speed Control Secrets | Stop 3-Putting Forever",
+              "url": "https://www.youtube.com/watch?v=lCRVSfIqr_4",
+              "channel": "Jamie Donaldson Putting & Performance specialist",
+              "duration": "9 min",
+              "youtube_id": "lCRVSfIqr_4",
+              "note": "Jamie Donaldson — a five-time European Tour winner who now coaches putting full-time — on the skill that eliminates three-putts: distance control. The core idea reframes your practice: on long putts, speed matters more than line, because a putt with perfect speed always has a chance at the hole. Do the drills with a target and a zone, not just a hole."
+            }
+          ]
+        },
+        {
+          "id": "reading-greens",
+          "title": "Reading Greens",
+          "description": "Read from behind the ball, feel the slope with your feet, and simplify to one break point — the amateur's fix for missed reads.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Read Greens with Brad Faxon | Golf Tips | Titleist",
+              "url": "https://www.youtube.com/watch?v=phxRRa-Mazo",
+              "channel": "Titleist",
+              "duration": "5 min",
+              "youtube_id": "phxRRa-Mazo",
+              "note": "Faxon's green-reading method in five minutes: read from behind the ball, feel the slope through your feet, and commit to one break point instead of overthinking. The beginner's biggest mistake is underestimating break on sidehill putts — Faxon shows exactly why. Pair it with the speed lesson: the read gives you the line, practice gives you the speed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chipping-and-short-game",
+      "title": "Chipping & The Short Game",
+      "description": "Around the green is where scores are saved: the fundamental chip, the chip-vs-pitch decision, the bump-and-run, and the flop when you need it.",
+      "lessons": [
+        {
+          "id": "chipping-fundamentals",
+          "title": "Chipping Fundamentals",
+          "description": "The step-by-step chip that works for every lie around the green: narrow stance, weight forward, hands ahead, shoulders only.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Why 90% Of Golfers Struggle Chipping Around The Green",
+              "url": "https://www.youtube.com/watch?v=TFfwPqZrpKU",
+              "channel": "Danny Maude",
+              "duration": "12 min",
+              "youtube_id": "TFfwPqZrpKU",
+              "note": "Danny's step-by-step chipping technique — narrow stance, weight on the front foot, hands ahead, and let the club's bounce do the work — built for the 90% who struggle. The mental model is 'a putt with a lofted club': arms and shoulders only, no wrist action. If you flick your wrists at chips, this video is your cure, and it will save you strokes faster than any full-swing lesson."
+            }
+          ]
+        },
+        {
+          "id": "chip-vs-pitch",
+          "title": "Chip or Pitch? Making the Right Call",
+          "description": "Run it when you can, fly it when you must — Brad Faxon draws the line that saves amateurs multiple strokes a round.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Chip Shot vs. Pitch Shot with Brad Faxon | Golf Tips | Titleist",
+              "url": "https://www.youtube.com/watch?v=DLbq1SQA_6k",
+              "channel": "Titleist",
+              "duration": "6 min",
+              "youtube_id": "DLbq1SQA_6k",
+              "note": "Faxon answers the question that decides your short-game scores: when do you run the ball and when do you fly it? Chip when you can land on the green and let it roll out; pitch when you must carry trouble. Most amateurs fly the ball when they should run it because flying it looks cooler — fix that decision and you save strokes without a single swing change."
+            }
+          ]
+        },
+        {
+          "id": "bump-and-run",
+          "title": "The Bump-and-Run",
+          "description": "The most reliable scoring shot in golf: a putting-style motion with a less-lofted club, and the club-selection rule that makes it repeatable.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Hit The Bump And Run Chip Shot || 5 Easy Tips",
+              "url": "https://www.youtube.com/watch?v=OlQMjOnFIRk",
+              "channel": "Porzak Golf",
+              "duration": "9 min",
+              "youtube_id": "OlQMjOnFIRk",
+              "note": "Adam Porzak coaches dozens of tour players and his five tips make the bump-and-run the easiest reliable shot in golf. Focus on club selection — a less-lofted club like a 7-iron rolls further with the same motion — and the constant putting-style stroke. This is your stock chip until you're a single-digit handicap; the flop is the exception, not the rule."
+            }
+          ]
+        },
+        {
+          "id": "the-flop-shot",
+          "title": "The Flop Shot",
+          "description": "The high, soft rescue shot over trouble — open face, open stance, and the aggressive swing that makes it work. Use it sparingly.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "MASTERING THE 'FLOP SHOT' | Paddy's Golf Tip #34 | Padraig Harrington",
+              "url": "https://www.youtube.com/watch?v=DezttBRWYbc",
+              "channel": "Padraig Harrington",
+              "duration": "10 min",
+              "youtube_id": "DezttBRWYbc",
+              "note": "Paddy — three-time major champion with one of the great short games — shows the flop: open the face, open the stance, and swing aggressively through the ball so it pops up soft. Heed his warning about when NOT to play it: this is a rescue shot over trouble, not a go-to. Practice it onto a practice green before you ever try it on the course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bunkers",
+      "title": "Bunkers",
+      "description": "The sand doesn't have to be a disaster. Learn that you're hitting the sand, not the ball — then how to dial it in and attack from fairway bunkers.",
+      "lessons": [
+        {
+          "id": "bunker-basics",
+          "title": "Bunker Shot Basics",
+          "description": "The mental flip that unlocks the sand: you're hitting sand, not ball. Open stance, open face, and a full swing through.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "The SIMPLEST Explanation Of All Bunker Shots EVER",
+              "url": "https://www.youtube.com/watch?v=n84DvQd6hIs",
+              "channel": "ChrisRyanGolf",
+              "duration": "11 min",
+              "youtube_id": "n84DvQd6hIs",
+              "note": "Chris Ryan, a PGA pro who teaches thousands of players, with the simplest explanation of bunker shots anywhere: hit the sand a couple of inches behind the ball and swing through — the sand lifts the ball out. Focus on the setup (open stance, ball forward, clubface open) and the full swing through the sand. The biggest beginner error is decelerating into the sand; Ryan shows why you must swing through."
+            }
+          ]
+        },
+        {
+          "id": "bunker-technique",
+          "title": "Bunker Technique & Distance Control",
+          "description": "The leading-edge-vs-bounce distinction from the coach behind the 3 Release short-game system — the key to not digging.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How To Play Bunker Shots with Dan Grieve",
+              "url": "https://www.youtube.com/watch?v=saeKwfwHkyE",
+              "channel": "TaylorMade Golf Europe",
+              "duration": "6 min",
+              "youtube_id": "saeKwfwHkyE",
+              "note": "Dan Grieve, the short-game coach famous for the 3 Release system, demonstrates the precise technique for consistent sand shots with TaylorMade's cameras. The concept to lock in — leading edge digging vs. bounce skipping — is the difference between a shot that comes out and one that stays in. Short enough to rewatch on the range before you practice bunkers."
+            }
+          ]
+        },
+        {
+          "id": "fairway-bunkers",
+          "title": "Fairway Bunkers",
+          "description": "When the sand is 150 yards from the green, the shot changes: grip down, swing shorter, and take one extra club.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Rory McIlroy's Fairway Bunker Tips | TaylorMade Golf",
+              "url": "https://www.youtube.com/watch?v=H_CVaGuScAM",
+              "channel": "TaylorMade Golf",
+              "duration": "8 min",
+              "youtube_id": "H_CVaGuScAM",
+              "note": "Rory McIlroy — four-time major champion and arguably the best ball-striker of his generation — on attacking from fairway sand. The keys mirror the greenside shot but exaggerated: grip down the club, make a shorter swing, and take enough club because the sand robs distance. His 'take one extra club' rule is the takeaway that keeps you from coming up short every single time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "course-management",
+      "title": "Course Management & The Mental Game",
+      "description": "The fastest way to lower your score isn't a better swing — it's better decisions. Play the percentages, manage your mind, and handle the conditions.",
+      "lessons": [
+        {
+          "id": "course-management-101",
+          "title": "Course Management: Break 100",
+          "description": "The playbook that reframes the game: play your best shots, aim away from trouble, and let the course come to you.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "HOW TO BREAK 100 - Beginner Course Management",
+              "url": "https://www.youtube.com/watch?v=VXDqNgns3vk",
+              "channel": "Golf Sidekick",
+              "duration": "21 min",
+              "youtube_id": "VXDqNgns3vk",
+              "note": "The most influential course-management video on the internet. Golf Sidekick's playbook for breaking 100 — play your best shots, aim away from trouble, never chase hero shots — is a complete reframe of how beginners think about the game. The 'par 4 in four safe shots' mindset is the video's gift: it turns golf from a swing contest into a decision game, and decisions are free."
+            }
+          ]
+        },
+        {
+          "id": "course-strategy",
+          "title": "Playing the Percentages",
+          "description": "Make any course easier without hitting a single better shot: find the miss-safe spot and play the shot you have today.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "How to Make Any Golf Course Easier Without Hitting Better Shots",
+              "url": "https://www.youtube.com/watch?v=zGfLJibqzLE",
+              "channel": "Golf Sidekick",
+              "duration": "18 min",
+              "youtube_id": "zGfLJibqzLE",
+              "note": "The sequel to the break-100 playbook: how to make the course easier without improving your swing. Focus on the decision framework — where is the miss-safe spot, and what shot do I trust today? — rather than the specific examples. The philosophy, 'play with the swing you have, not the swing you want,' is the single best mental habit in golf."
+            }
+          ]
+        },
+        {
+          "id": "mental-game",
+          "title": "The Mental Game",
+          "description": "A Tour sports psychologist busts the myths amateurs believe — and hands you a pre-shot routine you can use on the next tee.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Mental Game Myths Busted | Titleist Tips",
+              "url": "https://www.youtube.com/watch?v=0Jqn1Sqpr6I",
+              "channel": "Titleist",
+              "duration": "13 min",
+              "youtube_id": "0Jqn1Sqpr6I",
+              "note": "Dr. Bhrett McCabe, the sports psychologist who works with PGA Tour players, busting the mental-game myths amateurs believe — including the big one: that you need to feel confident before you play. Focus on the pre-shot routine and the breathing techniques, which you can use on your very next shot. The science-backed reframes here are worth more than any swing tip."
+            }
+          ]
+        },
+        {
+          "id": "playing-in-the-wind",
+          "title": "Playing in the Wind",
+          "description": "The counterintuitive rules of windy golf: more club and easier swing into the wind, less club downwind, and keep the ball low.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Playing Golf in the Wind | Titleist Tips",
+              "url": "https://www.youtube.com/watch?v=LVZZ7iv36to",
+              "channel": "Titleist",
+              "duration": "5 min",
+              "youtube_id": "LVZZ7iv36to",
+              "note": "A Titleist staff professional's compact strategy for windy rounds: take more club and swing easier into the wind, less club downwind, and flight the ball lower. The rule to remember is the counterintuitive one — amateurs swing harder into the wind and balloon the ball, when the fix is more club and a softer swing. Short enough to rewatch before a windy tee time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "etiquette-practice-and-playing",
+      "title": "Etiquette, Practice & Your First Round",
+      "description": "The unwritten rules that get you invited back, the practice habits that actually transfer to the course, and the final project: your first 18.",
+      "lessons": [
+        {
+          "id": "golf-etiquette",
+          "title": "Golf Etiquette",
+          "description": "Where to stand, when to be quiet, who plays first, and how to leave the course the way you found it — the unwritten rules.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The Biggest Golf Etiquette Mistakes You Need To Avoid",
+              "url": "https://www.youtube.com/watch?v=wS2eoNBzgPw",
+              "channel": "Golf Monthly",
+              "duration": "12 min",
+              "youtube_id": "wS2eoNBzgPw",
+              "note": "Golf Monthly, a publication that has covered the game for over a century, walks through the etiquette mistakes that annoy everyone: standing in someone's line, talking during a swing, driving carts where they don't belong. Focus on the safety and pace items — they're the ones that get you invited back. Nobody judges a new golfer; everyone judges a ball hit into the group ahead."
+            }
+          ]
+        },
+        {
+          "id": "pace-of-play",
+          "title": "Pace of Play & Ready Golf",
+          "description": "Five ways to stop being the slow group — zero swing changes required. Slow play is the one etiquette sin that ruins other people's rounds.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Avoid Slow Play in Golf (PACE OF PLAY)",
+              "url": "https://www.youtube.com/watch?v=1ePqTqOc7ic",
+              "channel": "US GOLF TV",
+              "duration": "4 min",
+              "youtube_id": "1ePqTqOc7ic",
+              "note": "Five zero-swing-change ways to keep pace: play ready golf, limit practice swings, leave your bag on the way to your next shot, and be at your ball when it's your turn. Beginners are usually the slow group, and slow play is the only etiquette sin that genuinely ruins other people's rounds. Do these and you'll be welcomed back to every group."
+            }
+          ]
+        },
+        {
+          "id": "practice-routine",
+          "title": "How to Practice",
+          "description": "Stop whacking buckets: warm up, work one technical focus, then play simulated holes. Practice with a target and a consequence.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "How to ACTUALLY PRACTICE... (for every type of golfer!)",
+              "url": "https://www.youtube.com/watch?v=geobfN4pIdc",
+              "channel": "Peter Finch Golf",
+              "duration": "17 min",
+              "youtube_id": "geobfN4pIdc",
+              "note": "Peter Finch, one of the most respected coaches on YouTube, on how to structure a range session: warm up first, pick ONE technical focus, then play simulated holes with targets and consequences. The simulation section is the gold — practicing with a decision attached is what transfers to the course. Most golfers never actually practice; you will, and this is how."
+            }
+          ]
+        },
+        {
+          "id": "warm-up-and-first-round",
+          "title": "Warm-Up & Your First Round",
+          "description": "The final project: a 15-shot warm-up that has you ready to play, and a walkthrough of what actually happens on your first 18 holes.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "Perfect Golf Warm-Up Routine - Be Ready to Play in 15 Shots",
+              "url": "https://www.youtube.com/watch?v=zr7hiLkIQ0w",
+              "channel": "HackMotion",
+              "duration": "11 min",
+              "youtube_id": "zr7hiLkIQ0w",
+              "note": "Rob Cheney's 15-shot warm-up that has you ready to play rather than just stretched: wedges first, then mid-irons, then driver — a scaled-down rehearsal of your round. The structure (small to big, easy to full) is the lesson; copy it before every round and your first three holes stop costing you shots."
+            },
+            {
+              "title": "What to expect form your first round of golf",
+              "url": "https://www.youtube.com/watch?v=hs5EbbPR0_Q",
+              "channel": "Golfbidder",
+              "duration": "12 min",
+              "youtube_id": "hs5EbbPR0_Q",
+              "note": "What actually happens on your first 18: checking in at the pro shop, the first-tee nerves, how to keep score, and the pace you're expected to keep. Watch this the night before your first round and you'll walk to the first tee knowing exactly what to do. This is the final project — go play."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

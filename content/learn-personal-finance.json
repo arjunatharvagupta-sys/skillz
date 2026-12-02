@@ -1,0 +1,739 @@
+{
+  "id": "learn-personal-finance",
+  "title": "Learn Personal Finance",
+  "tagline": "The single best video for every money topic — budgeting, credit, investing, taxes, insurance — sequenced into a real curriculum.",
+  "description": "Money is 20% math and 80% behavior, and most people never get a real financial education. This is a complete beginner course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. We mixed channels on purpose — PBS's Two Cents for the friendliest explainers, Khan Academy for fundamentals, certified planners at The Money Guy Show, and Ben Felix, a portfolio manager, for the rigorous investing math. Every video is verified, recent enough to be accurate, and comes with a note on what to focus on and why it's the one. No get-rich-quick, no hype, no filler — just the best, in the right order.",
+  "category": "finance",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["personal finance", "money", "budgeting", "saving", "credit", "debt", "investing", "retirement", "taxes", "insurance", "salary", "beginner"],
+  "modules": [
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "description": "How your brain deals with money, how to measure where you stand, and the master plan that orders everything else.",
+      "lessons": [
+        {
+          "id": "psychology-of-money",
+          "title": "The Psychology of Money",
+          "description": "Before any spreadsheet: how greed, fear, and personal history drive every financial decision — and why the best investors are the calmest, not the smartest.",
+          "duration": "33 min",
+          "videos": [
+            {
+              "title": "The Psychology of Money in 33 minutes | Animated Book Summary",
+              "url": "https://www.youtube.com/watch?v=jPPzvuDIr1w",
+              "channel": "Antidote",
+              "duration": "33 min",
+              "youtube_id": "jPPzvuDIr1w",
+              "note": "The definitive animated summary of Morgan Housel's book — the single most influential personal finance book of the past decade. Housel's core idea: doing well with money has little to do with intelligence and everything to do with behavior. Watch for the concepts you'll reuse all course: 'no one's crazy,' the power of compounding time, and why room for error beats perfect plans."
+            }
+          ]
+        },
+        {
+          "id": "net-worth",
+          "title": "Your Financial Scoreboard: Net Worth",
+          "description": "The one number that tells the truth about your finances — what you own minus what you owe — and why income is not wealth.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "What is net worth? | Financial goals | Financial Literacy | Khan Academy",
+              "url": "https://www.youtube.com/watch?v=CZehGcN4Stg",
+              "channel": "Khan Academy",
+              "duration": "5 min",
+              "youtube_id": "CZehGcN4Stg",
+              "note": "Khan Academy's Financial Literacy series is the gold standard for fundamentals — no hype, just clean instruction. This short video nails the definition (assets − liabilities) with concrete examples. The takeaway to internalize: your salary is a number your employer gives you; your net worth is what YOU actually keep. Track it once a month from here on."
+            }
+          ]
+        },
+        {
+          "id": "emergency-fund",
+          "title": "The Emergency Fund: Step Zero",
+          "description": "Why the emergency fund comes before everything else, and why it must be boring cash, not an investment.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Why You NEED an Emergency Fund!",
+              "url": "https://www.youtube.com/watch?v=vftjBTjFlzI",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "vftjBTjFlzI",
+              "note": "Two Cents (PBS Digital Studios) is the friendliest rigorous finance channel on YouTube, and this is the case for the emergency fund that anchors the whole course. Watch for why the fund is the 'foundation your entire financial health is built upon' — it's what stops a flat tire from becoming credit card debt. We'll cover exactly how much to save later in the course."
+            }
+          ]
+        },
+        {
+          "id": "financial-order-of-operations",
+          "title": "The Master Plan: Financial Order of Operations",
+          "description": "The 9-step framework that tells you what to do with your next dollar — the roadmap the rest of this course fills in.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "The Financial Order of Operations in 7 Minutes",
+              "url": "https://www.youtube.com/watch?v=VOglpNQz2qY",
+              "channel": "The Money Guy Show",
+              "duration": "7 min",
+              "youtube_id": "VOglpNQz2qY",
+              "note": "Hosted by two certified planners (CFP®/CPA), The Money Guy Show is the most rigorous mainstream advice channel — and this 7-minute video is their famous 9-step Financial Order of Operations (FOO). Every module in this course is one of these steps. Watch it twice: once now for the map, and again at the end as your final checklist."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "budgeting",
+      "title": "Budgeting",
+      "description": "Build a budget that actually survives contact with real life — then learn the two methods that make it stick.",
+      "lessons": [
+        {
+          "id": "budgeting-basics",
+          "title": "Budgeting Basics: Build One That Sticks",
+          "description": "The step-by-step mechanics of a monthly budget — track income, subtract expenses, and decide where every dollar goes before the month starts.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Budgeting Basics: How to Create a Budget and Stick to It | Finance 101",
+              "url": "https://www.youtube.com/watch?v=vUMV-XUdpuM",
+              "channel": "NerdWallet",
+              "duration": "6 min",
+              "youtube_id": "vUMV-XUdpuM",
+              "note": "NerdWallet is a personal finance authority, not an influencer — objective, sourced, zero hype. This is the cleanest end-to-end budgeting walkthrough: what a budget is, how to build one, and the honest part most videos skip — how to actually stick to it. Do the exercise: write your own monthly budget on paper before moving on."
+            }
+          ]
+        },
+        {
+          "id": "zero-based-budgeting",
+          "title": "Zero-Based Budgeting: Every Dollar Has a Job",
+          "description": "The 'command your money' method — assign a purpose to every dollar so nothing leaks out silently.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Budgeting Basics!",
+              "url": "https://www.youtube.com/watch?v=sVKQn2I4HDM",
+              "channel": "Two Cents",
+              "duration": "5 min",
+              "youtube_id": "sVKQn2I4HDM",
+              "note": "The zero-based approach from Two Cents: income minus expenses should equal zero, with every dollar given a job — bills, groceries, savings, even 'fun'. The George Washington army metaphor is the mental model to keep: unassigned money is money your habits spend for you. Over a million people have watched this for a reason."
+            }
+          ]
+        },
+        {
+          "id": "50-30-20",
+          "title": "The 50/30/20 Rule",
+          "description": "The simple, famous rule for splitting income — 50% needs, 30% wants, 20% savings — and when it needs adjusting.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Managing Your Money Using The 50-30-20 Rule",
+              "url": "https://www.youtube.com/watch?v=sgCc1DhdsUc",
+              "channel": "Practical Wisdom - Interesting Ideas",
+              "duration": "9 min",
+              "youtube_id": "sgCc1DhdsUc",
+              "note": "The clearest standalone explainer of Elizabeth Warren's famous rule (from her book All Your Worth — not a TikTok invention). Watch for the worked example with real numbers and the key caveat: the 50% needs bucket includes debt minimums, and the rule is a starting point, not a law — if you live in an expensive city or are paying down debt, adjust and be honest about it."
+            }
+          ]
+        },
+        {
+          "id": "money-mistakes",
+          "title": "The Money Mistakes We All Make",
+          "description": "Five predictable financial errors — and how recognizing them in yourself is the first step to fixing them.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "5 Ways People Are Dumb With Money",
+              "url": "https://www.youtube.com/watch?v=n1b7piSmmME",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "n1b7piSmmME",
+              "note": "Three million views because it's true: our money mistakes aren't random, they're predictable. Two Cents walks through the five classics (paying for status, ignoring fees, timing the market, and more). Be honest with yourself about which ones you do — this video is the bridge between 'knowing budgeting' and actually doing it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "saving",
+      "title": "Saving",
+      "description": "Pay yourself first, watch money grow with compound interest, and understand why cash is a terrible long-term home for wealth.",
+      "lessons": [
+        {
+          "id": "pay-yourself-first",
+          "title": "Pay Yourself First",
+          "description": "The habit that makes saving automatic: move money to savings the moment you're paid, before bills and spending get their turn.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Pay Yourself First: The Secret to Building Savings | It's a Money Thing",
+              "url": "https://www.youtube.com/watch?v=kINhaTG2EiU",
+              "channel": "Red Canoe Credit Union",
+              "duration": "3 min",
+              "youtube_id": "kINhaTG2EiU",
+              "note": "Short, animated, and exactly right — this is the 'pay yourself first' habit explained with the automation angle: set up an automatic transfer on payday so saving happens before you can spend. Short on purpose. The real work is the assignment: open the transfer right after watching."
+            }
+          ]
+        },
+        {
+          "id": "compound-interest",
+          "title": "Compound Interest: The Eighth Wonder",
+          "description": "How interest earns interest, why starting early matters more than investing a lot, and why time is the investor's best friend.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Compound Interest Explained | NerdWallet",
+              "url": "https://www.youtube.com/watch?v=WgVPgNFgrAo",
+              "channel": "NerdWallet",
+              "duration": "5 min",
+              "youtube_id": "WgVPgNFgrAo",
+              "note": "Compound interest is the single most important concept in this entire course, and NerdWallet explains it with clean graphics and real numbers. The two things to absorb: (1) compounding is exponential, so the first decade looks boring and the last decade does all the work — start now; (2) the same force that grows your savings compounds against you on credit card debt."
+            }
+          ]
+        },
+        {
+          "id": "cash-vs-investing",
+          "title": "Cash vs. Investing: Why Cash Loses",
+          "description": "Why even a 5%-yielding savings account quietly loses to inflation over decades — and why 'safe' money is the risky choice long-term.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Cash is a terrible long-term investment, even at 5% interest",
+              "url": "https://www.youtube.com/watch?v=KdzOlRRHOU8",
+              "channel": "Ben Felix",
+              "duration": "15 min",
+              "youtube_id": "KdzOlRRHOU8",
+              "note": "Ben Felix is a portfolio manager, so this is the rigorous version: historical data showing cash beats stocks about 1 year in 3 but loses badly over every 10-year-plus horizon. This is the video that explains WHY we keep only emergency money in cash and invest the rest. The distinction — savings for the short term, investing for the long term — is the backbone of the next two modules."
+            }
+          ]
+        },
+        {
+          "id": "where-to-keep-cash",
+          "title": "Where Your Cash Should Live",
+          "description": "Checking, savings, high-yield savings — why the account you park short-term money in matters, and how interest rates changed the game.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Is the Savings Account Dead?",
+              "url": "https://www.youtube.com/watch?v=8DbfIbIMlbQ",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "8DbfIbIMlbQ",
+              "note": "Filmed in the near-zero-interest era of 2020, so ignore the specific rates — rates have since jumped to ~4% on high-yield savings accounts (HYSA). The framework is timeless and it's the point of the lesson: your emergency fund and short-term goals belong in a liquid, interest-paying account, NOT a checking account earning nothing. Shop for an FDIC-insured HYSA when you're done."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "credit",
+      "title": "Credit",
+      "description": "What your credit score really is, how credit cards work (the good and the traps), and how to build both from nothing.",
+      "lessons": [
+        {
+          "id": "credit-scores",
+          "title": "What Goes Into Your Credit Score?",
+          "description": "The five factors that make up your score, how much each weighs, and the three rules that keep a score healthy.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "What Goes Into Your Credit Score?",
+              "url": "https://www.youtube.com/watch?v=ozbGWLtZdoY",
+              "channel": "Two Cents",
+              "duration": "5 min",
+              "youtube_id": "ozbGWLtZdoY",
+              "note": "The cleanest breakdown of the FICO factors — payment history (35%), amounts owed (30%), length of history (15%), new credit (10%), and credit mix (10%). Two numbers to remember forever: payment history dominates, and using less than 30% of your limit is the 'keep it low' guideline. Your score is not a report card on your character — it's a measure of how reliably you repay borrowed money."
+            }
+          ]
+        },
+        {
+          "id": "credit-cards",
+          "title": "Credit Cards: How They Work",
+          "description": "The full mechanics of a credit card — limits, statements, grace periods, interest (APR), and the minimum payment trap.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "How Does A Credit Card Work? Beginner Guide 101",
+              "url": "https://www.youtube.com/watch?v=EqpZYH9FEe8",
+              "channel": "Sasha Yanshin",
+              "duration": "25 min",
+              "youtube_id": "EqpZYH9FEe8",
+              "note": "The most complete credit card guide on YouTube, from a former investment banker — this is a deep dive, not a highlight reel. Watch it in two sittings if needed. The parts that matter most: the grace period (pay the full statement balance by the due date and you pay ZERO interest), how daily interest accrues the moment you carry a balance, and why minimum payments are a decades-long trap."
+            }
+          ]
+        },
+        {
+          "id": "building-credit",
+          "title": "Building Credit from Scratch",
+          "description": "The catch-22 of no credit — and the actual strategies (secured cards, authorized user, credit-builder loans) that unlock your first score.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Build Credit from Scratch!",
+              "url": "https://www.youtube.com/watch?v=VrOB35_7QCE",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "VrOB35_7QCE",
+              "note": "You can't get credit without credit history — until you learn the workarounds. Two Cents walks through the legitimate ladder: secured credit cards (your deposit is your limit), becoming an authorized user on a responsible person's card, and credit-builder loans. Ignore anyone selling 'credit repair' — there's no shortcut that beats paying on time for a few months."
+            }
+          ]
+        },
+        {
+          "id": "credit-reports",
+          "title": "Your Credit Report: Read It Yourself",
+          "description": "The difference between your report and your score, what's in the file, and why you should check it for free every year.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Understanding Your Credit Report - FICO Credit Education Series",
+              "url": "https://www.youtube.com/watch?v=VPZeOwKZFc0",
+              "channel": "myFICO",
+              "duration": "2 min",
+              "youtube_id": "VPZeOwKZFc0",
+              "note": "Short because it's from the source that created the FICO score — no one explains the report more authoritatively. It covers what a credit report contains (identity, accounts, inquiries, public records) and how it feeds your score. The action item: pull your free annual reports at AnnualCreditReport.com and check for errors — mistakes on reports are common and fixable."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "debt",
+      "title": "Debt",
+      "description": "Sort debt into good and bad, learn the fastest ways to kill it, understand student loans, and know your last-resort options.",
+      "lessons": [
+        {
+          "id": "good-vs-bad-debt",
+          "title": "Good Debt vs. Bad Debt",
+          "description": "Debt is a tool, not a moral failing — the real question is whether what you borrowed grows in value or just buys consumption.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Is It Good For Me To Have Debt?",
+              "url": "https://www.youtube.com/watch?v=gAQn2oGoUdM",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "gAQn2oGoUdM",
+              "note": "Two Cents cuts through the 'debt is evil' vs 'debt is leverage' culture war. The useful framework: debt is good when it funds something that gains value or earning power (a degree, a business, sometimes a home) and bad when it funds consumption (a vacation, a new car that immediately depreciates). Credit card debt is almost always the bad kind — it's unsecured and 20%+ interest."
+            }
+          ]
+        },
+        {
+          "id": "debt-payoff",
+          "title": "Pay Off Debt: The Two Best Methods",
+          "description": "The debt snowball (smallest balance first) vs. the debt avalanche (highest interest first) — and which one to pick based on psychology.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Tips For Getting Out of Debt",
+              "url": "https://www.youtube.com/watch?v=PvEUj_mRfIo",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "PvEUj_mRfIo",
+              "note": "The famous snowball vs avalanche decision, made concrete. The math says avalanche (highest APR first) saves the most money; the psychology says snowball (smallest balance first) keeps you motivated. Two Cents gives you the honest answer: pick the one you'll actually stick to — a paid-off small debt is a dopamine hit that funds the whole campaign."
+            }
+          ]
+        },
+        {
+          "id": "student-loans",
+          "title": "Student Loans, Explained",
+          "description": "Federal vs. private loans, subsidized vs. unsubsidized, how interest accrues while you're in school, and what repayment really looks like.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How Student Loans Work...EXPLAINED!",
+              "url": "https://www.youtube.com/watch?v=6-Lf4ETeiAQ",
+              "channel": "How to Adult",
+              "duration": "10 min",
+              "youtube_id": "6-Lf4ETeiAQ",
+              "note": "From PBS Digital Studios' How to Adult — the clearest student loan explainer for the borrowing side. Watch for the subsidized vs unsubsidized distinction (interest accrues on unsubsidized loans even in school — this is why loans grow before you graduate), and the real cost of stretching repayment over decades. If you already have loans: the lesson transfers directly to understanding your own statements."
+            }
+          ]
+        },
+        {
+          "id": "bankruptcy",
+          "title": "When Debt Goes Extreme: Bankruptcy",
+          "description": "Chapter 7 vs. Chapter 13, what bankruptcy actually does to your finances, and why it exists as a reset — not a free pass.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How Bankruptcy Works",
+              "url": "https://www.youtube.com/watch?v=tpI0XWjIsqI",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "tpI0XWjIsqI",
+              "note": "Knowledge for the worst case, so you're never scared into bad decisions. Two Cents explains the two chapters (7 = liquidation, 13 = repayment plan), what survives bankruptcy (most student loans, child support), and the real cost: ~10 years of damaged credit. The framing to keep: bankruptcy is a legal reset for people in over their heads — most people should treat it as a very last resort, not a strategy."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "investing",
+      "title": "Investing",
+      "description": "Index funds, mutual funds, realistic returns, and risk — the boring, evidence-based core of building wealth in the stock market.",
+      "lessons": [
+        {
+          "id": "index-funds",
+          "title": "Index Funds: The Default Answer",
+          "description": "What an index fund is, why it beats most professional stock pickers, and why it's the 'boring' choice that wins.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "What The Heck Is An Index Fund?",
+              "url": "https://www.youtube.com/watch?v=u5eewhr7KKY",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "u5eewhr7KKY",
+              "note": "Index funds are how most people should invest, and this is the friendliest accurate explanation of why: buying a slice of the whole market means you never have to predict which company wins — you own all of them. The stat to remember: most professional fund managers fail to beat a simple market index over 10+ years, so why pay them to try? This idea anchors the whole investing module."
+            }
+          ]
+        },
+        {
+          "id": "mutual-funds",
+          "title": "Mutual Funds: The Original Package",
+          "description": "How pooled investing works — the structure that makes diversified investing accessible — and the fees that quietly eat returns.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "What the Heck Is a Mutual Fund?",
+              "url": "https://www.youtube.com/watch?v=jxZa90pSYzc",
+              "channel": "Two Cents",
+              "duration": "5 min",
+              "youtube_id": "jxZa90pSYzc",
+              "note": "Mutual funds are the older, packaged version of the same idea as index funds — thousands of investors pooling money into a managed basket. Watch for the two things that matter in every fund you'll ever see: the expense ratio (fees charged yearly) and active vs passive management. ETFs are the modern sibling — same basket idea, traded like a stock — and they're often the lowest-fee option."
+            }
+          ]
+        },
+        {
+          "id": "expected-returns",
+          "title": "What's a Realistic Return?",
+          "description": "How much the stock market actually returns over time, what a 'good' return means, and how to spot promises that are too good to be true.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "What's a Good Return on Investment?",
+              "url": "https://www.youtube.com/watch?v=sHSaUqoKjkA",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "sHSaUqoKjkA",
+              "note": "Sets your expectations with real market history: stocks average roughly 7–10% a year over the long run, and anyone guaranteeing more is selling something. This video is your immune system against 'this crypto will 10x' and 'guaranteed 20% returns' — if a promised return is way above the market average, the risk is hidden somewhere. Also watch for why returns are noisy year to year (this is next lesson's risk)."
+            }
+          ]
+        },
+        {
+          "id": "stock-market-risk",
+          "title": "How Risky Is the Stock Market, Really?",
+          "description": "Why stocks feel terrifying in any given year but have rewarded patient investors over every 10+ year stretch in history.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How Risky Is The Stock Market?",
+              "url": "https://www.youtube.com/watch?v=249Gc7FDWRI",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "249Gc7FDWRI",
+              "note": "The honest version of risk: in any single year, stocks can drop 30–50% and feel like the worst decision ever; over every 10–15 year period in US history they've grown. The lesson isn't 'stocks are safe' — it's that risk and time are linked: the longer your money stays invested, the more the chaos averages out. This is why retirement money can handle stock risk but next-year's house down payment cannot."
+            }
+          ]
+        },
+        {
+          "id": "before-investing",
+          "title": "5 Questions Before You Invest Anything",
+          "description": "The checklist that separates investing from gambling — goals, timeline, risk tolerance, and what you're actually buying.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "5 Questions To Ask Before Investing",
+              "url": "https://www.youtube.com/watch?v=y72iyLPOv8E",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "y72iyLPOv8E",
+              "note": "This is the gatekeeper video: before buying ANY stock, ETF, or token, you should be able to answer five questions about your goals, timeline, and risk tolerance. Most people who lose money investing skipped exactly this step. The sharpest question in the video — 'do you understand what you're buying?' — is the one that filters out 90% of bad investments. Revisit it whenever you're tempted by a hot tip."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "retirement",
+      "title": "Retirement Accounts",
+      "description": "The tax-advantaged accounts that do the heavy lifting — IRAs, 401(k)s, the Roth vs. traditional decision — and the math of early retirement.",
+      "lessons": [
+        {
+          "id": "ira",
+          "title": "The IRA: Your Personal Retirement Account",
+          "description": "What an Individual Retirement Account is, the tax advantages, and why opening one early is a superpower.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "What The Heck Is an IRA?",
+              "url": "https://www.youtube.com/watch?v=vMJ2dkSc8Ok",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "vMJ2dkSc8Ok",
+              "note": "The IRA is the account that turns $6,500/year into a retirement fortune purely through tax advantages and decades of compounding. Two Cents explains what it is, why it exists, and the two flavors you'll choose between (traditional and Roth — next lesson). The key insight: the account itself is just a tax wrapper; what you buy inside it (hint: index funds) is up to you."
+            }
+          ]
+        },
+        {
+          "id": "401k",
+          "title": "The 401(k): Employer-Sponsored Investing",
+          "description": "How workplace retirement plans work, what the match is worth, and the catch — the fees and fund choices that vary wildly by plan.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Are 401(k)s a Financial Silver Bullet?",
+              "url": "https://www.youtube.com/watch?v=TNC1frNq20c",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "TNC1frNq20c",
+              "note": "Cuts through 401(k) mythology with the practical truth: the employer match is free money and should almost always be taken (it's an instant 50–100% return), but the default funds and fees in many plans quietly drain returns. Watch for the fee math — a 1% difference in fees compounds into hundreds of thousands over a career. At minimum: contribute enough to get the full match."
+            }
+          ]
+        },
+        {
+          "id": "roth-vs-traditional",
+          "title": "Roth vs. Traditional: The Tax Question",
+          "description": "Pay tax now (Roth) or pay tax later (traditional)? The decision that determines how much of your retirement money is actually yours.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Roth vs. Traditional: Which Is Right For You?",
+              "url": "https://www.youtube.com/watch?v=fVKH62jZl0Q",
+              "channel": "The Money Guy Show",
+              "duration": "10 min",
+              "youtube_id": "fVKH62jZl0Q",
+              "note": "The single most confusing decision in personal finance, explained by planners who've done the math. The core rule: Roth wins when your tax rate now is lower than it will be in retirement (true for most young people), traditional wins when you need the deduction now. Watch for the 'marginal rate now vs. effective rate later' logic — it's the difference between guessing and knowing."
+            }
+          ]
+        },
+        {
+          "id": "fire-and-4-percent",
+          "title": "Early Retirement & The 4% Rule",
+          "description": "The math behind Financial Independence / Retire Early: savings rate, the 25x rule, and the withdrawal rate that made FIRE famous.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Could I Really Retire in My 30s?",
+              "url": "https://www.youtube.com/watch?v=8si7cqw9wm0",
+              "channel": "Two Cents",
+              "duration": "6 min",
+              "youtube_id": "8si7cqw9wm0",
+              "note": "The friendliest entry point to the FIRE movement: yes, retiring in your 30s is mathematically possible, and here's the shocker — your savings rate (percentage of income saved) matters far more than your income level. The classic chart in this video shows how going from a 10% to 50% savings rate collapses the time to retirement from 50+ years to ~17. Watch this first, then the math below."
+            },
+            {
+              "title": "How to Fund an Early Retirement (Beyond the 4% Rule)",
+              "url": "https://www.youtube.com/watch?v=3BScK-QyWIo",
+              "channel": "Ben Felix",
+              "duration": "14 min",
+              "youtube_id": "3BScK-QyWIo",
+              "note": "Ben Felix (the famous '4% rule' explainer) gets rigorous about funding a 40-year retirement — sequence-of-returns risk, why 4% worked historically but deserves a haircut in some eras, and the flexible withdrawal strategies that adapt. The takeaway for most people isn't FIRE itself — it's internalizing that your 'number' is roughly 25x annual spending, and that saving 15–20%+ gets you there decades earlier."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taxes",
+      "title": "Taxes",
+      "description": "How progressive taxation really works, how to file your first return, and the tax-advantaged accounts that legally shrink your bill.",
+      "lessons": [
+        {
+          "id": "tax-brackets",
+          "title": "How Tax Brackets Actually Work",
+          "description": "Why getting a raise doesn't push you into a higher bracket for your whole income — marginal vs. effective tax rates, explained.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How Do Tax Brackets Actually Work?",
+              "url": "https://www.youtube.com/watch?v=6cRg9bnSnvg",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "6cRg9bnSnvg",
+              "note": "Busts the most common tax myth — that a raise can push you into a bracket where you 'lose money.' It can't: only the money inside each bracket is taxed at that rate (that's marginal vs. effective). This video will change how you read your paycheck and is the foundation for every tax decision later — including Roth vs. traditional. The bracket numbers shift yearly; the structure doesn't."
+            }
+          ]
+        },
+        {
+          "id": "taxes-101",
+          "title": "Filing Your Taxes, Explained",
+          "description": "The W-4, deductions, credits, and the actual mechanics of filing — everything a first-time filer needs, without the jargon.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Everything You Need to Know About Taxes | Financially Inclined #podcast",
+              "url": "https://www.youtube.com/watch?v=_i1anst55n8",
+              "channel": "Marketplace APM",
+              "duration": "17 min",
+              "youtube_id": "_i1anst55n8",
+              "note": "From Marketplace (NPR) — a real tax expert walks through the whole filing experience: the W-4 you fill out at a new job, the W-2 you get in January, the standard deduction vs. itemizing, and the difference between a deduction (lowers taxable income) and a credit (directly cuts your tax bill). The single most important box to check for young filers is called out specifically. Save this one for tax season."
+            }
+          ]
+        },
+        {
+          "id": "hsa",
+          "title": "The HSA: The Best Account You're Not Using",
+          "description": "The Health Savings Account — the only account with a triple tax advantage — and the strategy that turns medical savings into retirement money.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "What You Need to Know About Health Savings Accounts (HSAs)",
+              "url": "https://www.youtube.com/watch?v=INEACePopzs",
+              "channel": "The Money Guy Show",
+              "duration": "10 min",
+              "youtube_id": "INEACePopzs",
+              "note": "Most people overlook the HSA; the planners at The Money Guy call it the most tax-advantaged account that exists — contributions are deductible, growth is tax-free, and withdrawals for medical costs are tax-free (the 'triple tax advantage'). The pro move they explain: if you can pay medical bills out of pocket, let the HSA money invest and reimburse yourself decades later. Requires a high-deductible health plan, so check your coverage."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "insurance",
+      "title": "Insurance",
+      "description": "The four kinds of insurance that matter — health, life, auto/renters, and the basics that tie them together.",
+      "lessons": [
+        {
+          "id": "insurance-basics",
+          "title": "How Insurance Works",
+          "description": "The core idea behind all insurance — pooling risk, paying premiums, and trading a small certain cost for protection against a huge uncertain one.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "It's a Money Thing: Intro to Insurance",
+              "url": "https://www.youtube.com/watch?v=vlV0FqG-NNk",
+              "channel": "VyStarCreditUnion",
+              "duration": "4 min",
+              "youtube_id": "vlV0FqG-NNk",
+              "note": "A crisp animated explainer of the concept behind every policy: thousands of people pay small premiums, and the pool covers the few who suffer big losses. Watch for the mental model — insurance is for catastrophic, low-probability costs you couldn't absorb yourself, NOT for small predictable ones (that's what an emergency fund is for). Over-insuring small stuff and under-insuring big stuff is the classic mistake."
+            }
+          ]
+        },
+        {
+          "id": "health-insurance",
+          "title": "Health Insurance: Can You Skip It?",
+          "description": "Why going without health insurance is a gamble with your entire financial future — premiums, deductibles, and the real cost of being uninsured.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "I'm Young & Healthy, Can I Skip Health Insurance?",
+              "url": "https://www.youtube.com/watch?v=WTtjmdyTCRM",
+              "channel": "Two Cents",
+              "duration": "5 min",
+              "youtube_id": "WTtjmdyTCRM",
+              "note": "The tempting thought — 'I never get sick' — answered with the reality: a single accident or surprise illness without coverage can mean six-figure bills and years of debt (medical debt is a leading cause of bankruptcy). This video makes the case for why insurance is exactly for the young and healthy. If you're choosing a plan, focus on the premium-deductible tradeoff — a higher deductible is fine if your emergency fund covers it."
+            }
+          ]
+        },
+        {
+          "id": "life-insurance",
+          "title": "Life Insurance: Term vs. Whole",
+          "description": "Why term life insurance is cheap and usually right, and why whole life is sold as an 'investment' that mostly benefits the seller.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Is Whole Life Insurance a Scam?",
+              "url": "https://www.youtube.com/watch?v=AgBhy8iXjpI",
+              "channel": "Two Cents",
+              "duration": "7 min",
+              "youtube_id": "AgBhy8iXjpI",
+              "note": "The clearest take on one of the most-sold, least-understood products in finance. The framework: life insurance exists to replace income for people who depend on you — so most single young people need little or none, and when you do need it, cheap 20–30 year term insurance covers the need. Whole life's 'cash value' underperforms a simple index fund while paying huge commissions. If a salesperson pushes whole life on you, this video is your armor."
+            }
+          ]
+        },
+        {
+          "id": "auto-renters",
+          "title": "Auto & Renters Insurance",
+          "description": "The two policies almost everyone needs — what renters insurance actually covers, and how to read an auto policy without getting lost.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Insurance 101 - Renters Insurance",
+              "url": "https://www.youtube.com/watch?v=8y23U2VkYDA",
+              "channel": "Central Insurance",
+              "duration": "4 min",
+              "youtube_id": "8y23U2VkYDA",
+              "note": "Renters insurance is cheap (often <$20/month) and covers your stuff, liability, and hotel costs if your apartment is destroyed — yet most renters skip it. This short, clear explainer covers what the policy protects and why landlords require it. One tip: take a video inventory of your belongings now; you'll need it if you ever file a claim."
+            },
+            {
+              "title": "How to read your auto insurance policy",
+              "url": "https://www.youtube.com/watch?v=dLG14_tV8vU",
+              "channel": "Washington State Office of the Insurance Commissioner",
+              "duration": "6 min",
+              "youtube_id": "dLG14_tV8vU",
+              "note": "From a state insurance regulator — the most authoritative (and refreshingly clear) walkthrough of an auto policy: liability, collision, comprehensive, deductibles, and what 'full coverage' actually means (spoiler: it's not a real thing). Read your own policy along with it. The key number to understand is your liability limit — being underinsured is how one accident becomes a lawsuit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "career",
+      "title": "Career & Money",
+      "description": "Your income is your most powerful wealth-building tool — negotiate it, grow it, and then put the whole course together.",
+      "lessons": [
+        {
+          "id": "negotiation",
+          "title": "Negotiating Your Salary",
+          "description": "Why negotiation is the highest-ROI skill in personal finance, and the research-backed approach to asking for more at a new job.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to negotiate for higher pay",
+              "url": "https://www.youtube.com/watch?v=BUvm8dBpGOw",
+              "channel": "Marketplace APM",
+              "duration": "12 min",
+              "youtube_id": "BUvm8dBpGOw",
+              "note": "From Marketplace's Financially Inclined series, with career coach Mandi Woodruff-Santos — the practical, evidence-based case for negotiating (most employers expect it) and the specific script of what to say, when, and why silence is powerful. The stat to remember: people who negotiate their first salary can earn hundreds of thousands more over a career, because every future raise compounds from that starting number."
+            }
+          ]
+        },
+        {
+          "id": "getting-a-raise",
+          "title": "Asking for a Raise at Your Current Job",
+          "description": "How to build the case for a raise, pick the right moment, and ask with evidence instead of need.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "10 Tips On Asking For More Money At Work | Life Kit | NPR",
+              "url": "https://www.youtube.com/watch?v=p3aBvNDv6Yk",
+              "channel": "NPR",
+              "duration": "11 min",
+              "youtube_id": "p3aBvNDv6Yk",
+              "note": "NPR's Life Kit at its best — ten concrete, research-backed tips from real negotiation experts. The throughline: never anchor on what you need ('my rent went up'), anchor on what you're worth (market data + your measurable contributions). Pair it with the previous lesson: negotiation is a skill you practice at new jobs AND current ones — most people who never ask simply leave money on the table for years."
+            }
+          ]
+        },
+        {
+          "id": "side-hustles",
+          "title": "Growing Income: The Side Hustle Reality Check",
+          "description": "Passive income, side hustles, and the honest math of 'making money while you sleep' — what's real and what's marketing.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Is Passive Income Really a Thing?",
+              "url": "https://www.youtube.com/watch?v=7tC-wtMokDI",
+              "channel": "Two Cents",
+              "duration": "8 min",
+              "youtube_id": "7tC-wtMokDI",
+              "note": "Everyone sells 'passive income' — this video shows what the phrase actually means: money that once required work and now keeps paying (royalties, dividends, rental income), versus the 'get rich doing nothing' hype that sells courses. The honest takeaway for growing income: a side hustle is real work upfront, and the best 'passive income' you can build is a growing index-fund portfolio. Expect work first, income second."
+            }
+          ]
+        },
+        {
+          "id": "final-project",
+          "title": "Final Project: Build Your Financial Plan",
+          "description": "Put the whole course together — apply the Financial Order of Operations to your own numbers, then run your plan past the biggest mistakes people make.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "The Biggest Mistakes in Personal Finance",
+              "url": "https://www.youtube.com/watch?v=d7wnAw7ufG4",
+              "channel": "Ben Felix",
+              "duration": "23 min",
+              "youtube_id": "d7wnAw7ufG4",
+              "note": "Your capstone: Ben Felix, the evidence-based portfolio manager, walks through the ten biggest mistakes in personal finance — lifestyle inflation, cash drag, ignoring fees, market timing, and more. Here's the project: (1) re-watch the 7-minute Financial Order of Operations from Module 1, (2) write out your own plan — emergency fund → employer match → high-interest debt → maxing tax-advantaged accounts → investing — with real numbers for each step, and (3) run your plan past this list of mistakes. Congratulations — you now know more than most financial 'professionals' selling products."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

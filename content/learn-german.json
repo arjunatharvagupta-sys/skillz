@@ -1,0 +1,834 @@
+{
+  "id": "learn-german",
+  "title": "Learn German",
+  "tagline": "The single best video for every German skill, sequenced into a real curriculum — from your first Guten Tag to real conversation.",
+  "description": "German is the English speaker's closest relative — and its hardest test. The vocabulary feels familiar (Haus, Wasser, Apfel) while the grammar runs on a machine of its own: three noun genders, four cases, verbs that split in half, and a word order that's almost the opposite of English. That's why the right teacher matters for every single step. This is a beginner-to-conversational course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll build the sound system first (umlauts, the R, the two ch sounds), then der/die/das and the case system that hangs off it, the verbs and the word-order rules, the perfect tense that spoken German actually runs on, and finally real listening and culture — because in German, the culture explains the language. Every video comes with a note on what to focus on and why it's the one. Expect to speak out loud from day one: German is a language you drill with your mouth, not just your eyes.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "14–18 hours",
+  "prerequisites": [],
+  "tags": ["german", "language", "beginner", "grammar", "pronunciation", "vocabulary", "cases", "conversation", "culture"],
+  "modules": [
+    {
+      "id": "sounds-of-german",
+      "title": "The Sounds of German",
+      "description": "German spelling is far more regular than English — once you learn which letters lie, the whole sound system opens up. These six lessons give you the decoder ring.",
+      "lessons": [
+        {
+          "id": "german-alphabet",
+          "title": "The Alphabet & The Letters That Lie",
+          "description": "The German ABC with example words — and the letter names that will betray you if you assume they match English.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Das Alphabet | Learn the German alphabet Quick and Easy",
+              "url": "https://www.youtube.com/watch?v=TytGj8xiPyY",
+              "channel": "YourGermanTeacher",
+              "duration": "11 min",
+              "youtube_id": "TytGj8xiPyY",
+              "note": "Don't skip the alphabet even if you 'kind of' know it — German letter names lie in specific ways: i is 'ee', e is 'ay', w is 'vay', v is 'fow', j is 'yot', and y is 'üpsilon'. YourGermanTeacher goes letter by letter with example words, so drill each one out loud and then spell your own name in German. The umlauts and ß get previewed here; the next lesson goes deep on them."
+            }
+          ]
+        },
+        {
+          "id": "umlauts-and-eszett",
+          "title": "The Umlauts (ä, ö, ü) & The Eszett (ß)",
+          "description": "The three dotted vowels that have no English equivalent, plus the sharp-s letter that confuses everyone. This is the first hill to climb — take it slowly.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "GERMAN UMLAUTS for Dummies - How To Pronounce Ä, Ö, Ü",
+              "url": "https://www.youtube.com/watch?v=hEpsLVKo5vg",
+              "channel": "DontTrustTheRabbit",
+              "duration": "10 min",
+              "youtube_id": "hEpsLVKo5vg",
+              "note": "The best umlaut lesson on YouTube because it frames each sound against one you already know: ä is roughly 'eh', ö is 'e' with rounded lips, ü is 'ee' with rounded lips. The key insight is that the lips do the work, not the tongue. Repeat the minimal pairs (schon/schön, Mutter/Mütter) until you can hear the difference before you try to produce it — and remember that an umlaut can change a word's meaning entirely."
+            },
+            {
+              "title": "ß EXPLAINED | German Pronunciation",
+              "url": "https://www.youtube.com/watch?v=ojh_Udf0DgU",
+              "channel": "Get Germanized",
+              "duration": "4 min",
+              "youtube_id": "ojh_Udf0DgU",
+              "note": "Four minutes on the letter everyone asks about: ß is not a 'B', it's a sharp s written as one character, and it appears after long vowels and diphthongs (Straße, heiß, Fuß). Get Germanized explains why it exists, when it's used, and the 1996 spelling-reform rule. After this you'll never write 'strasse' when it should be 'Straße' — and you'll stop pronouncing it like a 'z'."
+            }
+          ]
+        },
+        {
+          "id": "the-german-r",
+          "title": "The German R",
+          "description": "The R is made in the back of the throat, not with the tongue tip. Get the mechanism, then drill it with the built-in exercise.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Correct Pronunciation of the German 'R' (PLUS EXERCISE!)",
+              "url": "https://www.youtube.com/watch?v=5eq4DlLZYMQ",
+              "channel": "YourGermanTeacher",
+              "duration": "9 min",
+              "youtube_id": "5eq4DlLZYMQ",
+              "note": "The German R is a back-of-throat (uvular) sound, and most learners tense up trying to trill it. YourGermanTeacher shows the mechanics step by step and includes the actual exercise — gargling water to find the spot, then voicing it. The other secret he demonstrates: a German R at the end of a word (der, Mutter, aber) is barely a sound at all, almost a vowel — it's not a full roll. If your R sounds forced, slow down; a relaxed approximation beats a tense wrong sound."
+            }
+          ]
+        },
+        {
+          "id": "the-ch-sound",
+          "title": "The Two 'CH' Sounds",
+          "description": "German has two ch sounds — the raspy one in Bach and the soft one in ich. Learn the rule, then hear it from real Germans.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to pronounce \"CH\" in German? | Easy German 126",
+              "url": "https://www.youtube.com/watch?v=jo6eVzUH2cI",
+              "channel": "Easy German",
+              "duration": "8 min",
+              "youtube_id": "jo6eVzUH2cI",
+              "note": "The two ch sounds are a rule, not a mystery: after a, o, u and au it's the raspy ach-laut (Bach, Buch, auch); after everything else it's the soft ich-laut (ich, Milch, Mädchen). What makes this the best video: Easy German gets people on the street in Cologne to demonstrate both sounds, so you hear them in real mouths rather than one teacher's example. Watch twice — once to absorb the rule, once to shadow the speakers out loud."
+            }
+          ]
+        },
+        {
+          "id": "diphthongs-letter-combos",
+          "title": "Diphthongs & Letter Combos: ei, ie, eu, sch",
+          "description": "The single most useful pronunciation shortcut in German: ei sounds like 'eye', ie sounds like 'ee', and the trickiest combinations, drilled with a native speaker.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to pronounce tricky letter combinations - 'sch', 'ei', 'ie' | The Coffee Break German Show 1.10",
+              "url": "https://www.youtube.com/watch?v=OnYsyfMcP5A",
+              "channel": "Coffee Break German",
+              "duration": "15 min",
+              "youtube_id": "OnYsyfMcP5A",
+              "note": "Memorize three equations and a mountain of German opens up: ei = English 'eye' (nein, mein, Zeit), ie = 'ee' (Liebe, vier, Bier), eu/äu = 'oy' (heute, Häuser, neu). Coffee Break German's Mark and Olivera drill sch, ei, and ie with native audio and repetition, and the show format gives you the translation under each phrase. Say the words out loud before they do — that pause is where the practice happens."
+            }
+          ]
+        },
+        {
+          "id": "pronunciation-full-guide",
+          "title": "The Complete A1 Pronunciation Guide",
+          "description": "Everything in one place: long vs short vowels, consonant combos, word stress. Use it as your consolidation check for the whole module.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "German Pronunciation For Beginners A1 (Step by Step Guide)",
+              "url": "https://www.youtube.com/watch?v=1EDSIGoh0-0",
+              "channel": "YourGermanTeacher",
+              "duration": "25 min",
+              "youtube_id": "1EDSIGoh0-0",
+              "note": "The complete A1 pronunciation system in one guided video: long vs short vowels, the h that lengthens a vowel, consonant combinations, and how German word stress works. This is your consolidation lesson — everything from the previous five lessons appears here in order, so use it as a check: if a sound still trips you, go back to its dedicated lesson. Also covers the sounds English speakers get wrong that nobody warns you about, like the ch sound hiding in '-ig' words (richtig, zwanzig)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender-articles",
+      "title": "Gender & Articles",
+      "description": "Every German noun is masculine, feminine, or neuter — and the entire case system hangs off that one fact. Learn it properly now and everything else gets easier.",
+      "lessons": [
+        {
+          "id": "noun-gender-system",
+          "title": "Der, Die, Das: The Gender System",
+          "description": "Why der Tisch is masculine and die Zeitung is feminine — and the noun endings that let you guess correctly most of the time.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Learning 'der die das' all wrong?? | German with Laura",
+              "url": "https://www.youtube.com/watch?v=ZFCXCD9j2Kc",
+              "channel": "German with Laura",
+              "duration": "19 min",
+              "youtube_id": "ZFCXCD9j2Kc",
+              "note": "Stop memorizing der/die/das noun by noun. Laura's thesis — proven with the full system — is that noun endings and a few semantic groups predict gender most of the time: -ung, -heit, -keit, -schaft are feminine; -er, -ling are masculine; -chen, -lein are neuter. This video rewires how you learn vocabulary: from now on you learn 'die Zeitung,' never 'Zeitung.' It's the highest-leverage German grammar video in this course."
+            }
+          ]
+        },
+        {
+          "id": "definite-articles",
+          "title": "Definite Articles: Der, Die, Das",
+          "description": "The three words for 'the' — and the foundation of the whole case system, because the article carries the noun's gender.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 19 | Articles in German | Bestimmte Artikel im Nominativ | Revised | Learn German",
+              "url": "https://www.youtube.com/watch?v=b2feLAJX9gI",
+              "channel": "Learn German",
+              "duration": "10 min",
+              "youtube_id": "b2feLAJX9gI",
+              "note": "Der/die/das are not just 'the' — they encode the gender of every noun, and in the coming modules they'll change with the case. This revised A1 lesson from Learn German's series keeps it at exactly the right level: the three genders, the plural die, and the core habit of always learning a noun with its article. Drill by asking 'which article?' for every object around you until it becomes reflex."
+            }
+          ]
+        },
+        {
+          "id": "indefinite-articles",
+          "title": "Indefinite Articles: Ein, Eine",
+          "description": "German's 'a/an' — the words that force you to choose a gender on every noun, plus the negative article kein.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 20 | Indefinite Articles in German | Unbestimmte Artikel | Revised | Learn German",
+              "url": "https://www.youtube.com/watch?v=4M6PN4yfwgI",
+              "channel": "Learn German",
+              "duration": "10 min",
+              "youtube_id": "4M6PN4yfwgI",
+              "note": "Ein/eine is where English speakers first meet German gender in action: English's 'a' is genderless, but German forces the choice — ein for masculine and neuter, eine for feminine. This revised lesson covers the nominative forms and introduces kein (the negative article), which pairs with the 'nicht vs kein' lesson later in the course. Learn the pattern now; the accusative forms (einen, eine) in the next module become trivial afterwards."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-four-cases",
+      "title": "The Four Cases",
+      "description": "German uses four cases to tell you each noun's job in a sentence. This is the system that scares people — and the one that makes everything else click.",
+      "lessons": [
+        {
+          "id": "cases-overview",
+          "title": "The Case System: The Map First",
+          "description": "Nominative, accusative, dative, genitive — what each one does, and why English speakers have never needed them.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "The 4 CASES in German - SIMPLY explained",
+              "url": "https://www.youtube.com/watch?v=RRoAaPogv2s",
+              "channel": "Spring German - Learn German with Chunks",
+              "duration": "14 min",
+              "youtube_id": "RRoAaPogv2s",
+              "note": "Before you dive into each case, get the map: the four cases tell you every noun's role — who does the action, what's affected by it, who receives it, who owns it. Spring German's chunk-based approach runs the same sentence through all four cases so you see exactly what changes and why. Watch this as an orientation, then revisit it after each case lesson — it will make more sense every time you return."
+            }
+          ]
+        },
+        {
+          "id": "nominative-case",
+          "title": "Nominative: The Case of the Subject",
+          "description": "The dictionary-form case for the doer of the action — and the easiest of the four, so it's the right place to start.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "What is Nominativ? | Your First German Case Explained │ German Basics | YourGermanTeacher",
+              "url": "https://www.youtube.com/watch?v=I7vsv8DN9EE",
+              "channel": "YourGermanTeacher",
+              "duration": "16 min",
+              "youtube_id": "I7vsv8DN9EE",
+              "note": "The nominative is the case of the subject — the person or thing doing the verb — and it's also the form you find in dictionaries, so this is the correct, easy place to start. YourGermanTeacher first explains what a case even is (a concept English has almost completely lost), then shows why 'der Mann sieht die Frau' tells you who's who even when the word order is scrambled. If this feels obvious by the end, you're ready for the accusative."
+            }
+          ]
+        },
+        {
+          "id": "accusative-case",
+          "title": "Accusative: The Direct Object",
+          "description": "The case of what's being acted on — and the first place the articles start changing: der becomes den.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Learn the Accusative Case in German - Part 1: The Direct Object - A1/A2 [with Jenny]",
+              "url": "https://www.youtube.com/watch?v=fd_5Wjsf9xo",
+              "channel": "Learn German",
+              "duration": "10 min",
+              "youtube_id": "fd_5Wjsf9xo",
+              "note": "The accusative marks the direct object — the thing the action happens to — and it's where the articles start changing: der → den, ein → einen. Jenny's lesson on the Learn German channel builds it slowly with plenty of example sentences (ich sehe den Hund), which is exactly the pace this topic needs. The one thing to internalize: in the accusative, only the masculine article changes; feminine, neuter, and plural stay put."
+            }
+          ]
+        },
+        {
+          "id": "dative-case",
+          "title": "Dative: The Indirect Object",
+          "description": "The case of who receives something or is affected without being directly acted on — the one English speakers find hardest.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Dative Case with Indirect Objects in German",
+              "url": "https://www.youtube.com/watch?v=9LTnJAYCgbM",
+              "channel": "Learn German with Herr Antrim",
+              "duration": "19 min",
+              "youtube_id": "9LTnJAYCgbM",
+              "note": "The dative is the case of the indirect object — the person something is given to, or who's affected without being directly acted on — and English speakers struggle because English barely has it. Herr Antrim's lesson uses visual patterns and stacked example sentences so the word order (dative before accusative: 'Ich gebe dem Mann den Schlüssel') becomes visible rather than just stated. It also covers the dative verbs and prepositions that force this case, which you'll need again in the prepositions module."
+            }
+          ]
+        },
+        {
+          "id": "genitive-case",
+          "title": "Genitive: Possession",
+          "description": "The case of 'whose?' — das Auto des Mannes. Mostly a written-German case, but essential for reading and for sounding correct.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The German Genitive Case | It's easier than you think!",
+              "url": "https://www.youtube.com/watch?v=1sdLTTCGsZY",
+              "channel": "YourGermanTeacher",
+              "duration": "13 min",
+              "youtube_id": "1sdLTTCGsZY",
+              "note": "The genitive expresses possession — 'the man's car' becomes 'das Auto des Mannes' — and it's the case English speakers can often recognize even when they can't form it. YourGermanTeacher frames it around the question 'wessen?' (whose?) and shows the article changes (der → des, die → der) plus the noun's -s/-es ending. Take this one slower than the others: spoken German often dodges the genitive with 'von', but written German expects it, and you'll need it for time phrases like 'am Ende des Tages.'"
+            }
+          ]
+        },
+        {
+          "id": "accusative-vs-dative",
+          "title": "Accusative vs Dative: The Decision",
+          "description": "The classic confusion, resolved: direct object vs indirect object, with the full article table side by side.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Akkusativ oder Dativ? | German Cases Explained!",
+              "url": "https://www.youtube.com/watch?v=-XjraxIEzrk",
+              "channel": "YourGermanTeacher",
+              "duration": "16 min",
+              "youtube_id": "-XjraxIEzrk",
+              "note": "The answer to keep forever: accusative = the direct object (what is being acted on), dative = the indirect object (who receives it) — demonstrated with pairs like 'Ich gebe dem Mann den Schlüssel' where both cases appear in one sentence. YourGermanTeacher shows the full article table side by side so the pattern finally sticks: only masculine changes in the accusative (der → den), while all three genders change in the dative (der → dem, die → der, das → dem)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-present",
+      "title": "Verbs: The Present Tense",
+      "description": "Sein, haben, the regular pattern, the modal verbs, and the verbs that split in half — the engine of every German sentence you'll build.",
+      "lessons": [
+        {
+          "id": "sein-und-haben",
+          "title": "Sein & Haben: To Be, To Have",
+          "description": "The two most important verbs in German are wildly irregular — so they get drilled, not deduced.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 12 | haben und sein | Verb conjugation | Revised | Learn German",
+              "url": "https://www.youtube.com/watch?v=xy4a1c7W7k0",
+              "channel": "Learn German",
+              "duration": "12 min",
+              "youtube_id": "xy4a1c7W7k0",
+              "note": "The two most used verbs in German are wildly irregular, so they have to be drilled, not deduced. This revised lesson from Learn German's A1 series gives the full present tense of both with example sentences, and it pairs naturally with the accusative module: 'ich habe' takes an accusative object ('ich habe einen Hund'), while 'ich bin' links the subject to a description ('ich bin müde'). Repeat the conjugations out loud — ich bin, du bist, er ist — until they come out without thinking."
+            }
+          ]
+        },
+        {
+          "id": "regular-verbs-present",
+          "title": "Regular Verbs in the Present Tense",
+          "description": "The pattern that covers most German verbs: drop -en, add the personal endings. Learn it once, apply it everywhere.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "German Tenses | The German Present Tense Explained | A1 Beginner",
+              "url": "https://www.youtube.com/watch?v=Ya-3_64snmo",
+              "channel": "YourGermanTeacher",
+              "duration": "12 min",
+              "youtube_id": "Ya-3_64snmo",
+              "note": "The present tense is the workhorse: German uses it for current actions, habits, and even near-future plans, so one solid lesson pays off everywhere. YourGermanTeacher starts with a map of all German tenses (so you know where the course is headed), then teaches the regular pattern — drop -en, add -e, -st, -t, -en, -t, -en — plus the handful of stem-changing irregulars (lesen → du liest, sehen → du siehst). Conjugate three verbs out loud after the video (machen, spielen, arbeiten); that's the whole trick."
+            }
+          ]
+        },
+        {
+          "id": "modal-verbs",
+          "title": "Modal Verbs: können, müssen, wollen & Co.",
+          "description": "The six verbs that express ability, obligation, and desire — with their signature pattern: the second verb goes to the end.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "All German Modal Verbs: The Complete Guide (only 6)",
+              "url": "https://www.youtube.com/watch?v=Zf97cqx9uRA",
+              "channel": "YourGermanTeacher",
+              "duration": "19 min",
+              "youtube_id": "Zf97cqx9uRA",
+              "note": "Six modal verbs — können, müssen, dürfen, sollen, wollen, mögen — do a huge share of everyday German ('ich kann', 'du musst', 'wir wollen'), and they all follow one pattern: the main verb goes to the end of the sentence as an infinitive ('Ich kann gut schwimmen'). YourGermanTeacher covers all six in one video with present and past forms plus sentence structure. This is also where you meet 'möchte' (would like) — the politest word in German, and the one to start using immediately when you order anything."
+            }
+          ]
+        },
+        {
+          "id": "separable-verbs",
+          "title": "Separable Verbs: The Verbs That Split",
+          "description": "Aufstehen, anrufen, einkaufen — German verbs whose prefixes jump to the end of the sentence. A quirk, a rule, and a top-20 vocabulary list.",
+          "duration": "24 min",
+          "videos": [
+            {
+              "title": "TOP 20 Trennbare Verben | Most important German separable verbs | YourGermanTeacher",
+              "url": "https://www.youtube.com/watch?v=8Qu7FCL5YEY",
+              "channel": "YourGermanTeacher",
+              "duration": "14 min",
+              "youtube_id": "8Qu7FCL5YEY",
+              "note": "The mechanism in one line: with separable verbs (aufstehen, anrufen, einkaufen), the prefix jumps to the very end of the sentence in the present tense — 'Ich stehe um sieben auf.' YourGermanTeacher's top-20 list gives you the verbs you'll actually use, each with a full example sentence. Learn the list in chunks of five across a few days, not all at once."
+            },
+            {
+              "title": "A1 - Lesson 37 | Trennbare Verben | Separable verbs in German | Revised | Learn German for beginners",
+              "url": "https://www.youtube.com/watch?v=le-mSvX_Ekk",
+              "channel": "Learn German",
+              "duration": "10 min",
+              "youtube_id": "le-mSvX_Ekk",
+              "note": "Once you've seen the top-20 list, this revised lesson from Learn German nails the rules around separation: when the prefix separates (present, imperative, simple past) and when it doesn't (infinitive, and in the perfect tense as the ge-…-t sandwich: aufgestanden). It also covers how questions and negation treat the prefix. The two videos are a deliberate pair — the first builds your vocabulary, this one builds your mechanics."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "word-order-questions",
+      "title": "Word Order & Questions",
+      "description": "German sentences run on slot rules, not freedom: the verb in second position, questions, and the verb-to-the-end flip. Master the slots and you'll never translate word-for-word again.",
+      "lessons": [
+        {
+          "id": "verb-second-word-order",
+          "title": "The Golden Rule: Verb in Second Position",
+          "description": "The conjugated verb is always the second idea in a main clause — the rule that makes German sentences click into place.",
+          "duration": "40 min",
+          "videos": [
+            {
+              "title": "German Word Order & Sentence Structure | German with Laura",
+              "url": "https://www.youtube.com/watch?v=ymIupVfH5FQ",
+              "channel": "German with Laura",
+              "duration": "40 min",
+              "youtube_id": "ymIupVfH5FQ",
+              "note": "The rule that makes German feel alien and then suddenly elegant: the conjugated verb is always the SECOND idea in a main clause — so 'Heute gehe ich einkaufen' isn't a fancy inversion, it's the basic pattern. Laura builds German word order as a slot system (position 1, verb, position 3…) and shows that English word order is actually the outlier. It's the longest video in the course — split it into two sittings — and the payoff is that German sentences stop being a puzzle you solve and become a pattern you fill."
+            }
+          ]
+        },
+        {
+          "id": "w-questions",
+          "title": "Asking Questions: W-Fragen",
+          "description": "The question words — wer, was, wo, wohin, woher, wann, warum, wie — and the two question word orders.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 29 | W-Fragen | Question Words in German | Revised | Learn German for beginners",
+              "url": "https://www.youtube.com/watch?v=jKTtQb6qJgY",
+              "channel": "Learn German",
+              "duration": "10 min",
+              "youtube_id": "jKTtQb6qJgY",
+              "note": "German questions come in two flavors: yes/no (the verb jumps to position one — 'Kommst du?') and W-questions (question word first, verb second — 'Wo wohnst du?'). This revised A1 lesson covers all the W-words with model answers, which doubles as a vocabulary lesson. The trio worth special attention: wohin (where to) vs woher (where from) vs wo (where) — English blurs these; German never does."
+            }
+          ]
+        },
+        {
+          "id": "subordinate-clauses",
+          "title": "Subordinate Clauses: weil, dass & the Verb-to-the-End",
+          "description": "The second big word-order rule: when weil, dass, wenn or ob starts the clause, the verb goes to the very end.",
+          "duration": "34 min",
+          "videos": [
+            {
+              "title": "How to Use Subordinating Conjunctions in German: dass, weil, ob, wenn & more!",
+              "url": "https://www.youtube.com/watch?v=AJOp86iLbe4",
+              "channel": "Learn German with Herr Antrim",
+              "duration": "34 min",
+              "youtube_id": "AJOp86iLbe4",
+              "note": "The second big word-order rule: when a clause starts with weil, dass, wenn, ob, or obwohl, the conjugated verb goes all the way to the END — 'Ich bleibe zu Hause, weil ich müde bin.' Herr Antrim's lesson is the most complete treatment of subordinating conjunctions on YouTube, and every example shows the verb-end pattern in action. It's long, so split it: first half for weil and dass (the ones you'll use daily), second half for wenn, ob, and obwohl."
+            }
+          ]
+        },
+        {
+          "id": "nicht-vs-kein",
+          "title": "Negation: Nicht vs Kein",
+          "description": "Kein negates nouns, nicht negates everything else — plus the trickier question of where nicht goes.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Kein vs Nicht | The difference and rules explained! | YourGermanTeacher",
+              "url": "https://www.youtube.com/watch?v=NcswV-xuyMc",
+              "channel": "YourGermanTeacher",
+              "duration": "11 min",
+              "youtube_id": "NcswV-xuyMc",
+              "note": "Kein negates nouns — and it declines exactly like ein (kein Problem, keine Zeit, keinen Kaffee). Nicht negates everything else: verbs, adjectives, and whole sentences. YourGermanTeacher lays out that rule, then the harder half — where nicht goes: before the word it negates, or at the very end when it negates the whole sentence ('Ich habe das Geld nicht'). After this lesson, 'Ich habe kein Geld' vs 'Ich habe das Geld nicht' stops being guesswork."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "perfect-tense-past",
+      "title": "The Perfect Tense & The Past",
+      "description": "Spoken German runs on the Perfekt — have + past participle. Build it piece by piece, then learn when sein takes over and what Präteritum is for.",
+      "lessons": [
+        {
+          "id": "perfekt-mit-haben",
+          "title": "The Perfekt with Haben",
+          "description": "The past tense of spoken German: present of haben + past participle at the end. This unlocks telling people what you did.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "German Perfect Tense | Das Perfekt mit \"haben\" | German Tenses",
+              "url": "https://www.youtube.com/watch?v=cWFjOK9sfBw",
+              "channel": "YourGermanTeacher",
+              "duration": "12 min",
+              "youtube_id": "cWFjOK9sfBw",
+              "note": "The Perfekt is THE past tense of spoken German — natives use it for almost every story, so this is the tense that unlocks telling people what you did. The formula is simple: present of haben + past participle at the end ('Ich habe gegessen'). YourGermanTeacher teaches the construction with regular verbs here; the next two lessons handle the irregular participle forms and the sein-switch. Pause after each example and build the sentence yourself before he does."
+            }
+          ]
+        },
+        {
+          "id": "past-participles",
+          "title": "The Past Participle: Das Partizip 2",
+          "description": "The engine of the perfect tense: ge-…-t for regular verbs, ge-…-en for irregulars, and the no-ge- rule for inseparable prefixes.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Das Partizip 2 Explained! | How to form the German Past Participle?",
+              "url": "https://www.youtube.com/watch?v=VHXRyyTVhmw",
+              "channel": "YourGermanTeacher",
+              "duration": "19 min",
+              "youtube_id": "VHXRyyTVhmw",
+              "note": "The past participle is the engine of the perfect tense, and German builds them in three ways: regular (ge-…-t: gemacht), irregular (ge-…-en: gegessen, geschrieben), and inseparable-prefix verbs with NO ge- (bestellt, verstanden). YourGermanTeacher's detailed lesson shows the rules and the vowel-change patterns, then works through the common irregulars you have to memorize. Don't try to learn every participle today — bookmark it and return as you meet new verbs."
+            }
+          ]
+        },
+        {
+          "id": "sein-or-haben",
+          "title": "Perfekt with Sein: The Movement Verbs",
+          "description": "A core group of verbs — movement and change of state — build the Perfekt with sein instead of haben. The classic intermediate trap.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "German Perfect Tense | SEIN or HABEN? Explained!",
+              "url": "https://www.youtube.com/watch?v=5vG9ofF0EHk",
+              "channel": "YourGermanTeacher",
+              "duration": "15 min",
+              "youtube_id": "5vG9ofF0EHk",
+              "note": "Most verbs build the Perfekt with haben, but a core group — movement from A to B and change of state (gehen, kommen, fahren, sterben, werden) — use sein, and the participle often changes its stem along the way (gegangen, gekommen, gefahren). YourGermanTeacher explains the rule in a way that survives contact with real sentences: ask whether the verb describes a change of location or state. This is the classic trap that separates A2 from B1 — watch it before you start telling stories about your day."
+            }
+          ]
+        },
+        {
+          "id": "prateritum",
+          "title": "The Präteritum: The Written Past",
+          "description": "The simple past of books and news — and the three verbs that use it in everyday speech: war, hatte, and the modals.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to use & build Präteritum | German Simple Past Explained",
+              "url": "https://www.youtube.com/watch?v=PLHxKBjqfBE",
+              "channel": "YourGermanTeacher",
+              "duration": "11 min",
+              "youtube_id": "PLHxKBjqfBE",
+              "note": "The Präteritum is the written-past tense — you'll meet it in books, news, and formal German — but three verbs use it constantly in speech: war (was), hatte (had), and the modal verbs (konnte, wollte). YourGermanTeacher covers both the regular pattern (machte) and the irregulars (ging, sah, kam), with the crucial reminder of where Präteritum actually lives in real German. For speaking, Perfekt stays your default; this lesson is for reading and for making 'war' and 'hatte' automatic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prepositions",
+      "title": "Prepositions",
+      "description": "Every German preposition drags a case with it. Learn the lists, then master the nine two-way prepositions that switch cases by meaning.",
+      "lessons": [
+        {
+          "id": "a1-prepositions",
+          "title": "All A1 Prepositions & Their Cases",
+          "description": "Durch, für, ohne, um (accusative) and aus, bei, mit, nach, von, zu (dative) — the complete beginner list in one video.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "ALL German A1 Level Prepositions | AKK / DAT & example sentences",
+              "url": "https://www.youtube.com/watch?v=OlRQT4V72LM",
+              "channel": "YourGermanTeacher",
+              "duration": "30 min",
+              "youtube_id": "OlRQT4V72LM",
+              "note": "Every German preposition drags a case with it: durch/für/gegen/ohne/um always take the accusative, aus/bei/mit/nach/seit/von/zu always take the dative. YourGermanTeacher's comprehensive A1 lesson covers all of them with example sentences and the case each one demands — the best overview before the two-way prepositions in the next lesson. Learn the lists by saying each preposition WITH its article (mit dem, ohne den, bei der) — that's how natives store them, and it makes the grammar automatic."
+            }
+          ]
+        },
+        {
+          "id": "two-way-prepositions",
+          "title": "Two-Way Prepositions: Wo vs Wohin",
+          "description": "Nine prepositions switch case by meaning: dative for where something is, accusative for where it's going.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Wechselpräpositionen Dativ und Akkusativ | German Two-Way Prepositions",
+              "url": "https://www.youtube.com/watch?v=auWRmuw_AcY",
+              "channel": "YourGermanTeacher",
+              "duration": "14 min",
+              "youtube_id": "auWRmuw_AcY",
+              "note": "Nine prepositions — in, auf, an, unter, über, vor, hinter, neben, zwischen — switch case depending on meaning: dative = where something IS (wo? — 'Das Buch liegt auf dem Tisch'), accusative = where something is GOING (wohin? — 'Ich lege das Buch auf den Tisch'). YourGermanTeacher's lesson is built entirely around the wo/wohin test, which is the whole game. Practice by narrating your room: first where things are (dative), then where you put them (accusative)."
+            }
+          ]
+        },
+        {
+          "id": "prepositions-in-the-wild",
+          "title": "Two-Way Prepositions in the Wild",
+          "description": "Real Germans using wo/wohin on the street — proof that the rule you just learned is what actually happens in speech.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "German Two Way Prepositions (Prepositions with Accusative and Dative) | Super Easy German (27)",
+              "url": "https://www.youtube.com/watch?v=cPJ1Es1rF1g",
+              "channel": "Easy German",
+              "duration": "7 min",
+              "youtube_id": "cPJ1Es1rF1g",
+              "note": "Now see the wo/wohin rule in the wild: Easy German takes this exact grammar point onto the street, where natives describe where things are and where they're going — so you hear the case choice in real speech, not just in examples. It's short and slow (Super Easy German level), and it proves the rule you just learned is what real Germans actually do. Shadow the sentences; the preposition+article contractions (im, ins, am, aufs) are everywhere in spoken German and this video is full of them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describing-your-world",
+      "title": "Describing Your World",
+      "description": "Adjective endings, telling time, and the formal/informal you — the grammar for describing what you see, when things happen, and who you're talking to.",
+      "lessons": [
+        {
+          "id": "adjective-endings",
+          "title": "Adjective Endings: The System",
+          "description": "German adjectives change their ending by gender, case, and article — the most feared grammar topic, reduced to a system.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "Learn German Adjective Endings | THE SYSTEM COMPLETE !",
+              "url": "https://www.youtube.com/watch?v=SXKD5bQl-zQ",
+              "channel": "YourGermanTeacher",
+              "duration": "22 min",
+              "youtube_id": "SXKD5bQl-zQ",
+              "note": "German adjectives wear an ending that depends on gender, case, and whether an article is present: 'ein guter Mann' vs 'der gute Mann' vs 'guter Mann'. This is the most feared topic in German grammar, and YourGermanTeacher's system-based lesson shows it's actually a small set of endings that repeat — the adjective mostly copies the article's ending or stays plain. Watch it twice; the second pass with a pen, writing out the example sentences, is where it lands."
+            }
+          ]
+        },
+        {
+          "id": "telling-time",
+          "title": "Telling Time",
+          "description": "The official 24-hour clock Germans use for schedules, and the everyday system built on nach and vor — including the 'halb fünf' trap.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 22 | official time in German | Zeit offiziell | Revised | Learn German",
+              "url": "https://www.youtube.com/watch?v=MQhR0AMNr_U",
+              "channel": "Learn German",
+              "duration": "10 min",
+              "youtube_id": "MQhR0AMNr_U",
+              "note": "German time-telling is logical once you know the two systems: the official 24-hour time used for schedules and timetables (14:30 = 'vierzehn Uhr dreißig'), and the everyday spoken system built on nach and vor, where 'halb fünf' means 4:30 — a classic trap for English speakers. This revised A1 lesson covers the official system clearly, which is the one you'll actually need for trains, appointments, and TV schedules. Then practice by reading every clock you see in German, out loud."
+            }
+          ]
+        },
+        {
+          "id": "du-vs-sie",
+          "title": "Du vs Sie: The Formal 'You'",
+          "description": "German has two ways to say 'you', and picking wrong is a social error, not a grammar one. Learn the rules and the modern middle ground.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Addressing people in German (DO THIS CORRECTLY!) | Du vs. Sie | German lesson for beginners",
+              "url": "https://www.youtube.com/watch?v=_ikP6u9y8Nw",
+              "channel": "YourGermanTeacher",
+              "duration": "11 min",
+              "youtube_id": "_ikP6u9y8Nw",
+              "note": "German has two ways to say 'you', and choosing wrong is a social error, not a grammar one: du for friends, family, and people your own age in casual settings; Sie for strangers, superiors, and anyone you haven't been invited to duzen. YourGermanTeacher covers the modern rules, the tricky middle ground (colleagues, shops, online), and how Germans signal the switch to du. When in doubt, use Sie — you can always be invited to switch, but the reverse is much harder to walk back."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-by-theme",
+      "title": "Vocabulary by Theme",
+      "description": "Numbers, greetings, food, family, travel — the word banks that let you say what you actually mean, with genders attached.",
+      "lessons": [
+        {
+          "id": "numbers",
+          "title": "Numbers 0–1000",
+          "description": "German numbers are logical — except the famous one-and-twenty twist. Enough to handle prices, years, and phone numbers.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Learn German Numbers 0 - 1000 | German Lesson for beginners",
+              "url": "https://www.youtube.com/watch?v=Uxy6KAqO1d8",
+              "channel": "YourGermanTeacher",
+              "duration": "13 min",
+              "youtube_id": "Uxy6KAqO1d8",
+              "note": "German numbers are logical with one famous twist: the ones come BEFORE the tens and get fused into a single word (21 = einundzwanzig, literally 'one-and-twenty'). YourGermanTeacher covers 0–1000 with the pattern, the pronunciation of the tricky ones (zwei, drei, sieben, zwölf), and how to read prices, years, and phone numbers. Drill by counting backwards from twenty and by saying prices to yourself — numbers are unforgiving because there's no context to guess from when you mishear one."
+            }
+          ]
+        },
+        {
+          "id": "greetings",
+          "title": "Greetings & Introductions",
+          "description": "Guten Morgen, Guten Tag, Guten Abend — and the situational rules that decide which one you use when.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 1 | Begrüßungen | Greetings | Revised | German for beginners | Learn German",
+              "url": "https://www.youtube.com/watch?v=RuGmc662HDg",
+              "channel": "Learn German",
+              "duration": "11 min",
+              "youtube_id": "RuGmc662HDg",
+              "note": "Greetings are the first thing Germans judge you on, and the rules are situational, not just word lists: Guten Morgen until about 10am, Guten Tag through the day, Guten Abend after dark — plus the informal hallo/hi/tschüss and the regional servus (south) and moin (north). This revised A1 lesson walks through the full system with the formal/informal split, which ties directly to the du/Sie lesson. Drill them by time of day — that's the mnemonic."
+            },
+            {
+              "title": "THESE 6 German GREETINGS is all you need!",
+              "url": "https://www.youtube.com/watch?v=D5iS9KrS2gI",
+              "channel": "Spring German - Learn German with Chunks",
+              "duration": "6 min",
+              "youtube_id": "D5iS9KrS2gI",
+              "note": "Six minutes on the six greetings that cover almost every real situation — and the crucial cultural note that 'Wie geht's?' is often not a real question; the expected answer is the automatic 'Gut, danke. Und dir?' Spring German's chunk-based lesson makes you hear each phrase as a whole unit, rhythm included. Pick two greetings and commit to using them out loud today, then add two more tomorrow."
+            }
+          ]
+        },
+        {
+          "id": "food-and-drinks",
+          "title": "Food & Drinks",
+          "description": "The words for what you'll actually order and buy — fruits, vegetables, meals, drinks — each with its article attached.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "All the GERMAN WORDS you need to speak about FOOD",
+              "url": "https://www.youtube.com/watch?v=_XXmXXrNVF4",
+              "channel": "Spring German - Learn German with Chunks",
+              "duration": "14 min",
+              "youtube_id": "_XXmXXrNVF4",
+              "note": "Food vocabulary is where you'll first use your German in public — ordering breakfast, buying at the supermarket, reading a menu — and this lesson gives you the words in thematic chunks (fruit, vegetables, meals, drinks) with the articles attached so gender comes free. Spring German teaches the chunk way: word + article + example phrase, not bare lists. Don't try to absorb everything at once — learn the 30 items that match what you actually eat, then come back for the rest."
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "title": "Family Vocabulary",
+          "description": "Die Mutter, der Vater, das Kind — the family words, and the possessive articles that ride along with them.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "A1 - Lesson 25 | the family in German | die Familie | Meine Familie | Revised | Learn German",
+              "url": "https://www.youtube.com/watch?v=VuCqbaBXiQs",
+              "channel": "Learn German",
+              "duration": "11 min",
+              "youtube_id": "VuCqbaBXiQs",
+              "note": "Family is one of the first real conversations you'll have in German — introducing your family is a standard early topic — and it's a grammar goldmine: der Vater, die Mutter, das Kind give you all three genders in one lesson, and the possessive articles (mein, dein, sein) ride along in context. This revised A1 lesson pairs the vocabulary with the possessives so you learn both at once. Draw your family tree and label it in German — that's the drill that makes it stick."
+            }
+          ]
+        },
+        {
+          "id": "travel-phrases",
+          "title": "Travel Phrases",
+          "description": "The phrases that actually get you through a trip to Germany, Austria, or Switzerland — and the sentence skeletons behind them.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Essential German Travel Phrases You'll Actually Use (Germany, Austria & Switzerland)",
+              "url": "https://www.youtube.com/watch?v=iInk2jf-AUw",
+              "channel": "Speak Fluent German",
+              "duration": "25 min",
+              "youtube_id": "iInk2jf-AUw",
+              "note": "The phrases that actually get you through a trip — greetings, getting around, ordering, hotel basics, emergencies — taught by Jacqueline of Speak Fluent German with the structure you need: phrase, pronunciation, when to use it. The real value is the skeleton patterns (Wo ist…?, Ich hätte gern…?, Ich suche…?) that generate hundreds of sentences beyond the ones listed. Learn the skeletons, not just the phrases, and you can travel anywhere in the German-speaking world."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-conversation",
+      "title": "Listening & Conversation",
+      "description": "The underrated half of language learning: understanding real German at real speed. These four videos are your immersion gym.",
+      "lessons": [
+        {
+          "id": "introduce-yourself",
+          "title": "Introduce Yourself in Slow German",
+          "description": "Your first real listening test: real people introducing themselves, slowed down and subtitled. Then you do it.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Introduce yourself in German (for absolute beginners) | Super Easy German (76)",
+              "url": "https://www.youtube.com/watch?v=Yaelm87PTvg",
+              "channel": "Easy German",
+              "duration": "7 min",
+              "youtube_id": "Yaelm87PTvg",
+              "note": "Your first real listening test — and it's set up to be winnable: Easy German's hosts and people on the street introduce themselves in slow, subtitle-supported German, so you hear 'ich heiße', 'ich komme aus', 'ich wohne in' in real mouths. Watch once with subtitles, once without, then introduce YOURSELF out loud the same way. This is where the pronunciation, greetings, and sein lessons all come together for the first time."
+            }
+          ]
+        },
+        {
+          "id": "slow-conversation",
+          "title": "Everyday Conversation in Slow German",
+          "description": "A full ten-minute conversation between two people, slowed down for learners. Follow the gist, then catch the words.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "10 Min Conversation in Slow German | Super Easy German 287",
+              "url": "https://www.youtube.com/watch?v=LwJfk1NUeg4",
+              "channel": "Easy German",
+              "duration": "10 min",
+              "youtube_id": "LwJfk1NUeg4",
+              "note": "Ten minutes of two people having a natural conversation in slowed-down German — the closest thing to a comprehensible-input classroom you'll find free. Easy German's Super Easy series is built specifically for A1: slower speech, visual context, and dual subtitles. Don't aim for 100% comprehension on the first pass; aim for following the gist, then rewatch and catch what you missed. Everything from earlier modules — word order, cases, particles — shows up here in the wild."
+            }
+          ]
+        },
+        {
+          "id": "daily-dialogues",
+          "title": "Daily Dialogues for Pause-and-Repeat",
+          "description": "Short everyday conversations with dual subtitles, structured for the listen-check-shadow method.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "23 Minutes of Daily German Conversations (A1-A2) Slow German Conversation Practice",
+              "url": "https://www.youtube.com/watch?v=Ywwn3ysC3mI",
+              "channel": "GermanTalks",
+              "duration": "23 min",
+              "youtube_id": "Ywwn3ysC3mI",
+              "note": "Twenty-three minutes of short everyday dialogues — shopping, appointments, small talk — with German and English subtitles, structured for the pause-and-repeat method: listen, check the translation, shadow the line out loud. The GermanTalks format keeps each dialogue short enough to loop, which is exactly how listening becomes understanding. Do one dialogue a day rather than the whole video at once; ten minutes daily beats a two-hour binge."
+            }
+          ]
+        },
+        {
+          "id": "thousand-word-drill",
+          "title": "The 1,000-Word Drill",
+          "description": "The 1,000 most common German words with native pronunciation — your long-term reference drill, not a binge.",
+          "duration": "2 h 4 min",
+          "videos": [
+            {
+              "title": "1000 Words Every German Beginner Must Know",
+              "url": "https://www.youtube.com/watch?v=f-6y9OxXPAs",
+              "channel": "Learn German with GermanPod101.com",
+              "duration": "2 h 4 min",
+              "youtube_id": "f-6y9OxXPAs",
+              "note": "Do NOT binge this — it's a reference drill, not a movie. The 1,000 most common German words, each with its English translation and native pronunciation from GermanPod101's library, designed to be dipped into 10–15 minutes a day. Repeating each word out loud while checking the translation is the highest-leverage habit in this course: it feeds every conversation you'll ever have. Revisit it across weeks — you'll be amazed how many words you already know from the earlier modules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-fluency",
+      "title": "Culture & Fluency",
+      "description": "German is a culture as much as a language. Understand the unwritten rules, start thinking in German, and finish with the phrases that carry real conversation.",
+      "lessons": [
+        {
+          "id": "german-culture",
+          "title": "Why Germans Love Rules",
+          "description": "Punctuality, Ordnung, and the unwritten rules of everyday life — explained by Germans themselves, on the street.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Why Germans Love Rules | Easy German 409",
+              "url": "https://www.youtube.com/watch?v=AKGat5S3a-4",
+              "channel": "Easy German",
+              "duration": "13 min",
+              "youtube_id": "AKGat5S3a-4",
+              "note": "Language and culture are welded together in Germany — punctuality, Ordnung, quiet hours, the rules everyone follows — and Easy German's street interviews let actual Germans explain their own relationship with rules. This is the episode that makes your du/Sie, greetings, and time lessons click into place: the culture explains the language habits. Watch it before your first real conversation with a German speaker, not after."
+            }
+          ]
+        },
+        {
+          "id": "think-in-german",
+          "title": "How to Think in German",
+          "description": "The fluency mindset: stop translating from English and start building German sentences directly.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Train Your Brain to Think in German",
+              "url": "https://www.youtube.com/watch?v=1RXTL6Rz7G4",
+              "channel": "Speak Fluent German",
+              "duration": "11 min",
+              "youtube_id": "1RXTL6Rz7G4",
+              "note": "Translation is a crutch that keeps you slow forever; the fix is building the habit of thinking in German. Speak Fluent German's Jacqueline walks through concrete techniques — narrating your day out loud, naming the objects around you, speaking to yourself in simple sentences — and how to handle the moment your brain insists on reaching for English. Start the daily habit today; it's the single highest-leverage fluency move left in this course."
+            }
+          ]
+        },
+        {
+          "id": "hundred-phrases-capstone",
+          "title": "Capstone: 100 Phrases That Carry Real Conversation",
+          "description": "Put it all together: the phrases of real spoken German — greetings, small talk, directions, shopping, emergencies — as your graduation checklist.",
+          "duration": "34 min",
+          "videos": [
+            {
+              "title": "100 Phrases Every German Beginner Must-Know",
+              "url": "https://www.youtube.com/watch?v=bLFlyCILkG8",
+              "channel": "Learn German with GermanPod101.com",
+              "duration": "34 min",
+              "youtube_id": "bLFlyCILkG8",
+              "note": "The course-ender: 100 essential German phrases covering greetings, introductions, small talk, directions, shopping, and emergencies — the full toolkit from GermanPod101, each phrase with pronunciation and context. This is your graduation checklist: watch once to spot what you don't know yet, then work through it in chunks, saying every phrase out loud. When you can fire off these phrases without translating, you're ready for real conversation — which means this course has done its job."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

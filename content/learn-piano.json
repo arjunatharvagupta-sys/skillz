@@ -1,0 +1,731 @@
+{
+  "id": "learn-piano",
+  "title": "Learn Piano",
+  "tagline": "The single best YouTube video for every piano skill, sequenced into a real practice curriculum.",
+  "description": "Piano rewards deliberate practice more than almost any instrument — and the right teacher matters more than the right video count. This is a complete beginner-to-intermediate course built the Skillz way: for every skill — choosing an instrument, reading notes, counting rhythm, scales, chords & progressions, left-hand patterns, sight reading, pedaling, arpeggios, and real repertoire — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one. You'll need any 88-key piano or digital piano (weighted keys preferred), a metronome (or a free app), and a commitment to sit down every day — even 15 focused minutes beats a heroic 2-hour session on Sunday. By the end you'll read sheet music, play chords with both hands, and finish a real Bach piece from the classical repertoire.",
+  "category": "piano",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["piano", "music", "beginner", "keyboard", "reading music", "rhythm", "scales", "chords", "sight reading", "technique", "classical"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Choose an instrument, learn the layout of the keyboard, sit properly, and get your fingers numbered — everything you need before you play your first note.",
+      "lessons": [
+        {
+          "id": "choosing-your-piano",
+          "title": "Choosing Your Piano",
+          "description": "Digital or acoustic, weighted keys or synth action — the buying decisions that determine whether you practice happily for years or quit in a month.",
+          "duration": "24 min",
+          "videos": [
+            {
+              "title": "How to Choose Your First Beginner Digital Piano",
+              "url": "https://www.youtube.com/watch?v=NiFtYoCiLuA",
+              "channel": "PIANOLY",
+              "duration": "13 min",
+              "youtube_id": "NiFtYoCiLuA",
+              "note": "Most beginners should buy a digital piano, and this video explains exactly what matters: 88 keys, weighted/hammer action, and a proper stand and bench. Focus on the section about weighted keys — a synth-action keyboard feels nothing like a real piano and will teach your fingers the wrong lesson. If you already own a piano or keyboard, skip this lesson and move on."
+            },
+            {
+              "title": "Digital Piano vs Acoustic Piano – Piano Buyer's Guide",
+              "url": "https://www.youtube.com/watch?v=Tmimo-xl2cE",
+              "channel": "Alamo Music Center - Pianos and Keyboards",
+              "duration": "11 min",
+              "youtube_id": "Tmimo-xl2cE",
+              "note": "If you're deciding between digital and acoustic, this side-by-side from a real piano store is the clearest on YouTube. Watch for the touch and maintenance trade-offs — digital wins for beginners on price, headphone practice, and zero tuning, while acoustic wins on action authenticity. The decision matters, but it doesn't have to be agonizing: any 88-key weighted instrument beats the perfect piano you never bought."
+            }
+          ]
+        },
+        {
+          "id": "keyboard-layout",
+          "title": "The Keyboard: Layout & Key Names",
+          "description": "The repeating pattern of black and white keys and the musical alphabet behind it — the map you'll use forever.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Piano Keyboard Layout and Key Names - A Lesson For Beginners. Learn to Play Piano Lesson 3",
+              "url": "https://www.youtube.com/watch?v=r8G_0z-AzaY",
+              "channel": "Piano Lessons On The Web",
+              "duration": "10 min",
+              "youtube_id": "r8G_0z-AzaY",
+              "note": "The keyboard is a repeating pattern of 12 keys — 7 white, 5 black — and this is the clearest walkthrough of how the pattern works and why. Focus on the two-black-key/three-black-key groups and how they tell you where every note is. Don't try to memorize all 88 keys; learn the pattern and you can name any key on any keyboard, any size."
+            }
+          ]
+        },
+        {
+          "id": "middle-c",
+          "title": "Middle C & Your First Notes",
+          "description": "Find middle C — the anchor note of all piano playing — and orient yourself on the full keyboard.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Find Middle C (Beginner Piano Lessons: 4)",
+              "url": "https://www.youtube.com/watch?v=xfevwENzgWg",
+              "channel": "Dylan Laine",
+              "duration": "8 min",
+              "youtube_id": "xfevwENzgWg",
+              "note": "Middle C is the note everything else is measured from: it sits in the middle of the keyboard (usually where the brand name is), it's the center of the grand staff, and your thumbs land near it in C position. Dylan shows a foolproof way to find it that works on any keyboard. Find middle C, then name the C's up and down the whole instrument — that exercise is your first real map of the piano."
+            }
+          ]
+        },
+        {
+          "id": "posture",
+          "title": "Posture: Sitting at the Piano",
+          "description": "Bench height, distance from the keys, and the body alignment that makes playing comfortable for decades instead of painful in weeks.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "What is proper piano posture? (beginner through advanced)",
+              "url": "https://www.youtube.com/watch?v=AZECDHp9fqk",
+              "channel": "Ashlee Young Piano Studio",
+              "duration": "17 min",
+              "youtube_id": "AZECDHp9fqk",
+              "note": "The most complete posture lesson on YouTube — bench height, sitting distance, elbow angle, and where your feet go, from beginner to advanced. The key takeaways: sit far enough forward that your elbows are slightly in front of your body, forearms parallel to the floor, and your feet flat on the floor (not curled under the bench). Get this right now, because bad posture becomes a pain problem, not a style problem."
+            }
+          ]
+        },
+        {
+          "id": "hand-position",
+          "title": "Hand Position & Wrist",
+          "description": "The curved, relaxed hand shape that lets every finger strike the key cleanly — with the exercises that build it.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Proper Hand Posture At The Piano",
+              "url": "https://www.youtube.com/watch?v=rZznie6UU_o",
+              "channel": "Pianote",
+              "duration": "11 min",
+              "youtube_id": "rZznie6UU_o",
+              "note": "The 'holding an egg' hand shape, plus five initial exercises that build it into habit. The two things to lock in: the wrist stays level (not bent down) and the fingers curve so each one strikes the key from above. Do the exercises slowly with both hands — this is the single most important physical habit in the whole course."
+            }
+          ]
+        },
+        {
+          "id": "finger-numbers",
+          "title": "Finger Numbers",
+          "description": "The 1–5 numbering system used in every piece of piano music you'll ever read.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Piano Finger Numbers (Beginner Piano Lessons: 2)",
+              "url": "https://www.youtube.com/watch?v=mSlMzIJwypU",
+              "channel": "Dylan Laine",
+              "duration": "7 min",
+              "youtube_id": "mSlMzIJwypU",
+              "note": "Thumbs are 1, indexes 2, middles 3, rings 4, pinkies 5 — on BOTH hands. This seven-minute video makes the system stick with simple exercises. From here on, every scale, chord, and piece you learn will be described with these numbers, so drill them until you can shout the number for any finger instantly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reading-music",
+      "title": "Reading Music",
+      "description": "Decode the grand staff: note names in treble and bass clef, note values, and time signatures — reading music is a language, and these are its first words.",
+      "lessons": [
+        {
+          "id": "read-notes-easy-way",
+          "title": "Read Notes the Landmark Way",
+          "description": "Forget the mnemonics — learn the few anchor notes that let you read any note by position instead of by counting lines.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "How to Read Notes The EASY Way You Weren't Taught",
+              "url": "https://www.youtube.com/watch?v=PyOKefHURsg",
+              "channel": "Pianote",
+              "duration": "16 min",
+              "youtube_id": "PyOKefHURsg",
+              "note": "This is the landmark method, and it's the fastest way to read notes that exists: memorize a handful of anchor notes (C, G, and the F clef note), then read everything else by distance — one step up, two steps down. The reason it beats 'Every Good Boy Does Fine' is that counting lines is slow, while landmarks make note reading instant. Watch twice if you need to, then drill with the on-screen exercises."
+            }
+          ]
+        },
+        {
+          "id": "grand-staff-bass-clef",
+          "title": "The Grand Staff & Bass Clef",
+          "description": "Both hands read at once — the bass clef for your left hand is where most beginners fall apart, and this fixes it.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The EASIEST Way to Learn Bass Clef on Piano",
+              "url": "https://www.youtube.com/watch?v=gVE4lqvnmAQ",
+              "channel": "South Shore Piano School",
+              "duration": "12 min",
+              "youtube_id": "gVE4lqvnmAQ",
+              "note": "Bass clef trips up more beginners than anything else in reading, and this video is the antidote — it throws out the mnemonic crutches and teaches landmark notes (bass F and middle C) plus step-reading, the same landmark logic you just learned for treble. The payoff: you stop translating bass clef into treble clef in your head, which is the single biggest speedup in left-hand reading."
+            }
+          ]
+        },
+        {
+          "id": "note-values-rhythm-basics",
+          "title": "Note Values & Counting Basics",
+          "description": "Whole, half, quarter, and eighth notes — how long each note lasts and how to count it out loud.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Count Basic Rhythms (COMPLETE)",
+              "url": "https://www.youtube.com/watch?v=x3CK4-G5Eg4",
+              "channel": "Piano Lessons On The Web",
+              "duration": "11 min",
+              "youtube_id": "x3CK4-G5Eg4",
+              "note": "The clearest note-values lesson on YouTube: whole = 4 beats, half = 2, quarter = 1, eighth = ½, with rests and interactive counting drills built in. The habit that matters: count OUT LOUD ('1, 2, 3, 4' and '1 & 2 &') while you tap. If you can't count it, you can't play it — this one rule will fix more of your rhythm problems than any other video in the course."
+            }
+          ]
+        },
+        {
+          "id": "time-signatures",
+          "title": "Time Signatures",
+          "description": "The two numbers at the start of a piece — what they mean, and how to feel 4/4, 3/4, and 6/8.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Understanding Time Signatures in Music ⏰ (Essential Tips for Musicians)",
+              "url": "https://www.youtube.com/watch?v=VJDCD5hJii4",
+              "channel": "Pianote",
+              "duration": "9 min",
+              "youtube_id": "VJDCD5hJii4",
+              "note": "The top number is how many beats per measure, the bottom is which note gets one beat — and the real lesson is how each time signature FEELS: the waltz swing of 3/4, the steady march of 4/4. Lisa demonstrates each with music you'll recognize. Clap along rather than just watching; feeling the downbeat is the skill."
+            }
+          ]
+        },
+        {
+          "id": "read-first-sheet-music",
+          "title": "Putting It Together: Read Your First Sheet Music",
+          "description": "One complete lesson that walks every element of a piano score — notes, rhythm, clefs, dynamics — with practice built in.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "How to Read Sheet Music in One Easy Lesson",
+              "url": "https://www.youtube.com/watch?v=yltCkCy1DeM",
+              "channel": "Piano Lessons On The Web",
+              "duration": "19 min",
+              "youtube_id": "yltCkCy1DeM",
+              "note": "Everything you've learned so far in one continuous lesson with real practice exercises: landmark notes, ledger lines, rhythm values, and the grand staff as it actually appears in a piece. This is your consolidation video — pause and do every practice item. When you finish it, you can genuinely read a simple piece of sheet music from scratch."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rhythm-timing",
+      "title": "Rhythm & Timing",
+      "description": "Turn your sense of note values into real, steady time — with a metronome, counting, and practice exercises that build a rock-solid pulse.",
+      "lessons": [
+        {
+          "id": "metronome",
+          "title": "Using a Metronome",
+          "description": "The tool every pianist secretly ignores — and the simple way to make it your best practice partner.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Use a Metronome (Piano Practice Tips)",
+              "url": "https://www.youtube.com/watch?v=XGKdMYSitAY",
+              "channel": "Pianote",
+              "duration": "10 min",
+              "youtube_id": "XGKdMYSitAY",
+              "note": "A 101 guide that demystifies the metronome: how to set it, how to listen to it without fighting it, and the exact drills that build steady time. The golden rule to take away: start at a tempo so slow you can't miss (60–70 bpm), play cleanly, and only then nudge up. A metronome is a mirror — it shows you exactly where your time falls apart."
+            }
+          ]
+        },
+        {
+          "id": "keeping-time",
+          "title": "Keeping Time While Playing",
+          "description": "How to feel the pulse of the music internally, so you stay in time even when the metronome isn't running.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Keep Time While Playing Piano",
+              "url": "https://www.youtube.com/watch?v=lRWPtMwqaxQ",
+              "channel": "Piano with Nate",
+              "duration": "10 min",
+              "youtube_id": "lRWPtMwqaxQ",
+              "note": "The real skill isn't following a metronome — it's generating the pulse yourself. Nate shows practical tricks: tapping a foot, feeling the downbeat, and turning the metronome off to check whether you held the tempo. Practice the on/off metronome drill with any piece you already know; it will expose rushing and dragging that you never noticed."
+            }
+          ]
+        },
+        {
+          "id": "rhythm-practice",
+          "title": "Rhythm Practice: Note Values in Action",
+          "description": "Interactive exercises that make holding note values for the right duration automatic — the step between counting and playing.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Practice with Note Values | Interactive Exercises | Beginning Piano",
+              "url": "https://www.youtube.com/watch?v=XQuluEKpBy8",
+              "channel": "Liberty Park Music",
+              "duration": "9 min",
+              "youtube_id": "XQuluEKpBy8",
+              "note": "Clapping rhythms is a good start, but the skill that actually transfers to the piano is holding notes for their full value while your hands keep moving. This video runs interactive exercises where you play along — do them at the keyboard, not just on your lap. This is the bridge between knowing what a half note is and playing one correctly in a real piece."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-pieces-both-hands",
+      "title": "First Pieces & Both Hands",
+      "description": "The coordination milestone: train your hands to work together, then play your first real song with both hands.",
+      "lessons": [
+        {
+          "id": "play-with-two-hands",
+          "title": "Play with Two Hands",
+          "description": "Ten exercises that build the hand independence every beginner struggles with — from simple to genuinely tricky.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Play with 2 Hands on Piano (Practice these 10 Easy Exercises)",
+              "url": "https://www.youtube.com/watch?v=VXD0p_g_UTg",
+              "channel": "Learn Piano with Jazer Lee",
+              "duration": "13 min",
+              "youtube_id": "VXD0p_g_UTg",
+              "note": "Hand independence isn't a talent, it's a trainable skill — and these 10 graded exercises are the clearest training program on YouTube. Start with exercise 1 and only move on when it's smooth; each one adds a layer of difficulty. There's a free PDF in the description — print it and make this a daily 5-minute drill."
+            }
+          ]
+        },
+        {
+          "id": "hand-coordination",
+          "title": "The Coordination Exercise",
+          "description": "One exercise that covers more ground than it looks — left-hand independence, coordination, and rhythm in a single pattern.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "The Hand Coordination Exercise Every Piano Player Needs",
+              "url": "https://www.youtube.com/watch?v=cgUMFKDSmao",
+              "channel": "The Piano Keys",
+              "duration": "9 min",
+              "youtube_id": "cgUMFKDSmao",
+              "note": "A deceptively simple pattern that trains the exact coordination muscles beginners lack — left-hand finger independence plus hands-together timing. The value is in the slow version: play it at half speed until it's flawless, then gradually speed up. Combine it with the previous lesson's exercises and your hands start acting like two independent musicians."
+            }
+          ]
+        },
+        {
+          "id": "first-song-ode-to-joy",
+          "title": "First Song: Ode to Joy",
+          "description": "Beethoven's famous theme — the perfect first song because it's simple, recognizable, and forces both hands together.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "Ode to Joy | QUICK & EASY | Piano Tutorial",
+              "url": "https://www.youtube.com/watch?v=AE06Zfscq3Y",
+              "channel": "Piano By Aaron",
+              "duration": "10 min",
+              "youtube_id": "AE06Zfscq3Y",
+              "note": "The melody-first, then left hand, then both hands structure is exactly right for a first song. Aaron plays slowly with on-screen keys, and the layout is one simple hand position — no shifting. Learn the right hand alone until it's automatic, add the left hand alone, then put them together at half speed. Finishing a real song is the confidence milestone this course is built around."
+            },
+            {
+              "title": "How to Play \"Ode to Joy\" on Piano | Piano Lesson",
+              "url": "https://www.youtube.com/watch?v=NDe9tdHeS1U",
+              "channel": "Hoffman Academy",
+              "duration": "13 min",
+              "youtube_id": "NDe9tdHeS1U",
+              "note": "A second pass at the same song from a different angle — Mr. Hoffman teaches it with a focus on reading the notes from the sheet music rather than copying the keys. Watch this after the first tutorial if you want to connect your reading skills to a real piece. The two approaches together (copy then read) are how you transition from playing by eye to playing by note."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scales-key-signatures",
+      "title": "Scales & Key Signatures",
+      "description": "The pattern behind all western music: build major scales from whole and half steps, learn the fingerings for all 12, meet the minors, and map it all with the circle of fifths.",
+      "lessons": [
+        {
+          "id": "building-major-scales",
+          "title": "Building Major Scales: Whole & Half Steps",
+          "description": "The W–W–H–W–W–W–H pattern that lets you build any major scale from any note — no memorization required.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How To Memorize EVERY Major Scale On Piano",
+              "url": "https://www.youtube.com/watch?v=BqIM5Uwz9ps",
+              "channel": "Piano From Scratch",
+              "duration": "13 min",
+              "youtube_id": "BqIM5Uwz9ps",
+              "note": "Instead of memorizing 12 scale spellings, you learn one pattern — whole, whole, half, whole, whole, whole, half — and can build any major scale in seconds. The two-blocks trick he teaches (C + F–G blocks) is the fastest way to picture scales on the keyboard. Build C, G, D, and F major yourself on the keys as he demonstrates; the pattern is the skill, not the individual scales."
+            }
+          ]
+        },
+        {
+          "id": "major-scale-fingerings",
+          "title": "All 12 Major Scale Fingerings",
+          "description": "The correct thumbs-under fingerings for every major scale — the technique that makes scales fast, smooth, and even.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "All 12 Major Scales | Just the Fingerings",
+              "url": "https://www.youtube.com/watch?v=bm9fgq9COgI",
+              "channel": "Piano From Scratch",
+              "duration": "12 min",
+              "youtube_id": "bm9fgq9COgI",
+              "note": "A scale without the right fingering is just fast guessing. This video shows every major scale with correct fingerings, one and two octaves — bookmark it as your reference. The pattern to internalize: the thumb crosses under on the way up and the fingers cross over on the way down, and scales starting on white keys share the 1-2-3, 1-2-3-4 shape. Start with C, G, D, A, and E major hands separately."
+            }
+          ]
+        },
+        {
+          "id": "minor-scales",
+          "title": "Minor Scales: Natural, Harmonic & Melodic",
+          "description": "The three flavors of minor and why each exists — the color that makes music sad, tense, or haunting.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Understanding natural, harmonic, and melodic minor scales",
+              "url": "https://www.youtube.com/watch?v=aY4wpZyf3lE",
+              "channel": "Piano Fluency",
+              "duration": "14 min",
+              "youtube_id": "aY4wpZyf3lE",
+              "note": "The clearest explanation of why three minor scales exist at all: natural is the scale itself, harmonic raises the 7th to create the leading tone (and that dramatic augmented-second leap), melodic smooths the leap by raising the 6th too. There's a free minor-scale guide linked in the description. Learn A minor's three versions on the keyboard — it's the same notes as C major, just starting elsewhere."
+            }
+          ]
+        },
+        {
+          "id": "circle-of-fifths",
+          "title": "The Circle of Fifths & Key Signatures",
+          "description": "The map that ties every key together — how many sharps or flats each key has, and why composers move around it.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Circle of Fifths: Everything You Need to Know",
+              "url": "https://www.youtube.com/watch?v=O43EBVnwNvo",
+              "channel": "Brad Harrison Music",
+              "duration": "16 min",
+              "youtube_id": "O43EBVnwNvo",
+              "note": "The definitive circle-of-fifths explainer: how it's built, how it predicts key signatures, and — the part most videos skip — how to actually use it to find your way around any key. The practical takeaway for now: the order of sharps and flats and how the circle tells you a key's signature at a glance. You'll come back to this video at every level; keep it in your toolkit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chords-progressions",
+      "title": "Chords & Progressions",
+      "description": "The harmony engine: build triads with one formula, flip them into inversions, add sevenths for color, and string them into the progressions behind most music ever written.",
+      "lessons": [
+        {
+          "id": "triads",
+          "title": "Triads: The Formula for Any Chord",
+          "description": "Every major and minor chord from one simple formula — count up the keys and you'll never look up a chord again.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "PIANO CHORDS EXPLAINED! The Formula to Find Any Triad Fast",
+              "url": "https://www.youtube.com/watch?v=skd1g-wDNV0",
+              "channel": "Piano with Nate",
+              "duration": "13 min",
+              "youtube_id": "skd1g-wDNV0",
+              "note": "Major chord: root, then skip up 4 half-steps, then 3 more. Minor chord: root, 3 half-steps, 4. That's the entire formula, and Nate shows how it makes every triad findable in seconds. The download in the description has the triad chart — but the point is the formula, not the chart. Build C, G, F, D, A, E major and their minors at the keyboard."
+            }
+          ]
+        },
+        {
+          "id": "chord-inversions",
+          "title": "Chord Inversions",
+          "description": "The same chord, different notes on the bottom — inversions are how chords connect smoothly and how you play in any hand position.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Master Your Piano Chord Inversions (How To Practice Them)",
+              "url": "https://www.youtube.com/watch?v=rUE1yHuMm5A",
+              "channel": "Pianote",
+              "duration": "10 min",
+              "youtube_id": "rUE1yHuMm5A",
+              "note": "First inversion (third on the bottom), second inversion (fifth on the bottom) — and the crucial insight that inversions let you move between chords with minimal hand movement. The practice method shown (playing inversions of the same chord up and down) is the one to make a daily drill. Smooth chord changes are 90% inversions, so this lesson pays off in every song you'll ever learn."
+            }
+          ]
+        },
+        {
+          "id": "seventh-chords",
+          "title": "Seventh Chords",
+          "description": "Add a fourth note to any triad for instant color — major 7th, dominant 7th, and minor 7th, the chords of blues, jazz, and pop.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Piano 7th Chords, Finally Explained",
+              "url": "https://www.youtube.com/watch?v=ODYuSD-Gdws",
+              "channel": "Piano with Nate",
+              "duration": "18 min",
+              "youtube_id": "ODYuSD-Gdws",
+              "note": "One universal formula for every seventh chord, then the three you'll actually use: major 7th (dreamy), dominant 7th (bluesy tension), minor 7th (jazz standard). The dominant 7th is the one to prioritize — it's the sound of the blues and the tension chord that 'wants' to resolve. Build Cmaj7, C7, and Cm7 and hear the difference; that ear is the real lesson."
+            }
+          ]
+        },
+        {
+          "id": "chord-progressions",
+          "title": "Chord Progressions: From Theory to Songs",
+          "description": "The I–IV–V and I–V–vi–IV progressions that power thousands of songs — and how to hear them in the music you already know.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "Chord Progressions 101 (Piano Lesson)",
+              "url": "https://www.youtube.com/watch?v=OkcSCIIXukk",
+              "channel": "Pianote",
+              "duration": "14 min",
+              "youtube_id": "OkcSCIIXukk",
+              "note": "What roman numerals mean, how to build the chords of any key, and the progressions that appear in endless pop and classical music. The key takeaway: within any key, the I, IV, and V chords are major and the ii, iii, and vi are minor — and knowing this lets you play in any key. Play the C major progressions along with her so your hands learn what the theory describes."
+            },
+            {
+              "title": "5 Levels Of The 1-5-6-4 (Piano Lesson)",
+              "url": "https://www.youtube.com/watch?v=5Uc_ZaQl7_w",
+              "channel": "Pianote",
+              "duration": "12 min",
+              "youtube_id": "5Uc_ZaQl7_w",
+              "note": "The I–V–vi–IV progression (in C: C–G–Am–F) is behind so many hit songs it feels like a cheat code. This video takes the same four chords from level 1 (simple block chords) up to level 5 (full accompaniment) — and it's the perfect preview of the left-hand module coming next. Play level 1 with both hands, then watch how each level adds texture without changing the chords."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "left-hand-patterns",
+      "title": "Left-Hand Patterns",
+      "description": "The accompaniment toolbox: broken chords, the Alberti bass, and the classic patterns that make your left hand sound like a real pianist's instead of a metronome.",
+      "lessons": [
+        {
+          "id": "broken-chord-patterns",
+          "title": "Broken Chord Patterns",
+          "description": "Five ways to break up any chord in the left hand — the difference between plodding block chords and flowing music.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "5 Broken Chord Patterns for Left Hand [Piano Tutorial Lesson]",
+              "url": "https://www.youtube.com/watch?v=RgQAoxiedqU",
+              "channel": "Bitesize Piano",
+              "duration": "12 min",
+              "youtube_id": "RgQAoxiedqU",
+              "note": "Block chords in the left hand sound like an organ; broken chords sound like piano. These five patterns (root-fifth, rolling, arpeggiated, and more) are the vocabulary of real accompaniment. The pattern to master first is the root-and-fifth bounce — it works over almost any song. Practice each pattern over a simple C–Am–F–G progression so you learn the pattern and the chords at once."
+            }
+          ]
+        },
+        {
+          "id": "alberti-bass",
+          "title": "The Alberti Bass",
+          "description": "The elegant low-high-middle-high pattern that powered Mozart and Haydn — and still shows up in modern music.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "ALBERTI BASS, BROKEN TRIADS efficiency tutorial",
+              "url": "https://www.youtube.com/watch?v=l7ufF_G56E0",
+              "channel": "Denis Zhdanov",
+              "duration": "12 min",
+              "youtube_id": "l7ufF_G56E0",
+              "note": "The Alberti bass is the classic broken-chord pattern (root, fifth, third, fifth) that underpins so much classical music — and Denis, a real concert pianist, teaches it the way it should be played: with efficiency and no wasted motion. The technique focus (relaxed wrist, fingers close to the keys) is the part most tutorials miss. Learn it in C, then try it on the I–IV–V–I progression."
+            }
+          ]
+        },
+        {
+          "id": "essential-left-hand-patterns",
+          "title": "Three Essential Left-Hand Patterns",
+          "description": "The three patterns that cover most of pop, rock, and ballad accompaniment — and how to pick the right one for a song.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Three Left Hand Patterns You Need To Know || Piano Questions Answered",
+              "url": "https://www.youtube.com/watch?v=QOMh4SLH-vY",
+              "channel": "Bill Hilton",
+              "duration": "10 min",
+              "youtube_id": "QOMh4SLH-vY",
+              "note": "Bill Hilton's trio of go-to patterns — the alternating bass, the octave jump, and the arpeggiated spread — demonstrated over the same chord progression so you hear exactly how each changes the feel of a song. This is the video that makes your left hand stop being 'the other hand' and start being an accompanist. Play each pattern over the same C–G–Am–F loop and notice the personality difference."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arpeggios-technique",
+      "title": "Arpeggios & Technique",
+      "description": "The two tools that separate 'piano player' from 'pianist': flowing arpeggios across the keyboard, and the finger-training exercises that build speed and control.",
+      "lessons": [
+        {
+          "id": "arpeggios-101",
+          "title": "Arpeggios 101",
+          "description": "What an arpeggio is, how it differs from a broken chord, and the fingerings that let you roll a chord across octaves.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Arpeggios 101 (Beginner Piano Lesson)",
+              "url": "https://www.youtube.com/watch?v=xbYIArqfwSQ",
+              "channel": "Pianote",
+              "duration": "11 min",
+              "youtube_id": "xbYIArqfwSQ",
+              "note": "An arpeggio is a chord played one note at a time across the keyboard — and the thumb-under/thumb-over fingerings are what make them smooth. This is the clearest introduction on YouTube, with hands shown from above so the crossing is visible. Learn the C major arpeggio slowly, hands separately first; the goal is evenness, not speed."
+            }
+          ]
+        },
+        {
+          "id": "arpeggio-patterns",
+          "title": "Beautiful Arpeggio Patterns",
+          "description": "Four arpeggio patterns that turn a simple chord into a full, cinematic sound — the texture behind countless songs.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Beautiful Arpeggio Patterns for Beginners (Piano Lesson)",
+              "url": "https://www.youtube.com/watch?v=hMZXQ87OeuU",
+              "channel": "Pianote",
+              "duration": "10 min",
+              "youtube_id": "hMZXQ87OeuU",
+              "note": "Four ready-to-use arpeggio patterns that make a basic chord progression sound like a finished piece — this is the technique you hear in a thousand pop ballads and film scores. Learn them in order; the first (simple rolling arpeggio) is the one to really master. Apply them to the C–Am–F–G progression and you're essentially playing a song with one hand."
+            }
+          ]
+        },
+        {
+          "id": "hanon-technique",
+          "title": "Finger Technique: The Hanon Method",
+          "description": "The 150-year-old finger-training exercises, practiced the right way — with the exact method that builds fast, even fingers.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to Practice Hanon - the Secret to Fast, Accurate Fingers",
+              "url": "https://www.youtube.com/watch?v=pTCdZS16FR4",
+              "channel": "Akira Ikegami",
+              "duration": "12 min",
+              "youtube_id": "pTCdZS16FR4",
+              "note": "Hanon exercises are famous, but most people practice them wrong — stiff wrists, tension, rushing. This video teaches the method (loose wrist, fingers lifted precisely, slow and even) that makes them actually build technique. Start with Exercise 1, hands separately, at a tempo where every note is even. Five minutes a day beats an hour once a week, and these are the exercises to build that habit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pedaling-expression",
+      "title": "Pedaling & Expression",
+      "description": "The right pedal is the soul of the piano — then learn the dynamics and phrasing that turn correct notes into music that moves people.",
+      "lessons": [
+        {
+          "id": "sustain-pedal",
+          "title": "The Sustain Pedal & Legato Pedaling",
+          "description": "The rightmost pedal, used properly: syncopated pedaling that connects notes without smearing the harmony.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "How to use the Sustain Pedal on the Piano (Legato Pedalling)",
+              "url": "https://www.youtube.com/watch?v=9ZItxWjEF7Q",
+              "channel": "Bitesize Piano",
+              "duration": "9 min",
+              "youtube_id": "9ZItxWjEF7Q",
+              "note": "The skill that matters is legato (syncopated) pedaling — press the pedal right AFTER you play the note, not with it — so the sound connects without blurring into mud. This video shows the exact foot timing, which is where every beginner goes wrong. The rule of thumb: pedal after the note, release as the next chord approaches. Practice on a simple C–G–Am–F progression and listen for clean harmony changes."
+            },
+            {
+              "title": "How To Use The Sustain Pedal With Chords | Full Beginner's Guide",
+              "url": "https://www.youtube.com/watch?v=U2GGFG8Lzck",
+              "channel": "Piano From Scratch",
+              "duration": "11 min",
+              "youtube_id": "U2GGFG8Lzck",
+              "note": "A full beginner's guide to pedaling with chords: when to press, when to release, and how to avoid the smeared, muddy sound that makes beginners hate the pedal. The key warning to absorb: most beginners over-pedal. Practice pressing and releasing with your foot WITHOUT playing, so the coordination becomes automatic before you combine it with your hands."
+            }
+          ]
+        },
+        {
+          "id": "dynamics-expression",
+          "title": "Dynamics & Playing with Expression",
+          "description": "Loud and soft, phrasing, and the musical shaping that makes the same notes sound like music instead of an exercise.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Playing the Piano With Expression — Tips and Techniques",
+              "url": "https://www.youtube.com/watch?v=Gv2vGM--27g",
+              "channel": "Bill Hilton",
+              "duration": "14 min",
+              "youtube_id": "Gv2vGM--27g",
+              "note": "Expression is a learnable skill, not a mysterious gift — and Bill breaks it into concrete techniques: dynamics (piano/forte and crescendos), shaping phrases, and varying touch. The practical exercise that makes it click: take any piece you know, play it with exaggerated dynamics, then dial back to something musical. If your playing sounds mechanical, the fix is almost always dynamics — the loud-soft axis you've been ignoring."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sight-reading-practice-repertoire",
+      "title": "Sight Reading, Practice & Repertoire",
+      "description": "Read new music fluently, build the daily routine that makes everything stick, and finish the course with a real piece from the classical repertoire.",
+      "lessons": [
+        {
+          "id": "sight-reading-roadmap",
+          "title": "Sight Reading: The Beginner's Roadmap",
+          "description": "The goals, mindset, and method of sight reading — how to play new music on the first try instead of freezing.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Sightreading Like a Pro: The Beginner's Roadmap",
+              "url": "https://www.youtube.com/watch?v=mysy4D23RfU",
+              "channel": "Learn Piano with Jazer Lee",
+              "duration": "12 min",
+              "youtube_id": "mysy4D23RfU",
+              "note": "The most practical sight-reading guide on YouTube: look at the key signature and time signature first, scan for patterns, keep your eyes on the page (not your hands), and never stop to fix mistakes. The mindset shift is the real lesson — sight reading is about keeping the flow, not playing perfectly. Start with pieces far below your level; that's how sight reading is actually trained."
+            }
+          ]
+        },
+        {
+          "id": "daily-sight-reading",
+          "title": "Sight Reading in 5 Minutes a Day",
+          "description": "The tiny daily drill that compounds into real reading ability — plus free exercises to start with.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Sight Read in Just 5 Minutes a Day",
+              "url": "https://www.youtube.com/watch?v=KgnSUhj6Ots",
+              "channel": "pianoTV",
+              "duration": "11 min",
+              "youtube_id": "KgnSUhj6Ots",
+              "note": "Sight reading improves with frequency, not marathon sessions — five minutes a day genuinely beats an hour a week. Allysia explains the routine and links free practice exercises in the description. The critical habit: play music you've never seen before, and don't go back to fix mistakes. This is the rare skill where the daily grind is the entire secret."
+            }
+          ]
+        },
+        {
+          "id": "fingering-pieces",
+          "title": "How to Finger Piano Pieces",
+          "description": "The logic of choosing which finger plays which note — the skill that turns awkward stretches into comfortable playing.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Piano Fingering Explained: How to Finger Piano Pieces - a Tutorial and Example",
+              "url": "https://www.youtube.com/watch?v=uKTT2CeUxKw",
+              "channel": "MangoldProject",
+              "duration": "12 min",
+              "youtube_id": "uKTT2CeUxKw",
+              "note": "Beyond scales, every piece needs a fingering plan — and this video shows the principles (avoid thumb on black keys, keep the hand in position, plan thumb-crossings ahead) with a real piece as the example. This is the meta-skill that makes everything else feel easy. When you start your final project, use these principles to write in finger numbers before you even play."
+            }
+          ]
+        },
+        {
+          "id": "daily-practice-routine",
+          "title": "The Daily Practice Routine",
+          "description": "A complete 10-minute routine covering technique, reading, and repertoire — the structure that makes daily practice sustainable.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "10 min Piano Practice Routine that Covers Everything",
+              "url": "https://www.youtube.com/watch?v=WDB8vWUXrcM",
+              "channel": "Piano Lessons On The Web",
+              "duration": "11 min",
+              "youtube_id": "WDB8vWUXrcM",
+              "note": "A full routine that touches everything you've learned — warm-up, finger exercises, scales, sight reading, and repertoire — in ten minutes. The structure is the point: short, daily, and varied beats long and random every time. Use this as your template and swap in your own material: technique first, then reading, then the piece you're working on, always ending with something fun."
+            }
+          ]
+        },
+        {
+          "id": "final-project-minuet-in-g",
+          "title": "Final Project: Minuet in G",
+          "description": "The famous 'Bach' minuet (actually by Petzold) — a real two-voice classical piece that uses everything you've learned: reading, hands together, articulation, and phrasing.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "Learn to Play: Bach's Minuet in G Major (Beginner Piano Lesson)",
+              "url": "https://www.youtube.com/watch?v=yLs-VnleJ1U",
+              "channel": "MangoldProject",
+              "duration": "17 min",
+              "youtube_id": "yLs-VnleJ1U",
+              "note": "The classic first 'real' piece in piano pedagogy — two independent hands, dotted rhythms, and the articulation that makes it dance. MangoldProject teaches it note-by-note with on-screen notation, which is perfect for practicing your reading. Learn the right hand first, then the left, then hands together at half speed. It's harder than it looks; give it a week, not a night."
+            },
+            {
+              "title": "Piano Lesson For Beginners - Bach Minuet in G - Josh Wright Piano TV",
+              "url": "https://www.youtube.com/watch?v=tSjvIGY2j7c",
+              "channel": "Josh Wright",
+              "duration": "13 min",
+              "youtube_id": "tSjvIGY2j7c",
+              "note": "Once you have the notes, this lesson shows you how to make the minuet sound like music — Josh Wright, a concert pianist and celebrated teacher, works through phrasing, the detached (non-legato) touch, and how to shape each two-bar phrase. This is the musicality layer: the same notes, played with intent. Watch it after you can play through the piece, then re-record yourself playing it — the difference will be obvious."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

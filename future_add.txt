@@ -1,0 +1,31 @@
+## 🏅 Sports & Fitness (12)
+
+2. **Learn Swimming** — water comfort, floating, breathing, all four strokes, starts, turns, treading water, diving, endurance sets, safety
+6. **Learn Volleyball** — serving, forearm passing, setting, approach & spike, blocking, digging, rotations, team defense, drills
+7. **Learn Badminton** — grips, serves, clears, drops, smashes, net play, footwork, doubles positioning, tactics, rules
+9. **Learn Pickleball** — kitchen rules, dinking, third-shot drop, serves/returns, volleys, footwork, stacking, doubles strategy
+11. **Learn Rock Climbing** — gear, knots, belaying, top-rope, lead, bouldering, footwork, body positioning, route reading, safety
+12. **Learn Yoga** — pranayama, sun salutations, standing/seated poses, backbends, twists, balances, inversions, sequencing, relaxation
+13. **Learn Running** — form, breathing, Couch-to-5K plan, pacing, cadence, intervals/tempo/long runs, recovery, injury prevention, race day
+14. **Learn Cycling** — bike fit, shifting, braking, cornering, climbing, descending, group riding, maintenance & flats, safety, training plans
+15. **Learn Karate** — stances, strikes, kicks, blocks, kata forms, kumite, self-defense applications, history, belt curriculum
+16. **Learn Brazilian Jiu-Jitsu** — guard basics, escapes, sweeps, submissions, positions, takedowns, guard passing, rolling, gi vs no-gi
+17. **Learn Skateboarding** — board setup, pushing, carving, kickturns, ollie, shove-its, kickflips, manuals, drop-in, park etiquette
+
+## 🌍 Languages (4)
+
+19. **Learn Spanish** — pronunciation, ser/estar, tenses (present → subjunctive), pronouns, themed vocab, conversation, Spain vs Latin America
+23. **Learn Portuguese** — nasals, ser/estar, pretérito perfeito/imperfeito, futuro, pronouns, Brazil vs Portugal, music & culture, conversation
+24. **Learn Japanese** — hiragana, katakana, kanji intro, particles, desu/masu, adjectives, te-form, counters, keigo intro, culture
+25. **Learn Mandarin Chinese** — tones, pinyin, measure words, sentence structure, negation, aspect particles, modal verbs, HSK vocab themes, characters
+
+## 🛠️ General Skills (8)
+
+32. **Learn Baking** — measuring, leaveners, cookies, cakes, yeasted breads, sourdough, pastries, custards, decorating, troubleshooting
+35. **Learn Singing** — breathing, warmups, pitch, chest/head/mixed voice, resonance, vibrato, range, ear training, performance, vocal health
+36. **Learn Drawing** — line, shape, proportion, perspective, shading, value, still life, gesture, figure, portraits, composition, pen & ink
+40. **Learn Poker (Texas Hold'em)** — hand rankings, positions, starting hands, preflop/postflop, pot odds, EV, bluffing, tells, bankroll management, tilt
+41. **Learn Meditation** — posture, breath awareness, body scan, walking, loving-kindness, concentration, dealing with thoughts, daily habit, sleep
+44. **Learn Sewing** — machine setup, stitches, hems, zippers, buttons, mending, altering, simple projects (tote, apron, pajamas), quilting basics
+45. **Learn Fishing** — gear, knots, casting, baits & lures, species, rigs, reading water, fly fishing intro, catch & release, filleting, regs
+46. **Learn Salsa Dancing** — basic step, timing, partner connection, turns, cross-body lead, shines, spinning, musicality, social etiquette, bachata intro

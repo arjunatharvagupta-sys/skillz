@@ -1,0 +1,763 @@
+{
+  "id": "learn-table-tennis",
+  "title": "Learn Table Tennis",
+  "tagline": "The single best YouTube video for every table tennis skill, sequenced into a real on-table curriculum.",
+  "description": "Table tennis is the fastest racket sport in the world, and it's learned with your body — which makes the *right* video matter. This is a complete beginner-to-intermediate course built the Skillz way: for every stroke, serve, movement pattern, and tactic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one, and we mix channels freely: PingSkills (Australia's ITTF-certified national coaching duo) for the technical strokes, Tom Lodziak (an England national coach) for serves and tactics, a former pro for the mental game. From your first grip to reading spin and building match tactics, this is the whole sport, in the right order. You'll need a paddle, a table (or a wall and a lot of patience), and a willingness to actually hit balls — watching is only the first step.",
+  "category": "table-tennis",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["table tennis", "ping pong", "sport", "beginner", "forehand", "backhand", "serve", "topspin", "footwork"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "The paddle, the grip, the stance, and the rules — your first day at the table, before you swing at a ball.",
+      "lessons": [
+        {
+          "id": "choosing-a-paddle",
+          "title": "Choosing a Paddle",
+          "description": "The one piece of gear that matters: a racket (and rubber) that suits a beginner's control instead of a pro's speed.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Choosing a Table Tennis Bat | PingSkills",
+              "url": "https://www.youtube.com/watch?v=ts15JPS1K-w",
+              "channel": "PingSkills",
+              "duration": "15 min",
+              "youtube_id": "ts15JPS1K-w",
+              "note": "Australian national coaches Alois and Jeff walk through every bat option so it stops being confusing. Focus on the difference between premade and custom bats and why beginners should pick control over speed — a fast blade with bouncy rubber makes every error worse. Ignore the brand talk and remember one rule: your first bat should feel forgiving, not fast."
+            }
+          ]
+        },
+        {
+          "id": "the-grip",
+          "title": "The Grip: Shakehand vs Penhold",
+          "description": "How you hold the bat decides every stroke you'll ever hit. Get this right on day one.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Hold a Table Tennis Bat: Shakehand or Penhold",
+              "url": "https://www.youtube.com/watch?v=XqChkbRIp2Y",
+              "channel": "PingSkills",
+              "duration": "4 min",
+              "youtube_id": "XqChkbRIp2Y",
+              "note": "A clean, modern breakdown of the two grips — shakehand (like shaking hands with the handle) and penhold (like holding a pen). Shakehand is the sensible default for beginners because it makes both wings easy; the key detail is keeping the grip relaxed, not strangled. Hold your paddle while you watch and copy each finger position."
+            }
+          ]
+        },
+        {
+          "id": "stance-ready-position",
+          "title": "Stance & Ready Position",
+          "description": "Feet apart, knees bent, paddle up — the athletic base you return to after every single shot.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Basic Stance in Table Tennis: Better Movement & More Power",
+              "url": "https://www.youtube.com/watch?v=j0N1ohnL498",
+              "channel": "PingSkills",
+              "duration": "3 min",
+              "youtube_id": "j0N1ohnL498",
+              "note": "Short and to the point: the wide, knees-bent stance that gives you power and lets you explode in any direction. The single takeaway is to get back to this exact position after every shot — most players slowly stand up as a rally goes on, and that's when the errors start. Shadow the stance and a couple of side steps along with the video."
+            }
+          ]
+        },
+        {
+          "id": "rules-scoring",
+          "title": "Rules, Scoring & Match Basics",
+          "description": "Points, games, lets, and serving rules — everything you need to play a real match without arguments.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Basic Rules of Table Tennis – A Beginner's Guide",
+              "url": "https://www.youtube.com/watch?v=9ZoEMXyP9Lc",
+              "channel": "PingSkills",
+              "duration": "7 min",
+              "youtube_id": "9ZoEMXyP9Lc",
+              "note": "The clearest all-in-one rules video for a first-timer, from a channel that runs official national-level coaching. Pay attention to: games to 11, two-point lead, alternate serves every two points, and what makes a legal serve (toss 16 cm, no hiding). You'll revisit the serve rules in the serve module — everything else is just 'ball bounces twice on your side and you lose the point.'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-drive",
+      "title": "The Drive",
+      "description": "The bread-and-butter attacking stroke on both wings: forehand and backhand counterhits, control, and the habits that wreck them.",
+      "lessons": [
+        {
+          "id": "forehand-drive",
+          "title": "Forehand Drive Fundamentals",
+          "description": "The foundation stroke of the sport — a flat, controlled hit that every attacking shot later builds on.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Table Tennis Forehand Lesson: Master the Basics",
+              "url": "https://www.youtube.com/watch?v=GxAqmTLZLh0",
+              "channel": "PingSkills",
+              "duration": "4 min",
+              "youtube_id": "GxAqmTLZLh0",
+              "note": "Boils the forehand drive down to three things: feet position, start position, finish position — check all three and the stroke works. This is the modern PingSkills take on the shot, and the 'finish toward your target' cue fixes more beginners than any other single tip. Shadow the motion without a ball first, then hit slow."
+            },
+            {
+              "title": "How to play a forehand drive in table tennis",
+              "url": "https://www.youtube.com/watch?v=h-Qqe0Ty9KI",
+              "channel": "Tom Lodziak",
+              "duration": "12 min",
+              "youtube_id": "h-Qqe0Ty9KI",
+              "note": "A deeper look at the same stroke with training-drill examples you can copy in your next session. The key idea: the forehand drive is a forearm action from the elbow, with the bat finishing pointing where you want the ball to go. Use the drills at the end — they turn watching into reps."
+            }
+          ]
+        },
+        {
+          "id": "backhand-drive",
+          "title": "Backhand Drive Fundamentals",
+          "description": "The shot that comes from in front of your body — often easier to learn than the forehand, and just as important.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Table Tennis Backhand Lesson: Master the Basics",
+              "url": "https://www.youtube.com/watch?v=W_ZfwwhGsl8",
+              "channel": "PingSkills",
+              "duration": "3 min",
+              "youtube_id": "W_ZfwwhGsl8",
+              "note": "The same three-checkpoint framework as the forehand lesson, applied to the backhand: feet, start position, finish position. The backhand lives in front of your body — if you find yourself reaching across, your feet are wrong, not your arm. Watch once, then shadow it facing a mirror or window."
+            },
+            {
+              "title": "How to play a backhand drive in table tennis",
+              "url": "https://www.youtube.com/watch?v=cgdeQllLahE",
+              "channel": "Tom Lodziak",
+              "duration": "8 min",
+              "youtube_id": "cgdeQllLahE",
+              "note": "The definitive backhand-drive breakdown: elbow out in front, wrist firm, contact out in front of the body, and finish toward the target. The tip about not letting the bat drop below the table on the backswing is a classic beginner error — fix it and your backhand instantly gets more consistent."
+            }
+          ]
+        },
+        {
+          "id": "control-and-consistency",
+          "title": "Control & Consistency",
+          "description": "Drills and off-table exercises that build the feel and repeatability the drives need.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Training 101 | Developing Control | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=GbCO46F6b0I",
+              "channel": "PingSkills",
+              "duration": "8 min",
+              "youtube_id": "GbCO46F6b0I",
+              "note": "A structured training session: off-table ball-control exercises, then forehand and backhand drive work. The point is deliberate repetition — 50 controlled drives beat 500 careless ones. Set up the simple exercise at the start (bouncing the ball on the bat face) as your daily warm-up; it builds the soft hands every other stroke needs."
+            }
+          ]
+        },
+        {
+          "id": "common-mistakes",
+          "title": "Common Mistakes & Fixes",
+          "description": "The eight habits that quietly hold most players back — and the corrections that undo them.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "8 BAD table tennis habits, which make you play MUCH WORSE",
+              "url": "https://www.youtube.com/watch?v=CBev9Xl_uiU",
+              "channel": "Tom Lodziak",
+              "duration": "9 min",
+              "youtube_id": "CBev9Xl_uiU",
+              "note": "Tom Lodziak's most-watched video (1.8M views) for good reason: eight habits that wreck your game, each with a fix. Watch for the one you already do — you almost certainly do at least one — and fix it this week, not 'eventually.' Re-watch this list whenever your drives start going off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-push",
+      "title": "The Push",
+      "description": "The backspin shot that starts rallies, keeps serves low, and frustrates attackers — your first defensive weapon.",
+      "lessons": [
+        {
+          "id": "backhand-push",
+          "title": "Backhand Push",
+          "description": "The most-used shot in amateur table tennis — a soft, backspin 'dig' that returns underspin serves safely.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Master the Backhand Push in Table Tennis: Technique & Tips",
+              "url": "https://www.youtube.com/watch?v=hqiiVW7BG1A",
+              "channel": "PingSkills",
+              "duration": "5 min",
+              "youtube_id": "hqiiVW7BG1A",
+              "note": "PingSkills' modern take on the backhand push: contact out in front, blade slightly open, and a short forward-down motion that generates backspin. The golden rule is to push low over the net — a high push is a gift your opponent smashes. Learn this now because it's also your default return of serve later in the course."
+            }
+          ]
+        },
+        {
+          "id": "forehand-push",
+          "title": "Forehand Push",
+          "description": "The same low backspin stroke on the forehand side — for the balls that come to your stronger wing.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Forehand Push | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=x6wQmAoTA_o",
+              "channel": "PingSkills",
+              "duration": "3 min",
+              "youtube_id": "x6wQmAoTA_o",
+              "note": "Short and focused: the forehand push's contact point and angle. Many players only ever push with the backhand and get caught out on the forehand side — this closes that hole. Same principle as the backhand: open the blade slightly, brush under the ball, keep it low."
+            }
+          ]
+        },
+        {
+          "id": "short-push",
+          "title": "The Short Push",
+          "description": "Place the push just over the net so it bounces twice on your opponent's side — the shot that stops attackers in their tracks.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "3 Tips for a Better Short Push (Frustrate Your Opponents)",
+              "url": "https://www.youtube.com/watch?v=Bx42fxo5NoE",
+              "channel": "PingSkills",
+              "duration": "8 min",
+              "youtube_id": "Bx42fxo5NoE",
+              "note": "The short push is a match-winner at every level, and these three tips make it click. The key image: your bat moves toward the ball and then *stops* — the ball's own momentum carries it over the net. A push that lands short and low forces your opponent to move forward and lift, which is exactly where you want them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-loop",
+      "title": "The Loop",
+      "description": "The topspin shot that changed the sport: brush the ball to make it dip in, kick up, and fly faster than the arm that hit it.",
+      "lessons": [
+        {
+          "id": "your-first-topspin",
+          "title": "Your First Topspin",
+          "description": "The mental and technical shift from hitting through the ball to brushing over it — without the fear of missing.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Stop Hesitating! How to Play Your First Topspin in Table Tennis with Confidence",
+              "url": "https://www.youtube.com/watch?v=-9z4sUPap4I",
+              "channel": "PingSkills",
+              "duration": "18 min",
+              "youtube_id": "-9z4sUPap4I",
+              "note": "A full-length lesson built for exactly where you are now: first topspin, no confidence. It removes the intimidation and shows the low-to-high brush in slow motion. The aha moment is that topspin is a *brush*, not a hit — contact the back-top of the ball and let the rubber do the work. Take your bat out and practice the swing path before you fetch a partner."
+            }
+          ]
+        },
+        {
+          "id": "forehand-loop-vs-backspin",
+          "title": "Forehand Loop Against Backspin",
+          "description": "The money shot of modern table tennis: lift a heavy push into a dipping, kicking topspin.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Forehand Topspin Against Backspin | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=_Bi3vOTH_do",
+              "channel": "PingSkills",
+              "duration": "4 min",
+              "youtube_id": "_Bi3vOTH_do",
+              "note": "451K players have watched this for a reason — it's the clearest short explanation of looping backspin. Against backspin you must swing *up* more than against a block, because you're reversing the spin. The lower the ball, the more up you go. This is the shot that wins matches from the third ball on."
+            }
+          ]
+        },
+        {
+          "id": "backhand-loop-vs-backspin",
+          "title": "Backhand Loop Against Backspin",
+          "description": "Turn your backhand from a blocking wing into an attacking one — the hardest-working shot in the modern game.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Backhand Topspin Against Backspin | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=LmQNDC-1Ew0",
+              "channel": "PingSkills",
+              "duration": "7 min",
+              "youtube_id": "LmQNDC-1Ew0",
+              "note": "The backhand loop is a compact wrist-and-forearm brush — no big wind-up needed, which is what makes it so reliable. Watch how the bat dips below the ball and accelerates up through contact. Start against a soft push and build spin gradually; the technique is the same whether you're attacking a serve or a rally."
+            }
+          ]
+        },
+        {
+          "id": "loop-power",
+          "title": "Loop Power & Advanced Loop",
+          "description": "Hit harder and spinnier without losing control — the mechanics that turn a safe loop into a point-winner.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Advanced Forehand Topspin (Loop) | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=Jpqo4s6M4GQ",
+              "channel": "PingSkills",
+              "duration": "8 min",
+              "youtube_id": "Jpqo4s6M4GQ",
+              "note": "The classic deep-dive on the full forehand loop: hip rotation, weight transfer, and the forearm whip that generates real power. The critical idea is that power comes from the body rotating through the shot, not from muscling with the arm. Break it into the three stages shown and link them only when each feels natural."
+            },
+            {
+              "title": "Topspin Mastery: Hit Harder Without Losing Control",
+              "url": "https://www.youtube.com/watch?v=MkeBGVM1wcw",
+              "channel": "PingSkills",
+              "duration": "2 min",
+              "youtube_id": "MkeBGVM1wcw",
+              "note": "A two-minute refinement worth watching right after the advanced loop: how to add pace while keeping the ball on the table. The principle is to hit *through* the ball at contact rather than only brushing — spin for safety, drive for speed, and balance the two. A handy mental checklist when your loops start flying long."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-smash",
+      "title": "The Smash",
+      "description": "The flat kill shot: punish high balls, win points in one swing, and handle the lobs that come back.",
+      "lessons": [
+        {
+          "id": "forehand-smash",
+          "title": "Forehand Smash",
+          "description": "The classic put-away: flat, fast, and hit at the top of the bounce — the reward for making a good push or serve.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Forehand Smash | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=T8dHrFpZ8LA",
+              "channel": "PingSkills",
+              "duration": "5 min",
+              "youtube_id": "T8dHrFpZ8LA",
+              "note": "783K views and the standard reference for the smash: no spin, contact at the highest comfortable point, and a fast arm swing straight through the ball. The common error is trying to smash from too far back — you can only smash balls that bounce high or come to you. Aim, then hit; don't swing wild."
+            }
+          ]
+        },
+        {
+          "id": "backhand-smash",
+          "title": "Backhand Smash",
+          "description": "The less common but lethal put-away on the backhand wing — for high balls you can't get around.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Backhand Smash | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=Ohfm0lmsA40",
+              "channel": "PingSkills",
+              "duration": "4 min",
+              "youtube_id": "Ohfm0lmsA40",
+              "note": "The backhand smash uses a firm wrist snap and a forward motion from the elbow — compact, but fast. Learn it even if you prefer forehand smashes: high balls to your backhand side are exactly when this shot saves the point. Notice the blade stays closed-ish and the swing is short; a big backhand wind-up is a mistake."
+            }
+          ]
+        },
+        {
+          "id": "when-to-smash",
+          "title": "When to Smash",
+          "description": "Timing and decision-making: which balls deserve the flat kill, and which should get a loop instead.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Forehand Smash in Table Tennis | When to Hit for Maximum Power?",
+              "url": "https://www.youtube.com/watch?v=jUhIrDChjsQ",
+              "channel": "PingSkills",
+              "duration": "6 min",
+              "youtube_id": "jUhIrDChjsQ",
+              "note": "PingSkills' modern take on smash *timing* — the part most tutorials skip. The lesson: smash balls that bounce above net height and are close to you; loop everything lower or deeper. Smashing too early or from too far back is how would-be winners become errors. This decision rule alone will raise your win rate."
+            }
+          ]
+        },
+        {
+          "id": "defending-the-lob",
+          "title": "The Lob: Defending Against the Smash",
+          "description": "The high, looping defensive shot that resets the point when you're stretched out of position.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Lob | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=cSjgUoc198Q",
+              "channel": "PingSkills",
+              "duration": "4 min",
+              "youtube_id": "cSjgUoc198Q",
+              "note": "The lob is your emergency brake: a high, spinny arc that gives you time to recover when someone smashes at you. The secret is heavy topspin *and* height — a flat high ball is an easy kill, a spinning high ball is awkward. Don't lob by choice; lob to survive, then get back into your stance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blocks-and-chops",
+      "title": "Blocks & Chops",
+      "description": "The defensive strokes: absorbing fast topspin with blocks, and chopping it back with heavy backspin.",
+      "lessons": [
+        {
+          "id": "backhand-block",
+          "title": "Backhand Block",
+          "description": "The shot that turns your opponent's hardest loop into your easiest point — just put the bat in the way.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Backhand Block | PingSkills | Table Tennis",
+              "url": "https://www.youtube.com/watch?v=q-gQutk9tgo",
+              "channel": "PingSkills",
+              "duration": "5 min",
+              "youtube_id": "q-gQutk9tgo",
+              "note": "The block is the most underrated shot in table tennis: no swing, just a firm, slightly closed blade that lets the incoming topspin do the work. Watch how the bat angle handles the spin — too open and the ball pops up, too closed and it dies into the net. Play the angle, not the power."
+            }
+          ]
+        },
+        {
+          "id": "forehand-block",
+          "title": "Forehand Block",
+          "description": "The same absorbing block on the forehand — and the counter-hit option when the ball is high enough.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Forehand Block | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=V021kGUUTsU",
+              "channel": "PingSkills",
+              "duration": "5 min",
+              "youtube_id": "V021kGUUTsU",
+              "note": "Forehand blocks are what elite players use to frustrate loopers into errors. Same principle as the backhand: firm wrist, blade angle does the work, contact in front of the body. If the ball arrives high, you can step on it and counter-hit instead — the video shows when to choose which."
+            }
+          ]
+        },
+        {
+          "id": "forehand-chop",
+          "title": "Forehand Chop",
+          "description": "The big defensive backspin stroke from mid-distance — the shot that makes attackers hit one more ball.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Forehand Chop | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=g4n0YXKt8FU",
+              "channel": "PingSkills",
+              "duration": "3 min",
+              "youtube_id": "g4n0YXKt8FU",
+              "note": "The chop is a long, high-to-low slicing motion that sends the ball back with heavy backspin. It's the foundation of defensive play and a superb change-up even for attackers. The key feel is the blade cutting under the ball at speed — the spin, not the force, is what makes the shot hard to handle."
+            }
+          ]
+        },
+        {
+          "id": "backhand-chop",
+          "title": "Backhand Chop",
+          "description": "The more natural chop for most players — heavy backspin from the backhand side that keeps you in rallies.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Backhand Chop | PingSkills | Table Tennis",
+              "url": "https://www.youtube.com/watch?v=E5xZXjaRfwk",
+              "channel": "PingSkills",
+              "duration": "5 min",
+              "youtube_id": "E5xZXjaRfwk",
+              "note": "The backhand chop is where most choppers start, and this is the clearest version of it: get the paddle up high, chop down and through, and let the ball fall into your strike zone. Against heavy loops you chop deeper and lower; the video shows the adjustment. Practice it against slow loops before fast ones."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-serve",
+      "title": "The Serve",
+      "description": "The only shot you fully control. Rules, your first four serves, the backhand and pendulum serves, and the spin that wins points before the rally starts.",
+      "lessons": [
+        {
+          "id": "serve-fundamentals",
+          "title": "Serve Fundamentals & Rules",
+          "description": "The legal, repeatable base: toss, contact, and the rules that keep your serve from being a fault.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Learn how to serve in TABLE TENNIS - step-by-step tutorial for beginners",
+              "url": "https://www.youtube.com/watch?v=lG4pNqkzfkg",
+              "channel": "Tom Lodziak",
+              "duration": "12 min",
+              "youtube_id": "lG4pNqkzfkg",
+              "note": "A brand-new step-by-step serve tutorial built for absolute beginners, with clear chapters: service rules, the toss, the basic serve, and beyond. The toss is the part everyone rushes — practice the toss alone until it lands in the same spot every time. A legal, consistent serve beats a flashy illegal one every day."
+            }
+          ]
+        },
+        {
+          "id": "four-simple-serves",
+          "title": "Four Simple Serves to Start",
+          "description": "A short toolkit of easy, legal serves you can use in your first matches — variation without complexity.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "4 simple serves for beginner players",
+              "url": "https://www.youtube.com/watch?v=oL5BQuBuMHY",
+              "channel": "Tom Lodziak",
+              "duration": "10 min",
+              "youtube_id": "oL5BQuBuMHY",
+              "note": "806K views because it solves the beginner's real problem: not 'which fancy serve' but 'what can I actually land?' Four straightforward serves, each with where to stand and where to aim. Learn all four and rotate them — opponents who see the same serve every point will eat you alive."
+            }
+          ]
+        },
+        {
+          "id": "backhand-serve",
+          "title": "The Backhand Serve",
+          "description": "The easiest serve to learn with the most hidden spin — the perfect weapon for a developing player.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to do top quality BACKHAND serves (with Craig Bryant)",
+              "url": "https://www.youtube.com/watch?v=WqCJMuUoaPc",
+              "channel": "Tom Lodziak",
+              "duration": "12 min",
+              "youtube_id": "WqCJMuUoaPc",
+              "note": "Tom Lodziak teams up with Craig Bryant — the internet's best serve specialist — for the definitive backhand serve lesson (1.6M views). The beauty of the backhand serve is that backspin, sidespin, and no-spin look identical until contact. Watch for the wrist snap and the contact point; that's where the spin is decided."
+            }
+          ]
+        },
+        {
+          "id": "pendulum-serve",
+          "title": "The Pendulum Serve",
+          "description": "The classic forehand serve used at every level — and the index-finger secret that gives it spin and control.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Pendulum Serve & Index Finger | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=hg_wC5-HT-0",
+              "channel": "PingSkills",
+              "duration": "6 min",
+              "youtube_id": "hg_wC5-HT-0",
+              "note": "The pendulum (forehand) serve is the sport's most-used serve, and PingSkills teaches the small detail that makes it work: the index finger resting on the blade for control and spin. Start with the basic pendulum motion, then add the wrist snap for spin. One serve, then worry about variations — this is the base of all of them."
+            }
+          ]
+        },
+        {
+          "id": "spin-serves",
+          "title": "Spin Serves & Deception",
+          "description": "Backspin, sidespin, no-spin, and the disguise that makes them unreadable — a full masterclass.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "The Ultimate Guide to Spin Serves in Table Tennis – Techniques, Tips & Training",
+              "url": "https://www.youtube.com/watch?v=2GYfx7i2kk8",
+              "channel": "PingSkills",
+              "duration": "30 min",
+              "youtube_id": "2GYfx7i2kk8",
+              "note": "A full-length masterclass on the serve that decides most amateur points: spin. Covers the fundamentals of each spin type, how to disguise backspin vs no-spin (the same motion, different contact), and training routines. This is a long one — watch it in two sittings and practice between. The disguise section is the payoff."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receiving-and-spin-reading",
+      "title": "Receiving & Reading Spin",
+      "description": "Half the game starts on your opponent's serve. Read the spin, return safely, and turn weak serves into attacks.",
+      "lessons": [
+        {
+          "id": "reading-spin",
+          "title": "Reading Spin on Serves",
+          "description": "Learn to see where the bat meets the ball — that one look tells you everything about the spin coming at you.",
+          "duration": "32 min",
+          "videos": [
+            {
+              "title": "How to Return Spin Serves in Table Tennis (and Stop Misreading Them!)",
+              "url": "https://www.youtube.com/watch?v=whmAVBAZh5I",
+              "channel": "PingSkills",
+              "duration": "32 min",
+              "youtube_id": "whmAVBAZh5I",
+              "note": "The definitive modern masterclass on reading spin, from the channel that teaches national-level players. The core skill: watch the contact point of the serve, not the whole motion — bat moving down through the ball means backspin, moving up means topspin. Combined with the return adjustments shown here, this single video will end the era of 'I have no idea what spin that was.'"
+            }
+          ]
+        },
+        {
+          "id": "return-clues-and-strategy",
+          "title": "Return Clues & a Simple Strategy",
+          "description": "Five concrete clues for reading any serve, plus a controlled return strategy that needs no guesswork.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "RETURN EVERY SERVE - 5 big clues to read service spin",
+              "url": "https://www.youtube.com/watch?v=rrS7Wjh35cU",
+              "channel": "Tom Lodziak",
+              "duration": "10 min",
+              "youtube_id": "rrS7Wjh35cU",
+              "note": "Five practical clues — racket angle, contact point, bat speed, follow-through, and the bounce — that reveal a serve's spin before you hit it. This is the efficient version of spin reading: ten minutes, no fluff, immediately usable. Print the five clues in your head and check them on every single serve."
+            },
+            {
+              "title": "A simple strategy for RETURNING SERVES",
+              "url": "https://www.youtube.com/watch?v=iQ_URcuQm-U",
+              "channel": "Tom Lodziak",
+              "duration": "12 min",
+              "youtube_id": "iQ_URcuQm-U",
+              "note": "Coach Emma's calm, controlled return philosophy: you don't have to attack every serve — you have to *not lose* to it. Watch for the decision tree between short and long returns and where to place them. The mindset shift here (contain first, attack later) is how good receivers win matches without flashy shots."
+            }
+          ]
+        },
+        {
+          "id": "returning-short",
+          "title": "Returning Short & Stopping Attacks",
+          "description": "The short touch return that takes your opponent's third-ball attack away from them.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Return short and STOP the attacks",
+              "url": "https://www.youtube.com/watch?v=B1n9Ytir4VU",
+              "channel": "Tom Lodziak",
+              "duration": "8 min",
+              "youtube_id": "B1n9Ytir4VU",
+              "note": "When an opponent serves backspin and immediately backs up to loop your return, the short push ruins their plan. Coach Lois shows the touch: absorb the spin, let the ball die just over the net, and the third-ball attack never happens. This is the defensive answer to every aggressive server you'll meet."
+            }
+          ]
+        },
+        {
+          "id": "the-flick",
+          "title": "The Flick: Attacking Short Serves",
+          "description": "Turn a short serve into an attack — the wristy flip that takes the initiative away from the server.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Backhand Flick | Table Tennis | PingSkills",
+              "url": "https://www.youtube.com/watch?v=heJZe0OTDnA",
+              "channel": "PingSkills",
+              "duration": "7 min",
+              "youtube_id": "heJZe0OTDnA",
+              "note": "1.2M views: the backhand flick (or flip) is how you attack serves that land short. The motion is a fast wrist snap at contact — no big swing, because there's no time for one. Learn it against no-spin and backspin serves first; it's the highest-leverage attacking receive in the sport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footwork",
+      "title": "Footwork & Movement",
+      "description": "Table tennis is won with the feet. The base patterns, the pivot, in-and-out movement, and the drills that make it automatic.",
+      "lessons": [
+        {
+          "id": "footwork-basics",
+          "title": "Footwork Fundamentals",
+          "description": "Play the backhand from in front of your body and the forehand from its own corner — the two-position idea behind all movement.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Table tennis footwork for beginners",
+              "url": "https://www.youtube.com/watch?v=f3QwxKWHKbU",
+              "channel": "Tom Lodziak",
+              "duration": "11 min",
+              "youtube_id": "f3QwxKWHKbU",
+              "note": "The best beginner footwork video on YouTube, from an England national coach. The core principle: backhands are played in front of your body, forehands are played from a position where your body is out of the way — so the feet must move, not the arm. Practice the small adjustment steps shown until they're automatic."
+            }
+          ]
+        },
+        {
+          "id": "footwork-patterns",
+          "title": "The Three Essential Movement Patterns",
+          "description": "Side steps, pivot steps, and crossover steps — cover the table without reaching with your arm.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Stop Reaching With Your Arm! The 3 Essential Footwork Patterns ALL Amateurs MUST Master",
+              "url": "https://www.youtube.com/watch?v=TLXGDLGzZt8",
+              "channel": "GlobalTTStudio",
+              "duration": "16 min",
+              "youtube_id": "TLXGDLGzZt8",
+              "note": "GlobalTTStudio nails the amateur's #1 error in one title: reaching with the arm instead of moving the feet. Three patterns — the side step for short distances, the pivot for running around to the forehand, and the crossover for wide balls — each broken down with drills. Match the pattern to the distance and your reach problem disappears."
+            }
+          ]
+        },
+        {
+          "id": "in-and-out-footwork",
+          "title": "In & Out Footwork",
+          "description": "The forward-backward movement that separates close-table play from mid-distance play — and back.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Table Tennis Footwork Tutorial — Step-In Step-Out Made Easy",
+              "url": "https://www.youtube.com/watch?v=3gc4Ij-fjZY",
+              "channel": "ElevateYourPing",
+              "duration": "8 min",
+              "youtube_id": "3gc4Ij-fjZY",
+              "note": "The step-in / step-out drill made simple: forward for short balls, back for deep ones, without crossing your feet. Most beginners only move sideways and get caught by anything short or long. This focused tutorial builds the in-out habit with a repeatable drill you can do solo."
+            }
+          ]
+        },
+        {
+          "id": "footwork-drills",
+          "title": "Footwork Drills & Shadow Practice",
+          "description": "Structured drills that turn conscious movement into muscle memory — including one you can do without a table.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Best footwork drills for table tennis",
+              "url": "https://www.youtube.com/watch?v=paVopK05Syo",
+              "channel": "Tom Lodziak",
+              "duration": "13 min",
+              "youtube_id": "paVopK05Syo",
+              "note": "Five drills explained by Charlotte Bardsley (England international) — from the 3-point forehand to the box drill that switches wings. Each one builds a specific movement pattern, and the chapters let you jump straight to the drill you need. Run these once a week and your feet will start arriving before the ball."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "match-tactics-and-practice",
+      "title": "Match Tactics & Practice",
+      "description": "Winning the serve-plus-one exchange, choosing smart tactics, training with purpose, and handling match pressure.",
+      "lessons": [
+        {
+          "id": "serve-plus-attack",
+          "title": "Serve + 3rd Ball Attack",
+          "description": "Plan two shots ahead: serve to set up a weak return, then attack it — the pattern that wins most amateur points.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Serve + 3rd ball attack (with Craig Bryant)",
+              "url": "https://www.youtube.com/watch?v=-K1Kuox4NL4",
+              "channel": "Tom Lodziak",
+              "duration": "11 min",
+              "youtube_id": "-K1Kuox4NL4",
+              "note": "Tom Lodziak and serve specialist Craig Bryant on the most important pattern in the sport: the serve-plus-3rd-ball. The idea is to serve so your opponent is forced into a weak push, then attack it with your loop. Don't just serve — serve *with a plan* about the ball you're expecting back."
+            }
+          ]
+        },
+        {
+          "id": "match-tactics",
+          "title": "Match Tactics That Win Points",
+          "description": "The ten highest-value tactics in the game, from placement to consistency — a playbook for club matches.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "10 BEST TACTICS to win points in table tennis",
+              "url": "https://www.youtube.com/watch?v=CaUz3b1mRkQ",
+              "channel": "Tom Lodziak",
+              "duration": "15 min",
+              "youtube_id": "CaUz3b1mRkQ",
+              "note": "311K players have studied this list. It's a tactical playbook: change the spin, target the elbow, move your opponent, and — the big one — let them make the error. Pick just three tactics from this video and use them every point for a month; a small tactical edge beats a big technique gap."
+            }
+          ]
+        },
+        {
+          "id": "practice-smart",
+          "title": "Practice Smarter, Not Longer",
+          "description": "The three drills that improve you fastest, plus the pro habits that make practice actually stick.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "IMPROVE FASTER at table tennis - Do these 3 drills",
+              "url": "https://www.youtube.com/watch?v=3bR0B8DIBSk",
+              "channel": "Tom Lodziak",
+              "duration": "5 min",
+              "youtube_id": "3bR0B8DIBSk",
+              "note": "Three simple drills that deliver outsized improvement: consistency rallying, placement practice, and controlled footwork. The point isn't the drills themselves — it's that structured repetition beats random hitting every time. Structure your next session around these instead of a casual rally."
+            },
+            {
+              "title": "How YOU can play more like a PRO table tennis player (7 practical tips)",
+              "url": "https://www.youtube.com/watch?v=Qroh1wm-2U8",
+              "channel": "Tom Lodziak",
+              "duration": "16 min",
+              "youtube_id": "Qroh1wm-2U8",
+              "note": "Seven habits that separate pros from club players — things like warming up properly, tracking your errors, and practicing serve-and-receive instead of only rallying. Watch for the practice-organization tips; adopting even two of these will restructure how you spend your table time."
+            }
+          ]
+        },
+        {
+          "id": "mental-game",
+          "title": "The Mental Game",
+          "description": "Match anxiety is normal and beatable — breathe, accept the nerves, and perform like you do in practice.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Overcome Match Anxiety and Perform Like a Pro in Table Tennis | Andreas Levenko",
+              "url": "https://www.youtube.com/watch?v=EsoVWJIcoSg",
+              "channel": "Andreas Levenko - Table Tennis",
+              "duration": "12 min",
+              "youtube_id": "EsoVWJIcoSg",
+              "note": "Former pro Andreas Levenko on the mental side that decides more matches than technique: pre-match anxiety. Practical, not mystical — accept that nerves are normal, practice gratitude, and use a breathwork reset between points. Build a tiny between-point routine from this video and use it in your next match."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

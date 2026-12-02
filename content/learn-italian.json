@@ -1,0 +1,907 @@
+{
+  "id": "learn-italian",
+  "title": "Learn Italian",
+  "tagline": "The single best video for every Italian skill, sequenced into a real curriculum — from your first ciao to real conversation.",
+  "description": "Italian is the rare language that is written the way it sounds — which means you can fix your pronunciation in days instead of years, and then spend your time on what's actually hard: articles (il vs lo), the essere/avere split in the past, pronouns, and the musical flow of real speech. This is a beginner-to-conversational course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll build the sound system first (vowels, double consonants, the rolled R), then gender and the article system, the essential verbs, the past, future, and conditional tenses, and finally real listening, gestures, and culture — because Italian is a language you speak with your whole body. Each video comes with a note on what to focus on and why it's the one. Expect to speak out loud from day one: Italian rewards the mouth, not the spreadsheet.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["italian", "language", "beginner", "grammar", "pronunciation", "vocabulary", "conversation", "culture"],
+  "modules": [
+    {
+      "id": "sounds-of-italian",
+      "title": "The Sounds of Italian",
+      "description": "Italian is phonetic — every letter is pronounced — but that doesn't mean you know how to say it. These six lessons decode the sound system so you read Italian correctly from day one.",
+      "lessons": [
+        {
+          "id": "alphabet",
+          "title": "The Alphabet & Spelling",
+          "description": "The 21 letters, the 5 foreign letters (j, k, w, x, y), and the happy fact that Italian spelling never lies to you.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Italian Alphabet Pronunciation (basic sounds of Italian language)",
+              "url": "https://www.youtube.com/watch?v=YBkNJ6NKFbo",
+              "channel": "Learn Italian with Lucrezia",
+              "duration": "6 min",
+              "youtube_id": "YBkNJ6NKFbo",
+              "note": "Lucrezia, a native Roman, walks through every letter name and the five letters that only appear in loanwords — and drills the ones that lie to English speakers (c says 'chee', h is always silent). What makes this the one: it's a single complete video by a native speaker, no series-hopping, and she repeats every sound twice so you can say it with her. The payoff is bigger than it looks: because Italian spelling is phonetic, nailing the alphabet means you can read any Italian word correctly for the rest of your life."
+            }
+          ]
+        },
+        {
+          "id": "vowels",
+          "title": "The 7 Vowel Sounds",
+          "description": "Five letters, seven sounds: Italian has open and closed e and o that change meaning. Get them from a phonetician-level teacher.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Italian Phonetics Part 1: Vowel Sounds",
+              "url": "https://www.youtube.com/watch?v=cwUQHOHZ2kw",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "cwUQHOHZ2kw",
+              "note": "The clearest treatment of the vowels anywhere: Professor Dave's Italian series is co-authored by his mother, a native Italian who taught the language to university students for 30 years, so the phonetics are linguistically precise, not folklore. He shows why there are actually seven vowel sounds from five letters (the open vs closed e and o — pésca 'peach' vs pèsca 'fishing'), and how Italian vowels stay pure and short, never gliding like English. Pause and repeat each sound; your English vowel habits are the #1 thing to unlearn."
+            }
+          ]
+        },
+        {
+          "id": "c-g-special-sounds",
+          "title": "C, G & the Special Sounds (GL, GN, SC)",
+          "description": "Casa vs cena, gatto vs gelato, figlio, gnocchi, scena — the letter combos that decide how half of Italian is pronounced.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Italian Phonetics Part 2: Consonant Sounds, C and G, GL and GN",
+              "url": "https://www.youtube.com/watch?v=l7QkkRmJIgg",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "l7QkkRmJIgg",
+              "note": "One video, every trap: hard vs soft c and g (casa vs cena, gatto vs gelato), the 'chee' and 'ghee' sounds of chi/ghi, the GL sound in figlio (no English equivalent — it's like the 'lli' in 'million'), GN in gnocchi, and SC in scena vs scuola. Dave explains each with the native-verified examples and then drills them. This is the difference between reading Italian and sounding Italian — watch twice, once for the rules and once repeating every example out loud."
+            }
+          ]
+        },
+        {
+          "id": "double-consonants",
+          "title": "Double Consonants & S/Z",
+          "description": "Anno vs ano, nonno vs nono — double consonants are not decoration. They change meaning, and this is where accents are born.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Italian Phonetics Part 3: More Consonant Sounds, S and Z, Double Consonants",
+              "url": "https://www.youtube.com/watch?v=LqdFqpwg8zs",
+              "channel": "Professor Dave Explains",
+              "duration": "7 min",
+              "youtube_id": "LqdFqpwg8zs",
+              "note": "The systematic pass: the tricky s/z sounds (the voiced z in zero vs the ts in pizza, the s in casa vs rosa) and the rule that double consonants are held longer, not pronounced harder. Dave pairs every sound with a minimal pair so you hear the difference with your own ears. The trap for English speakers is real: nonno (grandpa) vs nono (ninth) are different words, and 'pala' (shovel) vs 'palla' (ball) rely entirely on that held consonant."
+            },
+            {
+              "title": "How to Pronounce Italian Double Consonants",
+              "url": "https://www.youtube.com/watch?v=9W_UY7amJLk",
+              "channel": "Italy Made Easy",
+              "duration": "5 min",
+              "youtube_id": "9W_UY7amJLk",
+              "note": "Now the dedicated drill: Manu, a native Italian teacher, breaks down exactly how to physically hold a double consonant ('it's like a sudden stop, then a release') and runs through pairs — nono/nonno, casa/cassa, penne/pene. Five focused minutes that turn the rule from theory into muscle memory. Do this one right after Dave's lesson and say every pair aloud; holding the consonant twice as long is the whole trick."
+            }
+          ]
+        },
+        {
+          "id": "rolled-r",
+          "title": "The Rolled R",
+          "description": "The alveolar trill English speakers dread — explained step by step by native teachers who've taught hundreds of students to do it.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to roll your R | Learn Italian Pronunciation",
+              "url": "https://www.youtube.com/watch?v=ZoxXcbX30w8",
+              "channel": "My Italian Circle",
+              "duration": "5 min",
+              "youtube_id": "ZoxXcbX30w8",
+              "note": "The best mechanical explanation of the rolled R on YouTube: My Italian Circle's native teachers isolate the exact tongue position (flat, relaxed, tip at the alveolar ridge) and give the 'd' and 't' warm-up trick that gets the tongue vibrating. Unlike videos that just tell you to practice, this one gives you the drill that actually works — say 'dra, dra, dra' fast until the tongue flaps on its own. Don't force it; a light tap is fine for most words, and Italians themselves vary."
+            }
+          ]
+        },
+        {
+          "id": "accents-stress",
+          "title": "Accents & Stress",
+          "description": "Città, però, università — the accent marks that tell you stress, and the default rule that gets you through the other 99% of words.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Italian Phonetics Part 4: Accents and Stresses",
+              "url": "https://www.youtube.com/watch?v=_GjqtKeVLrA",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "_GjqtKeVLrA",
+              "note": "Stress is the part of Italian nobody teaches: most words stress the second-to-last syllable (pe-NO-ra), but words ending in an accented vowel (città, caffè, però) stress the last, and a few common words stress the third (TA-vola). Dave covers the accent marks è vs é, when they change meaning (e 'and' vs è 'is'), and the patterns — plus the fact that unstressed syllables are said crisply, which is why Italian sounds so rhythmic. Read signs and menus aloud for a week and you'll internalize it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender-articles",
+      "title": "Gender & Articles",
+      "description": "Every Italian noun is masculine or feminine, and the article system is more elaborate than any other Romance language — lo and gli exist for a reason. Learn it once, properly.",
+      "lessons": [
+        {
+          "id": "gender-plurals",
+          "title": "Noun Gender & Plurals",
+          "description": "Why il libro is masculine and la casa is feminine — and the -o/-a/-e ending patterns that make most nouns guessable.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Gender in the Italian Language",
+              "url": "https://www.youtube.com/watch?v=itqVP8hWcAk",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "itqVP8hWcAk",
+              "note": "The gender system in one tight video: the -o (masculine) and -a (feminine) patterns, the -e words that could be either (and how you just have to learn them), and the plural rules (-o → -i, -a → -e, -e → -i). Dave covers the whole system including the '-ista' words that keep the same ending and swap only the article. The habit to build immediately: never learn a noun without its article — 'il libro,' never just 'libro.' That one habit saves you years."
+            }
+          ]
+        },
+        {
+          "id": "definite-articles",
+          "title": "The Definite Articles: il, lo, la, i, gli, le",
+          "description": "Six ways to say 'the' — and the lo/gli forms that English speakers always forget exist.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "Italian Definite Articles - What Are They and When to Use Them (Learn Definite Articles in Italian)",
+              "url": "https://www.youtube.com/watch?v=KeT4p9Aqla8",
+              "channel": "Italy Made Easy",
+              "duration": "21 min",
+              "youtube_id": "KeT4p9Aqla8",
+              "note": "The definitive articles lesson, from a native teacher: all six forms (il, lo, la, i, gli, le), the lo/gli rule before s+consonant, z, gn, ps, and x (lo studente, gli zii), and when Italians drop the article entirely (after 'di' with family members, with proper names). Manu explains it in English with native pronunciation and plenty of examples, which is exactly the clarity beginners need for the hardest part of Italian grammar. Watch in two sittings if needed — this one repays rewatches."
+            }
+          ]
+        },
+        {
+          "id": "indefinite-articles",
+          "title": "The Indefinite Articles: un, uno, una, un'",
+          "description": "A/an: un libro, uno zaino, una casa, un'amica — the same lo-rules, plus the un' contraction.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Indefinite Articles in Italian",
+              "url": "https://www.youtube.com/watch?v=J9M8MHUxMWA",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "J9M8MHUxMWA",
+              "note": "The indefinite articles inherit the same special-consonant rule as lo — uno zaino, uno studente — plus the uniquely Italian un' before feminine vowels (un'amica, an elision you must write). Dave covers all four forms with examples and the elision rule, and contrasts them with the definite articles so the system clicks as a whole. One subtlety to notice: there's no plural indefinite article — 'some books' is just 'dei libri,' which you'll meet with the prepositions later."
+            }
+          ]
+        },
+        {
+          "id": "ce-ci-sono",
+          "title": "C'è & Ci Sono: There Is / There Are",
+          "description": "The most useful construction in Italian — c'è un bar qui vicino, ci sono due stazioni. Also the polite piacere intro.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to use C'È and CI SONO in Italian!",
+              "url": "https://www.youtube.com/watch?v=Am1-n7kA4ek",
+              "channel": "LearnAmo",
+              "duration": "5 min",
+              "youtube_id": "Am1-n7kA4ek",
+              "note": "LearnAmo's native teachers explain c'è (there is) and ci sono (there are) with the singular/plural agreement that trips everyone up — 'ci sono due stazioni,' never 'c'è due stazioni' — and the past forms c'era / c'erano you'll need the moment you start telling stories. Five minutes, zero filler, and it plugs straight into your first real sentences: 'C'è un problema,' 'Non c'è tempo.' You'll also hear 'Mi dispiace' and 'Piacere' used naturally, which previews the next modules."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essential-verbs",
+      "title": "Essential Verbs",
+      "description": "Essere, avere, the three regular verb families, and the irregulars you'll use in every single sentence. Italian conjugations look scary; these lessons make them a pattern.",
+      "lessons": [
+        {
+          "id": "essere",
+          "title": "Essere: To Be",
+          "description": "Sono, sei, è, siamo, siete, sono — the most important verb in the language, and its core uses.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Conjugation and Usage of the Verb: Essere (To Be - Permanent State)",
+              "url": "https://www.youtube.com/watch?v=2scf4Zsnq2M",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "2scf4Zsnq2M",
+              "note": "The full present tense of essere with pronunciation (note that 'sono' does double duty for both io and loro — context decides) and the core uses: identity, origin, profession, and descriptions. Dave pairs it with the usage rules his mother, a 30-year Italian professor, drilled into university students. Repeat each form out loud: sono, sei, è, siamo, siete, sono. You'll use this verb in almost every sentence you ever speak in Italian, so this five minutes is the highest-value time in the course."
+            }
+          ]
+        },
+        {
+          "id": "avere",
+          "title": "Avere: To Have",
+          "description": "Ho, hai, ha, abbiamo, avete, hanno — plus the idioms where Italian says 'have' and English says 'be.'",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Conjugation and Usage of the Verb: Avere (To Have)",
+              "url": "https://www.youtube.com/watch?v=LerkcC-2FdY",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "LerkcC-2FdY",
+              "note": "Avere is half conjugation, half idioms that English speakers get backwards: you don't 'be hungry' or 'be thirsty' or 'be 30 years old' in Italian — you 'have' them (ho fame, ho sete, ho 30 anni). Dave covers the full present tense and the everyday expressions that run on avere. This verb is also the engine of the entire past tense you'll build in Module 5, so get these six forms into muscle memory now."
+            }
+          ]
+        },
+        {
+          "id": "are-verbs",
+          "title": "Regular -ARE Verbs",
+          "description": "Parlare, mangiare, abitare — the -are family covers most Italian verbs. One pattern, thousands of verbs.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Conjugating Regular Italian Verbs Ending in -ARE",
+              "url": "https://www.youtube.com/watch?v=htIwfjXYnJM",
+              "channel": "Professor Dave Explains",
+              "duration": "7 min",
+              "youtube_id": "htIwfjXYnJM",
+              "note": "The pattern that unlocks the largest verb family in Italian: drop -are, add -o, -i, -a, -iamo, -ate, -ano. Dave conjugates three real verbs (parlare, mangiare, and one more) with full example sentences, and the key insight — the endings are almost always stressed clearly, which is why Italian is so easy to hear. Conjugate parlare out loud five times in a row; then do mangiare. This exact template carries into every tense you'll learn later."
+            }
+          ]
+        },
+        {
+          "id": "ere-ire-verbs",
+          "title": "Regular -ERE & -IRE Verbs",
+          "description": "Credere, leggere, dormire, capire — the second and third families, including the -isco verbs that follow their own rule.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Conjugating Italian Verbs Ending in -ERE",
+              "url": "https://www.youtube.com/watch?v=JFoRMdpgxAE",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "JFoRMdpgxAE",
+              "note": "The -ere family (credere, leggere, scrivere): drop -ere, add -o, -i, -e, -iamo, -ete, -ono. Same template as -are, different vowels. Watch for the stress pattern — the noi form stresses the -i- (cred-i-AMO) — which is the thing learners mispronounce. Pause after each verb and conjugate it yourself."
+            },
+            {
+              "title": "Conjugating Italian Verbs Ending in -IRE",
+              "url": "https://www.youtube.com/watch?v=-FgS_x89OKI",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "-FgS_x89OKI",
+              "note": "The -ire family splits in two: plain verbs (dormire, partire) and the -isco verbs (capire, finire, preferire) that insert -isc- in io, tu, lui/lei, and loro — capisco, capisci, capisce. Most third-conjugation verbs you'll actually use are -isco verbs, and English speakers constantly forget the -isc. Dave covers both groups side by side so you hear the difference. Conjugate capire out loud until capisco stops feeling weird."
+            }
+          ]
+        },
+        {
+          "id": "andare-fare",
+          "title": "Andare & Fare: To Go, To Do",
+          "description": "The two irregulars you'll say every day — andare for movement, fare for literally everything else.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Conjugating the Irregular Verb: Andare (To Go)",
+              "url": "https://www.youtube.com/watch?v=QxPmG0Gyg4s",
+              "channel": "Professor Dave Explains",
+              "duration": "4 min",
+              "youtube_id": "QxPmG0Gyg4s",
+              "note": "Andare is irregular in the present (vado, vai, va, andiamo, andate, vanno) but follows a pattern — the v- stem — that recurs across its whole conjugation, and it powers the near future ('vado a mangiare' = I'm going to eat). Dave works through it with destinations: vado al cinema, vai a Roma. It also drags the preposition rules along (a + city, in + country), which you'll formalize in Module 7."
+            },
+            {
+              "title": "Conjugating the Irregular Verb: Fare (To Do)",
+              "url": "https://www.youtube.com/watch?v=YB0U-yvajds",
+              "channel": "Professor Dave Explains",
+              "duration": "4 min",
+              "youtube_id": "YB0U-yvajds",
+              "note": "Fare is Italian's workhorse — it doesn't just mean 'do/make,' it powers weather (fa caldo, fa freddo), activities (fare sport, fare colazione), and hundreds of expressions. The present tense is irregular (faccio, fai, fa, facciamo, fate, fanno) but very learnable. Dave pairs each form with a real phrase. This is the verb that makes you sound Italian: 'Che fai?' is how you ask a friend what they're up to."
+            }
+          ]
+        },
+        {
+          "id": "modal-verbs",
+          "title": "Modal Verbs: Dovere, Potere, Volere",
+          "description": "Must, can, want — the three verbs that ride in front of infinitives and express everything from permission to desire.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Modal Verbs: Dovere, Potere, and Volere",
+              "url": "https://www.youtube.com/watch?v=uBUzgiwcWpE",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "uBUzgiwcWpE",
+              "note": "Devo, posso, voglio — the three modals that let you express obligation, ability, and desire, always followed by an infinitive: devo studiare, posso venire, voglio mangiare. Dave covers each conjugation plus the polite uses you'll need immediately (posso? = may I?, voglio = I want) and the two-modal stacking (non posso uscire = I can't go out). These three verbs plus essere, avere, andare, and fare cover an enormous share of everyday spoken Italian."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns-sentences",
+      "title": "Pronouns & Real Sentences",
+      "description": "Tu vs Lei, saying no, asking questions, object pronouns, reflexive verbs, and the two little words ci and ne — the machinery that turns vocabulary into actual Italian.",
+      "lessons": [
+        {
+          "id": "tu-vs-lei",
+          "title": "Tu vs Lei: Formal & Informal",
+          "description": "Italian has two ways to say 'you' — and the formal Lei uses third-person verb forms, which confuses everyone at first.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Formal vs Informal Italian - Beginner Italian Course: Lesson 9",
+              "url": "https://www.youtube.com/watch?v=UYylmAMXZBg",
+              "channel": "Italy Made Easy",
+              "duration": "10 min",
+              "youtube_id": "UYylmAMXZBg",
+              "note": "Tu for friends, family, and peers; Lei for strangers, elders, and anyone you want to respect — and the twist: Lei conjugates like 'she' (Lei è, not tu sei). Manu covers when to use each, how to recognize when an Italian switches from Lei to tu, and how to ask which one to use. Getting this wrong is a social error, not a grammar error — Italians forgive bad verbs but notice bad formality. Learn the Lei forms of essere and avere now; you'll use them with every barista and hotel clerk."
+            }
+          ]
+        },
+        {
+          "id": "negation",
+          "title": "Negation: Saying No",
+          "description": "Non, niente, nessuno, mai, più — the negative words and the double-negative habit Italians actually have.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Negatives in Italian",
+              "url": "https://www.youtube.com/watch?v=uAmEXtio9Hk",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "uAmEXtio9Hk",
+              "note": "Negation is blessedly simple at the core — just put 'non' before the verb, non parlo italiano — and Dave covers the full set of negative words (niente, nessuno, mai, più, neanche) plus the charming fact that Italian uses double negatives naturally: 'non ho visto nessuno' is correct, while English speakers are trained to avoid that. One watch and you'll never say 'no' wrong again. Drill by negating every sentence you made in the verbs module."
+            }
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "Asking Questions",
+          "description": "Chi, che cosa, dove, quando, come, perché, quanto — and the word-order secret: intonation does the work.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Direct Interrogatives in Italian: Who, What, How, Where, When, Why, and Which",
+              "url": "https://www.youtube.com/watch?v=0OR5uBAKATc",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "0OR5uBAKATc",
+              "note": "The question words, each with example questions and answers: chi (who), che cosa (what), dove (where), quando (when), come (how), perché (why), quale (which). The liberating secret: in Italian, word order barely changes for questions — rising intonation does the work ('Parli italiano?' is just 'Parli italiano.' with a lift). That means you already know how to ask most questions; you just need the question words, and this video gives you all of them in context."
+            }
+          ]
+        },
+        {
+          "id": "direct-object-pronouns",
+          "title": "Direct Object Pronouns: mi, ti, lo, la, ci, vi, li, le",
+          "description": "Mi vedi? Lo conosco. La chiamo domani. The little words that replace 'me, him, her, them' and jump before the verb.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Direct Object Pronouns in Italian",
+              "url": "https://www.youtube.com/watch?v=A9XWCP0dne4",
+              "channel": "Professor Dave Explains",
+              "duration": "9 min",
+              "youtube_id": "A9XWCP0dne4",
+              "note": "The direct object pronouns (mi, ti, lo, la, ci, vi, li, le) and the pattern that makes Italian feel foreign at first: they come BEFORE the verb — 'lo vedo' (I see him), not 'vedo lo.' Dave teaches them with the gender/number logic (lo/la for it, li/le for them) and plenty of example sentences. This is the step where your Italian stops being translated English; get the position rule into your bones."
+            }
+          ]
+        },
+        {
+          "id": "indirect-pronouns-piacere",
+          "title": "Indirect Pronouns & Piacere",
+          "description": "Mi piace, ti piacciono — Italian expresses likes backwards ('it pleases me'), and it's the most asked-about verb in the language.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Indirect Object Pronouns in Italian",
+              "url": "https://www.youtube.com/watch?v=xwq0joUk4D8",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "xwq0joUk4D8",
+              "note": "The indirect pronouns (mi, ti, gli, le, ci, vi, gli) answer 'to whom?' — mi dai, ti parlo, gli scrivo — and Dave makes the direct vs indirect distinction explicit because Italian uses different words for each. This is the foundation for piacere, which you'll watch next. Listen for how gli (to him) and le (to her) are pronounced identically — context decides."
+            },
+            {
+              "title": "Conjugation and Use of the Verb: Piacere",
+              "url": "https://www.youtube.com/watch?v=ganmW8JZU20",
+              "channel": "Professor Dave Explains",
+              "duration": "10 min",
+              "youtube_id": "ganmW8JZU20",
+              "note": "Piacere is Italian upside-down: 'Mi piace la pizza' literally means 'Pizza is pleasing to me' — the thing liked is the subject, so it agrees with the verb: mi piace il film, mi piacciono i film. Dave explains the inversion, the indirect-pronoun pattern, and the past form (mi è piaciuto). This one verb unlocks all your opinions, and it's the single most common beginner question. Practice by listing five things you like out loud, watching the piace/piacciono switch."
+            }
+          ]
+        },
+        {
+          "id": "reflexive-verbs",
+          "title": "Reflexive Verbs",
+          "description": "Mi chiamo, mi alzo, mi lavo — the daily-routine verbs that carry the word 'myself' in Italian.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Reflexive Verbs in Italian",
+              "url": "https://www.youtube.com/watch?v=IIJhRvg8Q5c",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "IIJhRvg8Q5c",
+              "note": "Reflexive verbs are everywhere in Italian — mi chiamo (my name is, literally 'I call myself'), mi alzo, mi sveglio — and the first-person reflexive mi doubles as the indirect pronoun you just learned, which is why the system clicks. Dave covers the mi/ti/si pattern, the daily-routine verbs you'll use constantly, and the famous quirk that in the past tense reflexives take essere (mi sono svegliato). Narrate your own morning in Italian to make them yours."
+            }
+          ]
+        },
+        {
+          "id": "ci-ne",
+          "title": "Ci & Ne: The Two Little Words",
+          "description": "Ci vuole, c'è, ne ho due, ne parliamo — the pronouns with no English equivalent that Italians sprinkle everywhere.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "The Pronoun Ci in Italian",
+              "url": "https://www.youtube.com/watch?v=FWOcVPRnEZ8",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "FWOcVPRnEZ8",
+              "note": "Ci is a shapeshifter: 'there' (ci sono), 'us' (ci vediamo), 'about it' (ci penso), and the workhorse of expressions like ci vuole (it takes) and non ci credo (I don't believe it). Dave breaks down its roles with examples. Don't try to master every use at once — start by recognizing it when you hear it, and adopt ci sono + ci vediamo this week."
+            },
+            {
+              "title": "The Pronoun Ne in Italian",
+              "url": "https://www.youtube.com/watch?v=lcwcn0x2e2U",
+              "channel": "Professor Dave Explains",
+              "duration": "7 min",
+              "youtube_id": "lcwcn0x2e2U",
+              "note": "Ne means 'of it / of them': ne ho due (I have two of them), non ne so niente (I know nothing about it), ne parliamo dopo (let's talk about it later). There's no English equivalent, which is exactly why this pronoun separates learners from speakers. Dave covers the 'of' meanings with the verb combinations that require ne. For now, aim to understand it in context — ne is the final boss of Italian pronouns, and recognizing it is the first win."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-past",
+      "title": "The Past: Passato Prossimo & Imperfetto",
+      "description": "Italian tells the past with two tenses that work as a team: passato prossimo for completed events, imperfetto for background. Learn the essere/avere split, then how they combine.",
+      "lessons": [
+        {
+          "id": "passato-prossimo-avere",
+          "title": "Passato Prossimo with Avere",
+          "description": "Ho mangiato, hai parlato, ha finito — the most common past tense: avere + past participle.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Using Passato Prossimo with the Verb: Avere",
+              "url": "https://www.youtube.com/watch?v=sDPWMRRg6Ws",
+              "channel": "Professor Dave Explains",
+              "duration": "7 min",
+              "youtube_id": "sDPWMRRg6Ws",
+              "note": "The formula that opens the entire Italian past: conjugate avere in the present, add the past participle (-are → -ato, -ere → -uto, -ire → -ito): ho mangiato, hai parlato, abbiamo finito. Dave covers the regular participles, the common irregulars (fatto, visto, detto, scritto), and full example sentences. This is the tense you'll use to tell every story you'll ever tell in Italian, so drill the participles — they're the part that actually requires memory."
+            }
+          ]
+        },
+        {
+          "id": "passato-prossimo-essere",
+          "title": "Passato Prossimo with Essere",
+          "description": "Sono andato, è arrivata, siamo partiti — movement and change verbs take essere, and the participle agrees.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Using Passato Prossimo with the Verb: Essere",
+              "url": "https://www.youtube.com/watch?v=cWr2hUqCqXU",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "cWr2hUqCqXU",
+              "note": "About a third of common verbs — movement and change-of-state verbs like andare, venire, arrivare, partire, nascere, morire — build the past with essere instead of avere: sono andato, è arrivata. And here's the trap: the participle agrees in gender and number with the subject — è andata, sono partiti. Dave explains which verbs take essere and the agreement rule with examples. This essere/avere choice is the classic Italian mistake, and getting it right instantly separates you from most learners."
+            }
+          ]
+        },
+        {
+          "id": "imperfetto",
+          "title": "The Imperfetto",
+          "description": "Ero, parlavo, mangiavo — the 'was -ing / used to' tense for background, habits, and descriptions.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Imperfect Tense in Italian: L'imperfetto",
+              "url": "https://www.youtube.com/watch?v=aGEGll-C6MA",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "aGEGll-C6MA",
+              "note": "The imperfetto is the easiest tense to form in Italian — take the 'noi' form, drop -iamo, add -vo, -vi, -va, -vamo, -vate, -vano — and the only irregular is essere (ero, eri, era...). But its JOB is the tricky part: ongoing actions, habits, and descriptions in the past ('I used to play,' 'it was raining'). Dave covers formation and use together with examples that make the meaning clear. Learn to recognize it before you try to produce it."
+            }
+          ]
+        },
+        {
+          "id": "passato-prossimo-vs-imperfetto",
+          "title": "Passato Prossimo vs Imperfetto",
+          "description": "The decision every English speaker struggles with: completed event or ongoing background? And how they narrate together.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Italian Grammar: L'imperfetto vs. Passato Prossimo",
+              "url": "https://www.youtube.com/watch?v=pkV_MGeQSPQ",
+              "channel": "Professor Dave Explains",
+              "duration": "9 min",
+              "youtube_id": "pkV_MGeQSPQ",
+              "note": "The definitive comparison: passato prossimo for the completed events that move a story forward (ho mangiato, sono uscito), imperfetto for the scene around them (era una bella giornata, pioveva). Dave shows the two working together in the same narrative — the exact pattern Italians use every time they tell a story — with a clear rule you can apply: 'what happened?' takes passato prossimo, 'what was happening?' takes imperfetto. Watch this one twice; it's the grammar decision you'll make in every past-tense sentence forever."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-conditional",
+      "title": "The Future & The Conditional",
+      "description": "Will and would: the future for plans and promises, the conditional for politeness — including vorrei, the first word of half your real conversations.",
+      "lessons": [
+        {
+          "id": "futuro-semplice",
+          "title": "Il Futuro Semplice: Will",
+          "description": "Parlerò, vedrai, sarà — the future tense, its irregular stems (sar-, vorr-, potr-), and the guessing-game use Italians love.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Future Tense in Italian: Futuro Semplice",
+              "url": "https://www.youtube.com/watch?v=zsotw0Tk_5U",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "zsotw0Tk_5U",
+              "note": "The future is one of the most regular tenses: take the infinitive, drop the final -e, add -ò, -ai, -à, -emo, -ete, -anno — and memorize the handful of irregular stems (essere → sar-, avere → avr-, fare → far-, andare → andr-, potere → potr-, volere → vorr-, dovere → dovr-). Dave covers formation and stems with example sentences, plus the fun Italian habit of using the future for guesses ('Saranno le tre' = it must be three o'clock). For everyday plans you can also lean on the present with a time word — domani vado — but knowing the real future makes you sound complete."
+            }
+          ]
+        },
+        {
+          "id": "condizionale",
+          "title": "Il Condizionale: Would",
+          "description": "Vorrei, potrei, dovrei — would, could, should, and the politeness engine of Italian.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Present Conditional Tense in Italian: Condizionale Presente",
+              "url": "https://www.youtube.com/watch?v=Htvq35lz1Yc",
+              "channel": "Professor Dave Explains",
+              "duration": "9 min",
+              "youtube_id": "Htvq35lz1Yc",
+              "note": "The conditional is built from the future stems plus the imperfetto endings (parlerei, vedresti, sarebbe), and it's the politeness engine of Italian: 'Vorrei un caffè' is how you order anything, 'Potresti aiutarmi?' is how you ask for help. Dave covers formation, the irregular stems you already learned with the future, and the everyday uses — polite requests, advice (dovresti), and wishes. Master vorrei first: it's the single most useful word for a traveler or new speaker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describing-your-world",
+      "title": "Describing Your World",
+      "description": "Adjectives, possessives, prepositions, and telling time — the grammar for saying what things are like, whose they are, where they are, and when.",
+      "lessons": [
+        {
+          "id": "adjectives",
+          "title": "Adjectives: Agreement & Position",
+          "description": "Un libro interessante, una casa grande — adjectives agree in gender and number, and mostly come after the noun.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Italian Adjectives: Grammar and Vocabulary",
+              "url": "https://www.youtube.com/watch?v=QZT2ccrcgdo",
+              "channel": "Professor Dave Explains",
+              "duration": "11 min",
+              "youtube_id": "QZT2ccrcgdo",
+              "note": "Adjectives must agree with the noun in gender and number — bello/bella/belli/belle — and Italian has four-endings adjectives (buono) and two-endings adjectives (grande) depending on whether masculine ends in -o or -e. Dave covers the agreement rules with a vocabulary of common adjectives so you learn the words and the grammar together. The habit: describe everything around you out loud, forcing the agreement every time."
+            },
+            {
+              "title": "Italian Adjective Position and Special Adjectives",
+              "url": "https://www.youtube.com/watch?v=5ehwHJlqMeg",
+              "channel": "Professor Dave Explains",
+              "duration": "7 min",
+              "youtube_id": "5ehwHJlqMeg",
+              "note": "The placement rule that trips English speakers: most Italian adjectives come AFTER the noun (un film interessante), but a small famous set comes before (bello, buono, grande, piccolo, nuovo, vecchio) — and some change meaning with position (una certa cosa 'a certain thing' vs una cosa certa 'a sure thing'). Dave covers the before-set and the meaning shifts with examples. This is the polish that makes your Italian sound Italian instead of translated."
+            }
+          ]
+        },
+        {
+          "id": "possessives",
+          "title": "Possessives: il mio, la tua, i nostri",
+          "description": "My, your, their — Italian possessives are adjectives, and they come with articles: il mio libro, la mia casa.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Possessive Adjectives and Pronouns in Italian",
+              "url": "https://www.youtube.com/watch?v=RZL7o1L-1UQ",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "RZL7o1L-1UQ",
+              "note": "The classic Italian surprise: you say 'the my book' — il mio libro — because possessives are adjectives that take the article, except before family members in the singular (mio padre, mia madre, but i miei genitori in the plural). Dave covers the full paradigm (mio, tuo, suo, nostro, vostro, loro), the article rule, and the exceptions with examples. This is the lesson that makes Italian family-talk and small talk click."
+            }
+          ]
+        },
+        {
+          "id": "prepositions",
+          "title": "Prepositions: di, a, da, in, con, su, per, tra",
+          "description": "The eight simple prepositions and their merged forms with articles: del, al, dal, nel, sul...",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Prepositions in Italian: Preposizioni Articolate",
+              "url": "https://www.youtube.com/watch?v=TxcaZFP_ul0",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "TxcaZFP_ul0",
+              "note": "Italian prepositions merge with the definite article into single words — di + il = del, a + il = al, da + il = dal, in + il = nel, su + il = sul, con + il = col — and this table is the hidden choreography behind every 'of the, to the, from the, in the' you'll ever say. Dave presents the full system cleanly, which is what makes it learnable instead of mysterious. Don't memorize the table cold — notice it in real phrases: vado al cinema, esco dal lavoro, il libro del professore."
+            }
+          ]
+        },
+        {
+          "id": "telling-time",
+          "title": "Telling Time & the Calendar",
+          "description": "Che ore sono? Sono le tre e mezza — the 24-hour clock, half hours, quarters, and the days and months you'll need for any plan.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Telling Time in Italian",
+              "url": "https://www.youtube.com/watch?v=vF2H7S3EJdg",
+              "channel": "Professor Dave Explains",
+              "duration": "7 min",
+              "youtube_id": "vF2H7S3EJdg",
+              "note": "Time in Italian is plural — 'sono le tre' (it's three o'clock, literally 'they are the three') — and uses the 24-hour clock in schedules: 18:00 is 'le diciotto,' though conversationally you'll hear 'le sei di sera.' Dave covers the hours, halves (e mezza), quarters (un quarto), minutes, and the question 'Che ore sono?'. Practice by announcing the time in Italian every time you glance at a clock today; the calendar words (lunedì, gennaio...) come free with any Italian calendar app."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-by-theme",
+      "title": "Vocabulary by Theme",
+      "description": "Numbers, greetings, food, eating out, family, and travel — the word banks that let you say what you actually mean, with the gender attached.",
+      "lessons": [
+        {
+          "id": "numbers",
+          "title": "Numbers 1–100 & Beyond",
+          "description": "The Italian counting system is beautifully regular — except for the vowel-dropping compounds and the mille/milioni quirks.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Italian Counting Numbers",
+              "url": "https://www.youtube.com/watch?v=7CrvkFg1Ro8",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "7CrvkFg1Ro8",
+              "note": "Numbers through the hundreds and beyond in one efficient video, with the native pronunciation that matters — Italians drop the final vowel when building compounds (ventuno, ventotto, but ventisei) and 'uno' becomes 'un' before a noun (un euro, 21 = ventun euro). Dave also covers cento, mille, and the fact that the stress in compounds like ventitré stays on the last syllable. Drill by counting out loud and by saying prices to yourself — numbers are unforgiving because there's no context to guess from."
+            }
+          ]
+        },
+        {
+          "id": "greetings",
+          "title": "Greetings & Introductions",
+          "description": "Ciao, buongiorno, come stai, piacere — the full greeting system, formal and informal, from a native teacher.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Complete Guide To Italian Greetings (Formal and Informal)",
+              "url": "https://www.youtube.com/watch?v=w89QV6akOeY",
+              "channel": "Learn Italian with Teacher Stefano",
+              "duration": "12 min",
+              "youtube_id": "w89QV6akOeY",
+              "note": "The most complete greeting lesson anywhere: Stefano, a native Italian teacher, covers ciao vs salve vs buongiorno, how to answer 'Come stai?' for real (not just 'bene'), when to use formal greetings with strangers, and the introduction script (Mi chiamo... / Piacere di conoscerti). He also explains the Italian habit of greeting before ANY request — walking into a shop without 'buongiorno' is considered rude. Learn these as chunks, not words, and say them with the right melody."
+            }
+          ]
+        },
+        {
+          "id": "food",
+          "title": "Food & Drinks",
+          "description": "La colazione, il pranzo, la cena — food vocabulary with the articles included, because in Italy eating is the conversation.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Italian Vocabulary: Food",
+              "url": "https://www.youtube.com/watch?v=B7EQEAYD5Hg",
+              "channel": "Professor Dave Explains",
+              "duration": "8 min",
+              "youtube_id": "B7EQEAYD5Hg",
+              "note": "The essential food vocabulary organized by meal — breakfast, lunch, dinner, fruits, vegetables, meats, and drinks — with every noun's gender shown so you learn 'il pane' and 'la birra,' never bare words. Dave also drops the Italian meal culture in passing (why Italians don't do big breakfasts, why coffee rules the day). Pick the 20 foods you actually eat and drill those with their articles; food is the universal small talk, and you'll need it every single day in Italy."
+            }
+          ]
+        },
+        {
+          "id": "eating-out",
+          "title": "Eating Out: Restaurant & Coffee",
+          "description": "The full restaurant script and the sacred ritual of Italian coffee — from prenotare to the espresso at the bar.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Italian Vocabulary: At the Restaurant",
+              "url": "https://www.youtube.com/watch?v=EMKgynVob4Q",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "EMKgynVob4Q",
+              "note": "The restaurant vocabulary and the phrases that make dining out work: prenotare un tavolo, il menu, l'antipasto, il primo, il secondo, il conto — plus the cultural notes (coperto, the fact that Italians don't split bills by item). Dave teaches the words in the order you'll use them during a meal, so you can rehearse the whole script. Practice by 'ordering' a three-course meal out loud before you go."
+            },
+            {
+              "title": "Italian Vocabulary: How to Order Coffee",
+              "url": "https://www.youtube.com/watch?v=KBLxV0QrwWo",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "KBLxV0QrwWo",
+              "note": "The coffee ritual, taught properly: un caffè means an espresso, standing at the bar costs less than sitting down, cappuccino is a breakfast drink only, and 'un caffè macchiato' vs 'un latte macchiato' are different drinks. Dave runs through the full ordering vocabulary and the unwritten rules, because coffee is where language and culture collide hardest in Italy. Walk into any bar and order like you mean it: 'Un caffè, per favore.'"
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "title": "Family",
+          "description": "La famiglia: padre, madre, fratello, sorella, nonni — the words for the people you'll actually talk about.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Italian Vocabulary: Family Members",
+              "url": "https://www.youtube.com/watch?v=SuHnhwHrMV0",
+              "channel": "Professor Dave Explains",
+              "duration": "6 min",
+              "youtube_id": "SuHnhwHrMV0",
+              "note": "The family vocabulary with genders and plurals shown (il fratello → i fratelli, la sorella → le sorelle), including the affectionate forms Italians actually use (papà, mamma, nonno, nonna). Family is one of the first topics you'll discuss with new people, and it ties directly into the possessive lesson — 'mio fratello' (no article!) vs 'il mio amico' (with article). Draw your family tree in Italian and label it; then introduce two family members out loud."
+            }
+          ]
+        },
+        {
+          "id": "travel",
+          "title": "Travel: At the Airport",
+          "description": "The phrases that get you through check-in, security, and arrivals — the pattern for every travel situation after.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Italian Vocabulary: At the Airport",
+              "url": "https://www.youtube.com/watch?v=N7J9i27RLVQ",
+              "channel": "Professor Dave Explains",
+              "duration": "5 min",
+              "youtube_id": "N7J9i27RLVQ",
+              "note": "The airport vocabulary and the questions you'll actually ask: dov'è il check-in? a che ora parte il volo? il mio bagaglio è smarrito. Dave covers the words you'll hear announced and the phrases you'll need to say, with the question patterns you can reuse everywhere (Dov'è...? A che ora...?). Learn the skeletons, not just the sentences — 'Dov'è la stazione?' and 'Dov'è il bagno?' are the same pattern as 'Dov'è il check-in?'"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-conversation",
+      "title": "Listening & Real Italian",
+      "description": "The half of language learning everyone skips: understanding real Italian at real speed. These four videos are your immersion gym — slow conversations, stories, and a podcast made for learners.",
+      "lessons": [
+        {
+          "id": "slow-conversation",
+          "title": "A Real Conversation, Slowed Down",
+          "description": "Two natives chat slowly about everyday life — subtitles on, repeat after them, and feel the grammar you've learned show up in the wild.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "16 Minute Conversation in Slow Italian | Super Easy Italian 77",
+              "url": "https://www.youtube.com/watch?v=qedInJ9wdYs",
+              "channel": "Easy Italian",
+              "duration": "16 min",
+              "youtube_id": "qedInJ9wdYs",
+              "note": "Two native speakers having a genuinely normal conversation, slowed down and subtitled — the closest thing to a comprehensible-input classroom you'll find free. Easy Italian's street-video format means you hear real Roman and Sicilian accents, not textbook Italian, and the pace is set for learners. Watch once with subtitles to understand, once without to test yourself, then shadow the lines out loud. Everything from earlier modules — c'è, ci sono, mi piace, the passato prossimo — shows up here naturally."
+            }
+          ]
+        },
+        {
+          "id": "simple-stories",
+          "title": "Simple Stories in Italian",
+          "description": "A slow, narrated story for absolute beginners — the comprehensible-input method in its purest form.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Arturo cerca il Colosseo (Simple stories in Italian for beginners)",
+              "url": "https://www.youtube.com/watch?v=DIvR-wsj15Y",
+              "channel": "italianglot",
+              "duration": "8 min",
+              "youtube_id": "DIvR-wsj15Y",
+              "note": "Italianglot's 'Storie Semplici' are the gold standard of comprehensible input for Italian beginners: a native teacher tells a slow, engaging story using only words you can understand, with visuals carrying the meaning — no translation crutch. This is how you build listening comprehension the way children do: through understanding, not translating. Don't aim for 100% of the words; aim for the feeling of following the story. Watch it twice, then try the other stories in the series on your own."
+            }
+          ]
+        },
+        {
+          "id": "podcast-italiano",
+          "title": "Your First Podcast Italiano",
+          "description": "Davide, a Turin-based teacher, explains in Italian how he learned four languages — the episode that converts listeners into learners.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Come ho imparato quattro lingue straniere - How I've learned four foreign languages (in Italian)",
+              "url": "https://www.youtube.com/watch?v=ZX48pRJVsQg",
+              "channel": "Podcast Italiano",
+              "duration": "15 min",
+              "youtube_id": "ZX48pRJVsQg",
+              "note": "The legendary early episode of Podcast Italiano, where Davide — an Italian teacher from Turin — tells the story of how he learned four foreign languages, entirely in Italian, paced for learners with subtitles available. It's the comprehensible-input philosophy in action and it doubles as your first real listening test: you'll understand far more than you expect because you now know the grammar underneath. Don't aim for 100%; aim for the feeling of following along — that's the skill you're building."
+            }
+          ]
+        },
+        {
+          "id": "thousand-word-drill",
+          "title": "The 1,000-Word Pronunciation Drill",
+          "description": "The 1,000 most common Italian words, each spoken by native speakers — your long-term reference drill.",
+          "duration": "2 h 27 min",
+          "videos": [
+            {
+              "title": "1000 Words Every Italian Beginner Must Know",
+              "url": "https://www.youtube.com/watch?v=JWvGJTU9HFE",
+              "channel": "Learn Italian with ItalianPod101.com",
+              "duration": "2 h 27 min",
+              "youtube_id": "JWvGJTU9HFE",
+              "note": "Do NOT watch this in one sitting — that's not what it's for. This is the reference drill: the 1,000 most common Italian words, each spoken by a native with the Italian text on screen. Do 10–15 minutes a day, repeat each word, and notice the sounds you've already studied — pure vowels, double consonants, the rolled R. Revisiting this across weeks is worth more than any other single habit in the course; it's the difference between a vocabulary you recognize and one you can pronounce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-fluency",
+      "title": "Culture & Fluency",
+      "description": "Italian is a language you speak with your hands and your whole body. Learn the gestures, the etiquette, and the habits that turn a textbook learner into someone Italians actually enjoy talking to.",
+      "lessons": [
+        {
+          "id": "gestures",
+          "title": "Italian Hand Gestures",
+          "description": "The famous gestures decoded — not as a joke, but as a real communication system with meanings and intensity levels.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to talk with your hands • 60 Italian HAND GESTURES | Inevitaly",
+              "url": "https://www.youtube.com/watch?v=_8hAOxsTpVY",
+              "channel": "Inevitaly",
+              "duration": "5 min",
+              "youtube_id": "_8hAOxsTpVY",
+              "note": "The most complete gesture guide anywhere: a native Italian teacher demonstrates 60 gestures, from the famous pinched fingers ('ma che vuoi?') to the subtle ones you'd never guess. This isn't comedy — gestures are genuine grammar in Italian communication, adding emphasis, doubt, and emotion that words alone don't carry. Italians gesture when they speak, and understanding the common ones (and knowing NOT to mimic them all) will save you from a thousand misunderstandings. Watch for the 'boh' shrug first — you'll hear it every day."
+            }
+          ]
+        },
+        {
+          "id": "etiquette",
+          "title": "Etiquette: Do's & Don'ts",
+          "description": "The unwritten rules — the baci, the cappuccino clock, the coperto, the dress code — that language courses never teach.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Italian Etiquette: Do's and Don'ts 🤌 | Giada De Laurentiis",
+              "url": "https://www.youtube.com/watch?v=bZxYQG9NkQU",
+              "channel": "Giada De Laurentiis",
+              "duration": "12 min",
+              "youtube_id": "bZxYQG9NkQU",
+              "note": "The most practical etiquette guide on the internet, from someone who grew up between both cultures: how to greet with the cheek kisses (context matters more than romance), why cappuccino after 11am marks you as a tourist, what coperto means on your bill, and how Italians actually dress. Italians forgive grammar mistakes instantly but notice etiquette lapses — these rules matter as much as any grammar lesson in this course. Watch this before your first real conversation in Italy, not after."
+            }
+          ]
+        },
+        {
+          "id": "think-in-italian",
+          "title": "How to Think in Italian",
+          "description": "Stop translating from English — Lucrezia's method for building sentences directly in Italian.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Come iniziare a PENSARE in italiano (Subtitles)",
+              "url": "https://www.youtube.com/watch?v=vaZiZ8KKhao",
+              "channel": "Learn Italian with Lucrezia",
+              "duration": "10 min",
+              "youtube_id": "vaZiZ8KKhao",
+              "note": "Translation is the crutch that keeps you slow forever, and Lucrezia — a native Roman with a DITALS teaching certification — explains exactly how to start thinking in Italian: narrate what you see, name objects around you, and let Italian own its own grammar instead of borrowing English's. She gives the concrete daily habits, all in clear Italian with subtitles. Start the 'name what's in your room' exercise today; it's the highest-leverage fluency move in this course."
+            }
+          ]
+        },
+        {
+          "id": "shadowing",
+          "title": "Shadowing: The Missing Piece",
+          "description": "Speak along with native audio in real time — the technique that turns your pronunciation knowledge into muscle memory.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "BOOST your ITALIAN PRONUNCIATION through SHADOWING (ITA with SUBTITLES)",
+              "url": "https://www.youtube.com/watch?v=xTeUmxXApw8",
+              "channel": "Lingua Franca - Learn Italian!",
+              "duration": "10 min",
+              "youtube_id": "xTeUmxXApw8",
+              "note": "Shadowing — repeating native audio out loud as it plays, with zero gap — is how you internalize Italian rhythm, intonation, and the sounds you studied in Module 1. A native teacher explains the technique and then drills it with you, with subtitles so you never lose the thread. Pair it with the 1,000-word drill: pick a short phrase, shadow it ten times, move on. Ten minutes a day of shadowing beats an hour of silent watching — this is the fastest way to sound like an Italian instead of someone reading Italian."
+            }
+          ]
+        },
+        {
+          "id": "capstone",
+          "title": "Capstone: Introduce Yourself Like a Human",
+          "description": "Put everything together: greet, introduce yourself, ask questions, and hold your first real Italian conversation.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Introduce Yourself in Italian (for absolute beginners) | Super Easy Italian 48",
+              "url": "https://www.youtube.com/watch?v=ieyLUxtwch4",
+              "channel": "Easy Italian",
+              "duration": "8 min",
+              "youtube_id": "ieyLUxtwch4",
+              "note": "The capstone: real Italians introducing themselves on camera — name, age, where they're from, what they do — with subtitles and beginner-friendly pacing. This is the final exam and it's exactly the conversation you'll have in your first week in Italy. Watch it once with subtitles, once without, then introduce yourself out loud using the same script: Mi chiamo..., vengo da..., lavoro come..., Mi piace... If you can do that without translating, you've finished this course ready to talk. Congratulazioni!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

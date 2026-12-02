@@ -1,0 +1,723 @@
+{
+  "id": "learn-python",
+  "title": "Learn Python",
+  "tagline": "The single best YouTube video for every Python topic, sequenced into a real curriculum.",
+  "description": "Python is the friendliest path into programming and the most versatile: it powers data science, AI, automation, and web apps. This is a complete beginner-to-intermediate course built the Skillz way — for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one. No filler, no 'watch this whole 4-hour course' — just the best, in the right order.",
+  "category": "programming",
+  "difficulty": "beginner",
+  "estimated_time": "10–15 hours",
+  "prerequisites": [],
+  "tags": ["python", "programming", "beginner", "automation", "oop"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "What Python is, how to install it, and how to run your first program.",
+      "lessons": [
+        {
+          "id": "what-is-python",
+          "title": "What is Python?",
+          "description": "A 2-minute tour of what Python is and what it's used for — before you write a single line of code.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Python in 100 Seconds",
+              "url": "https://www.youtube.com/watch?v=x7X9w_GIm1s",
+              "channel": "Fireship",
+              "duration": "2 min",
+              "youtube_id": "x7X9w_GIm1s",
+              "note": "Fast-paced on purpose, so don't try to catch everything — the goal is just the lay of the land. You'll understand the details in later lessons."
+            }
+          ]
+        },
+        {
+          "id": "install-setup",
+          "title": "Install Python & Your Editor",
+          "description": "Get Python running on your machine so you can actually run programs.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 1: Install and Setup for Mac and Windows",
+              "url": "https://www.youtube.com/watch?v=YYXdXT2l-Gg",
+              "channel": "Corey Schafer",
+              "duration": "20 min",
+              "youtube_id": "YYXdXT2l-Gg",
+              "note": "Follow along on your own machine. Skip to the section for your operating system — you don't need to watch both. Pause and do each step as he does it."
+            }
+          ]
+        },
+        {
+          "id": "first-program",
+          "title": "Your First Program: Strings & print",
+          "description": "Write and run your first Python program, and meet strings — how Python works with text.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 2: Strings - Working with Textual Data",
+              "url": "https://www.youtube.com/watch?v=k9TUPpGqYTo",
+              "channel": "Corey Schafer",
+              "duration": "21 min",
+              "youtube_id": "k9TUPpGqYTo",
+              "note": "He starts by writing and running your first program — code along, don't just watch. The string stuff in the second half is the same skill you'll use all course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fundamentals",
+      "title": "Python Fundamentals",
+      "description": "Variables, numbers, strings, operators, and input — the building blocks of every program.",
+      "lessons": [
+        {
+          "id": "variables",
+          "title": "Variables & Naming",
+          "description": "Store values in variables and learn Python's naming rules and conventions.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Learn Python VARIABLES in 10 minutes!",
+              "url": "https://www.youtube.com/watch?v=7IoQ5BGkTJo",
+              "channel": "Bro Code",
+              "duration": "10 min",
+              "youtube_id": "7IoQ5BGkTJo",
+              "note": "The clearest variables-only explanation — visual, concise, zero fluff. Pause and try each example yourself."
+            }
+          ]
+        },
+        {
+          "id": "numbers",
+          "title": "Numbers: Integers & Floats",
+          "description": "How Python stores and works with numbers — and the difference between integers and floats.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 3: Integers and Floats - Working with Numeric Data",
+              "url": "https://www.youtube.com/watch?v=khKv-8q7YmY",
+              "channel": "Corey Schafer",
+              "duration": "12 min",
+              "youtube_id": "khKv-8q7YmY",
+              "note": "The best int-vs-float explanation on YouTube. Pause after each example and try it in your own editor."
+            }
+          ]
+        },
+        {
+          "id": "string-methods",
+          "title": "String Methods",
+          "description": "The built-in tools for working with text: upper, split, find, replace, and more.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python string methods \u3030\ufe0f",
+              "url": "https://www.youtube.com/watch?v=crw3rVFNwIM",
+              "channel": "Bro Code",
+              "duration": "10 min",
+              "youtube_id": "crw3rVFNwIM",
+              "note": "A rapid tour of the methods you'll actually use. Don't memorize — bookmark it and come back when you need a method."
+            }
+          ]
+        },
+        {
+          "id": "f-strings",
+          "title": "String Formatting with f-strings",
+          "description": "The modern, clean way to put variables inside strings — the one formatting style you need.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Python f-strings can do more than you thought",
+              "url": "https://www.youtube.com/watch?v=BxUxX1Ku1EQ",
+              "channel": "mCoding",
+              "duration": "17 min",
+              "youtube_id": "BxUxX1Ku1EQ",
+              "note": "The definitive f-strings video. Focus on the first half (basic substitution); the advanced tricks are a bonus you can skim."
+            }
+          ]
+        },
+        {
+          "id": "booleans-operators",
+          "title": "Booleans & Operators",
+          "description": "True/False values and the comparison and logical operators that drive decisions.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Python Operators for Beginners | Python tutorial",
+              "url": "https://www.youtube.com/watch?v=7BxUaeROVXI",
+              "channel": "Dave Gray",
+              "duration": "20 min",
+              "youtube_id": "7BxUaeROVXI",
+              "note": "Covers comparison (==, !=, <, >) and logical (and/or/not) operators together, with real examples. This is the mental model behind every if-statement."
+            }
+          ]
+        },
+        {
+          "id": "type-casting",
+          "title": "Type Casting",
+          "description": "Convert values between types — strings to numbers and back — which you'll do constantly with user input.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Learn type casting in 7 minutes!",
+              "url": "https://www.youtube.com/watch?v=Qtq83lAoogM",
+              "channel": "Bro Code",
+              "duration": "7 min",
+              "youtube_id": "Qtq83lAoogM",
+              "note": "Short and to the point: int(), float(), str(), and implicit vs explicit conversion. Watch this right before the user-input lesson."
+            }
+          ]
+        },
+        {
+          "id": "user-input",
+          "title": "User Input",
+          "description": "Make your programs interactive with input() — including the classic gotcha that input is always a string.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "User input in Python is easy + exercises \u2328\ufe0f",
+              "url": "https://www.youtube.com/watch?v=nMCOB8KElwo",
+              "channel": "Bro Code",
+              "duration": "12 min",
+              "youtube_id": "nMCOB8KElwo",
+              "note": "Includes built-in exercises (mad libs, area calculator) — actually do them, that's where it sticks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "collections",
+      "title": "Collections",
+      "description": "The data structures that hold many values: lists, tuples, dictionaries, and sets.",
+      "lessons": [
+        {
+          "id": "lists",
+          "title": "Lists",
+          "description": "Ordered, changeable collections — the workhorse data structure of Python.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 4: Lists, Tuples, and Sets",
+              "url": "https://www.youtube.com/watch?v=W8KRzm-HUcc",
+              "channel": "Corey Schafer",
+              "duration": "29 min",
+              "youtube_id": "W8KRzm-HUcc",
+              "note": "The longest video in the course but worth it. Don't memorize methods — get the feel for when to use a list. It also previews tuples and sets."
+            }
+          ]
+        },
+        {
+          "id": "tuples",
+          "title": "Tuples",
+          "description": "Immutable sequences — data that should never change once created.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Tuples | Python | Tutorial 13",
+              "url": "https://www.youtube.com/watch?v=DehzAA0ZIhA",
+              "channel": "Giraffe Academy",
+              "duration": "8 min",
+              "youtube_id": "DehzAA0ZIhA",
+              "note": "A clean, focused look at tuples and why immutability matters. The key question: list or tuple? If it shouldn't change, use a tuple."
+            }
+          ]
+        },
+        {
+          "id": "dictionaries",
+          "title": "Dictionaries",
+          "description": "Key-value pairs — the data structure behind almost every real Python program.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 5: Dictionaries - Working with Key-Value Pairs",
+              "url": "https://www.youtube.com/watch?v=daefaLgNkw0",
+              "channel": "Corey Schafer",
+              "duration": "10 min",
+              "youtube_id": "daefaLgNkw0",
+              "note": "Short and to the point. Think of a dictionary as a phone book: you look things up by name, not by position."
+            }
+          ]
+        },
+        {
+          "id": "sets",
+          "title": "Sets",
+          "description": "Unordered collections of unique items — and the set operations that solve real problems.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: Sets - Set Methods and Operations to Solve Common Problems",
+              "url": "https://www.youtube.com/watch?v=r3R3h5ly_8g",
+              "channel": "Corey Schafer",
+              "duration": "15 min",
+              "youtube_id": "r3R3h5ly_8g",
+              "note": "Goes beyond syntax into the actual problems sets solve (deduplication, membership, differences). The examples are the value here."
+            }
+          ]
+        },
+        {
+          "id": "list-comprehensions",
+          "title": "List Comprehensions",
+          "description": "Build lists in one clean line instead of a loop — the most 'Pythonic' trick there is.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: Comprehensions - How they work and why you should be using them",
+              "url": "https://www.youtube.com/watch?v=3dt4OGnU5sM",
+              "channel": "Corey Schafer",
+              "duration": "18 min",
+              "youtube_id": "3dt4OGnU5sM",
+              "note": "Ten years old and still the best explanation of comprehensions. Covers list, dict, and set comprehensions — the whole family."
+            }
+          ]
+        },
+        {
+          "id": "slicing",
+          "title": "Slicing & Indexing",
+          "description": "Extract sub-parts of lists and strings with the slice notation — including negative indices.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: Slicing Lists and Strings",
+              "url": "https://www.youtube.com/watch?v=ajrtAuDg3yw",
+              "channel": "Corey Schafer",
+              "duration": "9 min",
+              "youtube_id": "ajrtAuDg3yw",
+              "note": "Short and definitive. The [start:stop:step] notation clicks once you see it drawn out — this video draws it out."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "control-flow",
+      "title": "Control Flow",
+      "description": "Make your programs decide and repeat: conditionals, loops, and loop control.",
+      "lessons": [
+        {
+          "id": "conditionals",
+          "title": "Conditionals & Booleans",
+          "description": "Branch your code with if, elif, and else.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 6: Conditionals and Booleans - If, Else, and Elif Statements",
+              "url": "https://www.youtube.com/watch?v=DZwmZ8Usvnk",
+              "channel": "Corey Schafer",
+              "duration": "14 min",
+              "youtube_id": "DZwmZ8Usvnk",
+              "note": "The if/elif/else pattern is the backbone of logic in every language. Code along — conditionals only click when you write them."
+            }
+          ]
+        },
+        {
+          "id": "loops",
+          "title": "Loops: for & while",
+          "description": "Repeat work automatically — for-loops over sequences, while-loops until a condition.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 7: Loops and Iterations - For/While Loops",
+              "url": "https://www.youtube.com/watch?v=6iF8Xb7Z3wQ",
+              "channel": "Corey Schafer",
+              "duration": "10 min",
+              "youtube_id": "6iF8Xb7Z3wQ",
+              "note": "Covers for, while, range, and enumerate in one tight video. You'll use all of it in the final project."
+            }
+          ]
+        },
+        {
+          "id": "break-continue-pass",
+          "title": "Break, Continue & Pass",
+          "description": "Fine-tune loop behavior: exit early, skip an iteration, or leave a placeholder.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "#22 Python Tutorial for Beginners | Break Continue Pass in Python",
+              "url": "https://www.youtube.com/watch?v=yCZBnjF4_tU",
+              "channel": "Telusko",
+              "duration": "10 min",
+              "youtube_id": "yCZBnjF4_tU",
+              "note": "Clear side-by-side of the three keywords — when each one matters. The 'break out of an infinite loop' example is the one to remember."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "functions",
+      "title": "Functions",
+      "description": "Package reusable logic: definitions, arguments, scope, lambdas, and *args/**kwargs.",
+      "lessons": [
+        {
+          "id": "functions",
+          "title": "Defining Functions",
+          "description": "Write reusable blocks of code with def, parameters, and return values.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 8: Functions",
+              "url": "https://www.youtube.com/watch?v=9Os0o3wzS_I",
+              "channel": "Corey Schafer",
+              "duration": "22 min",
+              "youtube_id": "9Os0o3wzS_I",
+              "note": "The key idea to take away: a function takes inputs and returns an output. Everything else is detail. Code along."
+            }
+          ]
+        },
+        {
+          "id": "arguments",
+          "title": "Arguments: Positional, Keyword & Default",
+          "description": "The different ways to pass and receive arguments — and how default values work.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "#34 Python Tutorial for Beginners | Types of Arguments in Python",
+              "url": "https://www.youtube.com/watch?v=eci9iU_s6Ag",
+              "channel": "Telusko",
+              "duration": "10 min",
+              "youtube_id": "eci9iU_s6Ag",
+              "note": "Walks through positional vs keyword vs default arguments with clean examples. The distinction matters the moment you read other people's code."
+            }
+          ]
+        },
+        {
+          "id": "args-kwargs",
+          "title": "*args & **kwargs",
+          "description": "Let functions accept any number of arguments — the flexibility behind flexible APIs.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Python *args vs **kwargs - Visually Explained",
+              "url": "https://www.youtube.com/watch?v=FFpDsC6B2qw",
+              "channel": "Visually Explained",
+              "duration": "8 min",
+              "youtube_id": "FFpDsC6B2qw",
+              "note": "Short, visual, and finally makes *args/**kwargs make sense. The 'why' — passing unknown numbers of arguments — is the part to absorb."
+            }
+          ]
+        },
+        {
+          "id": "variable-scope",
+          "title": "Variable Scope (LEGB)",
+          "description": "Where variables live and can be seen — local, global, and the LEGB lookup rule.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: Variable Scope - Understanding the LEGB rule and global/nonlocal statements",
+              "url": "https://www.youtube.com/watch?v=QVdf0LgmICw",
+              "channel": "Corey Schafer",
+              "duration": "21 min",
+              "youtube_id": "QVdf0LgmICw",
+              "note": "The definitive scope video. Don't skip it — 'why doesn't my function see this variable?' is the #1 confusion after learning functions."
+            }
+          ]
+        },
+        {
+          "id": "lambda",
+          "title": "Lambda Functions",
+          "description": "Small anonymous functions for one-time use — everywhere a quick function is needed.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Learn Python LAMBDA in 6 minutes!",
+              "url": "https://www.youtube.com/watch?v=IljPHDyBRog",
+              "channel": "Bro Code",
+              "duration": "6 min",
+              "youtube_id": "IljPHDyBRog",
+              "note": "Six minutes, exactly what you need. The rule: if it needs more than one line, use a real def — lambdas are for throwaway one-liners."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "modules-packages",
+      "title": "Modules & Packages",
+      "description": "Import and organize code: the standard library, your own modules, and pip.",
+      "lessons": [
+        {
+          "id": "import-modules",
+          "title": "Importing Modules & the Standard Library",
+          "description": "Use Python's built-in toolbox — including random, which you'll need for the final project.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Python Tutorial for Beginners 9: Import Modules and Exploring The Standard Library",
+              "url": "https://www.youtube.com/watch?v=CqvZ3vGoGs0",
+              "channel": "Corey Schafer",
+              "duration": "22 min",
+              "youtube_id": "CqvZ3vGoGs0",
+              "note": "Pay special attention to random — you'll use random.randint() in the final project. The rest is a tour of what Python ships with."
+            }
+          ]
+        },
+        {
+          "id": "your-own-modules",
+          "title": "Creating Your Own Modules",
+          "description": "Split your code into files and import between them — how real projects stay organized.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Python Modules for Beginners",
+              "url": "https://www.youtube.com/watch?v=8ArHkS70QsQ",
+              "channel": "Dave Gray",
+              "duration": "15 min",
+              "youtube_id": "8ArHkS70QsQ",
+              "note": "Shows the practical workflow: write a module, import it, use it. This is the moment code stops being scripts and becomes programs."
+            }
+          ]
+        },
+        {
+          "id": "venv-pip",
+          "title": "Virtual Environments & pip",
+          "description": "Install third-party packages and keep each project's dependencies isolated.",
+          "duration": "35 min",
+          "videos": [
+            {
+              "title": "Python Virtual Environment and pip for Beginners",
+              "url": "https://www.youtube.com/watch?v=eDe-z2Qy9x4",
+              "channel": "Dave Gray",
+              "duration": "30 min",
+              "youtube_id": "eDe-z2Qy9x4",
+              "note": "Modern and practical — covers venv and pip together and builds a real app with a package. Follow along; this is how real Python projects work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "files",
+      "title": "Working with Files",
+      "description": "Read and write data: text files, CSV, and JSON.",
+      "lessons": [
+        {
+          "id": "file-objects",
+          "title": "Reading & Writing Files",
+          "description": "Work with text files — open, read, write, and the with-statement that cleans up after you.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: File Objects - Reading and Writing to Files",
+              "url": "https://www.youtube.com/watch?v=Uh2ebFW8OYM",
+              "channel": "Corey Schafer",
+              "duration": "24 min",
+              "youtube_id": "Uh2ebFW8OYM",
+              "note": "The best file-handling video out there. The with-statement is the takeaway — it's how you'll open files in almost all real code."
+            }
+          ]
+        },
+        {
+          "id": "csv",
+          "title": "CSV Files",
+          "description": "Read, parse, and write CSV — the plain-text format spreadsheets and datasets use.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: CSV Module - How to Read, Parse, and Write CSV Files",
+              "url": "https://www.youtube.com/watch?v=q5uM4VKywbA",
+              "channel": "Corey Schafer",
+              "duration": "16 min",
+              "youtube_id": "q5uM4VKywbA",
+              "note": "The DictReader/DictWriter approach is the part to really absorb — it turns CSV rows into dictionaries you can actually use."
+            }
+          ]
+        },
+        {
+          "id": "json",
+          "title": "JSON Data",
+          "description": "The format every API speaks — parse it, read it, and write it with the json module.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: Working with JSON Data using the json Module",
+              "url": "https://www.youtube.com/watch?v=9N6a-VLBa2I",
+              "channel": "Corey Schafer",
+              "duration": "20 min",
+              "youtube_id": "9N6a-VLBa2I",
+              "note": "Clean and complete: load, dump, and the difference between them. JSON is everywhere in modern Python — worth getting right."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "errors",
+      "title": "Errors & Exceptions",
+      "description": "Handle failures gracefully and avoid the mistakes every beginner makes.",
+      "lessons": [
+        {
+          "id": "try-except",
+          "title": "try / except Blocks",
+          "description": "Catch errors instead of crashing — the difference between a program that dies and one that recovers.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python Tutorial: Using Try/Except Blocks for Error Handling",
+              "url": "https://www.youtube.com/watch?v=NIWwJbo-9_8",
+              "channel": "Corey Schafer",
+              "duration": "10 min",
+              "youtube_id": "NIWwJbo-9_8",
+              "note": "Short and essential. Pair it with the user-input lesson in your head: wrapping input() in try/except is a classic real-world pattern."
+            }
+          ]
+        },
+        {
+          "id": "common-mistakes",
+          "title": "Common Python Mistakes",
+          "description": "The five mistakes that trip up beginners — and how to recognize them in your own code.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "5 Common Python Mistakes and How to Fix Them",
+              "url": "https://www.youtube.com/watch?v=zdJEYhA2AZQ",
+              "channel": "Corey Schafer",
+              "duration": "29 min",
+              "youtube_id": "zdJEYhA2AZQ",
+              "note": "You WILL make at least two of these. Watch it now so you recognize them later — the mutable default argument one especially."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oop",
+      "title": "Object-Oriented Programming",
+      "description": "Classes and objects — the style behind most real-world Python. The best OOP series on YouTube, in order.",
+      "lessons": [
+        {
+          "id": "classes-instances",
+          "title": "Classes & Instances",
+          "description": "Create classes and instantiate objects — the foundation of OOP.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Python OOP Tutorial 1: Classes and Instances",
+              "url": "https://www.youtube.com/watch?v=ZDa-Z5JzLYM",
+              "channel": "Corey Schafer",
+              "duration": "15 min",
+              "youtube_id": "ZDa-Z5JzLYM",
+              "note": "The single most-watched Python OOP video for a reason. Code along with the Employee class — you'll reuse it across the whole OOP module."
+            }
+          ]
+        },
+        {
+          "id": "class-variables",
+          "title": "Class Variables",
+          "description": "Data shared by all instances of a class — and the subtle bugs when you mutate them.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Python OOP Tutorial 2: Class Variables",
+              "url": "https://www.youtube.com/watch?v=CKxd4vb3RmI",
+              "channel": "Corey Schafer",
+              "duration": "12 min",
+              "youtube_id": "CKxd4vb3RmI",
+              "note": "Continues the Employee example. The instance-variable-vs-class-variable distinction is a classic interview question and a classic bug."
+            }
+          ]
+        },
+        {
+          "id": "classmethods-staticmethods",
+          "title": "Classmethods & Staticmethods",
+          "description": "Methods that work on the class itself, not the instance — and methods that need neither.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Python OOP Tutorial 3: classmethods and staticmethods",
+              "url": "https://www.youtube.com/watch?v=rq8cL2XMM5M",
+              "channel": "Corey Schafer",
+              "duration": "15 min",
+              "youtube_id": "rq8cL2XMM5M",
+              "note": "Watch for the difference: regular methods get self, classmethods get cls, staticmethods get nothing. The alternative-constructor example is gold."
+            }
+          ]
+        },
+        {
+          "id": "inheritance",
+          "title": "Inheritance",
+          "description": "Create subclasses that reuse and extend parent classes — DRY code, the OOP way.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "Python OOP Tutorial 4: Inheritance - Creating Subclasses",
+              "url": "https://www.youtube.com/watch?v=RSl87lqOXDE",
+              "channel": "Corey Schafer",
+              "duration": "19 min",
+              "youtube_id": "RSl87lqOXDE",
+              "note": "The Developer/Manager example makes inheritance click. super() is the piece you'll use every day afterward."
+            }
+          ]
+        },
+        {
+          "id": "magic-methods",
+          "title": "Magic (Dunder) Methods",
+          "description": "The double-underscore methods that make objects behave like built-ins — str, repr, len, and more.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Python OOP Tutorial 5: Special (Magic/Dunder) Methods",
+              "url": "https://www.youtube.com/watch?v=3ohzBxoFHAY",
+              "channel": "Corey Schafer",
+              "duration": "14 min",
+              "youtube_id": "3ohzBxoFHAY",
+              "note": "__repr__ vs __str__ is the takeaway — it's how your objects show up in print and in the debugger."
+            }
+          ]
+        },
+        {
+          "id": "property-decorators",
+          "title": "Property Decorators",
+          "description": "Getters, setters, and deleters — control how attributes are read and written.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Python OOP Tutorial 6: Property Decorators - Getters, Setters, and Deleters",
+              "url": "https://www.youtube.com/watch?v=jCzT9XFZ5bw",
+              "channel": "Corey Schafer",
+              "duration": "10 min",
+              "youtube_id": "jCzT9XFZ5bw",
+              "note": "The @property decorator lets you add logic to attribute access without breaking the interface. Closes out the OOP module perfectly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "build-something",
+      "title": "Build Something",
+      "description": "Put it all together: build real programs and think like a programmer.",
+      "lessons": [
+        {
+          "id": "number-guessing-game",
+          "title": "Project 1: Number Guessing Game",
+          "description": "Build a complete game that picks a random number and gives hints — using loops, conditionals, and random.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "Let's code a Python NUMBER GUESSING GAME!",
+              "url": "https://www.youtube.com/watch?v=jcKe13D6bao",
+              "channel": "Code with Tomi",
+              "duration": "25 min",
+              "youtube_id": "jcKe13D6bao",
+              "note": "Build along, then make it yours: change the range, add a guess counter, let the player play again. If you can build this, the fundamentals are yours."
+            }
+          ]
+        },
+        {
+          "id": "master-problem-solving",
+          "title": "Project 2: Think Like a Programmer",
+          "description": "Build several real projects while learning the actual process of solving problems with code.",
+          "duration": "45 min",
+          "videos": [
+            {
+              "title": "Python Projects for Beginners - Master Problem-Solving!",
+              "url": "https://www.youtube.com/watch?v=yVl_G-F7m8c",
+              "channel": "Tech With Tim",
+              "duration": "40 min",
+              "youtube_id": "yVl_G-F7m8c",
+              "note": "The real lesson isn't the projects — it's the problem-solving process. Pause before he codes and try each one yourself first."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,747 @@
+{
+  "id": "learn-cooking",
+  "title": "Learn Cooking",
+  "tagline": "The single best YouTube video for every cooking skill, sequenced into a real kitchen curriculum.",
+  "description": "Cooking is a set of physical skills — and the right demonstration is worth a thousand recipes. This is a complete beginner-to-intermediate course built the Skillz way: for knife skills, cooking methods, eggs, stocks, mother sauces, grains, proteins, seasoning, food safety, and meal planning, we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one. That means Jacques Pépin for the omelet, Kenji López-Alt for the steak, Sohla for the rice, a professional culinary instructor for the sear, the USDA for food safety, and the Culinary Institute of America for moist-heat cooking — never the most popular video, always the best one. You'll need a chef's knife, a cutting board, a heavy pan, a pot, and a thermometer — watching is only the first step. The course ends with a final project: plan, shop for, and cook a complete meal of your own.",
+  "category": "cooking",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["cooking", "food", "beginner", "knife skills", "technique", "eggs", "stocks", "sauces", "meal prep", "food safety"],
+  "modules": [
+    {
+      "id": "knife-skills",
+      "title": "Knife Skills",
+      "description": "The most-used tool in the kitchen, done right: how to buy it, hold it, cut with it, and keep it sharp.",
+      "lessons": [
+        {
+          "id": "choosing-a-chefs-knife",
+          "title": "Choosing Your Chef's Knife",
+          "description": "The one knife that does 90% of the work — and how to pick yours by size, weight, and balance.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Pick A Chef Knife",
+              "url": "https://www.youtube.com/watch?v=BZDHLWDl5Qk",
+              "channel": "Korin Knives",
+              "duration": "10 min",
+              "youtube_id": "BZDHLWDl5Qk",
+              "note": "Korin is the New York shop that sells knives to professional chefs, so this is selection advice from the people who fit blades for a living. Focus on the size and weight section — you want a 7–8 inch blade that feels heavy in the handle, and you should never buy a knife you can't hold first. You only need one chef's knife to start; skip the block sets."
+            }
+          ]
+        },
+        {
+          "id": "grip-and-basic-cuts",
+          "title": "The Grip & Basic Cuts",
+          "description": "The claw grip, the guide hand, and the slicing motion that every cut in this course builds on.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "How To Sharpen Your Knife Skills With Jacques Pepin  | Dear Test Kitchen",
+              "url": "https://www.youtube.com/watch?v=JMA2SqaDgG8",
+              "channel": "Food52",
+              "duration": "14 min",
+              "youtube_id": "JMA2SqaDgG8",
+              "note": "Jacques Pépin — the man who wrote the book on technique — walks a Food52 test kitchen through real knife basics: how to position your hands, the claw, the rocking motion, and the pinch grip. Watch the hand-positioning section twice, then practice on onions and potatoes before you try anything fancy. This is the foundation video of the whole course; everything else assumes you can do this."
+            }
+          ]
+        },
+        {
+          "id": "onions-and-garlic",
+          "title": "Onions & Garlic",
+          "description": "The two ingredients in nearly every savory dish — cut cleanly, without waste and without tears.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Dicing An Onion | Gordon Ramsay",
+              "url": "https://www.youtube.com/watch?v=dCGS067s0zo",
+              "channel": "Gordon Ramsay",
+              "duration": "2 min",
+              "youtube_id": "dCGS067s0zo",
+              "note": "Gordon Ramsay's dicing technique in under two minutes: leave the root on, slice toward it, and the onion holds together while you cut. It's the fastest way to a fine, even dice with zero waste. Slow it down at 0.75x and copy the motion on three onions tonight — this is a motor skill, not information."
+            },
+            {
+              "title": "Garlic 101: How to Crush, Peel, and Chop Like a Pro",
+              "url": "https://www.youtube.com/watch?v=H3ENOZgEqXg",
+              "channel": "Jacques Pépin Foundation",
+              "duration": "5 min",
+              "youtube_id": "H3ENOZgEqXg",
+              "note": "The Jacques Pépin Foundation's own garlic lesson: crush to peel, then the flat-blade mince that Pépin has used for sixty years. The key detail everyone misses — keep the knife tip on the board and rock through the garlic rather than chopping up and down. Garlic is the ingredient you'll mince more than any other; get this motion smooth."
+            }
+          ]
+        },
+        {
+          "id": "sharpening-and-honing",
+          "title": "Sharpening & Honing",
+          "description": "A sharp knife is a safe knife — how to sharpen on a stone and why a dull blade causes more cuts than a sharp one.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Sharpening a Knife on a Stone (Knife Skills Series, Ep. 5)",
+              "url": "https://www.youtube.com/watch?v=2Vu6Dq00v7I",
+              "channel": "Helen Rennie",
+              "duration": "19 min",
+              "youtube_id": "2Vu6Dq00v7I",
+              "note": "Helen Rennie is a professional cooking instructor, and her sharpening lesson is the clearest in existence: maintaining the angle, raising a burr, and finishing on a fine stone. The mental model to keep — you're rebuilding the edge's apex, not grinding the blade away. Buy a 1000-grit whetstone and sharpen your knife once after this video; it's a skill that takes 20 minutes a month and changes everything."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooking-methods",
+      "title": "Cooking Methods",
+      "description": "The four families of heat — dry, moist, and combination — and what each one does to food.",
+      "lessons": [
+        {
+          "id": "searing-and-maillard",
+          "title": "Searing & the Maillard Reaction",
+          "description": "Why browning tastes so good, and how to sear any meat into a crust without burning it.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Master The Maillard Reaction & Sear Meat Perfectly | Epicurious 101",
+              "url": "https://www.youtube.com/watch?v=Sm2Lrc4HEmc",
+              "channel": "Epicurious",
+              "duration": "8 min",
+              "youtube_id": "Sm2Lrc4HEmc",
+              "note": "Frank Proto — a professional chef and culinary instructor — explains the Maillard reaction (the browning that creates hundreds of flavor compounds) and then shows the sear that triggers it: dry the surface, preheat the pan, and don't crowd it. The three rules are the lesson; learn why they work and every roast, chop, and fillet from here on gets better. This is the single most valuable cooking-science video on YouTube."
+            }
+          ]
+        },
+        {
+          "id": "roasting",
+          "title": "Roasting",
+          "description": "Hot, dry oven heat that browns the outside and steams the inside — with the roast chicken as the masterclass.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to Properly Roast a Chicken | Kenji's Cooking Show",
+              "url": "https://www.youtube.com/watch?v=0Mss7hxdqvQ",
+              "channel": "J. Kenji López-Alt",
+              "duration": "15 min",
+              "youtube_id": "0Mss7hxdqvQ",
+              "note": "Kenji (author of The Food Lab) teaches the roast that teaches all roasting: salting ahead, trussing or spatchcocking, and — the part to internalize — why the breast stops at 150–155°F instead of the dry 165°F. It's one technique explained by the science of why it works. Roast this chicken once a week for a month and you'll have internalized more about oven cooking than most home cooks learn in a decade."
+            }
+          ]
+        },
+        {
+          "id": "braising-and-stewing",
+          "title": "Braising & Stewing",
+          "description": "The low-and-slow combination method that turns tough, cheap cuts into fork-tender meals.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "The Foolproof Formula for Braising Beef | Techniquely with Lan Lam",
+              "url": "https://www.youtube.com/watch?v=t0ORhrvqvRw",
+              "channel": "America's Test Kitchen",
+              "duration": "8 min",
+              "youtube_id": "t0ORhrvqvRw",
+              "note": "America's Test Kitchen's Lan Lam distills braising into three keys: pick a well-marbled cut, build a flavorful liquid, and cook until the meat is tender — then turn that liquid into the sauce. The payoff is the technique's gift to home cooks: it turns the cheapest cut in the case into the best dinner on the table. Memorize the three keys and you can braise anything."
+            }
+          ]
+        },
+        {
+          "id": "moist-heat-methods",
+          "title": "Moist Heat: Poaching, Simmering & Steaming",
+          "description": "Cooking in liquid or steam — the gentle methods that keep delicate food tender and juicy.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Get Cooking with CIA Chef Robert: Moist Heat Cooking Method",
+              "url": "https://www.youtube.com/watch?v=weB6bYIxkg0",
+              "channel": "The Culinary Institute of America",
+              "duration": "13 min",
+              "youtube_id": "weB6bYIxkg0",
+              "note": "A real lesson from the Culinary Institute of America's chef-instructors: the difference between poaching (160–180°F), simmering, boiling, and steaming, and which foods each suits. This is the professional culinary-school explanation, free on YouTube, and it fills the biggest gap in most home cooks' knowledge. Pair it with the egg-poaching lesson later in this course and the theory becomes practice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eggs",
+      "title": "Eggs",
+      "description": "Four egg techniques, each taught by the single best teacher for that technique — the fastest skill upgrade in cooking.",
+      "lessons": [
+        {
+          "id": "scrambled-eggs",
+          "title": "Scrambled Eggs",
+          "description": "Soft, creamy curds from low heat and patience — the technique that teaches you how eggs actually cook.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Really Good Scrambled Eggs",
+              "url": "https://www.youtube.com/watch?v=CXTnq7srJRs",
+              "channel": "J. Kenji López-Alt",
+              "duration": "11 min",
+              "youtube_id": "CXTnq7srJRs",
+              "note": "Kenji's food-lab-tested method: a little starch slurry to protect the proteins, low heat, and constant stirring for creamy curds instead of rubbery clumps. He explains the science as he cooks, so you'll understand why the method works rather than just copying it. This is the lesson where you'll feel 'oh, cooking is technique, not magic' — the turning point of the whole course."
+            }
+          ]
+        },
+        {
+          "id": "fried-eggs",
+          "title": "Fried Eggs",
+          "description": "Crisp edges, runny yolks, and the pan technique that transfers to every stovetop cook.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Four Ways to Fry Eggs | Kenji's Cooking Show",
+              "url": "https://www.youtube.com/watch?v=bTJaztklvew",
+              "channel": "J. Kenji López-Alt",
+              "duration": "17 min",
+              "youtube_id": "bTJaztklvew",
+              "note": "Kenji demonstrates four fried-egg styles — crispy olive-oil, butter-basted, heavy-cream, and chili-crisp — each teaching a different pan skill. Watch the butter-basted section for the motion that transfers to every protein: tilt the pan and spoon hot fat over the top. Try all four over a week; the point isn't the recipes, it's feeling how heat and fat behave in a pan."
+            }
+          ]
+        },
+        {
+          "id": "poached-eggs",
+          "title": "Poached Eggs",
+          "description": "The restaurant trick that makes eggs look effortless — taught by the master of technique.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Jacques Pépin: How To Properly Poach An Egg | KQED Food",
+              "url": "https://www.youtube.com/watch?v=8e2aBVRHZdI",
+              "channel": "KQED Food",
+              "duration": "4 min",
+              "youtube_id": "8e2aBVRHZdI",
+              "note": "Jacques Pépin's poached egg in four minutes: a shallow pan, barely simmering water, a gentle vortex, and the touch that makes it look easy. His tricks — straining the loose white first, cooking without vinegar — are the ones he's taught for fifty years. Watch it once, then poach three eggs; when you nail the first clean, round one, you'll feel like a different cook."
+            }
+          ]
+        },
+        {
+          "id": "the-french-omelet",
+          "title": "The French Omelet",
+          "description": "The 30-second omelet — Pépin's most famous technique and the ultimate test of pan control.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "French Omelette",
+              "url": "https://www.youtube.com/watch?v=_Wb5Crj917I",
+              "channel": "Home Cooking with Jacques Pépin",
+              "duration": "4 min",
+              "youtube_id": "_Wb5Crj917I",
+              "note": "Pépin's classic French omelet: eggs hit a hot buttered pan, a few strokes of the fork, and it's rolled onto the plate in under a minute — pale, creamy, and barely set. This is the most-watched technique in French cooking because it's the purest test of pan skills. Expect to fail the first few times; that failure is the lesson. Master this and you've mastered the pan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stocks",
+      "title": "Stocks",
+      "description": "The flavor foundation of soups, sauces, and braises — made from bones and scraps you were going to throw away.",
+      "lessons": [
+        {
+          "id": "chicken-stock",
+          "title": "Chicken Stock",
+          "description": "The workhorse stock: one pot, a few hours, and a quart of 'liquid gold' that upgrades every recipe.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Make Your Own 'Liquid Gold' Chicken Stock | Epicurious 101",
+              "url": "https://www.youtube.com/watch?v=vVPflG4CP9U",
+              "channel": "Epicurious",
+              "duration": "8 min",
+              "youtube_id": "vVPflG4CP9U",
+              "note": "Chef Adrienne Cheatham (formerly of Le Bernardin) makes chicken stock the professional way in one pot: cold water, chicken parts, aromatics, a gentle simmer, and skimming. The pro habits here — cold start, never boil, skim the scum — are exactly what separates stock from cloudy broth. Make this the weekend you finish the module, then freeze it in portions; you'll never buy boxed stock again."
+            }
+          ]
+        },
+        {
+          "id": "vegetable-stock",
+          "title": "Vegetable Stock",
+          "description": "The all-vegetable stock that takes scraps and trimmings and turns them into soup-ready flavor.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "How To Make Vegetable Broth/Stock | Chef Jean-Pierre",
+              "url": "https://www.youtube.com/watch?v=vh5fLYBZyjc",
+              "channel": "Chef Jean-Pierre",
+              "duration": "17 min",
+              "youtube_id": "vh5fLYBZyjc",
+              "note": "Chef Jean-Pierre, the French-trained teacher beloved by home cooks, shows his vegetable stock from scratch — including what to put in, what to leave out (no brassicas, no starchy tubers), and how to get real flavor without bones. The what-not-to-add list is the part everyone gets wrong. Save vegetable trimmings in a freezer bag for a week and you'll have your ingredients for free."
+            }
+          ]
+        },
+        {
+          "id": "brown-stock",
+          "title": "Brown Beef Stock",
+          "description": "The roasted-bones stock that gives demi-glace, gravies, and braises their deep, dark character.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "The ULTIMATE French Brown Stock Recipe (Escoffier's Secret) | How To Make Beef Stock From Scratch",
+              "url": "https://www.youtube.com/watch?v=QxvQMHf_SKw",
+              "channel": "French Cooking Academy",
+              "duration": "23 min",
+              "youtube_id": "QxvQMHf_SKw",
+              "note": "Chef Stephane of the French Cooking Academy makes brown stock the Escoffier way: bones roasted until deeply colored, mirepoix and tomato paste caramelized into the pan, then a long slow simmer. The browning step is the whole story — brown stock is white stock plus the Maillard reaction you learned earlier. Long video, but it's the reference you'll return to for years."
+            }
+          ]
+        },
+        {
+          "id": "using-your-stock",
+          "title": "Using Your Stock",
+          "description": "The payoff: turning a quart of homemade stock into a complete meal, with the technique that makes it shine.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Make Chicken Noodle Soup | Kenji's Cooking Show",
+              "url": "https://www.youtube.com/watch?v=cR36DqjOvig",
+              "channel": "J. Kenji López-Alt",
+              "duration": "13 min",
+              "youtube_id": "cR36DqjOvig",
+              "note": "Kenji builds chicken noodle soup on a homemade stock — and in doing so shows exactly what good stock is for: it carries the flavor of an entire dish. Watch how he uses the stock pot, seasons at the end, and adjusts by taste rather than a recipe. After this lesson, cook something with your frozen stock — soup, risotto, or braised vegetables — and taste the difference for yourself."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mother-sauces",
+      "title": "The Mother Sauces",
+      "description": "The five classic sauces every chef learns first — and from each one, hundreds of derived sauces are born.",
+      "lessons": [
+        {
+          "id": "bechamel",
+          "title": "Béchamel",
+          "description": "The white sauce: milk thickened with a roux, the base of mac and cheese, lasagna, and soufflé.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Make Béchamel Sauce – Bruno Albouze",
+              "url": "https://www.youtube.com/watch?v=cmleSbUxXM0",
+              "channel": "Bruno Albouze",
+              "duration": "9 min",
+              "youtube_id": "cmleSbUxXM0",
+              "note": "Bruno Albouze is a French-trained chef known for precise, no-shortcuts technique, and his béchamel is the cleanest on YouTube: a white roux, cold milk whisked in off the heat to prevent lumps, then simmered until thick and silky. The roux-milk order is the trick that eliminates lumps forever. Make a batch and turn it into cheese sauce by stirring in grated cheddar — you've just made your first derivative sauce."
+            }
+          ]
+        },
+        {
+          "id": "veloute",
+          "title": "Velouté",
+          "description": "The light, silky sauce made from white stock and a blond roux — the base of cream soups and gravy.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Homemade Velouté Recipe (1 of the 5 Mother Sauces)",
+              "url": "https://www.youtube.com/watch?v=Ki8dqrpOKtQ",
+              "channel": "Chef Billy Parisi",
+              "duration": "6 min",
+              "youtube_id": "Ki8dqrpOKtQ",
+              "note": "Chef Billy Parisi teaches velouté in six tight minutes: a blond roux (butter and flour cooked until just golden), then chicken stock whisked in and simmered until silky. The point to focus on is the roux color — blond, not white like béchamel's, not brown — because that's what gives velouté its character. This is the sauce under your future gravies and cream soups, so make it once and taste it plain."
+            }
+          ]
+        },
+        {
+          "id": "espagnole",
+          "title": "Espagnole",
+          "description": "The brown sauce: brown stock, brown roux, and tomato — the grandfather of every rich gravy.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Espagnole Sauce: History, Origin and How To Make It Step By Step",
+              "url": "https://www.youtube.com/watch?v=FMLp3x7Arnk",
+              "channel": "French Cooking Academy",
+              "duration": "11 min",
+              "youtube_id": "FMLp3x7Arnk",
+              "note": "Stephane of the French Cooking Academy explains where espagnole comes from and how to build it: dark roux, mirepoix, brown stock, and tomato — simmered until it's rich and deep. It uses the brown stock you made in the previous module, so the pieces click together. In classic French cooking, espagnole is the base of demi-glace; understanding it unlocks every brown sauce in the canon."
+            }
+          ]
+        },
+        {
+          "id": "sauce-tomate",
+          "title": "Sauce Tomate",
+          "description": "The fresh tomato mother sauce — Pépin's version, made in the time it takes to boil pasta.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Make the Freshest Tomato Sauce | Jacques Pépin Cooking at Home  | KQED",
+              "url": "https://www.youtube.com/watch?v=Jb5MzTBVnl8",
+              "channel": "KQED",
+              "duration": "5 min",
+              "youtube_id": "Jb5MzTBVnl8",
+              "note": "Jacques Pépin's fresh tomato sauce, from his KQED cooking-at-home series: garlic and onion in olive oil, fresh tomatoes, salt — and a pinch of sugar only if the tomatoes need it. Watch how little he fusses; the lesson is that a great sauce is mostly great ingredients handled simply. The classic French version adds a roux, but this home-style rendition is what you'll actually cook. Taste, adjust, and serve over pasta."
+            }
+          ]
+        },
+        {
+          "id": "hollandaise",
+          "title": "Hollandaise",
+          "description": "The emulsion: egg yolks and melted butter, the sauce that everyone fears and everyone should learn.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Make Perfect Hollandaise Sauce | Five Mother Sauces | Kitchen Conundrums | Everyday Food",
+              "url": "https://www.youtube.com/watch?v=kIn-FohEPRI",
+              "channel": "Everyday Food",
+              "duration": "5 min",
+              "youtube_id": "kIn-FohEPRI",
+              "note": "Thomas Joseph, the chef who taught Martha Stewart's kitchen for years, makes hollandaise without breaking it: yolks over gentle heat, butter in a slow stream, and the rescue move if it splits. The slow-butter-stream rule is the whole technique — an emulsion is just fat suspended in water, and rushing it breaks the suspension. Learn this and eggs Benedict is yours, plus béarnaise (hollandaise's herb cousin) comes nearly free."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grains-pasta",
+      "title": "Grains & Pasta",
+      "description": "The pantry staples that feed the world: rice, pasta, and the starch techniques that make them perfect.",
+      "lessons": [
+        {
+          "id": "rice",
+          "title": "Rice",
+          "description": "Fluffy, separate grains every time — the pot method, the ratio, and how to fix rice that's gone wrong.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Make Perfect Rice Every Time With Sohla | Cooking 101",
+              "url": "https://www.youtube.com/watch?v=Uj44r_ygJJo",
+              "channel": "NYT Cooking",
+              "duration": "13 min",
+              "youtube_id": "Uj44r_ygJJo",
+              "note": "Sohla El-Waylly — the New York Times Cooking video star — teaches rice without a rice cooker: rinse, the right water ratio, a tight lid, and zero peeking. Her trick for fixing rice that's already gone wrong is worth the watch alone. This is the video beginners should see before any other rice tutorial; it replaces guesswork with a method that works on any stove."
+            }
+          ]
+        },
+        {
+          "id": "cooking-pasta",
+          "title": "Boiling & Finishing Pasta",
+          "description": "The restaurant technique that separates good pasta from great: salty water, starchy reserve, finish in the sauce.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "10 Tips for Better Pasta at Home | How to cook pasta",
+              "url": "https://www.youtube.com/watch?v=QSMiut-ckH8",
+              "channel": "Ethan Chlebowski",
+              "duration": "14 min",
+              "youtube_id": "QSMiut-ckH8",
+              "note": "Ethan's ten tips are the complete pasta technique in one video: salt the water like the sea, cook to al dente, save a cup of pasta water, and — the big one — finish the pasta in the sauce so it absorbs flavor instead of sitting blandly under it. The pasta-water rule is the single highest-leverage technique in this module. Cook a pasta dinner tonight using tips one through ten; the difference is immediate."
+            }
+          ]
+        },
+        {
+          "id": "risotto",
+          "title": "Risotto",
+          "description": "The creamy Italian rice dish — patience, hot stock, and constant stirring, taught by the man who cooks it for a living.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "How To Make Perfect Risotto 4 ways | Gennaro Contaldo",
+              "url": "https://www.youtube.com/watch?v=VOBihHeZuXE",
+              "channel": "Jamie Oliver",
+              "duration": "19 min",
+              "youtube_id": "VOBihHeZuXE",
+              "note": "Gennaro Contaldo — the Italian chef who taught Jamie Oliver — makes four risottos and, in doing so, teaches the one technique they share: warm stock added a ladle at a time, rice stirred until creamy but still al dente. Watch the first recipe for the method, then the others for variations. This is also your payoff for the stock module — risotto is where homemade stock becomes a dish."
+            }
+          ]
+        },
+        {
+          "id": "fresh-pasta",
+          "title": "Fresh Pasta from Scratch",
+          "description": "Egg pasta made by hand — a cheap, impressive skill that takes twenty minutes once you know the feel.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The Best Way To Make Pasta From Scratch | Epicurious 101",
+              "url": "https://www.youtube.com/watch?v=EnXb1u9UoBU",
+              "channel": "Epicurious",
+              "duration": "10 min",
+              "youtube_id": "EnXb1u9UoBU",
+              "note": "Frank Proto, culinary instructor, makes fresh pasta two ways — with eggs and without — and shows how to roll and cut it with or without a machine. The dough-feel section is the real lesson: it's right when it's smooth and barely tacky, and you adjust with flour or water until it is. Start with the egg dough and the simplest shape; you'll be making fettuccine in an evening."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "proteins",
+      "title": "Proteins",
+      "description": "The four proteins you'll cook most — each with the technique that makes them juicy instead of dry.",
+      "lessons": [
+        {
+          "id": "chicken",
+          "title": "Chicken",
+          "description": "The pan-seared chicken breast that's golden outside and juicy inside — no more dry, stringy chicken.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The Best Chicken Breast You'll Ever Make (Restaurant-Quality) | Epicurious 101",
+              "url": "https://www.youtube.com/watch?v=NTBRThwL-2c",
+              "channel": "Epicurious",
+              "duration": "10 min",
+              "youtube_id": "NTBRThwL-2c",
+              "note": "Frank Proto's restaurant-quality chicken breast: pound it even, season, sear skin-side down, baste with butter, and rest before slicing. The pounding step is the secret — an even thickness means the whole piece is done at the same moment instead of a dry outside and raw center. This is the highest-viewed Epicurious 101 video for a reason: it fixes the most common cooking failure in home kitchens."
+            }
+          ]
+        },
+        {
+          "id": "steak",
+          "title": "Steak",
+          "description": "The reverse sear — low oven first, hot pan second — for an edge-to-edge medium-rare that never misses.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "The Reverse Sear is Still the Best Way to Cook Steak | Kenji's Cooking Show",
+              "url": "https://www.youtube.com/watch?v=Azarsj8xlBk",
+              "channel": "J. Kenji López-Alt",
+              "duration": "18 min",
+              "youtube_id": "Azarsj8xlBk",
+              "note": "Kenji invented the reverse sear for Cook's Illustrated and here re-tests it after twenty years: cook the steak slowly in a low oven to temperature, then sear it hard at the end. No gray band, no overdone edges, and it's nearly impossible to miss your target. The oven-first-then-sear order is the whole trick — and the note about salting in advance pays off every time you grill, not just for steak."
+            }
+          ]
+        },
+        {
+          "id": "fish",
+          "title": "Fish",
+          "description": "Crispy skin, tender flesh — the pan-seared salmon that works for almost any fillet.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "The Best Salmon You'll Ever Make (Restaurant-Quality) | Epicurious 101",
+              "url": "https://www.youtube.com/watch?v=mxa-4hN1-qM",
+              "channel": "Epicurious",
+              "duration": "9 min",
+              "youtube_id": "mxa-4hN1-qM",
+              "note": "Frank Proto's crispy-skin salmon: dry the skin, salt it, start in a cold-ish pan skin-side down, and don't touch it until the skin releases on its own. The 'don't touch it' rule is why home cooks tear fillets — if you force it, it wasn't ready. The same technique transfers to branzino, trout, and sea bass, making this the fish lesson that covers a whole species family."
+            }
+          ]
+        },
+        {
+          "id": "pork",
+          "title": "Pork",
+          "description": "Pan-seared pork chops with a pan sauce — the dinner that looks fancy and takes twenty minutes.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Pan-Seared Pork Chops with Apple Pan Sauce | Kenji's Cooking Show",
+              "url": "https://www.youtube.com/watch?v=nHDNtxvrhHc",
+              "channel": "J. Kenji López-Alt",
+              "duration": "14 min",
+              "youtube_id": "nHDNtxvrhHc",
+              "note": "Kenji dry-brines thick pork chops, sears them, and finishes with an apple pan sauce deglazed right in the pan. Watch the deglazing section closely — that's the bonus skill: after searing, wine or stock into the hot pan lifts up the browned bits and becomes sauce in two minutes. Pork chops used to be the dried-out dinner; this video is why they never need to be again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasoning",
+      "title": "Seasoning & Flavor",
+      "description": "Salt, spices, acid, and umami — the four levers of flavor, and how to pull them without a recipe.",
+      "lessons": [
+        {
+          "id": "salt",
+          "title": "Salt",
+          "description": "The most important ingredient in cooking — what it does, when to add it, and how much is enough.",
+          "duration": "52 min",
+          "videos": [
+            {
+              "title": "This 52 minute video will change how you think about Salt.",
+              "url": "https://www.youtube.com/watch?v=L3EHUgx-jIY",
+              "channel": "Ethan Chlebowski",
+              "duration": "52 min",
+              "youtube_id": "L3EHUgx-jIY",
+              "note": "Ethan's deep dive on salt: where it comes from, the seven properties every home cook should know, and why 'salt to taste' actually means something. It's the most thorough treatment of the subject that exists, and it's worth the full 52 minutes. The takeaway that changes your cooking — salt isn't just seasoning, it's the ingredient that makes other flavors perceptible, and learning to salt by taste beats measuring every time."
+            }
+          ]
+        },
+        {
+          "id": "spices-and-herbs",
+          "title": "Spices & Herbs",
+          "description": "How spices actually work, when to add them, and the few you need to build a real spice cabinet.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "The Beginner's Guide to Cooking with Spices (with Testing)",
+              "url": "https://www.youtube.com/watch?v=bsYzWK3cxOM",
+              "channel": "Ethan Chlebowski",
+              "duration": "20 min",
+              "youtube_id": "bsYzWK3cxOM",
+              "note": "Ethan covers the theory of spices — fat-soluble vs water-soluble, bloom in oil vs simmer — then tests the theories so you see and taste the difference. The bloom-your-spices-in-fat section is the habit that instantly upgrades curries, chili, and stir-fries. Also take his list of essential spices to start a cabinet with; it'll save you from buying eleven jars you use once."
+            }
+          ]
+        },
+        {
+          "id": "acid",
+          "title": "Acid",
+          "description": "The most underused flavor lever: lemon, vinegar, and wine — and what they do to a flat dish.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "How to Use Acids in Your Cooking | ATK Classes",
+              "url": "https://www.youtube.com/watch?v=UWcYrdtNvIM",
+              "channel": "America's Test Kitchen",
+              "duration": "20 min",
+              "youtube_id": "UWcYrdtNvIM",
+              "note": "Dan Souza — America's Test Kitchen's editor in chief — breaks down the science of cooking with acids: the difference between fresh citrus, vinegars, and wine, when to add each, and why a squeeze of lemon at the end wakes up a whole dish. The rule to take away: acid brightens and balances, and it's usually the missing ingredient when food tastes 'flat.' Taste your cooking with a lemon wedge in hand for a week and you'll never go back."
+            }
+          ]
+        },
+        {
+          "id": "umami",
+          "title": "Umami & the Fifth Taste",
+          "description": "The savory depth behind mushrooms, parmesan, soy sauce, and ripe tomatoes — and how to cook with it.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "What is Umami? Master the 5th Taste with Two Simple Recipes | Flavor Forward",
+              "url": "https://www.youtube.com/watch?v=Iv9u5qlHbSA",
+              "channel": "America's Test Kitchen",
+              "duration": "20 min",
+              "youtube_id": "Iv9u5qlHbSA",
+              "note": "ATK's Flavor Forward series has food writer Nik Sharma and test-kitchen host Lan Lam explain umami — what it is, where it lives (glutamates in aged, fermented, and slow-cooked foods) — then show two recipes built around it. The pairing idea is the takeaway: combine two umami ingredients that don't share sources, like mushrooms and soy, and the depth multiplies. This is the lesson that explains why your stock and searing lessons made food taste so good."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "food-safety",
+      "title": "Food Safety",
+      "description": "The rules that keep you and your guests from getting sick — straight from the people who train food handlers.",
+      "lessons": [
+        {
+          "id": "temperature-control",
+          "title": "Temperature Control & the Danger Zone",
+          "description": "Why bacteria love 40–140°F, and the cooling and holding rules that keep food out of it.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Basic Food Safety: Chapter 3 \"Temperature Control\" (English)",
+              "url": "https://www.youtube.com/watch?v=JpjfvDMsLmc",
+              "channel": "eFoodhandlers Inc.",
+              "duration": "13 min",
+              "youtube_id": "JpjfvDMsLmc",
+              "note": "A real chapter from eFoodhandlers, the ANSI-accredited company that certifies restaurant workers — the same training professional kitchens use. It covers the danger zone (40–140°F), how fast bacteria multiply, and the two-hour rule for leaving food out. Memorize the danger zone and the two-hour rule; those two numbers prevent more illness than any other piece of kitchen knowledge."
+            }
+          ]
+        },
+        {
+          "id": "cross-contamination",
+          "title": "Avoiding Cross-Contamination",
+          "description": "How raw meat juices spread bacteria to ready-to-eat food — and the cutting-board habits that stop it.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Basic Food Safety: Chapter 4 \"Avoiding Cross Contamination\" (English)",
+              "url": "https://www.youtube.com/watch?v=yiNTqUU-h6w",
+              "channel": "eFoodhandlers Inc.",
+              "duration": "13 min",
+              "youtube_id": "yiNTqUU-h6w",
+              "note": "The companion chapter from the same professional food-safety training: the four ways contamination spreads — food to food, hands, equipment, and surfaces — and how to break each chain. The practical rules to adopt today: one cutting board for raw meat and another for everything else, wash hands after touching raw poultry, and never let raw juices touch cooked food. This is the module that keeps your kitchen from ever being the reason someone gets sick."
+            }
+          ]
+        },
+        {
+          "id": "safe-cooking-temperatures",
+          "title": "Cooking to Safe Temperatures",
+          "description": "The numbers that mean 'done' — and why a thermometer beats every visual test in existence.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "The Importance of Cooking to a Safe Internal Temperature and How to Use a Food Thermometer",
+              "url": "https://www.youtube.com/watch?v=-2KkV2yFiN0",
+              "channel": "USDAFoodSafety",
+              "duration": "4 min",
+              "youtube_id": "-2KkV2yFiN0",
+              "note": "The USDA's own food-safety agency explains safe minimum internal temperatures (145°F for steaks and chops, 160°F for ground meat, 165°F for poultry) and shows how to use a thermometer correctly. You can't tell doneness by color or juices — only temperature. Buy a $15 instant-read thermometer; it's the one purchase that makes every protein lesson in this course safer and better."
+            }
+          ]
+        },
+        {
+          "id": "leftovers-and-storage",
+          "title": "Leftovers, Storage & Reheating",
+          "description": "Cool it fast, store it shallow, reheat it hot — the rules that make leftovers safe for days.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Leftover Safety",
+              "url": "https://www.youtube.com/watch?v=k58s8yr23oc",
+              "channel": "CES Warren",
+              "duration": "3 min",
+              "youtube_id": "k58s8yr23oc",
+              "note": "Cornell Cooperative Extension's food-safety lesson on leftovers: refrigerate within two hours, cool in shallow containers so heat escapes fast, keep 3–4 days max, and reheat until steaming hot throughout. Short and dense — the two-hour and 3-4-day numbers are the ones to remember. Combined with the meal-prep module, this is how you cook once and eat safely all week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meal-planning",
+      "title": "Meal Planning & Prep",
+      "description": "Set yourself up to cook well all week: mise en place, meal prep, a stocked pantry, and your final project.",
+      "lessons": [
+        {
+          "id": "mise-en-place",
+          "title": "Mise en Place",
+          "description": "The professional kitchen habit — 'everything in its place' — that makes home cooking calm instead of chaotic.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Learn to Cook Like a Pro: The Art of Mise en Place",
+              "url": "https://www.youtube.com/watch?v=ll2QRgNAdzc",
+              "channel": "ChefSteps",
+              "duration": "7 min",
+              "youtube_id": "ll2QRgNAdzc",
+              "note": "ChefSteps — the modernist cooking company founded by ex-Michelin-star chefs — explains mise en place: read the recipe, prep everything, organize your station before you turn on the heat. The reason it matters: once food is in the pan you have no time to chop; every pro habit is built on this one. Start tonight by prepping all your ingredients before you cook dinner, and feel the difference."
+            }
+          ]
+        },
+        {
+          "id": "meal-prep",
+          "title": "Meal Prep That Actually Sticks",
+          "description": "A realistic approach to cooking ahead — without the sad, identical containers of chicken and rice.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to 'Meal Prep'...if you hate Meal Prepping (like I do)",
+              "url": "https://www.youtube.com/watch?v=ZJe3yL7NHdA",
+              "channel": "Ethan Chlebowski",
+              "duration": "15 min",
+              "youtube_id": "ZJe3yL7NHdA",
+              "note": "Ethan's anti-meal-prep meal prep: instead of five identical containers, batch-cook versatile components — a protein, a starch, a sauce — and combine them differently each night. This is the philosophy that actually survives contact with real life, and it uses everything you learned about stocks, braises, and seasoning. Plan a Sunday component-cook this week; the leftovers rules from the food-safety module keep it safe."
+            }
+          ]
+        },
+        {
+          "id": "pantry-and-shopping",
+          "title": "Pantry & the Smart Grocery Shop",
+          "description": "The staples that let you cook without a recipe — and a shopping list built so you never buy what you already have.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "The Beginner's Guide to PANTRY ESSENTIALS + ORGANIZATION (w/ shopping list)",
+              "url": "https://www.youtube.com/watch?v=ylh9GnBYhfc",
+              "channel": "Ethan Chlebowski",
+              "duration": "17 min",
+              "youtube_id": "ylh9GnBYhfc",
+              "note": "Ethan builds a starter pantry from scratch: the oils, acids, spices, grains, and canned goods that make a complete meal possible on any given night — plus how to organize and what to buy first. Take the shopping list in this video to the store this week. A stocked pantry is what turns 'I have nothing to eat' into a twenty-minute dinner using the techniques you've learned."
+            }
+          ]
+        },
+        {
+          "id": "final-project",
+          "title": "Final Project: Cook a Complete Meal",
+          "description": "The capstone: how to structure your practice so you keep improving — then plan, shop, and cook a full meal of your own.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "How I would learn to cook if I could start over.",
+              "url": "https://www.youtube.com/watch?v=T8CK9aIqy20",
+              "channel": "Ethan Chlebowski",
+              "duration": "23 min",
+              "youtube_id": "T8CK9aIqy20",
+              "note": "Ethan's framework for how a complete beginner should actually build cooking skill — technique before recipes, a few core meals mastered deeply, and practice structured like a workout. This is your final project, assembled from everything in this course: plan a complete meal (protein + starch + vegetable + a sauce from the mother sauces module), write your mise en place list, shop from your pantry list, cook it with the methods you learned, and season it by taste. Then cook it again next week — repetition is how this course turns into ability."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

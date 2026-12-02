@@ -1,0 +1,762 @@
+{
+  "id": "learn-photography",
+  "title": "Learn Photography",
+  "tagline": "The single best YouTube video for every photography skill, sequenced into a real curriculum — from the exposure triangle to your first portfolio.",
+  "description": "Photography is learned with your eyes and your camera — and because so much of it is visual, the *right* video matters enormously. This is a complete beginner-to-intermediate course built the Skillz way: for every concept — exposure, metering, focus, composition, portraits, landscape, street, low light, flash, and editing — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one, and we mix channels freely: a landscape legend for manual mode, a wildlife photographer for ISO, the author of the definitive flash book for bounce light. You'll need any camera with manual controls (even a phone with a pro mode works for the early modules), a few hours a week, and a willingness to actually shoot — watching is only the first step. The course ends with a final project: a 10-photo portfolio of your own.",
+  "category": "photography",
+  "difficulty": "beginner",
+  "estimated_time": "20–25 hours",
+  "prerequisites": [],
+  "tags": ["photography", "camera", "beginner", "exposure", "composition", "portrait", "landscape", "street", "editing"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "How a camera works, what to buy, what a lens does, and which mode dial to use — everything before your first real shoot.",
+      "lessons": [
+        {
+          "id": "how-a-camera-works",
+          "title": "How a Camera Works",
+          "description": "The journey of light through the lens, aperture, and shutter to the sensor — the mental model every later lesson builds on.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Basic Photography Course: Part 1 (How a Camera Works)",
+              "url": "https://www.youtube.com/watch?v=iIU_yw8nm0Y",
+              "channel": "The Photo Show",
+              "duration": "9 min",
+              "youtube_id": "iIU_yw8nm0Y",
+              "note": "A real photography school's first lesson, covering the journey of light through the lens, aperture, and shutter to the sensor — with no jargon left unexplained. Watch for the lens and shutter sections; they give you the mental model everything else hangs on. No camera needed — just watch, twice if it feels dense."
+            }
+          ]
+        },
+        {
+          "id": "choosing-your-first-camera",
+          "title": "Choosing Your First Camera",
+          "description": "The two-question framework that actually matters when buying a camera — before you drown in brand comparisons.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "2 questions to ask before buying a camera",
+              "url": "https://www.youtube.com/watch?v=7J3KlROHWXw",
+              "channel": "Parker Photographic",
+              "duration": "14 min",
+              "youtube_id": "7J3KlROHWXw",
+              "note": "Ignore the camera-brand videos — this is the two-question framework that actually matters: what do you want to photograph, and how much do you want to spend? Answer those two honestly and the 'which camera' noise disappears. Do this before you buy anything, and treat gear as a tool for the photos you want, not a status symbol."
+            }
+          ]
+        },
+        {
+          "id": "lenses-explained",
+          "title": "Lenses Explained",
+          "description": "Focal length, aperture, zoom vs prime, and stabilisation — the lens knowledge that determines the look of every photo.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "LENS BASICS - A Beginners Guide to Camera Lenses | Photography Tips and Tutorial.",
+              "url": "https://www.youtube.com/watch?v=woYIB69_egI",
+              "channel": "Photo Genius",
+              "duration": "19 min",
+              "youtube_id": "woYIB69_egI",
+              "note": "The clearest lens primer we found: focal length, aperture, zoom vs prime, and image stabilisation in one pass. Focus on the focal-length section — that's what determines the look of every photo you'll take. Don't skip the stabilisation part either; it quietly matters more than most beginners think."
+            }
+          ]
+        },
+        {
+          "id": "camera-modes",
+          "title": "Camera Modes & the PASM Dial",
+          "description": "Auto, P, A, S, M — what each mode actually gives you, and why manual isn't always the best mode.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The Best Camera Mode Isn't Manual",
+              "url": "https://www.youtube.com/watch?v=BJhzi0mhOAw",
+              "channel": "Pierre T. Lambert",
+              "duration": "13 min",
+              "youtube_id": "BJhzi0mhOAw",
+              "note": "A working photographer's honest take on the PASM dial — and why manual isn't always the best mode. Learn what A (aperture priority) and S (shutter priority) actually give you, and when pros reach for each. This saves you from the beginner trap of fighting manual mode before you understand the trade-offs; you'll come back to manual with intent in Module 3."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "exposure-triangle",
+      "title": "The Exposure Triangle",
+      "description": "Aperture, shutter speed, and ISO — the three dials that control every photo, each taught by the channel that explains it best.",
+      "lessons": [
+        {
+          "id": "aperture-depth-of-field",
+          "title": "Aperture & Depth of Field",
+          "description": "What f-numbers mean and how aperture, focal length, and distance control how much of the photo is sharp.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Aperture & Depth of Field made EASY - Photography Course 5/10",
+              "url": "https://www.youtube.com/watch?v=EdxKl5np9KE",
+              "channel": "Chris Bray Photography",
+              "duration": "12 min",
+              "youtube_id": "EdxKl5np9KE",
+              "note": "Part of Chris Bray's famous free course, and the best aperture explanation we found — f-numbers, depth of field, and the three things that control blur (aperture, focal length, distance) all in one. The visual f-stop demonstrations are worth rewinding. Watch with your camera in your hands and change the aperture as he explains."
+            }
+          ]
+        },
+        {
+          "id": "shutter-speed",
+          "title": "Shutter Speed",
+          "description": "Freezing motion, blurring it on purpose, and the panning technique — with the clearest demos on YouTube.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Photography Tutorial: Shutter Speed Explained (Beginner Friendly)",
+              "url": "https://www.youtube.com/watch?v=Cqse6i2qWTU",
+              "channel": "Joshua Cripps",
+              "duration": "11 min",
+              "youtube_id": "Cqse6i2qWTU",
+              "note": "Cripps explains shutter speed with the clearest freeze-vs-blur demonstrations on YouTube, including how a slow shutter adds motion and emotion to a photo. Focus on the panning section — that's where most beginners get a 'wrong' photo that's actually a right idea. Afterwards, shoot the same moving subject at three different speeds to feel the difference."
+            }
+          ]
+        },
+        {
+          "id": "iso",
+          "title": "ISO & Noise",
+          "description": "What ISO actually does, when to raise it, and the Auto ISO strategy that field photographers use.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to PROPERLY SET YOUR ISO in the field for best image quality",
+              "url": "https://www.youtube.com/watch?v=svW8uYpEDrc",
+              "channel": "Simon d'Entremont",
+              "duration": "15 min",
+              "youtube_id": "svW8uYpEDrc",
+              "note": "A wildlife photographer who has to nail ISO in the field explains it better than any studio video: what ISO actually is, when to raise it, and the Auto ISO strategy pros use. The key insight: set ISO for the exposure you need, don't chase the lowest number. His side-by-side noise examples make the trade-off concrete."
+            }
+          ]
+        },
+        {
+          "id": "exposure-triangle-together",
+          "title": "The Exposure Triangle Together",
+          "description": "How aperture, shutter speed, and ISO work as one system — the light-bucket analogy that makes it click.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Understanding Exposure: The Exposure Triangle with Mark Wallace",
+              "url": "https://www.youtube.com/watch?v=3eVjUrY9a9c",
+              "channel": "Adorama",
+              "duration": "14 min",
+              "youtube_id": "3eVjUrY9a9c",
+              "note": "The most-watched exposure triangle video on YouTube — and deservedly so: Mark Wallace's light-bucket analogy makes aperture, shutter speed, and ISO click as one system. This is the lesson that ties the last three together. Watch it twice, then test yourself: predict what happens to the photo when you change each dial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-mode-metering-light",
+      "title": "Taking Control: Manual Mode, Metering & Light",
+      "description": "Shoot in manual, read what your camera's meter and histogram are telling you, and understand white balance and the quality of light.",
+      "lessons": [
+        {
+          "id": "manual-mode",
+          "title": "Manual Mode in the Field",
+          "description": "A landscape master using the exposure triangle in manual mode on real scenes, not diagrams.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Photography Explained | Manual Mode And Exposure Triangle",
+              "url": "https://www.youtube.com/watch?v=eo_o_YgpwE4",
+              "channel": "William Patino",
+              "duration": "12 min",
+              "youtube_id": "eo_o_YgpwE4",
+              "note": "A world-class landscape photographer walks through using the exposure triangle in manual mode in the field, with real scenes instead of diagrams. The 'set your ISO first, then aperture, then shutter' order he uses is the practical recipe you'll reuse every shoot. This is the video that turns the theory from Module 2 into muscle memory."
+            }
+          ]
+        },
+        {
+          "id": "metering-modes",
+          "title": "Metering Modes",
+          "description": "Evaluative, center-weighted, and spot metering — what your camera's light meter is actually doing, and why it's a guess.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "What Metering Modes ACTUALLY Do (and when to use each one)",
+              "url": "https://www.youtube.com/watch?v=0waR8f5CBiM",
+              "channel": "PhotographyExplained",
+              "duration": "11 min",
+              "youtube_id": "0waR8f5CBiM",
+              "note": "The clearest breakdown of what your camera's meter is actually doing — and why it's guessing, not measuring. Evaluative, center-weighted, and spot metering, each matched to the scene it's built for. The 'meter assumes mid-grey' insight explains half of all beginner exposure problems; you'll stop being confused by photos that come out too dark or too bright."
+            }
+          ]
+        },
+        {
+          "id": "histogram",
+          "title": "Reading the Histogram",
+          "description": "The graph that tells you if an exposure is right — and how to stop relying on how the screen looks.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Read a Histogram | Adobe Photography Basics",
+              "url": "https://www.youtube.com/watch?v=OOuyKIafLEo",
+              "channel": "Adobe",
+              "duration": "4 min",
+              "youtube_id": "OOuyKIafLEo",
+              "note": "Adobe's own histogram primer: how to read the graph and why a 'squashed left' shape means underexposure while a 'squashed right' means blown highlights. Short enough to rewatch on your phone before every shoot until it's automatic. Turn your camera's histogram on this week and check it after every shot."
+            }
+          ]
+        },
+        {
+          "id": "white-balance",
+          "title": "White Balance & Colour Temperature",
+          "description": "Why white objects look blue under tungsten and orange under shade — and how Kelvin and presets fix it.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Understanding White Balance | Mark Wallace",
+              "url": "https://www.youtube.com/watch?v=bjA0Zqs5KRY",
+              "channel": "Adorama",
+              "duration": "8 min",
+              "youtube_id": "bjA0Zqs5KRY",
+              "note": "Mark Wallace demystifies colour temperature and why white balance exists, with the classic candlelight-vs-sunlight comparison. The practical takeaway: shoot RAW, set a sensible white balance in camera, and fix the rest in editing — this video explains exactly why that workflow works. Watch the Kelvin section twice; it's the part everyone forgets."
+            }
+          ]
+        },
+        {
+          "id": "quality-of-light",
+          "title": "The Quality of Light",
+          "description": "Hard vs soft light and the size-of-source rule — the single most important visual concept in photography.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "😬 Most photographers get this WRONG! 😬 Hard vs Soft Light Explained Super Easy!",
+              "url": "https://www.youtube.com/watch?v=dc6y_VhxTT8",
+              "channel": "Vanessa Joy",
+              "duration": "10 min",
+              "youtube_id": "dc6y_VhxTT8",
+              "note": "The single most important thing in photography is light — and this video explains why hard and soft light look different, using real side-by-side portraits. The size-of-source rule (bigger source = softer light) explains window light, overcast days, and studio softboxes all at once. Start noticing hard vs soft light everywhere you walk this week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "focus",
+      "title": "Focus",
+      "description": "Autofocus modes, back-button focus, and where to focus for maximum sharpness — the quiet skills that separate sharp photos from soft ones.",
+      "lessons": [
+        {
+          "id": "autofocus-modes",
+          "title": "Autofocus Modes",
+          "description": "Single vs continuous vs hybrid autofocus, and which mode belongs to which kind of subject.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Camera Focus Modes: Which One Should You Use?",
+              "url": "https://www.youtube.com/watch?v=gBKkCtl-W3M",
+              "channel": "Nate Torres",
+              "duration": "14 min",
+              "youtube_id": "gBKkCtl-W3M",
+              "note": "The complete autofocus map: single, continuous, and hybrid focus, and which to use for portraits, sports, and landscapes. The decision rule at the end — match the mode to whether your subject moves — is the whole lesson. Set your camera up while you watch so the mode names match your dial."
+            }
+          ]
+        },
+        {
+          "id": "back-button-focus",
+          "title": "Back-Button Focus",
+          "description": "Moving autofocus off the shutter button — the small habit that removes a whole class of missed shots.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Back-Button Focus: Overrated or Essential? | Ask David Bergman",
+              "url": "https://www.youtube.com/watch?v=fHNX4jeTvYs",
+              "channel": "Adorama",
+              "duration": "8 min",
+              "youtube_id": "fHNX4jeTvYs",
+              "note": "David Bergman makes the case for moving autofocus off the shutter button onto the back of the camera — the habit that lets you focus once and recompose freely without the camera re-focusing when you press the shutter. The 'why' is the value here: it's a small change that eliminates a huge class of frustrating near-misses."
+            }
+          ]
+        },
+        {
+          "id": "where-to-focus",
+          "title": "Where to Focus: Hyperfocal Distance",
+          "description": "The landscape photographer's focus trick — sharp from your feet to the horizon without the math.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "WHERE TO FOCUS in Landscape Photography | HYPERFOCAL DISTANCE Explained",
+              "url": "https://www.youtube.com/watch?v=n0uMnU1Jpf0",
+              "channel": "Outdoor Photography School",
+              "duration": "15 min",
+              "youtube_id": "n0uMnU1Jpf0",
+              "note": "Where to focus so everything from your feet to the horizon is sharp — hyperfocal distance without the math. The outdoor scenes make it concrete: focus about a third of the way into the scene, or use your lens's distance scale. This is the landscape photographer's sharpness secret, and it applies to any deep scene."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "composition",
+      "title": "Composition",
+      "description": "The visual grammar of a great photo: fundamentals, the rule of thirds, leading lines, and learning to simplify.",
+      "lessons": [
+        {
+          "id": "composition-fundamentals",
+          "title": "Composition Fundamentals",
+          "description": "What composition actually is, and the vocabulary — frame, subject, negative space — you'll use forever.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Composition in Photography: Let's start here",
+              "url": "https://www.youtube.com/watch?v=I1oPZO91mtw",
+              "channel": "The Art of Photography",
+              "duration": "9 min",
+              "youtube_id": "I1oPZO91mtw",
+              "note": "Ted Forbes starts composition from first principles: what composition actually is, and the vocabulary (frame, subject, negative space) you'll use forever. This isn't a list of rules — it's the foundation for understanding every rule that follows. Afterwards, look at ten photos you love and describe their composition in his terms."
+            }
+          ]
+        },
+        {
+          "id": "rule-of-thirds",
+          "title": "The Rule of Thirds",
+          "description": "Why placing the subject off-center usually works — and when to break the rule on purpose.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Start Taking BETTER PHOTOS TODAY! The Rule of Thirds - Photography Composition Tutorial",
+              "url": "https://www.youtube.com/watch?v=IpEuYp4_iSg",
+              "channel": "Joshua Cripps",
+              "duration": "15 min",
+              "youtube_id": "IpEuYp4_iSg",
+              "note": "The rule of thirds done right: why placing the subject off-center usually works, with before/after examples in real scenes. Critically, Cripps also shows when to break it — the video's ending is the part most tutorials skip. Turn on your camera's grid overlay and compose ten shots on the thirds this week."
+            }
+          ]
+        },
+        {
+          "id": "leading-lines",
+          "title": "Leading Lines & Framing",
+          "description": "How to spot the lines in a scene — roads, fences, shadows, architecture — and aim them at your subject.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Leading Lines Photography: The BEGINNER'S Guide + Tutorial",
+              "url": "https://www.youtube.com/watch?v=qabSz8YREW0",
+              "channel": "Nate Torres",
+              "duration": "16 min",
+              "youtube_id": "qabSz8YREW0",
+              "note": "The most practical leading-lines tutorial we found: how to spot lines (roads, fences, shadows, architecture) and aim them at your subject. The city and landscape examples teach you to see lines before you even lift the camera. The 'look for lines everywhere' challenge at the end is your homework."
+            }
+          ]
+        },
+        {
+          "id": "simplification",
+          "title": "Simplification & Negative Space",
+          "description": "The one habit that improves photos faster than any other: removing elements instead of adding them.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Photography Composition :: Simplification and Negative Space",
+              "url": "https://www.youtube.com/watch?v=lKc-0QEbZbo",
+              "channel": "The Art of Photography",
+              "duration": "14 min",
+              "youtube_id": "lKc-0QEbZbo",
+              "note": "One of the best composition videos ever made: why 'less is more' and how negative space makes a subject stronger. Ted Forbes shows real photographs that get better as they get simpler. After this lesson you'll start deleting elements from your frame instead of adding them — that single habit improves photos faster than any other."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portraits",
+      "title": "Portraits",
+      "description": "Natural light, posing, lighting patterns, and the one-light setups that make portraits look intentional.",
+      "lessons": [
+        {
+          "id": "natural-light-portraits",
+          "title": "Natural Light Portraits",
+          "description": "A real-world session in window light, open shade, and golden hour — move the subject, not the settings.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "10 Natural Light Portrait Tips in One Take",
+              "url": "https://www.youtube.com/watch?v=OwMzOxAKJEk",
+              "channel": "B&H Photo Video Pro Audio",
+              "duration": "8 min",
+              "youtube_id": "OwMzOxAKJEk",
+              "note": "A one-take, real-world natural light portrait session from B&H: positioning your subject relative to the light, window light, open shade, and golden hour — shot on accessible gear. The consistent message: move the subject (or yourself), not the settings. Short enough to watch twice and then apply on a willing friend."
+            }
+          ]
+        },
+        {
+          "id": "portrait-posing",
+          "title": "Portrait Posing",
+          "description": "Ten professional poses for men and women, and the posing principles you can reuse for the rest of your life.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "10 Portrait Poses for Men & Women from Pro Photographer Karl Taylor",
+              "url": "https://www.youtube.com/watch?v=4IDMmso1ef8",
+              "channel": "Visual Education",
+              "duration": "10 min",
+              "youtube_id": "4IDMmso1ef8",
+              "note": "Ten professional poses for men and women, demonstrated live by a pro whose teaching is famously clear. The core ideas — angle the shoulders, shift weight to the back foot, let hands break the body line — give you a pose vocabulary you'll reuse forever. Practise with a friend: each pose takes thirty seconds to try."
+            }
+          ]
+        },
+        {
+          "id": "portrait-lighting-patterns",
+          "title": "Portrait Lighting Patterns",
+          "description": "Butterfly, loop, Rembrandt, split, and broad/short light — the shadow patterns every portrait photographer uses.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "5 Lighting Patterns Every Photographer Should Learn!",
+              "url": "https://www.youtube.com/watch?v=AyDNxia8GYw",
+              "channel": "MagMod",
+              "duration": "11 min",
+              "youtube_id": "AyDNxia8GYw",
+              "note": "The five classic portrait lighting patterns — butterfly, loop, Rembrandt, split, and broad/short — shown with diagrams and real photos so you can see exactly where the shadow falls. Learn to recognise each pattern in photos you admire, then recreate them with any single light source, even window light."
+            }
+          ]
+        },
+        {
+          "id": "one-light-portraits",
+          "title": "One-Light Portrait Setups",
+          "description": "Gavin Hoey's 'three places to put one light' framework — a single flash becomes an entire portrait studio.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "How ONE Flash Can Help You Master Portrait Lighting | Take & Make Great Photography with Gavin Hoey",
+              "url": "https://www.youtube.com/watch?v=E8Er3TaZg7w",
+              "channel": "Adorama",
+              "duration": "16 min",
+              "youtube_id": "E8Er3TaZg7w",
+              "note": "Gavin Hoey's 'three places to put one light' framework — in front, to the side, behind — turns a single flash into an entire portrait studio. Watch for how he changes the mood by moving one light, and how modifiers soften it. This is the bridge between the natural light portraits you just shot and the flash module later in the course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "landscape",
+      "title": "Landscape",
+      "description": "Scouting, composition, exposure, and filters — how the best landscape photographers turn a scene into a photograph.",
+      "lessons": [
+        {
+          "id": "landscape-fundamentals",
+          "title": "Landscape Photography Fundamentals",
+          "description": "A full landscape session with one of the most-watched landscape photographers on YouTube — the thinking behind each frame.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "A Landscape Photography Tutorial",
+              "url": "https://www.youtube.com/watch?v=k7WL02EhEUU",
+              "channel": "Thomas Heaton",
+              "duration": "20 min",
+              "youtube_id": "k7WL02EhEUU",
+              "note": "Thomas Heaton, one of the most-watched landscape photographers on YouTube, teaches a full landscape session: scouting, light, composition, and the decisions behind each frame. His focus on *conditions* — waiting for the right light rather than the right scene — is the real lesson. He shoots in real time, so you see the thinking, not just the result."
+            }
+          ]
+        },
+        {
+          "id": "landscape-composition",
+          "title": "Landscape Composition: Get Low",
+          "description": "The best composition advice Mark Denney ever received — and the before/after frames that prove it.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "The Best COMPOSITION Advice I've EVER HEARD!! Landscape Photography",
+              "url": "https://www.youtube.com/watch?v=xS3PIZGvk_8",
+              "channel": "Mark Denney",
+              "duration": "16 min",
+              "youtube_id": "xS3PIZGvk_8",
+              "note": "The best composition advice Denney ever received — get low — demonstrated with before/after frames that are genuinely startling. The broader lesson: composition is viewpoint, and changing your camera's height changes the entire photo. Bring a camera outside and photograph the same scene from three heights: knee, chest, and overhead."
+            }
+          ]
+        },
+        {
+          "id": "exposure-outdoors",
+          "title": "Mastering Exposure Outdoors",
+          "description": "A landscape master's complete exposure workflow: reading the light, using the histogram in the field, and handling bright skies.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "MASTERING EXPOSURE | A Landscape Photography Tutorial",
+              "url": "https://www.youtube.com/watch?v=Av-WDSJsxyY",
+              "channel": "Nigel Danson",
+              "duration": "23 min",
+              "youtube_id": "Av-WDSJsxyY",
+              "note": "A landscape master's complete exposure workflow outdoors: reading the light, using the histogram in the field, and handling bright skies with exposure bracketing. Danson's slow, calm teaching style makes complex scenes feel manageable. The 'expose for the highlights, recover the shadows' principle is the one to remember."
+            }
+          ]
+        },
+        {
+          "id": "filters",
+          "title": "Filters: Polarizer, ND & GND",
+          "description": "The three filters that matter for landscape — what each does, when it earns its place in your bag, and when it doesn't.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "How to Use a Polarizing filter, an ND filter and a GND filter | Step by Step Tutorial",
+              "url": "https://www.youtube.com/watch?v=cuQT2CnKyIk",
+              "channel": "PhotoPills",
+              "duration": "14 min",
+              "youtube_id": "cuQT2CnKyIk",
+              "note": "PhotoPills, the planning-app company, explains the three filters that matter for landscape: polarizer (kills glare, deepens skies), ND (long exposures in daylight), and graduated ND (bright skies). Real scenes show exactly when each earns its place in your bag. You can shoot landscapes for a year without filters — but this is how to know when to finally buy one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "street",
+      "title": "Street Photography",
+      "description": "The mentality, the technique, and the night version — photographing strangers honestly and without fear.",
+      "lessons": [
+        {
+          "id": "street-mentality",
+          "title": "The Street Photography Mentality",
+          "description": "Sean Tucker on the mindset that makes street photography work — empathy, honesty, and the decisive moment.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Street Photography: Practical Advice for a Good Mentality",
+              "url": "https://www.youtube.com/watch?v=2e8whtt8I5I",
+              "channel": "Sean Tucker",
+              "duration": "15 min",
+              "youtube_id": "2e8whtt8I5I",
+              "note": "Sean Tucker, the philosopher of street photography, on the mindset that makes it work: photographing strangers honestly, handling rejection, and why the 'decisive moment' is really about empathy. Watch this before you worry about gear or settings — the mentality is the skill. It will change how you walk down a street."
+            }
+          ]
+        },
+        {
+          "id": "street-without-fear",
+          "title": "Street Photography Without Fear",
+          "description": "Seven practical tips for photographing people on the street — approach, eye contact, smiling, and knowing when to walk away.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "7 Street Photography Tips - How to Photograph Without Fear",
+              "url": "https://www.youtube.com/watch?v=VhasHA4bxd4",
+              "channel": "Peter Forsgård",
+              "duration": "14 min",
+              "youtube_id": "VhasHA4bxd4",
+              "note": "Seven practical tips for photographing people on the street without feeling like a creep — approach, eye contact, smiling, and knowing when to walk away. The reframe — that fear is the barrier, not the subject — is the takeaway. Shoot one session this week with his tips in mind; even five keepers is a win."
+            }
+          ]
+        },
+        {
+          "id": "night-street",
+          "title": "Night Street Photography",
+          "description": "Street photography after dark: low-light settings, working with neon and storefront light, and the night edit.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Night Street Photography for Beginners (Settings, Light & Editing)",
+              "url": "https://www.youtube.com/watch?v=w1mWkjSHbIw",
+              "channel": "Eren Sarigul",
+              "duration": "16 min",
+              "youtube_id": "w1mWkjSHbIw",
+              "note": "Street photography after dark: settings for low light, working with neon and storefront light instead of fighting it, and editing for the night look. Sarigul shoots in real cities with real chaos, which is exactly your classroom. This bridges street and the low-light module that follows — the same skills, harsher conditions."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "low-light-night",
+      "title": "Low Light & Night",
+      "description": "Sunset to night, long exposures, and the night sky — how to keep shooting after the sun goes down.",
+      "lessons": [
+        {
+          "id": "low-light-basics",
+          "title": "Low Light Basics: Sunset to Night",
+          "description": "What actually changes on your camera as the light drops, and the tripod-vs-handheld decision.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "SUNSET THROUGH TO NIGHT PHOTOGRAPHY - low light photography tips for beginners",
+              "url": "https://www.youtube.com/watch?v=h6wBmFzdY4U",
+              "channel": "Photo Genius",
+              "duration": "14 min",
+              "youtube_id": "h6wBmFzdY4U",
+              "note": "Sunset through to full night in one session: when the light drops, what actually changes on your camera, and the tripod-vs-handheld decision. The sequence — shoot the sunset, then the blue hour, then the dark — shows how to get a whole evening of photos instead of packing up early. The 'shutter speed is your friend in low light' section is the key."
+            }
+          ]
+        },
+        {
+          "id": "long-exposure",
+          "title": "Long Exposure",
+          "description": "Water, traffic, and light trails — the complete long-exposure workflow, from ND filter math to the final shot.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "How to Photograph Waterfalls - A comprehensive Photography Tutorial",
+              "url": "https://www.youtube.com/watch?v=HZYXdLRuRI8",
+              "channel": "Gary Gough",
+              "duration": "18 min",
+              "youtube_id": "HZYXdLRuRI8",
+              "note": "The comprehensive long-exposure tutorial: water, traffic, and light trails, with the ND filter math and the workflow (compose, focus, then filter). Gary Gough's behind-the-lens filming shows you the whole setup, not just the result. Find any moving water — a fountain counts — and shoot a 2-second and a 10-second exposure to feel the difference."
+            }
+          ]
+        },
+        {
+          "id": "night-sky",
+          "title": "The Night Sky: Milky Way Basics",
+          "description": "Planning, settings, focusing on stars in the dark, and editing — the ambitious finale of the low-light module.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "Milky Way Photography Tutorial - The COMPLETE Guide for Beginners",
+              "url": "https://www.youtube.com/watch?v=IzBiWCPLw4A",
+              "channel": "Photography Life",
+              "duration": "30 min",
+              "youtube_id": "IzBiWCPLw4A",
+              "note": "Photography Life's complete night-sky guide: planning when the Milky Way is visible, the wide-aperture settings, focusing on stars in the dark, and editing the final image. The rule for exposure length prevents star trails, and the focus-at-night section solves the problem that trips everyone up. Find dark skies and give it a real try."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": "Flash",
+      "description": "Bounce flash, off-camera flash, and balancing flash with ambient light — from the definitive teachers of each.",
+      "lessons": [
+        {
+          "id": "bounce-flash",
+          "title": "On-Camera Bounce Flash",
+          "description": "The definitive bounce flash tutorial, from the photographer who wrote the book on it.",
+          "duration": "38 min",
+          "videos": [
+            {
+              "title": "On-camera bounce flash tutorial",
+              "url": "https://www.youtube.com/watch?v=V5iCy6OK0rc",
+              "channel": "Neil van Niekerk",
+              "duration": "38 min",
+              "youtube_id": "V5iCy6OK0rc",
+              "note": "The definitive on-camera bounce flash tutorial, from the photographer who wrote the book on it. It's a condensed workshop: why direct flash looks terrible, how to bounce off ceilings and walls, and how to balance flash with ambient light. Long, so watch it in two sittings — but this is the single highest-value flash video on YouTube."
+            }
+          ]
+        },
+        {
+          "id": "off-camera-flash",
+          "title": "Off-Camera Flash for Beginners",
+          "description": "Your first off-camera setup — gear, trigger, placement, and starting settings — without breaking the bank.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Off-Camera Flash for Beginners | Budget-Friendly One-Light Portrait Setup",
+              "url": "https://www.youtube.com/watch?v=cGtyrBoDpsc",
+              "channel": "Ed Verosky",
+              "duration": "16 min",
+              "youtube_id": "cGtyrBoDpsc",
+              "note": "Ed Verosky built his career teaching flash to beginners, and this is the clearest off-camera setup guide: gear, trigger, placing the flash, and starting settings — all on a budget. The 'one light, one position, learn it' advice is deliberate: mastery comes from learning one setup cold before adding more."
+            }
+          ]
+        },
+        {
+          "id": "flash-ambient-balance",
+          "title": "Balancing Flash with Ambient Light",
+          "description": "The core flash skill: expose the background with your camera, then add flash to light the subject.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Balancing Flash with Low Ambient Light: Take and Make Great Photography with Gavin Hoey: AdoramaTV",
+              "url": "https://www.youtube.com/watch?v=ywShIOcqLBU",
+              "channel": "Adorama",
+              "duration": "20 min",
+              "youtube_id": "ywShIOcqLBU",
+              "note": "Gavin Hoey demonstrates the core flash skill: expose the background with your camera, then add flash to light the subject. Three real setups — indoor, outdoor, and night — make the concept stick. The mental model 'shutter speed controls the background, flash power controls the subject' is the whole game; write it down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editing-portfolio",
+      "title": "Editing & Your Portfolio",
+      "description": "RAW vs JPEG, Lightroom, colour grading, black and white, and the final project: a 10-photo portfolio of your own.",
+      "lessons": [
+        {
+          "id": "raw-vs-jpeg",
+          "title": "RAW vs JPEG",
+          "description": "Why RAW exists, what the camera does when it bakes a JPEG, and the recovery test that shows the difference.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "RAW vs JPEG: The Real Truth",
+              "url": "https://www.youtube.com/watch?v=oTpaVomQHXs",
+              "channel": "steeletraining",
+              "duration": "14 min",
+              "youtube_id": "oTpaVomQHXs",
+              "note": "Why RAW exists, what the camera does when it bakes a JPEG, and the real-world recovery test — blown highlights, wrong white balance — that shows the difference. After this video you'll switch to RAW+JPEG and never look back, and you'll understand why every later editing lesson assumes RAW."
+            }
+          ]
+        },
+        {
+          "id": "lightroom-basics",
+          "title": "Lightroom Basics: The Develop Module",
+          "description": "The complete Lightroom Classic editing walkthrough — import, tone, colour, sharpening, and export — in one sitting.",
+          "duration": "47 min",
+          "videos": [
+            {
+              "title": "THE BEST Lightroom Develop Module Tutorial For Beginners - Complete Guide",
+              "url": "https://www.youtube.com/watch?v=UiHSQArfoNk",
+              "channel": "Mike Wardynski",
+              "duration": "47 min",
+              "youtube_id": "UiHSQArfoNk",
+              "note": "The complete Lightroom Classic develop-module walkthrough: import, the basic panel, tone curve, colour, sharpening, and export. It's nearly an hour, so follow along with your own photos and pause after each panel. The order of operations he teaches — exposure, contrast, colour, detail — is the workflow you'll use for every image from here on."
+            }
+          ]
+        },
+        {
+          "id": "colour-style",
+          "title": "Editing Colour & Finding Your Style",
+          "description": "Colour grading as taste, not technique — HSL, split toning, and finding your own look instead of copying presets.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to Edit Colour and Create your own Style",
+              "url": "https://www.youtube.com/watch?v=xnFuvnCJduM",
+              "channel": "Sean Tucker",
+              "duration": "12 min",
+              "youtube_id": "xnFuvnCJduM",
+              "note": "Sean Tucker teaches colour grading as *taste*, not technique: how to use the HSL and split-toning panels to push photos toward a mood, and how to find your own look instead of copying presets. The 'start from the feeling you want' advice is what separates editors from preset users. Re-edit your five favourite photos from this course with his method."
+            }
+          ]
+        },
+        {
+          "id": "black-and-white",
+          "title": "Black & White Conversion",
+          "description": "The most-watched black-and-white conversion tutorial — and why a great B&W is a deliberate choice, not a filter.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How I create Dramatic Black and White images for Instagram",
+              "url": "https://www.youtube.com/watch?v=c6atbz0mEl8",
+              "channel": "Sean Tucker",
+              "duration": "13 min",
+              "youtube_id": "c6atbz0mEl8",
+              "note": "The most-watched black-and-white conversion tutorial on YouTube, and it deserves it: converting, adjusting contrast, and — the key part — using the luminance sliders to control which tones dominate. The before/after examples show why a great B&W is a deliberate choice, not a filter. Convert one of your night or street shots this week."
+            }
+          ]
+        },
+        {
+          "id": "final-project-portfolio",
+          "title": "Final Project: Build Your Portfolio",
+          "description": "The capstone: how a working professional edits down a body of work — then go shoot a 10-photo series of your own.",
+          "duration": "46 min",
+          "videos": [
+            {
+              "title": "How To Build A Better Photography Portfolio",
+              "url": "https://www.youtube.com/watch?v=wv7n3rvV25M",
+              "channel": "BYU Photo",
+              "duration": "46 min",
+              "youtube_id": "wv7n3rvV25M",
+              "note": "A working professional (BYU's Jaren Wilkey) walks through building a real portfolio: picking your strongest 10–15 images, sequencing them, and the edit-to-kill philosophy. This is your final project: shoot a 10-photo series on any theme from this course that you love, edit it with the last four lessons, and assemble it using his criteria."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

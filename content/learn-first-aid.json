@@ -1,0 +1,731 @@
+{
+  "id": "learn-first-aid",
+  "title": "Learn First Aid",
+  "tagline": "The single best video for every life-saving skill, sequenced into a real emergency-response curriculum.",
+  "description": "First aid is the one skill where the right video genuinely matters: the difference between a clear, current, guideline-accurate demonstration and a confident-sounding mistake is a life. So this course breaks the usual 'most popular' rule even harder than usual — nearly every pick comes from the organizations that actually set and teach the guidelines: St John Ambulance, the American Heart Association, the American Red Cross, the British Red Cross, and the American College of Surgeons' Stop the Bleed program. We chose each video because it is the clearest, most current, most authoritative treatment of its specific skill, not because it's famous or part of a series — and we mixed channels freely to get the best of each. You'll move from the primary survey and recovery position through adult, child and infant CPR, AED use, choking, severe bleeding and tourniquets, burns, fractures, head and spinal injuries, shock, heart attack, stroke, seizures, diabetic emergencies and anaphylaxis — and finish knowing how to stock and use a first aid kit. Every video is annotated with what to focus on and why it's the one. Two things to know up front: emergency numbers differ by country (the UK videos say 999/112, the US videos say 911 — use yours), and this is education, not certification. Watch it, practice the steps on a cushion or training dummy, and then take a hands-on course from the Red Cross, St John Ambulance, or the AHA so the skills live in your muscles, not just your memory.",
+  "category": "first-aid",
+  "difficulty": "beginner",
+  "estimated_time": "5–8 hours",
+  "prerequisites": [],
+  "tags": ["first aid", "cpr", "aed", "emergency", "health", "safety", "choking", "bleeding", "burns", "anaphylaxis", "beginner"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Emergency Response Fundamentals",
+      "description": "How to approach any emergency: check for danger, run the primary survey, protect an airway, and know the gear in your first aid kit.",
+      "lessons": [
+        {
+          "id": "primary-survey",
+          "title": "The Primary Survey (DR ABC)",
+          "description": "The five checks that decide everything else: Danger, Response, Airway, Breathing, Circulation. This is the universal first 60 seconds.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "How to do the Primary Survey - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=ea1RJUOiNfQ",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "ea1RJUOiNfQ",
+              "note": "The single most important first aid skill, taught by the UK's national first aid charity. Focus on the DR ABC order — Danger, Response, Airway, Breathing, Circulation — and why you check danger before touching anyone. This one sequence is what every other lesson in the course plugs into, so re-watch it until the order is automatic. Note: it says 999/112; use your local emergency number."
+            }
+          ]
+        },
+        {
+          "id": "recovery-position",
+          "title": "The Recovery Position",
+          "description": "Roll an unresponsive but breathing casualty onto their side so their airway stays clear — the position that buys time until help arrives.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "The Recovery Position - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=GmqXqwSV3bo",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "GmqXqwSV3bo",
+              "note": "Covers the full roll in slow, copyable steps, plus the crucial caveat: don't move someone with a suspected spinal or head injury unless you must. Practice the hand-and-knee geometry on a willing friend until you can do it without thinking. The tilt of the head and the top leg as a prop are the details most people get wrong."
+            }
+          ]
+        },
+        {
+          "id": "basic-life-support",
+          "title": "Basic Life Support: The Big Picture",
+          "description": "A quick animated overview of the whole life-support chain — survey, CPR, AED — before you learn each piece in depth.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Basic Life Support - Animated",
+              "url": "https://www.youtube.com/watch?v=Mlp5dRIJk4M",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "Mlp5dRIJk4M",
+              "note": "A fast map of everything you're about to learn in the next three modules. Watch it once now to get the shape of the whole thing, and once more after you finish the CPR and AED lessons — it lands differently the second time. Don't worry about memorizing anything here; it's an orientation, not a drill."
+            }
+          ]
+        },
+        {
+          "id": "first-aid-kit",
+          "title": "Your First Aid Kit & How to Use It",
+          "description": "What belongs in a kit — and more importantly, what each item is actually for and how to use it without hesitation.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Use your First Aid Kit & Contents - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=gn6xt1ca8A0",
+              "channel": "St John Ambulance",
+              "duration": "5 min",
+              "youtube_id": "gn6xt1ca8A0",
+              "note": "The best kit video because it teaches use, not just a shopping list — dressing vs bandage, when to reach for which item, and how a dressing actually goes on. After watching, open your own kit and handle every item so nothing is unfamiliar in a crisis. A kit you've never opened is decoration; this makes it a tool."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adult-cpr",
+      "title": "CPR for Adults",
+      "description": "Push hard, push fast, don't stop. The full sequence, hands-only CPR, compression quality, and the AED that does the shocking.",
+      "lessons": [
+        {
+          "id": "adult-cpr-full",
+          "title": "Adult CPR: The Full Sequence",
+          "description": "Compressions and rescue breaths, 30:2 — the complete adult CPR sequence from recognition to handover.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to do CPR on an Adult - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=BQNNOh8c8ks",
+              "channel": "St John Ambulance",
+              "duration": "4 min",
+              "youtube_id": "BQNNOh8c8ks",
+              "note": "The clearest full CPR demonstration on the internet: position, depth, rate, the 30:2 ratio, and the two-rescuer swap. Focus on the hand placement (centre of the chest) and locking your elbows so you push from your body weight. If you only watch one video in this course, make it this one — then practice the rhythm to a 100–120 bpm beat like Stayin' Alive."
+            }
+          ]
+        },
+        {
+          "id": "hands-only-cpr",
+          "title": "Hands-Only CPR",
+          "description": "If you're untrained or unsure about breaths, chest compressions alone still save lives. Two steps, no mouth-to-mouth.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Hands-Only CPR Instructional Video",
+              "url": "https://www.youtube.com/watch?v=M4ACYp75mjU",
+              "channel": "American Heart Association",
+              "duration": "2 min",
+              "youtube_id": "M4ACYp75mjU",
+              "note": "From the American Heart Association, the organization that sets US resuscitation guidelines — the definitive word on compression-only CPR. Two steps: call 911 (or your local number) and push hard and fast in the centre of the chest. The key message: any CPR is far better than no CPR, so don't let fear of breaths stop you from acting."
+            }
+          ]
+        },
+        {
+          "id": "compression-quality",
+          "title": "Compression-Only CPR: Depth, Rate & Quality",
+          "description": "The difference between effective compressions and going through the motions — depth, rate, and letting the chest recoil.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "How to do Compression-Only CPR",
+              "url": "https://www.youtube.com/watch?v=VZqG-tcZvfE",
+              "channel": "American Red Cross",
+              "duration": "2 min",
+              "youtube_id": "VZqG-tcZvfE",
+              "note": "The American Red Cross version of hands-only CPR, worth watching because it emphasizes quality over just presence — push at least 2 inches deep, at 100–120 beats per minute, and let the chest fully rise between pushes. Treat this as the 'how good are your compressions' lesson on top of the last one. High-quality compressions are what actually move blood."
+            }
+          ]
+        },
+        {
+          "id": "using-an-aed",
+          "title": "Using an AED (Defibrillator)",
+          "description": "The machine that talks you through restarting a heart. Pad placement, voice prompts, and when to stand clear.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Use a Defibrillator (AED) - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=UFvL7wTFzl0",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "UFvL7wTFzl0",
+              "note": "Demystifies the AED: you switch it on and it talks you through everything — pad placement, analysis, and the shock. The rule to engrave: no one touches the casualty while the AED analyzes or delivers a shock. Watch for the adult pad positions (upper-right chest, lower-left side), then see the next video for the same steps in a US context."
+            },
+            {
+              "title": "How to Use an AED on an Adult",
+              "url": "https://www.youtube.com/watch?v=in8j2Q2z3HE",
+              "channel": "American Red Cross",
+              "duration": "3 min",
+              "youtube_id": "in8j2Q2z3HE",
+              "note": "The American Red Cross version, included so you see the identical skill taught under 911 rather than 999/112. Note it's the same sequence everywhere — the AED itself is designed to be foolproof. The takeaway that ties both videos together: continue CPR immediately after each shock, and don't stop until help arrives or the person starts breathing normally."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "child-infant-cpr",
+      "title": "CPR for Children & Babies",
+      "description": "Smaller bodies, different technique: five initial rescue breaths, gentler compressions, and the two-finger method for infants.",
+      "lessons": [
+        {
+          "id": "child-cpr",
+          "title": "Child CPR (Age 1 to Puberty)",
+          "description": "How child CPR differs from adult CPR — the five rescue breaths first, then one- or two-handed compressions.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to do Child CPR - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=0aV9NS0ogiM",
+              "channel": "St John Ambulance",
+              "duration": "4 min",
+              "youtube_id": "0aV9NS0ogiM",
+              "note": "The key difference from adult CPR: give five rescue breaths before starting compressions, because a child's cardiac arrest is usually a breathing problem first. Watch how compression depth scales down (about one-third of chest depth) and when to use one hand instead of two. If the child is small enough to be covered by your hand, the lesson still applies — scale force to size."
+            }
+          ]
+        },
+        {
+          "id": "baby-cpr",
+          "title": "Baby CPR (Under 1 Year)",
+          "description": "Five gentle puffs, then compressions with two fingers or two thumbs — infant CPR done safely and correctly.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Give Baby CPR - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=avYRvVHAvfM",
+              "channel": "St John Ambulance",
+              "duration": "4 min",
+              "youtube_id": "avYRvVHAvfM",
+              "note": "Infant CPR is the skill parents most fear and most need. Focus on the five gentle rescue breaths (seal over both mouth and nose), the two-finger or two-thumb compression method, and the tiny compression depth. Never shake a baby to check responsiveness — tap the foot instead. Practice the hand positions on a doll or cushion so the geometry feels familiar."
+            }
+          ]
+        },
+        {
+          "id": "baby-cpr-recap",
+          "title": "Baby CPR: A Real-Scenario Recap",
+          "description": "The same infant CPR sequence again, told through a real story — the emotional rehearsal that makes it stick.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Baby first aid: Unresponsive not breathing baby | First aid training online | British Red Cross",
+              "url": "https://www.youtube.com/watch?v=5PyFFbMoVG8",
+              "channel": "British Red Cross",
+              "duration": "3 min",
+              "youtube_id": "5PyFFbMoVG8",
+              "note": "A second, independent authority (the British Red Cross) teaching the same protocol through a parent's story, which is exactly why it's here: repetition in a new voice cements the skill, and the real-life framing is what you'll actually face. Watch the step-by-step recap at the end and mentally rehearse your own home. If the two videos ever seem to differ, follow the 5 breaths + 30:2 pattern."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "choking",
+      "title": "Choking",
+      "description": "Back blows and thrusts, for every age: how to clear a blocked airway in an adult, a child, and a baby.",
+      "lessons": [
+        {
+          "id": "adult-child-choking",
+          "title": "Adult & Child Choking",
+          "description": "Cough it out if you can — if not, five back blows and five abdominal thrusts, alternating until it clears.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "First Aid Training: Choking",
+              "url": "https://www.youtube.com/watch?v=HGBBu4zr8sM",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "HGBBu4zr8sM",
+              "note": "The current St John Ambulance choking guide, and the clearest statement of the rule most people get wrong: if they can talk, cough, or breathe, encourage coughing — do not hit them yet. Only move to five sharp back blows (then five abdominal thrusts) when they can't. Lean them forward for the back blows so gravity helps. If they go unresponsive, drop straight into CPR."
+            }
+          ]
+        },
+        {
+          "id": "baby-choking",
+          "title": "Baby Choking",
+          "description": "Never abdominal thrusts on a baby — five back blows and five chest thrusts, with the head held low.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "What to do if Your Baby is Choking - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=oswDpwzbAV8",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "oswDpwzbAV8",
+              "note": "The critical difference: you never use abdominal thrusts on a baby — it's five back blows then five chest thrusts, with the baby face-down along your forearm and the head lower than the chest. Watch the hand support carefully; that head-low position is what makes the blows work. The two-finger chest thrust uses the same landmark as baby CPR, so this lesson reinforces the last module."
+            }
+          ]
+        },
+        {
+          "id": "baby-choking-recap",
+          "title": "Baby Choking: A Real-Scenario Recap",
+          "description": "The baby choking sequence again, told through a real story with a step-by-step recap at the end.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Baby first aid: Choking | First aid training online | British Red Cross",
+              "url": "https://www.youtube.com/watch?v=z-3IAG_974o",
+              "channel": "British Red Cross",
+              "duration": "4 min",
+              "youtube_id": "z-3IAG_974o",
+              "note": "The British Red Cross telling of the same protocol — a different authority, a real parent's story, and a numbered recap that makes the sequence easy to check yourself against. Use the final key-steps section as your self-test: pause and do each step before it's shown. Choking is the most common home emergency, so this is one skill worth knowing in your sleep."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bleeding-wounds",
+      "title": "Bleeding & Wounds",
+      "description": "Stop life-threatening bleeding first, then handle everyday cuts, nosebleeds, and bandaging with clean technique.",
+      "lessons": [
+        {
+          "id": "severe-bleeding",
+          "title": "Severe Bleeding",
+          "description": "Direct pressure, elevate, and call for help — how to control bleeding that won't stop on its own.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Treat Severe Bleeding - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=NxO5LvgqZe0",
+              "channel": "St John Ambulance",
+              "duration": "4 min",
+              "youtube_id": "NxO5LvgqZe0",
+              "note": "The core bleeding-control lesson: apply firm direct pressure with a dressing (use your hand or clothing if nothing else), and keep it there — don't lift it to peek. Call emergency help and treat for shock if they look pale, cold, or faint. The takeaway to remember: pressure and time, and never remove a soaked dressing — add another on top."
+            }
+          ]
+        },
+        {
+          "id": "life-threatening-bleeding",
+          "title": "Life-Threatening Bleeding & Tourniquets",
+          "description": "When a wound on an arm or leg won't stop with pressure, a tourniquet above the wound is the next step.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "First Aid Training: Life-threatening bleeding",
+              "url": "https://www.youtube.com/watch?v=p9KHec6xfuw",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "p9KHec6xfuw",
+              "note": "The modern take on catastrophic bleeding: when direct pressure isn't enough on a limb, apply a tourniquet above the wound and tighten until the bleeding stops. Note the rule that's still true — a tourniquet is for limbs only, never the neck or torso. Watch how tight is 'tight enough': the bleeding visibly stops, even if it's uncomfortable for the casualty."
+            }
+          ]
+        },
+        {
+          "id": "stop-the-bleed",
+          "title": "Stop the Bleed: The Three Techniques",
+          "description": "The US national bleeding-control program's three steps: pressure, wound packing, and tourniquets.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "How To STOP THE BLEED® | ACS",
+              "url": "https://www.youtube.com/watch?v=7LEqWoK_aS0",
+              "channel": "American College of Surgeons",
+              "duration": "3 min",
+              "youtube_id": "7LEqWoK_aS0",
+              "note": "From the American College of Surgeons' Stop the Bleed program — the definitive US source on bleeding control, demonstrated by a trauma surgeon. The three techniques build on each other: direct pressure first, then pack the wound if it's deep, then a tourniquet for limbs. This is the strongest free bleeding lesson in existence, and it connects the last two videos into one hierarchy."
+            }
+          ]
+        },
+        {
+          "id": "cuts-grazes",
+          "title": "Minor Cuts & Grazes",
+          "description": "Clean it, stop the bleeding, and cover it — the everyday wound care that prevents infection.",
+          "duration": "1 min",
+          "videos": [
+            {
+              "title": "How to Treat Cuts and Grazes - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=4e7evinsfm0",
+              "channel": "St John Ambulance",
+              "duration": "1 min",
+              "youtube_id": "4e7evinsfm0",
+              "note": "A quick, clean demonstration of everyday wound care: rinse with clean water, pat dry, and cover with a plaster or dressing. The detail worth noting is cleaning away from the wound, not toward it, and washing your hands first. This is the skill you'll actually use most in real life, so the bar for 'knowing it cold' should be high."
+            }
+          ]
+        },
+        {
+          "id": "nosebleeds",
+          "title": "Nosebleeds",
+          "description": "Lean forward, pinch the soft part, hold for ten minutes — and know when a nosebleed needs an ambulance.",
+          "duration": "1 min",
+          "videos": [
+            {
+              "title": "How to Treat Nose Bleeds - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=PmmhxW0vVXA",
+              "channel": "St John Ambulance",
+              "duration": "1 min",
+              "youtube_id": "PmmhxW0vVXA",
+              "note": "The myth-buster lesson: lean forward, not back — tilting the head back makes blood run into the throat. Pinch the soft part of the nose for ten minutes and breathe through the mouth. The reason it's here despite being tiny: almost everyone does this wrong, and the correct version is one sentence. Know when to escalate (longer than 20 minutes, or after a head injury)."
+            }
+          ]
+        },
+        {
+          "id": "bandaging",
+          "title": "Bandaging a Wound",
+          "description": "How to bandage a hand with even pressure that stops bleeding without cutting off circulation.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "How to Bandage A Hand - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=fKzdiuseEIw",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "fKzdiuseEIw",
+              "note": "The transferable bandaging skill: wrap with even pressure, extend well beyond the wound, and check circulation (capillary refill) afterward. The principle generalizes to any limb, so learn the pattern rather than just the hand. Keep a roller bandage handy while you watch and copy the wrap — bandaging is pure motor memory."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "burns-heat",
+      "title": "Burns & Heat",
+      "description": "Cool it with running water for 20 minutes, then cover it — plus sunburn and heat exhaustion.",
+      "lessons": [
+        {
+          "id": "burns-scalds",
+          "title": "Burns & Scalds: Cool, Assess, Cover",
+          "description": "The 20-minute rule that limits burn damage — cool under running water, then cover with cling film or a clean dressing.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Burns and Scalds - Animated",
+              "url": "https://www.youtube.com/watch?v=TLr2qsEhpC8",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "TLr2qsEhpC8",
+              "note": "The current animated St John burn guide, chosen because the illustrations make depth and coverage unambiguous. The three steps to memorize: cool under cool running water for 20 minutes, remove jewelry or clothing unless it's stuck, and cover loosely with cling film or a clean non-fluffy dressing. What you must not do: ice, butter, creams, or bursting blisters — all of them make the burn worse."
+            }
+          ]
+        },
+        {
+          "id": "sunburn",
+          "title": "Sunburn",
+          "description": "Cool the skin, rehydrate, and recognize when sunburn crosses into heat illness that needs medical help.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "How to Treat a Sunburn - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=u0sLzfq_w9s",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "u0sLzfq_w9s",
+              "note": "Treats sunburn as the burn it is — same cooling principle — while flagging the danger signs (blistering over a large area, nausea, dizziness) that mean it's become more than sunburn. Get them out of the sun, cool the skin, and push fluids. The escalation signals are the real lesson here, because sunburn and heat exhaustion often arrive together."
+            }
+          ]
+        },
+        {
+          "id": "heat-exhaustion",
+          "title": "Heat Exhaustion",
+          "description": "Recognize the sweating, dizzy, headache-y warning signs and cool the person down before it becomes heatstroke.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "How To Treat Heat Exhaustion, Signs & Symptoms - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=R6VdoV8dZRc",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "R6VdoV8dZRc",
+              "note": "Heat exhaustion is the warning stage you can reverse at home: move them somewhere cool, loosen clothing, give cool (not ice-cold) water, and rest. The key line to internalize is the difference from heatstroke — confusion, hot dry skin, or collapse means call emergency help immediately. Treat heat exhaustion early so it never becomes heatstroke."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fractures",
+      "title": "Fractures, Slings & Splints",
+      "description": "Don't straighten, don't move the limb — immobilize it, support it, and get help. Plus how to make a sling.",
+      "lessons": [
+        {
+          "id": "fractures",
+          "title": "Fractures: Recognize & Immobilize",
+          "description": "How to spot a break and why the golden rule is to support the limb and not move or straighten it.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "How To Treat A Fracture & Fracture Types - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=2v8vlXgGXwE",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "2v8vlXgGXwE",
+              "note": "The essentials in one pass: pain, swelling, deformity, and loss of movement are the signs; the treatment is to keep the limb still, support it, and get help. The rule most people break: never try to push a bone back or straighten an angulated limb — you can damage nerves and vessels. For an open fracture, cover the wound and control bleeding without pressing on the bone."
+            }
+          ]
+        },
+        {
+          "id": "broken-bone-recap",
+          "title": "A Broken Bone: Real-Scenario Recap",
+          "description": "The same fracture care taught by a second authority, through a real story with a step-by-step recap.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "First aid for a broken bone | First aid training online | British Red Cross",
+              "url": "https://www.youtube.com/watch?v=CP-vb0xxzFM",
+              "channel": "British Red Cross",
+              "duration": "3 min",
+              "youtube_id": "CP-vb0xxzFM",
+              "note": "The British Red Cross version, valuable because its numbered key-steps recap gives you a clean self-test after the St John lesson. Notice both videos agree on the one thing that matters most: immobilize and support — don't move the limb. Treat the recap as your checkpoint; if you can list the steps before they're shown, you've got it."
+            }
+          ]
+        },
+        {
+          "id": "arm-sling",
+          "title": "Making an Arm Sling",
+          "description": "The triangular-bandage sling that supports an injured arm — and when to use an elevation sling instead.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "How to Make A Sling - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=PwfBGkBXkFA",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "PwfBGkBXkFA",
+              "note": "The classic arm sling and the elevation sling, taught clearly enough to follow with a real triangular bandage. The key details: the sling supports below the elbow, the knot sits in the hollow of the neck (not on the spine), and the fingertips should peek out so you can check circulation. Practice tying it on yourself or a friend — this is a motor skill that fades fast."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "head-spinal",
+      "title": "Head & Spinal Injuries",
+      "description": "When a knock to the head or a fall is more than a bump — concussion warning signs and protecting the spine.",
+      "lessons": [
+        {
+          "id": "head-injury",
+          "title": "Head Injuries",
+          "description": "The symptoms that mean a head injury is serious, and how to monitor someone after a knock.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Head Injury Symptoms & Advice - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=a4cIFZx1f2E",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "a4cIFZx1f2E",
+              "note": "Focus on the red flags that separate a bump from a medical emergency: repeated vomiting, worsening confusion, unequal pupils, seizures, or fluid from the ears or nose. If any appear, call emergency help and keep the person still. The most useful habit: for anyone who's been knocked out or dazed, watch them closely for hours — a brain injury can declare itself late."
+            }
+          ]
+        },
+        {
+          "id": "head-injury-animated",
+          "title": "Head Injuries: Animated Recap",
+          "description": "The same assessment in animated form — a quick visual refresher that cements the warning signs.",
+          "duration": "1 min",
+          "videos": [
+            {
+              "title": "Head Injuries - Animated",
+              "url": "https://www.youtube.com/watch?v=KeZXgE9q6eo",
+              "channel": "St John Ambulance",
+              "duration": "1 min",
+              "youtube_id": "KeZXgE9q6eo",
+              "note": "A one-minute animated compression of the head-injury lesson, perfect for review rather than first learning. The different presentation makes the same warning signs land twice, which is exactly why it's paired here. Watch it, then close your eyes and recite the escalation signals — if you can't, go back to the previous lesson."
+            }
+          ]
+        },
+        {
+          "id": "spinal-injury",
+          "title": "Spinal Cord Injuries",
+          "description": "Suspect the spine after a fall or collision and keep the head and neck absolutely still until help arrives.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "What To Do If Someone Has A Spinal Cord Injury - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=Uqy2IUhYkVA",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "Uqy2IUhYkVA",
+              "note": "The rule that governs every fall and collision: if there's any chance of spinal injury, the person must not move their head or neck, and you must not move them unless they're in immediate danger. Support the head in the position you found it, keep them calm, and wait for professionals. The instinct to help someone sit up is exactly the instinct to resist here."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical-emergencies",
+      "title": "Shock & Medical Emergencies",
+      "description": "Shock, heart attack, angina, stroke, seizures, diabetic emergencies, and fainting — recognizing each and responding fast.",
+      "lessons": [
+        {
+          "id": "shock",
+          "title": "Shock",
+          "description": "Not emotional upset — medical shock means the body isn't getting enough blood. Treat the cause, lie them down, raise the legs.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "How to Treat Shock - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=61urGQrmeNM",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "61urGQrmeNM",
+              "note": "Medical shock — pale, cold, clammy skin, fast weak pulse, dizziness — is a life-threatening drop in blood flow, not just feeling shaken. The treatment is simple: treat any visible cause (like bleeding), lie them down, raise their legs, keep them warm, and call emergency help. This is the condition that complicates almost every serious injury, so learn the signs here and look for them everywhere else."
+            }
+          ]
+        },
+        {
+          "id": "heart-attack",
+          "title": "Heart Attack",
+          "description": "Crushing chest pain that may spread to the arm or jaw — sit them down, call for help, and give aspirin if safe.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Heart Attack Symptoms & How to Treat a Heart Attack - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=gDwt7dD3awc",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "gDwt7dD3awc",
+              "note": "Every minute of heart muscle matters, so the lesson is: recognize it fast (central crushing chest pain, spreading to arm or jaw, breathlessness, sweating) and call emergency help immediately. Key actions: sit them down in a comfortable position and, if they're not allergic and it's available, give a single 300mg aspirin to chew slowly. If they lose consciousness, you're straight into the CPR module."
+            }
+          ]
+        },
+        {
+          "id": "angina",
+          "title": "Angina: The Heart Attack's Warning",
+          "description": "Chest pain that eases with rest — how angina differs from a heart attack and what to do for each.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Symptoms & How to Treat an Angina Attack - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=Cq9dYe2ed5I",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "Cq9dYe2ed5I",
+              "note": "The distinction that saves lives: angina is chest pain from a narrowed artery that typically eases with rest, while a heart attack keeps hurting and doesn't stop. If someone has their own angina medication, help them take it — but if the pain lasts longer than a few minutes or they have no history of angina, treat it as a heart attack and call emergency help. When in doubt, escalate."
+            }
+          ]
+        },
+        {
+          "id": "stroke",
+          "title": "Stroke: Act FAST",
+          "description": "Face, Arms, Speech, Time — the four-letter test that buys the minutes a stroke victim doesn't have.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "What To Do If Someone Has A Stroke, Signs & Symptoms - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=PhH9a0kIwmk",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "PhH9a0kIwmk",
+              "note": "The FAST test is the whole lesson: Face drooping, Arm weakness, Speech slurred, Time to call emergency help — immediately, even if symptoms seem to pass, because a transient 'mini-stroke' is a warning of a bigger one. While you wait, keep them comfortable and supported, and note when the symptoms started, because that timing determines treatment. Speed is the only medicine you control here."
+            }
+          ]
+        },
+        {
+          "id": "chest-pain-recap",
+          "title": "Chest Pain: Animated Recap",
+          "description": "A quick animated refresher on chest pain — the escalation ladder from rest to emergency call.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Chest Pain - Animated",
+              "url": "https://www.youtube.com/watch?v=ZhO-c4z-lDM",
+              "channel": "St John Ambulance",
+              "duration": "2 min",
+              "youtube_id": "ZhO-c4z-lDM",
+              "note": "A compact animated summary that ties the heart attack and angina lessons together into one decision tree. Use it as a review pass: if you can explain the difference between angina and a heart attack, and when to call emergency help, you've internalized the module. The visual format is a deliberate second encoding of the same information."
+            }
+          ]
+        },
+        {
+          "id": "seizures",
+          "title": "Seizures",
+          "description": "Protect the head, don't restrain or put anything in the mouth, time it, and use the recovery position afterward.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "What To Do If Someone Has A Seizure - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=Ovsw7tdneqE",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "Ovsw7tdneqE",
+              "note": "The two myths to unlearn first: never put anything in their mouth (you can break teeth or block the airway), and never restrain them. Your jobs are to protect their head with something soft, move hazards away, and time the seizure. Call emergency help if it lasts over five minutes, it's their first seizure, or they're injured. When it stops, roll them into the recovery position from module one."
+            }
+          ]
+        },
+        {
+          "id": "diabetic-emergency",
+          "title": "Diabetic Emergencies",
+          "description": "Low blood sugar can look like drunkenness — if they're conscious, give sugar; if not, call for help.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "What To Do If Someone Is Having A Diabetic Emergency - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=L06DNMRcy98",
+              "channel": "St John Ambulance",
+              "duration": "5 min",
+              "youtube_id": "L06DNMRcy98",
+              "note": "Low blood sugar (hypoglycaemia) is the common emergency: confused, sweaty, shaky, sometimes aggressive — easily mistaken for intoxication, which is exactly why this lesson matters. If they're conscious and can swallow, give fast-acting sugar — glucose tablets, a sugary drink, or sweets. If they're unconscious or can't swallow, never put anything in their mouth; call emergency help and monitor their airway."
+            }
+          ]
+        },
+        {
+          "id": "fainting",
+          "title": "Fainting",
+          "description": "A brief drop in blood pressure to the brain — lie them down, raise the legs, and check for a cause.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Fainting Causes & Treatment - First Aid Training - St John Ambulance",
+              "url": "https://www.youtube.com/watch?v=ddHKwkMwNyI",
+              "channel": "St John Ambulance",
+              "duration": "3 min",
+              "youtube_id": "ddHKwkMwNyI",
+              "note": "Fainting is common but not always benign, so the lesson splits neatly: lie them flat, raise their legs, and give fresh air — and if they don't recover within a minute or two, or fainted after a fall or chest pain, call emergency help. Notice how the treatment overlaps with shock (lie down, raise legs), which is why this sits in the same module. Most importantly, never sit a fainted person upright too quickly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "allergies-preparedness",
+      "title": "Allergic Reactions & Being Ready",
+      "description": "Anaphylaxis kills in minutes — recognize it, use the adrenaline auto-injector, and finish with bites, stings, and staying prepared.",
+      "lessons": [
+        {
+          "id": "anaphylaxis",
+          "title": "Recognizing Anaphylaxis",
+          "description": "The fast-spreading allergic reaction that can close an airway — swelling, hives, breathing trouble, and what to do.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "First aid for severe allergic reactions | First aid training online | British Red Cross",
+              "url": "https://www.youtube.com/watch?v=8EyYTW-1EP0",
+              "channel": "British Red Cross",
+              "duration": "3 min",
+              "youtube_id": "8EyYTW-1EP0",
+              "note": "Anaphylaxis is the emergency where seconds count: swelling of the face and throat, difficulty breathing, a spreading rash, and a sense of doom. The response order matters — use the adrenaline auto-injector if they have one, call emergency help, and lie them flat with legs raised (or sitting if breathing is hard). This video's numbered recap makes the order easy to rehearse."
+            }
+          ]
+        },
+        {
+          "id": "epinephrine-autoinjector",
+          "title": "Using an Adrenaline Auto-Injector (EpiPen)",
+          "description": "The jab into the outer thigh that can reverse anaphylaxis — grip, swing, hold for three seconds.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "First Aid Facts: Anaphylaxis | St John WA",
+              "url": "https://www.youtube.com/watch?v=QL_CD0-uEL0",
+              "channel": "St John WA",
+              "duration": "2 min",
+              "youtube_id": "QL_CD0-uEL0",
+              "note": "A fast, correct demonstration of the EpiPen: remove the safety cap, grip it in a fist, and jab firmly into the outer thigh (through clothing if needed), holding for three seconds. The device is designed so you can't do it wrong if you follow the steps — but you must use it early, because adrenaline given late is less effective. If in doubt, give it; the benefit outweighs the risk in anaphylaxis."
+            }
+          ]
+        },
+        {
+          "id": "bites-stings",
+          "title": "Bites & Stings",
+          "description": "From a mild sting to the bite that can trigger anaphylaxis — clean, cool, and watch for a severe reaction.",
+          "duration": "1 min",
+          "videos": [
+            {
+              "title": "Bites and Stings - Animated",
+              "url": "https://www.youtube.com/watch?v=7Fh3v5c6FY4",
+              "channel": "St John Ambulance",
+              "duration": "1 min",
+              "youtube_id": "7Fh3v5c6FY4",
+              "note": "A quick animated guide to the everyday version of this module's theme: clean the bite, cool the sting, and — most importantly — watch for the signs of a severe allergic reaction you just learned. A sting in the mouth or throat, or any breathing difficulty, is an emergency. This closes the loop: mild reactions are home care, severe ones are the anaphylaxis lesson all over again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

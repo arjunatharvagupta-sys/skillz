@@ -1,0 +1,858 @@
+{
+  "id": "learn-soccer",
+  "title": "Learn Soccer",
+  "tagline": "The single best YouTube video for every soccer skill, sequenced into a real on-pitch curriculum.",
+  "description": "Soccer rewards the player who can do the simple things brilliantly — receive cleanly, pass quickly, strike the ball properly — and every one of those skills has a best video on the internet. This is a complete beginner-to-intermediate course built the Skillz way: for first touch, dribbling, passing, shooting, heading, defending, goalkeeping, set pieces, tactics, and fitness, we hunted down the single best YouTube video and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one — from pro players and specialist coaches, not just popular channels. From your first touch to your first penalty, this is the whole sport, in the right order. You'll need a ball, a patch of grass or a wall, and a willingness to actually go outside and practice — watching is only the first step.",
+  "category": "soccer",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["soccer", "football", "sport", "beginner", "dribbling", "shooting", "defending", "goalkeeping", "tactics"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Gear, the rules, positions, and the offside law — everything you need before your first touch of the ball.",
+      "lessons": [
+        {
+          "id": "choosing-cleats",
+          "title": "Choosing Your Cleats",
+          "description": "The one piece of gear that matters: a boot that fits your foot, your surface, and your budget.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How To Choose Soccer Cleats That Fit Perfectly (No Pain!)",
+              "url": "https://www.youtube.com/watch?v=KJpcuJ5Ksbc",
+              "channel": "Progressive Soccer",
+              "duration": "12 min",
+              "youtube_id": "KJpcuJ5Ksbc",
+              "note": "Dylan Tooby is a former pro and one of the most respected technique coaches on YouTube, and he treats cleat choice as a fit problem, not a fashion problem. Focus on the sizing rules (half a thumb-width of toe room, snug heel) and the surface guide — firm ground vs turf vs indoor matters more than brand. Don't overthink the marketing: a boot that fits beats a boot that's trendy."
+            }
+          ]
+        },
+        {
+          "id": "rules-of-soccer",
+          "title": "The Rules of Soccer",
+          "description": "Offsides, fouls, restarts, and how a match is structured — the law of the game, clearly explained.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "A Beginners Guide To The Rules Of Football | THE RULES OF FOOTBALL EXPLAINED... ⚽",
+              "url": "https://www.youtube.com/watch?v=5lrpRb9j2lo",
+              "channel": "Football Academy",
+              "duration": "14 min",
+              "youtube_id": "5lrpRb9j2lo",
+              "note": "The rare rules video that's genuinely for beginners — no jargon, every restart shown in context. Watch for the difference between direct and indirect free kicks and when a foul becomes a penalty; those two concepts explain most of the game. Watch it once now, then re-watch before your first real match."
+            }
+          ]
+        },
+        {
+          "id": "offside-explained",
+          "title": "The Offside Rule, Explained",
+          "description": "The rule everyone argues about: what offside actually means, in three minutes.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Offside Rule Explained (in 3 minutes)",
+              "url": "https://www.youtube.com/watch?v=U01-uArNpdw",
+              "channel": "Footy PhD",
+              "duration": "3 min",
+              "youtube_id": "U01-uArNpdw",
+              "note": "Short, animated, and precise — the clearest three-minute offside explanation on the internet. The key mental model: you can't be nearer to the goal line than both the ball and the second-to-last defender when the ball is played. Watch it twice — once to get it, once to catch what you missed — because every rule discussion after this builds on it."
+            }
+          ]
+        },
+        {
+          "id": "positions-explained",
+          "title": "Every Position, Explained",
+          "description": "What each of the 11 players on a team actually does — and how to find your spot.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Soccer Positions Explained - How To Play Them (Roles, Responsibilities & Tips)",
+              "url": "https://www.youtube.com/watch?v=acXgBr23--Y",
+              "channel": "Progressive Soccer",
+              "duration": "15 min",
+              "youtube_id": "acXgBr23--Y",
+              "note": "One clear video covering every position group — goalkeeper, defenders, midfielders, forwards — with their responsibilities and the qualities each needs. Watch it to understand the shape of the game, then let it guide which position you try first. A player who knows where they fit in the team is worth ten who don't."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first-touch",
+      "title": "First Touch",
+      "description": "The most important skill in soccer: receiving the ball cleanly, controlling it in the air, and setting up your next move in one touch.",
+      "lessons": [
+        {
+          "id": "first-touch-fundamentals",
+          "title": "First Touch Fundamentals",
+          "description": "Ten exercises that build a soft, directional first touch — the skill that unlocks everything else.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "10 Exercises To Master Your First Touch | Improve Your Ball Control",
+              "url": "https://www.youtube.com/watch?v=ud84rp3Vphs",
+              "channel": "7mlc",
+              "duration": "10 min",
+              "youtube_id": "ud84rp3Vphs",
+              "note": "7mlc is a former professional whose individual-training videos are the gold standard on YouTube. These ten exercises progress from dead-ball touch work to moving receptions, and each one has a clear 'what to fix' cue. Don't binge the whole thing — pick three exercises and drill them until the ball sticks, then rotate. A great first touch buys you the half-second every other skill needs."
+            }
+          ]
+        },
+        {
+          "id": "control-in-the-air",
+          "title": "Controlling the Ball in the Air",
+          "description": "Chest, thigh, and foot control for high balls — the seven ways to kill a ball dead and bring it to your feet.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "7 Essential Ways To Control The Ball In The Air | Easy First Touch Skills Tutorial",
+              "url": "https://www.youtube.com/watch?v=JlPfNgGNbqw",
+              "channel": "7mlc",
+              "duration": "9 min",
+              "youtube_id": "JlPfNgGNbqw",
+              "note": "A complete menu of air control — foot, thigh, chest, and the directional versions of each. The universal cue to remember: cushion by withdrawing the surface as the ball arrives, never meet it stiff. Start with the thigh and chest controls on a gently tossed ball; they're the ones you'll use most in real games."
+            }
+          ]
+        },
+        {
+          "id": "controlling-long-passes",
+          "title": "Controlling Long Passes",
+          "description": "The hardest touch in the game: receiving a 40-yard pass and keeping it under control.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Control A Long Pass | First Touch Tutorial | Mastering The Perfect Touch",
+              "url": "https://www.youtube.com/watch?v=vLhaq5kr_y4",
+              "channel": "7mlc",
+              "duration": "8 min",
+              "youtube_id": "vLhaq5kr_y4",
+              "note": "Long balls arrive fast, high, and spinning — this is the specific technique for taming them. Focus on reading the flight early, getting your body behind the ball, and cushioning with the first touch angled toward space, not just straight down. Pair it with the long-pass lesson in the Passing module: you can't control a pass nobody can hit, and vice versa."
+            }
+          ]
+        },
+        {
+          "id": "receiving-and-turning",
+          "title": "Receiving & Turning",
+          "description": "Ten easy ways to receive the ball and turn past a defender — turning possession into progress.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "10 Easy Skills To Turn Defenders | How To Skillfully Change Direction With The Ball",
+              "url": "https://www.youtube.com/watch?v=Kq8yGgtKwfI",
+              "channel": "7mlc",
+              "duration": "10 min",
+              "youtube_id": "Kq8yGgtKwfI",
+              "note": "The drag-back, the Cruyff turn, the body feint and more — ten turning moves ranked by difficulty. The principle underneath all of them: check your shoulder before the ball arrives, receive with your body between the defender and the ball, and turn into space. Master two or three of these and you'll stop passing the ball back every time you receive it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dribbling",
+      "title": "Dribbling & Moves",
+      "description": "Close control, then the moves that beat defenders — body feints, stepovers, and the Cruyff turn.",
+      "lessons": [
+        {
+          "id": "close-control",
+          "title": "Close Control Dribbling",
+          "description": "Five exercises that glue the ball to your feet — the foundation of every dribbling move.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Glue The Ball To Your Feet | Five Exercises To Master Close Control Dribbling",
+              "url": "https://www.youtube.com/watch?v=J8HAHeRZfkw",
+              "channel": "7mlc",
+              "duration": "8 min",
+              "youtube_id": "J8HAHeRZfkw",
+              "note": "Five ball-mastery exercises that build soft, small touches with every surface of both feet. The key habit to install: touch the ball with the outside of your foot, not just the inside — that's what lets you dribble without breaking stride. Do these before any other dribbling work; a defender can't be beaten by a move you can't do at speed."
+            }
+          ]
+        },
+        {
+          "id": "body-feints",
+          "title": "The Body Feint",
+          "description": "The most effective move in football: sell a direction with your shoulders, then go the other way.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Learn The Most Effective Move To Beat Defenders | 5 EASY Body Feint Skills Tutorial",
+              "url": "https://www.youtube.com/watch?v=4bS9-droClQ",
+              "channel": "7mlc",
+              "duration": "8 min",
+              "youtube_id": "4bS9-droClQ",
+              "note": "The body feint is the highest-value move in the game because it needs no speed — just deception. The secret, which this video nails: drop the shoulder and shift your hips like you're committing, then explode the other way as the defender reacts. Learn all five variations; even just the basic one will beat most defenders you meet."
+            }
+          ]
+        },
+        {
+          "id": "stepovers-scissors",
+          "title": "Stepovers & Scissors",
+          "description": "The classic double move: step over the ball, then take it the other way past a frozen defender.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Do Stepovers & Scissors To Beat Defenders Fast",
+              "url": "https://www.youtube.com/watch?v=WsWjV3BE3Tg",
+              "channel": "Progressive Soccer",
+              "duration": "9 min",
+              "youtube_id": "WsWjV3BE3Tg",
+              "note": "A patient, step-by-step breakdown of the stepover and the scissor from former pro Dylan Tooby. The common mistake it fixes: players swing their leg over the ball but keep their weight on the back foot, so they can't accelerate away. The cue to practice — plant, shift weight, and push off the outside of the foot the moment the leg lands."
+            }
+          ]
+        },
+        {
+          "id": "cruyff-turn",
+          "title": "The Cruyff Turn",
+          "description": "The most famous turn in football: fake the pass or cross, drag the ball behind your standing leg, and escape.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Master the Cruyff Turn: Step-by-Step Soccer Tutorial",
+              "url": "https://www.youtube.com/watch?v=JHeFB7B7WYQ",
+              "channel": "Progressive Soccer",
+              "duration": "8 min",
+              "youtube_id": "JHeFB7B7WYQ",
+              "note": "A genuinely step-by-step build of the Cruyff turn — the setup look, the plant foot, the drag across the body, and the escape. What makes it work: the defender must believe you're passing or crossing, so the fake is a body language problem, not a ball problem. Practice the drag slow and accurate first; speed comes once the mechanics are automatic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passing",
+      "title": "Passing",
+      "description": "The basics, the accuracy, the long ball, the cross, and the weak foot — passing is how a team thinks.",
+      "lessons": [
+        {
+          "id": "passing-basics",
+          "title": "Passing Basics",
+          "description": "The inside-of-the-foot pass, properly — locked ankle, planted standing foot, and a follow-through at your target.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "THE BASICS OF PASSING - beginner tutorial",
+              "url": "https://www.youtube.com/watch?v=oIpRuzvsU80",
+              "channel": "Unisport",
+              "duration": "6 min",
+              "youtube_id": "oIpRuzvsU80",
+              "note": "Unisport is the biggest football-technique channel on YouTube and this is their fundamentals video — short, clear, and exactly what a beginner needs. The three things to internalize: point your standing foot at your target, strike the center of the ball with the inside of your foot, and keep your ankle locked through contact. Do it slowly, a hundred times, before you add any pace."
+            }
+          ]
+        },
+        {
+          "id": "passing-accuracy",
+          "title": "Passing Technique & Accuracy",
+          "description": "The full passing technique — weight of pass, spin, and hitting the ball so it arrives where your teammate wants it.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Pass a Soccer Ball Properly (Perfect Soccer Passing Techniques)",
+              "url": "https://www.youtube.com/watch?v=fCanpKMKwUI",
+              "channel": "Progressive Soccer",
+              "duration": "11 min",
+              "youtube_id": "fCanpKMKwUI",
+              "note": "Goes beyond the basic push pass into the details that decide accuracy: how hard to hit the ball for a given distance, how the standing foot's position shapes direction, and how to keep the pass on the ground. The best cue in the video — pick the spot, not the player — instantly improves your weight of pass."
+            }
+          ]
+        },
+        {
+          "id": "long-passing",
+          "title": "The Long Pass",
+          "description": "The driven ball that switches play — the Pirlo/Scholes skill of hitting a teammate 40 yards away.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Long Pass Technique Football | Tutorial",
+              "url": "https://www.youtube.com/watch?v=2wjGTnc9mNM",
+              "channel": "AllAttack",
+              "duration": "5 min",
+              "youtube_id": "2wjGTnc9mNM",
+              "note": "A compact lesson on the driven long pass — contact with the laces, a plant foot beside the ball, and body shape over the ball to keep it low and fast. The drill to take away: hit 20 balls at a target 30-40 yards out, focusing on a clean strike rather than power. Land this pass and you become the player who can change the point of attack."
+            }
+          ]
+        },
+        {
+          "id": "crossing",
+          "title": "Crossing",
+          "description": "Three crossing techniques for wide players — delivering the ball into the box with whip, loft, or pace.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "These crossing techniques will make you 10x more dangerous",
+              "url": "https://www.youtube.com/watch?v=d5kGTv9hyKk",
+              "channel": "Unisport",
+              "duration": "9 min",
+              "youtube_id": "d5kGTv9hyKk",
+              "note": "JayMike from Unisport breaks down three real crossing techniques — the whipped inswinger, the lofted far-post cross, and the driven low ball — with the exact contact point and body position for each. The tactical point most players miss: look up before you cross, and aim for a zone (near post, penalty spot, far post) rather than 'the box' in general."
+            }
+          ]
+        },
+        {
+          "id": "weak-foot",
+          "title": "The Weak Foot",
+          "description": "Turn your weaker foot into a weapon — the training method that makes you two-footed.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "HOW TO IMPROVE YOUR WEAK FOOT | Easy steps and training drills",
+              "url": "https://www.youtube.com/watch?v=EW4N16-0obw",
+              "channel": "Unisport",
+              "duration": "7 min",
+              "youtube_id": "EW4N16-0obw",
+              "note": "JayMike's practical weak-foot method: start every training session with a weak-foot-only warm-up, and do the basic drills (passing, juggling, dribbling) exclusively on the weak foot for ten minutes a day. The key insight — the weak foot isn't uncoordinated, it's untrained. A two-footed player is exponentially harder to defend because the defender can't show you anywhere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shooting",
+      "title": "Shooting",
+      "description": "Strike the ball cleanly, hit it with power and accuracy, add the volley and the chip, and finish your 1v1s.",
+      "lessons": [
+        {
+          "id": "laces-strike",
+          "title": "The Laces Strike",
+          "description": "How to kick the ball with the laces — the foundation of every powerful shot and pass.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Kick a Soccer Ball with the Laces",
+              "url": "https://www.youtube.com/watch?v=reelS7GGvJQ",
+              "channel": "Become Elite",
+              "duration": "8 min",
+              "youtube_id": "reelS7GGvJQ",
+              "note": "Become Elite's fundamentals video on the laces strike — approach angle, plant foot placement, ankle locked, and the follow-through that gives the ball flight. The mistake it directly fixes: kicking 'through' the ball with a floppy foot, which kills power and sends shots sailing. Start at 50% effort and feel the clean contact before you swing hard."
+            }
+          ]
+        },
+        {
+          "id": "five-ways-to-shoot",
+          "title": "The 5 Ways to Shoot",
+          "description": "The five shot types every attacker needs — and when to use each one.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "The 5 Best Ways to Shoot a Soccer / Football",
+              "url": "https://www.youtube.com/watch?v=AgrINZyoeeo",
+              "channel": "AllAttack",
+              "duration": "8 min",
+              "youtube_id": "AgrINZyoeeo",
+              "note": "A tight tour of the five essential finishes — the laces drive, the curled shot, the low driven ball, the chip, and the first-time strike — with when-to-use-it context for each. Use this as your shot selection map: close range and one-on-one calls for placement, outside the box calls for the drive or curl. It's the vocabulary every finishing lesson after this assumes."
+            }
+          ]
+        },
+        {
+          "id": "power-and-accuracy",
+          "title": "Power & Accuracy From Distance",
+          "description": "Strike it hard AND keep it on target — the mechanics of the long-range shot.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Shoot A Soccer Ball With Power And Accuracy From Far",
+              "url": "https://www.youtube.com/watch?v=ECospNT9yCM",
+              "channel": "SimplySoccer",
+              "duration": "8 min",
+              "youtube_id": "ECospNT9yCM",
+              "note": "SimplySoccer's long-range shooting breakdown, focused on the one thing that separates hard shots from wild shots: body position over the ball. The three cues — plant foot beside the ball, chest over it, and follow through toward your target — turn power into control. Practice into a goal or against a wall at 20-25 yards before trying full distance."
+            }
+          ]
+        },
+        {
+          "id": "volleys",
+          "title": "The Volley",
+          "description": "Hitting the ball out of the air — the timing, the plant foot, and the locked ankle that make it clean.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "HOW TO SHOOT A VOLLEY - 5 tips to learn this football skill",
+              "url": "https://www.youtube.com/watch?v=9-UmE5goPwY",
+              "channel": "Unisport",
+              "duration": "7 min",
+              "youtube_id": "9-UmE5goPwY",
+              "note": "Five practical tips for the volley, led by JayMike and featuring a guest pro. The two that matter most: keep your ankle locked with toes down, and watch the ball all the way onto your foot — most missed volleys are a head-up, swing-early problem. Start with a gentle self-toss and half-speed swings; a clean basic volley beats an ambitious scissor that goes over the bar."
+            }
+          ]
+        },
+        {
+          "id": "the-chip",
+          "title": "The Chip",
+          "description": "Lob the ball over an advancing goalkeeper — the soft-touch finish that embarrasses keepers.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to chip the goalkeeper | Shooting tutorial",
+              "url": "https://www.youtube.com/watch?v=gmcqnvVLz4k",
+              "channel": "Unisport",
+              "duration": "8 min",
+              "youtube_id": "gmcqnvVLz4k",
+              "note": "JayMike and Will John (Goluremi) teach the chip — contact with the toes/instep under the ball, a short follow-through that stops after the strike, and the read: only chip when the keeper is off their line and committed. The timing detail matters: you chip as the keeper plants their weight to dive, not before."
+            }
+          ]
+        },
+        {
+          "id": "one-v-one-finishing",
+          "title": "1v1 Finishing",
+          "description": "Beat the keeper every time — the reads, the touches, and the finishes for a one-on-one.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "1v1 Finishing in Soccer (How to Beat the Keeper Every Time)",
+              "url": "https://www.youtube.com/watch?v=ViqoUoLT3Dc",
+              "channel": "Progressive Soccer",
+              "duration": "10 min",
+              "youtube_id": "ViqoUoLT3Dc",
+              "note": "A complete 1v1 finishing framework: keep the ball close until the keeper commits, then pick the finish — a placed shot to the side, a chip, or a dribble around the keeper. The key skill it teaches: don't shoot early. Most 1v1s are lost by players firing at the keeper's position instead of waiting one extra touch for the keeper to move."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "heading",
+      "title": "Heading",
+      "description": "Win the ball in the air — the technique, the attacking header, and how to score with your head.",
+      "lessons": [
+        {
+          "id": "header-basics",
+          "title": "Heading Basics",
+          "description": "How to head a ball properly — eyes open, forehead contact, and a whole-body movement, not a neck snap.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "THE BASICS OF HEADERS - beginner tutorial",
+              "url": "https://www.youtube.com/watch?v=06mTrr1Z8IU",
+              "channel": "Unisport",
+              "duration": "8 min",
+              "youtube_id": "06mTrr1Z8IU",
+              "note": "Unisport's beginner header tutorial, with the safety-first technique that matters: hit the ball with the forehead (the flat, hard part), keep your eyes open, and generate power from your body arching forward — never by snapping your neck. Start with a soft, self-tossed ball until contact feels natural. This is the lesson that makes every other header drill safe to do."
+            }
+          ]
+        },
+        {
+          "id": "scoring-headers",
+          "title": "Scoring With Headers",
+          "description": "The attacking header — meet the ball at its highest point and direct it down into the corners.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Score Headers | Easy Step By Step Heading Tutorial For Footballers",
+              "url": "https://www.youtube.com/watch?v=bN4vkRPs4zo",
+              "channel": "7mlc",
+              "duration": "8 min",
+              "youtube_id": "bN4vkRPs4zo",
+              "note": "7mlc's step-by-step attacking header: jump off one foot, meet the ball at its peak, and direct it with the forehead — aiming downward so it bounces past the keeper. The key detail beginners miss: it's a full-body action (arch back, then whip forward) not a head-only nod. Practice directing into a goal from a thrown ball before you face a live cross."
+            }
+          ]
+        },
+        {
+          "id": "attacking-headers",
+          "title": "Attacking Headers in the Box",
+          "description": "Every type of attacking header — glancing, flicking, and powering — with when to use each one.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Every Attacking Header To Score Explained",
+              "url": "https://www.youtube.com/watch?v=GtM5-s0jt3U",
+              "channel": "Want The Ball",
+              "duration": "10 min",
+              "youtube_id": "GtM5-s0jt3U",
+              "note": "A tactical-technical video from Want The Ball covering every attacking header scenario: the power header from a front post run, the glancing header across goal, and the flick-on. The insight that upgrades your game: your run decides the header, so attack the space between defender and keeper rather than the ball itself. Pair it with the crossing lesson to understand the full delivery."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defending",
+      "title": "Defending",
+      "description": "1v1 defending, tackling, the slide tackle, defensive shape, and pressing — winning the ball is a skill.",
+      "lessons": [
+        {
+          "id": "one-v-one-defending",
+          "title": "1v1 Defending",
+          "description": "Stop getting beaten one-on-one — the stance, the jockey, and the patience that wins the duel.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Stop Getting Beat In 1v1's | Defending Fundamentals",
+              "url": "https://www.youtube.com/watch?v=aadebgx5nz4",
+              "channel": "Beestera Soccer",
+              "duration": "10 min",
+              "youtube_id": "aadebgx5nz4",
+              "note": "Beestera's 1v1 defending masterclass covers the three components that decide every duel: your stance (low, side-on, arm's length away), your patience (never dive in first), and your goal-side positioning. The mental rule that fixes most defending: you don't have to win the ball — you have to make the attacker go where you want. Force them wide or onto their weak foot."
+            }
+          ]
+        },
+        {
+          "id": "tackling",
+          "title": "Defending & Tackling",
+          "description": "The easy beginner method for winning the ball cleanly — the block tackle and when to commit.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Defend & Tackle in Soccer (Easy Beginner Method)",
+              "url": "https://www.youtube.com/watch?v=WnJRUuvakWM",
+              "channel": "Progressive Soccer",
+              "duration": "10 min",
+              "youtube_id": "WnJRUuvakWM",
+              "note": "Former pro Dylan Tooby's beginner method: defend with your body sideways to the attacker, keep your weight low, and tackle with the inside of your foot — toe up, locked ankle — through the center of the ball. The timing rule: tackle when the attacker's touch gets big, not while the ball is glued to their foot. Win the ball clean, never through the man."
+            }
+          ]
+        },
+        {
+          "id": "slide-tackle",
+          "title": "The Slide Tackle",
+          "description": "The last-ditch tackle, done safely — the timing and the technique that win the ball without the foul.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to master the SLIDE TACKLE (without fouling!)",
+              "url": "https://www.youtube.com/watch?v=mQbkDn20fOg",
+              "channel": "Unisport",
+              "duration": "8 min",
+              "youtube_id": "mQbkDn20fOg",
+              "note": "Unisport's slide tackle tutorial focuses on the two things that keep it legal: timing the tackle to the attacker's touch, and keeping your studs down while you hook the ball with your instep. The decision rule to internalize: slide only when the attacker has pushed the ball beyond their control — otherwise you're giving away a foul. Practice on soft grass first."
+            }
+          ]
+        },
+        {
+          "id": "defensive-shape",
+          "title": "Defensive Shape & the Back Four",
+          "description": "How a defense moves as one unit — pressure, cover, and balance across the back line.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "The Basics of Defending as a Back Four",
+              "url": "https://www.youtube.com/watch?v=I4KkBe2rmuI",
+              "channel": "Pro7 Soccer",
+              "duration": "6 min",
+              "youtube_id": "I4KkBe2rmuI",
+              "note": "The clearest short explanation of how a back four works: the three principles of delay (pressure), cover, and balance, and how the line shifts as a unit. Understanding this turns 'defending' from a bunch of individual duels into a team system — you'll know where to stand before the ball even arrives, which is the whole job of a defender."
+            }
+          ]
+        },
+        {
+          "id": "pressing",
+          "title": "Pressing the Ball",
+          "description": "The modern defensive skill: closing down the ball carrier at the right moment, as a team.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to PRESS the ball | Catalan Masterclass",
+              "url": "https://www.youtube.com/watch?v=nlmVIHCCRQ4",
+              "channel": "Catalan Soccer",
+              "duration": "9 min",
+              "youtube_id": "nlmVIHCCRQ4",
+              "note": "Catalan Soccer's press masterclass — when to press (as the pass is traveling), how to angle your run to force the play one way, and the coordination that makes pressing a team act rather than a solo chase. The key mental model: pressing is about steering the opponent into a trap, not chasing the ball. Start pressing in training games before trying it in matches."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goalkeeping",
+      "title": "Goalkeeping",
+      "description": "The unique skills of the position: handling, positioning, diving, and dealing with crosses.",
+      "lessons": [
+        {
+          "id": "gk-basics",
+          "title": "Goalkeeping Basics",
+          "description": "The complete beginner's guide to playing goalie — stance, handling, and the mindset of the position.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "HOW TO PLAY GOALIE IN FOOTBALL - BASICS OF GOALKEEPING - THE ULTIMATE TUTORIAL",
+              "url": "https://www.youtube.com/watch?v=u3wQgc6eS9k",
+              "channel": "Will John",
+              "duration": "12 min",
+              "youtube_id": "u3wQgc6eS9k",
+              "note": "Will John (Goluremi) — a former pro who played professionally — covers the full beginner goalkeeper package: the ready stance, how to receive the ball with soft hands, and the fearless mindset the position demands. Start here if you've never played in goal: get the stance and catching right before you ever dive, because positioning and handling stop most shots before a dive is needed."
+            }
+          ]
+        },
+        {
+          "id": "gk-catching",
+          "title": "Goalkeeper Catching",
+          "description": "The W-catch, the scoop, and the technique that makes the ball stick — handling basics done right.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Goalkeeper Catching Basics Made Easy: Best Drills for Beginners",
+              "url": "https://www.youtube.com/watch?v=PY1oJFuM5qU",
+              "channel": "Ground Glory Goalkeeping",
+              "duration": "10 min",
+              "youtube_id": "PY1oJFuM5qU",
+              "note": "Ground Glory is a goalkeeper-only channel, and this video packs the fundamentals: the W-shape hands for balls at head height, the fingers-down scoop for low balls, and the body-behind-the-ball habit that stops rebounds. The rule that changes everything: take the ball with your hands out front and pull it into your chest — never catch it with your body already behind you."
+            }
+          ]
+        },
+        {
+          "id": "gk-positioning",
+          "title": "Goalkeeper Positioning",
+          "description": "Where to stand for shots and corners — the geometry that makes every save easier.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Position Correctly As A Goalkeeper - Goalkeeper Tips and Tutorials - Positioning Tutorial",
+              "url": "https://www.youtube.com/watch?v=RVSEYzcGaic",
+              "channel": "OP1GK",
+              "duration": "10 min",
+              "youtube_id": "RVSEYzcGaic",
+              "note": "OP1GK is a goalkeeper-only channel and this is the definitive positioning lesson: the arc you move along as the ball shifts, the angle-to-ball rule (bisect the shot angle), and where you stand for corners. The core idea — position yourself to cut the angle, not to guess the shot — makes 80% of saves routine. Check your position after every pass, not just before shots."
+            }
+          ]
+        },
+        {
+          "id": "gk-diving",
+          "title": "Goalkeeper Diving",
+          "description": "Dive without fear — the low dive technique that protects your body and reaches the corners.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Dive As A Goalkeeper - Goalkeeper Tips And Tutorials - Goalkeeper Diving Tutorial",
+              "url": "https://www.youtube.com/watch?v=stKDv0UkcPM",
+              "channel": "OP1GK",
+              "duration": "10 min",
+              "youtube_id": "stKDv0UkcPM",
+              "note": "A fear-focused diving tutorial: how to fall safely, lead with the near hand, and land on the side of your thigh rather than flat on your hip or shoulder. The sequence to practice in stages — sitting dive, then kneeling, then standing — builds the movement without the fear. Most beginner goalkeepers hesitate, not dive badly; this video fixes the hesitation."
+            }
+          ]
+        },
+        {
+          "id": "gk-crosses",
+          "title": "Dealing With Crosses",
+          "description": "Claim or punch high balls — timing your decision on crosses and corners.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Deal With Crosses Like THIS - Goalkeeper Tips - Defend Corners Tutorial - Catch High Balls",
+              "url": "https://www.youtube.com/watch?v=w7QMKRNLUK4",
+              "channel": "OP1GK",
+              "duration": "10 min",
+              "youtube_id": "w7QMKRNLUK4",
+              "note": "The decision framework for high balls: claim it when you can get a knee in someone's back, punch it when you're challenged, and always call 'keeper' loudly and early. The technique detail that makes catches stick: attack the ball at its highest point with two hands and bring it to your chest. Watch with the positioning lesson — they're one skill."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "set-pieces",
+      "title": "Set Pieces",
+      "description": "The dead-ball skills that decide tight games: free kicks, knuckleballs, corners, penalties, and long throws.",
+      "lessons": [
+        {
+          "id": "free-kick-curve",
+          "title": "The Curved Free Kick",
+          "description": "Bend the ball over the wall and into the corner — the Beckham technique, step by step.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How Beckham Mastered the Freekick - Step by step Tutorial",
+              "url": "https://www.youtube.com/watch?v=Sw0RLH2ZYt4",
+              "channel": "The Football Folk",
+              "duration": "10 min",
+              "youtube_id": "Sw0RLH2ZYt4",
+              "note": "A forensic breakdown of the most successful free-kick technique in Premier League history: Beckham's approach angle, his body lean, and the inside-foot contact that generates the whip. The core lesson: the curl comes from wrapping your foot around the ball with a locked ankle, and the body must lean INTO the curve, not away. Practice at 60% power for accuracy first."
+            }
+          ]
+        },
+        {
+          "id": "knuckleball",
+          "title": "The Knuckleball Free Kick",
+          "description": "The Ronaldo technique — hit the ball dead-center with almost no spin and watch it dance in flight.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to shoot a knuckleball | Learn CR7 free kick",
+              "url": "https://www.youtube.com/watch?v=JQYBM0p-j6I",
+              "channel": "Unisport",
+              "duration": "8 min",
+              "youtube_id": "JQYBM0p-j6I",
+              "note": "Unisport's knuckleball tutorial — the exact contact (the center of the ball with the laces, hitting the valve area for extra effect) and the no-follow-through finish that leaves the ball with zero spin, making it swerve unpredictably. This is the hardest free kick to master; expect weeks of practice. It's worth it: keepers genuinely can't read it."
+            }
+          ]
+        },
+        {
+          "id": "corners",
+          "title": "Corner Kicks",
+          "description": "The inswinger, the outswinger, and the topspin corner — how to deliver from the flag.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "HOW TO TAKE A CORNER KICK LIKE A PRO",
+              "url": "https://www.youtube.com/watch?v=efdxdNxqBQI",
+              "channel": "Unisport",
+              "duration": "9 min",
+              "youtube_id": "efdxdNxqBQI",
+              "note": "Four corner techniques in one video: the inswinger (curving toward goal), the outswinger (curving away), the driven low ball, and the topspin corner. Each has a purpose — inswingers to the near post cause chaos, outswingers favor the far-post runner, driven balls are for a crowded box. Pick one delivery and practice it until it's consistent; a repeatable corner beats four shaky ones."
+            }
+          ]
+        },
+        {
+          "id": "penalties",
+          "title": "Penalty Kicks",
+          "description": "Score from the spot every time — the routine, the placement, and the mental composure.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "HOW TO ALWAYS SCORE PENALTIES | Penalty kick tutorial",
+              "url": "https://www.youtube.com/watch?v=od-dwl1QCbQ",
+              "channel": "Unisport",
+              "duration": "10 min",
+              "youtube_id": "od-dwl1QCbQ",
+              "note": "The complete penalty tutorial: pick your corner before you walk up, use a consistent run-up, and strike with placement over power — bottom corners are unsavable when placed. The mental game is half the battle: a penalty is lost in your head before it's lost at the spot, so build a repeatable routine that keeps you calm. Never decide your placement from the keeper's movements — that's how you second-guess yourself."
+            }
+          ]
+        },
+        {
+          "id": "long-throws",
+          "title": "The Long Throw",
+          "description": "Turn a throw-in into an assist — the grip, the body action, and the technique of a 40-yard throw.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to do a LONG Soccer Throw in 3 | \"The Hip\" Thomas Gronnemark",
+              "url": "https://www.youtube.com/watch?v=xrNYszy02xo",
+              "channel": "Thomas Gronnemark - The Throw-in coach",
+              "duration": "9 min",
+              "youtube_id": "xrNYszy02xo",
+              "note": "Thomas Gronnemark is the man Liverpool hired to coach their throw-ins — the world authority on the subject. This is part three of his long-throw series, focused on the hip action that generates distance. The technique chain: grip the ball with both hands behind the seams, arch your back, and whip your hips forward as you release. A long throw is a legit set-piece weapon."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tactics",
+      "title": "Formations & Tactics",
+      "description": "How teams are shaped and how players move — formations, off-the-ball movement, and creating space.",
+      "lessons": [
+        {
+          "id": "four-four-two",
+          "title": "The 4-4-2 Formation",
+          "description": "The classic formation — its shape, its strengths, its weaknesses, and the jobs of each line.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "The 4-4-2 Explained! Tactical Strengths & Weaknesses of this Iconic Formation!",
+              "url": "https://www.youtube.com/watch?v=HdUGmYFanKo",
+              "channel": "Jack Norbury - Football Coach",
+              "duration": "11 min",
+              "youtube_id": "HdUGmYFanKo",
+              "note": "Coach Jack Norbury (a UEFA-licensed coach) explains the 4-4-2 from first principles: where each player starts, how the shape shifts in attack and defense, and the formation's classic strengths (width, two strikers) and weaknesses (the midfield two can be overrun). Watch this to understand what a formation actually IS — a starting shape that moves — before you worry about which one to play."
+            }
+          ]
+        },
+        {
+          "id": "four-three-three",
+          "title": "The 4-3-3 Formation",
+          "description": "The modern standard — the front three, the midfield three, and why everyone plays it now.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "The 4-3-3 Explained! Tactical Strengths & Weaknesses of this Classic Formation!",
+              "url": "https://www.youtube.com/watch?v=LAlgxY31l9U",
+              "channel": "Jack Norbury - Football Coach",
+              "duration": "11 min",
+              "youtube_id": "LAlgxY31l9U",
+              "note": "The companion video to the 4-4-2 lesson, covering the formation that dominates modern football. The key concepts: the front three's width, the midfield three's control of the center, and how the 4-3-3 becomes a 4-5-1 defensively. Understanding one or two formations deeply is better than knowing ten superficially — these two videos give you the framework to read any team shape."
+            }
+          ]
+        },
+        {
+          "id": "off-the-ball-movement",
+          "title": "Off-the-Ball Movement",
+          "description": "Creating space for yourself and your teammates — the runs and movements that unlock defenses.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How To Create Space | Full Movement Coaching Session For Footballers",
+              "url": "https://www.youtube.com/watch?v=7sSS6eVf0SA",
+              "channel": "7mlc",
+              "duration": "12 min",
+              "youtube_id": "7sSS6eVf0SA",
+              "note": "A full movement coaching session from 7mlc — check-your-shoulder scanning, checking to the ball, and runs in behind. The core principle: you create space by dragging defenders with decoy runs, then attacking the space they vacate. Movement is the most under-trained skill in amateur soccer, and this is the definitive training video for it."
+            }
+          ]
+        },
+        {
+          "id": "getting-open",
+          "title": "Getting Open: Receiving in Space",
+          "description": "How to get open to receive the ball — timing your movement so the passer can actually find you.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Off The Ball Movement in Soccer (How to Get Open More)",
+              "url": "https://www.youtube.com/watch?v=um4jtwWurDE",
+              "channel": "Progressive Soccer",
+              "duration": "10 min",
+              "youtube_id": "um4jtwWurDE",
+              "note": "The tactical side of receiving: when to check to the ball, when to run away from it, and how to time your move so the passer sees you at the right moment. The key lesson — 'get open' usually means being in the passer's line of sight with space, not just being unmarked. Watch it after the movement lesson: one teaches the runs, this one teaches the timing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fitness",
+      "title": "Fitness",
+      "description": "The physical engine: soccer-specific fitness, speed training, and how pros get match-fit.",
+      "lessons": [
+        {
+          "id": "soccer-fitness",
+          "title": "Soccer Fitness Fundamentals",
+          "description": "Improve speed, stamina, and agility with training built for the demands of the game.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Master Soccer Fitness Training (Improve Speed, Stamina & Agility)",
+              "url": "https://www.youtube.com/watch?v=rVjLbtKus6k",
+              "channel": "Progressive Soccer",
+              "duration": "12 min",
+              "youtube_id": "rVjLbtKus6k",
+              "note": "A complete soccer conditioning session: interval running that mirrors game demands (sprints mixed with jogs, like real play), agility work, and the strength basics that protect your joints. The key principle: soccer fitness is interval-based, not marathon-based, so train in bursts. Two of these sessions a week will transform how you feel in the 70th minute."
+            }
+          ]
+        },
+        {
+          "id": "speed-training",
+          "title": "Speed Training",
+          "description": "Get faster on the pitch — acceleration, top speed, and the drills that build both.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Get Faster On The Pitch | Speed Training Session For Footballers",
+              "url": "https://www.youtube.com/watch?v=nD5rQ-UYBh0",
+              "channel": "7mlc",
+              "duration": "10 min",
+              "youtube_id": "nD5rQ-UYBh0",
+              "note": "7mlc's speed session — acceleration drills, sprint mechanics (arm drive, high knees, posture), and the recovery that makes speed training actually work. The concept that matters: most soccer sprints are 10-20 meters, so train acceleration, not just top speed. Combine with the agility work from the fitness lesson for a complete speed routine."
+            }
+          ]
+        },
+        {
+          "id": "premier-league-fitness",
+          "title": "Match Fitness Like a Pro",
+          "description": "How a professional footballer gets — and stays — match fit, from conditioning to recovery.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How To Get Fit Like A Premier League Footballer | Football Fitness Training",
+              "url": "https://www.youtube.com/watch?v=yczsxBmN8GE",
+              "channel": "7mlc",
+              "duration": "13 min",
+              "youtube_id": "yczsxBmN8GE",
+              "note": "A former pro's look at how Premier League players build match fitness: the off-season base, the pre-season sharpening, and the recovery habits (sleep, nutrition, active recovery) that let you train hard day after day. The takeaway for amateurs: consistency beats intensity — a 45-minute session three times a week beats a two-hour blowout on Saturdays."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

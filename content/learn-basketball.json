@@ -1,0 +1,747 @@
+{
+  "id": "learn-basketball",
+  "title": "Learn Basketball",
+  "tagline": "The single best YouTube video for every basketball skill, sequenced into a real on-court curriculum.",
+  "description": "Basketball looks like a game of highlights, but it's won with fundamentals — and those fundamentals are best learned by watching the right person demonstrate them. This is a complete beginner-to-intermediate course built the Skillz way: for every skill — dribbling, passing, shooting, footwork, defense, rebounding, screens, transition, and the rules that govern it all — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one. Expect a mix of NBA and WNBA-adjacent coaching content, national federation tutorials, and elite skills trainers — whatever genuinely teaches the skill best. You'll need a basketball, a hoop, and the willingness to actually do the drills — watching is only the first step.",
+  "category": "basketball",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["basketball", "sport", "beginner", "dribbling", "shooting", "layup", "defense", "strategy"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Gear, the rules, the violations, and the five positions — everything you need to step onto a court and know what's happening.",
+      "lessons": [
+        {
+          "id": "choosing-shoes",
+          "title": "Choosing Shoes That Fit",
+          "description": "The only gear decision a beginner really needs to get right: basketball shoes that fit your foot type and playing style.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The Ultimate Sizing Guide to Basketball Shoes 2022-2023",
+              "url": "https://www.youtube.com/watch?v=VP9bKqhU2oQ",
+              "channel": "Tommy Liu",
+              "duration": "12 min",
+              "youtube_id": "VP9bKqhU2oQ",
+              "note": "A collector who has worn hundreds of basketball shoes explains how sizing actually works — why half sizes exist, how width and arch type change your size, and how the fit should feel. Skip the model recommendations (they date fast) and take the sizing method with you to the store. A snug heel, no sliding, and a thumb-width of toe room is the target."
+            }
+          ]
+        },
+        {
+          "id": "rules-scoring",
+          "title": "Rules, Scoring & Court Basics",
+          "description": "The object of the game, how scoring works, the basic lines of the court, and how a game flows from tip-off to buzzer.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Basketball Rules for Beginner | Easy Explanation",
+              "url": "https://www.youtube.com/watch?v=SBBvTI-cvik",
+              "channel": "The School Of Sports",
+              "duration": "9 min",
+              "youtube_id": "SBBvTI-cvik",
+              "note": "The clearest all-in-one rules primer for a first-timer: tip-off, dribbling, passing, shooting, and how the points add up. Pay attention to where the three-point line and free-throw line are — you'll hear them referenced constantly. Watch once now, then again before your first real game."
+            }
+          ]
+        },
+        {
+          "id": "fouls-violations",
+          "title": "Fouls & Violations",
+          "description": "Traveling, double dribble, carrying, goaltending, and the personal fouls that stop play — know why the whistle blows.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Basketball Fouls and Violations Explained",
+              "url": "https://www.youtube.com/watch?v=O9orTjW_WlM",
+              "channel": "ATTACKBball",
+              "duration": "10 min",
+              "youtube_id": "O9orTjW_WlM",
+              "note": "A complete tour of everything that stops play, with clear on-screen examples. The distinction between a foul (physical contact, free throws) and a violation (a broken rule, turnover) is the mental model to keep. Traveling, double dribble, and carrying are the three you'll actually commit as a beginner — memorize them so you stop beating yourself."
+            }
+          ]
+        },
+        {
+          "id": "positions",
+          "title": "The Five Positions",
+          "description": "Point guard to center — what each role does, where they play, and why modern basketball blurs the lines.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Basketball Positions and Roles | Basketball",
+              "url": "https://www.youtube.com/watch?v=4_4CymXARWQ",
+              "channel": "SIKANA English",
+              "duration": "2 min",
+              "youtube_id": "4_4CymXARWQ",
+              "note": "A crisp, visual run-through of the five positions — point guard, shooting guard, small forward, power forward, center — and their jobs. Short and to the point, from a respected educational channel. Use it to speak the language of the game; don't let it box you in, since pickup basketball is played by feel, not by role."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ball-handling",
+      "title": "Ball Handling",
+      "description": "Dribble with your pads, not your palm; keep your eyes up; and build the crossover, between-the-legs, and behind-the-back moves one rep at a time.",
+      "lessons": [
+        {
+          "id": "dribbling-basics",
+          "title": "Dribbling Fundamentals",
+          "description": "Stance, finger pads, pounding the ball, and keeping your eyes up — the foundation every handle is built on.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Dribble A Basketball For Beginners! Basketball Basics [SECRETS]",
+              "url": "https://www.youtube.com/watch?v=CMQp0bwjokw",
+              "channel": "Get Handles Basketball",
+              "duration": "11 min",
+              "youtube_id": "CMQp0bwjokw",
+              "note": "The definitive beginner dribbling lesson: low stance, dribble with your finger pads (never the palm), pound the ball hard, and keep your head up. The 'pound' cue is the single most important idea — a lazy dribble is a stolen ball. Do the stationary reps until your hand finds the ball without looking at it."
+            }
+          ]
+        },
+        {
+          "id": "ball-handling-workout",
+          "title": "The 5-Minute Ball Handling Workout",
+          "description": "A short daily circuit of stationary drills that build both hands — the cheapest skill upgrade in basketball.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "The Ultimate 5 Minute Ball Handling Workout for BEGINNERS 🏀",
+              "url": "https://www.youtube.com/watch?v=CLoWxOvlHkk",
+              "channel": "ILoveBasketballTV",
+              "duration": "5 min",
+              "youtube_id": "CLoWxOvlHkk",
+              "note": "Five minutes, no equipment, real results: around-the-worlds, figure-eights, and both-hand stationary drills in one tight circuit. This is a workout to *do*, not just watch — follow along daily before you shoot around. Ten days of this changes your handle more than a year of casual play."
+            }
+          ]
+        },
+        {
+          "id": "crossover",
+          "title": "The Crossover",
+          "description": "The move that changes direction and leaves your defender guessing — snap it low and sell it with your eyes.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Crossover For Beginners! Basketball Basics [SECRETS]",
+              "url": "https://www.youtube.com/watch?v=fzySl4Vqfwk",
+              "channel": "Get Handles Basketball",
+              "duration": "10 min",
+              "youtube_id": "fzySl4Vqfwk",
+              "note": "Breaks the crossover into steps beginners can actually execute: a low, hard bounce, a quick change of direction, and — the part everyone skips — a believable head-and-shoulder fake first. The fake is what beats the defender; the dribble just follows. Practice it slow and low before adding speed."
+            }
+          ]
+        },
+        {
+          "id": "between-legs-behind-back",
+          "title": "Between-the-Legs & Behind-the-Back",
+          "description": "The two moves that protect the ball against pressure — and how to drill them so they feel natural in games.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "How To Dribble Between The Legs For Beginners | Basketball Basics",
+              "url": "https://www.youtube.com/watch?v=juEjjdGdVU4",
+              "channel": "Get Handles Basketball",
+              "duration": "8 min",
+              "youtube_id": "juEjjdGdVU4",
+              "note": "The between-the-legs move, taught with the mistakes beginners make spelled out (bouncing off the heel, standing too tall). The key cue: step through with the back foot as the ball goes through. Do it slowly until the rhythm clicks — it's a rhythm move, not a power move."
+            },
+            {
+              "title": "How To Dribble Behind The Back For Beginners: MISTAKES, FIXES & DRILLS!",
+              "url": "https://www.youtube.com/watch?v=_uX5ZPN3Sos",
+              "channel": "Get Handles Basketball",
+              "duration": "8 min",
+              "youtube_id": "_uX5ZPN3Sos",
+              "note": "The behind-the-back dribble, with the common errors (elbow flying out, ball going too high) and the drills to fix them. Same channel and teaching style as the between-the-legs video, so the cues line up. Practice both moves together as a combo once each feels okay alone."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "passing",
+      "title": "Passing",
+      "description": "The chest and bounce pass, receiving with soft hands, and the drills that turn passing into ball movement.",
+      "lessons": [
+        {
+          "id": "chest-bounce-pass",
+          "title": "The Chest & Bounce Pass",
+          "description": "The two passes that move the ball 90% of the time — thrown with your thumbs, finished with your wrists.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "The Two-Handed Pass: Chest and Bounce | Basketball",
+              "url": "https://www.youtube.com/watch?v=sKd6aAN8CeY",
+              "channel": "SIKANA English",
+              "duration": "2 min",
+              "youtube_id": "sKd6aAN8CeY",
+              "note": "Clean, visual fundamentals of the chest pass and bounce pass from an educational channel — short and exactly what a beginner needs. The two details that matter: thumbs end facing down after a chest pass (that's the wrist snap), and the bounce pass should arrive at your teammate's waist, not their knees. Everything else is repetition."
+            }
+          ]
+        },
+        {
+          "id": "partner-passing",
+          "title": "Receiving & Partner Passing",
+          "description": "Passing is a two-player skill — learn to receive with soft hands and move your feet as you throw.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Stationary Partner Passing Drill",
+              "url": "https://www.youtube.com/watch?v=HL6KBD31-zQ",
+              "channel": "Jr. NBA Jr. WNBA",
+              "duration": "3 min",
+              "youtube_id": "HL6KBD31-zQ",
+              "note": "WNBA legend Rita Williams demonstrates the partner-passing drill that builds both throwing and catching. The receiving half — soft hands, give with the ball, catch and square up — is what most beginners never practice. Run this with a partner at the start of every practice session."
+            }
+          ]
+        },
+        {
+          "id": "passing-drills",
+          "title": "Passing Drills & Ball Movement",
+          "description": "Five drills that cut turnovers and teach the ball to move faster than any defender can rotate.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "5 Best Drills For Elite Passing | Drills To Reduce Turnovers And Ball Movement",
+              "url": "https://www.youtube.com/watch?v=7rWBuiFlZ7k",
+              "channel": "BreakthroughBBall",
+              "duration": "9 min",
+              "youtube_id": "7rWBuiFlZ7k",
+              "note": "Five proven drills that build passing under pressure — the reason most passes get stolen is hesitation, and these drills train the quick decision. The real lesson is off-ball: passers need receivers cutting to open space. Do the drills with a partner, then carry the pace into pickup games."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shooting",
+      "title": "Shooting",
+      "description": "The one-motion shot: balanced stance, one smooth motion, soft follow-through — then the free throw, form drills, and fixes for the misses.",
+      "lessons": [
+        {
+          "id": "shooting-form",
+          "title": "Perfect Shooting Form",
+          "description": "Feet, knees, elbow, release — the complete breakdown of a repeatable jump shot, built for beginners.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The Ultimate Guide to Perfect Shooting Form in Basketball [FOR BEGINNERS]",
+              "url": "https://www.youtube.com/watch?v=xWuO8GF5FIw",
+              "channel": "ILoveBasketballTV",
+              "duration": "13 min",
+              "youtube_id": "xWuO8GF5FIw",
+              "note": "A complete shooting-form walkthrough built specifically for beginners — stance, grip, elbow alignment, and the one-motion release, with drills to check each piece. The two cues to remember: shooting elbow under the ball, and a high release with a relaxed wrist snap. Shadow the motion without a ball before you shoot one."
+            }
+          ]
+        },
+        {
+          "id": "free-throw",
+          "title": "The Free Throw",
+          "description": "The same shot every time, from the same spot — build a routine and a rhythm, then make it automatic.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Fundamentals Of The Free Throw",
+              "url": "https://www.youtube.com/watch?v=lnuZNZPDvaY",
+              "channel": "Jr. NBA Jr. WNBA",
+              "duration": "3 min",
+              "youtube_id": "lnuZNZPDvaY",
+              "note": "A college coach (Megan Griffith) walks through the free-throw routine — the setup, the rhythm, and the repeatable motion. Free throws are 15% of most games and purely mental once your form is set, so the routine is the lesson: do the same bounce, the same breath, the same shot every single time. Steal this routine and make it yours."
+            }
+          ]
+        },
+        {
+          "id": "form-shooting-drills",
+          "title": "Form Shooting Drills",
+          "description": "Ten drills that groove your release close to the rim — where perfect form is easy — before you move out.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "10 Best Basketball Form Shooting Drills You Need To Know",
+              "url": "https://www.youtube.com/watch?v=2hY6fQmPJQ8",
+              "channel": "BreakthroughBBall",
+              "duration": "10 min",
+              "youtube_id": "2hY6fQmPJQ8",
+              "note": "Ten form-shooting drills done close to the basket, where you can feel and fix your mechanics. The philosophy matters more than the drill names: shoot from close range with perfect form, make a set number, then step back. Repping bad form from the three-point line is how bad shots become permanent — don't skip this step."
+            }
+          ]
+        },
+        {
+          "id": "fixing-shooting-mistakes",
+          "title": "The Shot Doctor: Fixing Common Errors",
+          "description": "The 12 mistakes that ruin most jump shots — and the specific fix for each one.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "\"The Shot Doctor\" - How to Fix Bad Shooting Form – 12 Common Problems Solved",
+              "url": "https://www.youtube.com/watch?v=JqR-SLQDMwI",
+              "channel": "BreakthroughBBall",
+              "duration": "16 min",
+              "youtube_id": "JqR-SLQDMwI",
+              "note": "A shooting coach diagnoses the 12 most common form problems — flat arc, elbow out, thumb flicking, shooting across your face — each with its cause and fix. Don't binge it: watch it once, identify the one or two mistakes that are actually yours, and fix those first. Revisit whenever your shot starts missing long or short."
+            }
+          ]
+        },
+        {
+          "id": "pull-up-jump-shot",
+          "title": "The Pull-Up Jump Shot",
+          "description": "The most-used shot in modern basketball — dribble into your shot with the footwork to rise up clean.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "6 Solo Drills That Make Your Pull-Up Jump Shot AUTOMATIC 🏀",
+              "url": "https://www.youtube.com/watch?v=i0vvo180atk",
+              "channel": "ILoveBasketballTV",
+              "duration": "8 min",
+              "youtube_id": "i0vvo180atk",
+              "note": "Six solo drills for the pull-up: dribble, plant, and rise into your shot with your body square. The secret is the footwork — your last two steps set your stance, so the shot starts from the ground. If you can only learn one shot that transfers to real games, it's this one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "layups-finishing",
+      "title": "Layups & Finishing",
+      "description": "The highest-percentage shot in basketball: the footwork of the layup, the Mikan drill for touch, and the moves that beat rim protectors.",
+      "lessons": [
+        {
+          "id": "layup-fundamentals",
+          "title": "Layup Fundamentals",
+          "description": "Right foot, right hand, off the inside foot — the footwork that makes a layup automatic, plus the drills to learn it.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Shoot A Layup For Beginners! Basketball Basics [SECRETS]",
+              "url": "https://www.youtube.com/watch?v=d0z7QqblJaM",
+              "channel": "Get Handles Basketball",
+              "duration": "9 min",
+              "youtube_id": "d0z7QqblJaM",
+              "note": "The complete beginner layup: approach angle, the two-step footwork (inside foot, then jumping foot), and where to place the ball off the glass. The footwork is everything — most missed layups are missed footwork. Practice right-handed layups with right-foot jumps, then mirror it for your left hand."
+            }
+          ]
+        },
+        {
+          "id": "mikan-drill",
+          "title": "The Mikan Drill: Touch & Quick Feet",
+          "description": "The most famous drill in basketball — alternating layups under the rim that build soft hands and fast feet.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "The Mikan Drill",
+              "url": "https://www.youtube.com/watch?v=Q1LiWKc8-Ls",
+              "channel": "TeamSnap",
+              "duration": "2 min",
+              "youtube_id": "Q1LiWKc8-Ls",
+              "note": "The classic drill, demonstrated clearly: stand under the rim and alternate layups left and right, catching the ball in the air and finishing with the outside hand. It builds the two things every scorer needs — touch around the rim and quick feet. Do it for 30 seconds a day, forever. NBA players still run this as a warm-up."
+            }
+          ]
+        },
+        {
+          "id": "euro-step",
+          "title": "The Euro Step",
+          "description": "The two-direction finish that freezes rim protectors — a step one way, a step the other, and a layup.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "The Right Way to Perform a EURO STEP in Basketball  ⛹️‍♂️",
+              "url": "https://www.youtube.com/watch?v=CjoMGwwjx8c",
+              "channel": "ILoveBasketballTV",
+              "duration": "6 min",
+              "youtube_id": "CjoMGwwjx8c",
+              "note": "A proper Euro step breakdown: pick up your dribble, take one long step toward the rim, plant, and step past the defender to the other side before finishing. The teaching cue that matters — the second step goes *past* the rim protector, not into him. Walk through it slowly at first; the move is about timing, not speed."
+            }
+          ]
+        },
+        {
+          "id": "reverse-layup",
+          "title": "The Reverse Layup & Finishing Through Contact",
+          "description": "Finish on the far side of the rim with the basket as your shield, and hold your line when the contact comes.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "The Reverse Layup (Finishing Breakdown)",
+              "url": "https://www.youtube.com/watch?v=jVb-CRFGJ70",
+              "channel": "Coach Frikki",
+              "duration": "7 min",
+              "youtube_id": "jVb-CRFGJ70",
+              "note": "Coach Frikki breaks down the reverse layup — driving past the rim and finishing on the far side, using the backboard and the basket to shield the ball from shot blockers. This is the counter you need once defenders start waiting under the rim for your regular layup. The two cues: aim high on the backboard and protect the ball with your body."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footwork-pivots",
+      "title": "Footwork & Pivots",
+      "description": "The jump stop, the pivot, and the triple threat — the footwork that stops travels and creates every scoring opportunity.",
+      "lessons": [
+        {
+          "id": "jump-stop",
+          "title": "The Jump Stop",
+          "description": "Land on two feet, balanced and low — the stop that kills your momentum and keeps your pivot options open.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Jump Stop Pivots (Beginner Footwork)",
+              "url": "https://www.youtube.com/watch?v=94nJmvt-6qo",
+              "channel": "Atlanta Hawks",
+              "duration": "5 min",
+              "youtube_id": "94nJmvt-6qo",
+              "note": "The Atlanta Hawks' official academy teaching the jump stop: land on both feet at once, low and balanced, then pivot into your read. The jump stop is the cure for most beginner travels — when you catch on the move, jump stop and you have two pivot options instead of a shuffle-step violation. Drill it until landing balanced feels automatic."
+            }
+          ]
+        },
+        {
+          "id": "pivoting",
+          "title": "Pivoting Without Traveling",
+          "description": "Keep one foot planted and spin — the pivot that lets you protect the ball and survey the court.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "YOUTH PIVOTING DRILLS: 3 Drills to Avoid Traveling",
+              "url": "https://www.youtube.com/watch?v=YyU3FuPMzeU",
+              "channel": "Cramer Basketball",
+              "duration": "9 min",
+              "youtube_id": "YyU3FuPMzeU",
+              "note": "Three progressive drills that teach the pivot — front pivot, reverse pivot, and the footwork that stops travels. The concept to internalize: your pivot foot stays planted while the other foot can step anywhere. Most beginners pivot with both feet (a travel) or never pivot at all (a stolen ball). These drills fix both."
+            }
+          ]
+        },
+        {
+          "id": "triple-threat",
+          "title": "The Triple Threat & Jab Step",
+          "description": "Catch in a position that threatens to shoot, pass, or drive — then sell the jab to freeze your defender.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Basketball Fundamentals and Tips - How To Triple Threat | Jab Step | Footwork | Offense",
+              "url": "https://www.youtube.com/watch?v=pjV78JTtqI0",
+              "channel": "Baller Boot Camp",
+              "duration": "8 min",
+              "youtube_id": "pjV78JTtqI0",
+              "note": "The triple-threat position — low stance, ball in the shooting pocket, ready to shoot, pass, or drive — and the jab step that creates space from it. The jab only works if it looks like a real drive, so make it quick and long, then read whether the defender bites. This is the base position for all catch-and-go offense."
+            }
+          ]
+        },
+        {
+          "id": "footwork-space",
+          "title": "Creating Space with Footwork",
+          "description": "Use the pivot foot and a shot fake to buy a step — the footwork that turns a covered catch into an open shot.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to use a pivot foot and triple threat to create space.",
+              "url": "https://www.youtube.com/watch?v=kORepRyP_Vg",
+              "channel": "Evolution Basketball Training",
+              "duration": "6 min",
+              "youtube_id": "kORepRyP_Vg",
+              "note": "A focused training-club breakdown of how to combine the pivot foot, a shot fake, and a step to create separation against a tight defender. This is where footwork becomes offense: a well-timed fake and step gets you a clean look that no amount of athleticism can beat. One concept, drilled properly — exactly what this lesson needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense",
+      "title": "Defense",
+      "description": "Stance, slides, staying in front of your man, helping your teammates, and closing out — the habits that make you impossible to score on.",
+      "lessons": [
+        {
+          "id": "defensive-stance",
+          "title": "The Defensive Stance",
+          "description": "Knees bent, back straight, hands active — the athletic position every defensive skill starts from.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Fundamentals of A Defensive Stance",
+              "url": "https://www.youtube.com/watch?v=4A6KqSJX8Ek",
+              "channel": "Jr. NBA Jr. WNBA",
+              "duration": "2 min",
+              "youtube_id": "4A6KqSJX8Ek",
+              "note": "NBA coach Darren Erman teaches the defensive stance — feet wide, knees bent, chest up, arms out. Short and authoritative, straight from the league's own development channel. The stance is the base of all defense: if you're standing straight up, you've already lost the battle. Practice holding it while your legs burn."
+            }
+          ]
+        },
+        {
+          "id": "defensive-slides",
+          "title": "Defensive Slides & Footwork",
+          "description": "Slide, don't cross your feet — the movement that keeps you between your man and the basket.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Play Lockdown Defense PT. 2 | How To Slide Your Feet | Pro Training Basketball",
+              "url": "https://www.youtube.com/watch?v=WscrIF46uQk",
+              "channel": "Pro Training Basketball",
+              "duration": "9 min",
+              "youtube_id": "WscrIF46uQk",
+              "note": "Pro-level footwork training for the defensive slide: short, quick steps, feet never crossing, and the recovery habits that stop blow-bys. The golden rule — never cross your feet on defense — is the one sentence to tattoo on your brain. Drill slides in both directions until crossing your feet feels unnatural."
+            }
+          ]
+        },
+        {
+          "id": "on-ball-defense",
+          "title": "On-Ball Defense: Guarding Your Man",
+          "description": "How to stay in front of a live dribbler — position, discipline, and the habits that shut down scorers.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to Guard Anyone (Lockdown Defense Tips)",
+              "url": "https://www.youtube.com/watch?v=rUngFjrnc9o",
+              "channel": "BALLOUT BASKETBALL",
+              "duration": "9 min",
+              "youtube_id": "rUngFjrnc9o",
+              "note": "Seven structured tips for guarding a ball handler: stance and positioning, staying in front, not biting on fakes, and contesting without fouling. The core mental shift — your job isn't to steal the ball, it's to make every shot hard. Watch it once, then pick the one tip you forget in games and drill it."
+            }
+          ]
+        },
+        {
+          "id": "help-defense",
+          "title": "Help Defense & Rotations",
+          "description": "Defense is five players — the shell drill that teaches everyone to help, recover, and rotate as one unit.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "3 Shell Defense Variations For Lockdown Defense | Baskeball Team Defense Drills",
+              "url": "https://www.youtube.com/watch?v=Vds7fGlf4WU",
+              "channel": "BreakthroughBBall",
+              "duration": "9 min",
+              "youtube_id": "Vds7fGlf4WU",
+              "note": "Three variations of the shell drill, the standard way teams teach help defense: one pass away, help on the drive, then recover. The mental model — everyone guards the ball from wherever they are, not just their own man. Even in pickup games, being the player who helps on drives changes everything."
+            }
+          ]
+        },
+        {
+          "id": "closeouts",
+          "title": "Closeouts & Contesting Shots",
+          "description": "Sprint to the shooter, chop your feet, and contest with a high hand — without flying past him.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Fundamentals Of The Closeout",
+              "url": "https://www.youtube.com/watch?v=nOwQXU7IHZg",
+              "channel": "Jr. NBA Jr. WNBA",
+              "duration": "2 min",
+              "youtube_id": "nOwQXU7IHZg",
+              "note": "NBA coach Randy Brown teaches the closeout: run hard at the shooter, then chop your steps as you arrive so you can react. The two mistakes everyone makes — closing out flat-footed (jump-shot city) or flying past (blow-by city). The chop step at the end is the entire skill; drill it and shooters will fear you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rebounding",
+      "title": "Rebounding",
+      "description": "Box out, pursue the ball, and finish the possession — the unglamorous skill that wins close games.",
+      "lessons": [
+        {
+          "id": "boxing-out",
+          "title": "Boxing Out Fundamentals",
+          "description": "Find your man, put your body between him and the basket, and own the space — the first law of rebounding.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "A Guide To Box Out And Rebound In Basketball",
+              "url": "https://www.youtube.com/watch?v=zZMQ6jiHNY8",
+              "channel": "Sports and Fitness",
+              "duration": "5 min",
+              "youtube_id": "zZMQ6jiHNY8",
+              "note": "A straightforward visual guide to boxing out: make contact, turn, and seal your man behind you with your arms out and knees bent — then go get the ball. The insight that changes beginners: rebounding is 90% positioning and 10% jumping. Box out every shot, including free throws, and you'll out-rebound taller players."
+            }
+          ]
+        },
+        {
+          "id": "rebounding-drills",
+          "title": "Rebounding Drills & Ownership",
+          "description": "Three drills that turn boxing out from a concept into an instinct — the competitive reps that stick.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "3 Best Rebounding Drills To Own The Glass | Basketball Boxout Drills",
+              "url": "https://www.youtube.com/watch?v=gbb9CoEMF7s",
+              "channel": "BreakthroughBBall",
+              "duration": "9 min",
+              "youtube_id": "gbb9CoEMF7s",
+              "note": "Three competitive rebounding drills — including one-versus-one box-out battles — that build the instinct to find your man before the ball even leaves the shooter's hands. The takeaway: rebounding drills must be physical and competitive to transfer to games. Run these with a partner or a pickup group until boxing out is automatic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "screens-pick-and-roll",
+      "title": "Screens & Pick-and-Roll",
+      "description": "Set a real screen, read the defense, and run the most-used play in basketball — then learn how to guard it.",
+      "lessons": [
+        {
+          "id": "setting-screens",
+          "title": "Setting & Using Screens",
+          "description": "A screen is a block of space, not a moving wall — plant your feet, and the ball handler uses your shoulder.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Setting and Using a Screen | Basketball",
+              "url": "https://www.youtube.com/watch?v=CTnSABsyzIE",
+              "channel": "SIKANA English",
+              "duration": "2 min",
+              "youtube_id": "CTnSABsyzIE",
+              "note": "Crystal-clear fundamentals of setting and using a screen: the screener plants both feet and stays still, and the ball handler brushes off the screener's shoulder. Two rules to live by — if you move while screening, it's an offensive foul, and if you don't brush the shoulder, you're taking a defender with you. Short, correct, and all you need."
+            }
+          ]
+        },
+        {
+          "id": "pick-and-roll-offense",
+          "title": "Pick-and-Roll: The Ultimate Guide",
+          "description": "The complete play — the screen, the roll, and every option it creates for the ball handler and the roller.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Pick And Roll (The Ultimate Guide)",
+              "url": "https://www.youtube.com/watch?v=0DFKpyRNVGc",
+              "channel": "Coach Frikki",
+              "duration": "15 min",
+              "youtube_id": "0DFKpyRNVGc",
+              "note": "The definitive pick-and-roll breakdown: where the screen is set, how the ball handler attacks the screen, and the roller's timing and angles. This is the play that generates most of modern basketball's offense, and Frikki covers both halves of it. Don't rush — pause and rewatch the roller's footwork until you can see it."
+            }
+          ]
+        },
+        {
+          "id": "pick-and-roll-reads",
+          "title": "Pick-and-Roll Reads for the Ball Handler",
+          "description": "The screen gives you options — reading the defense decides which one: shoot, drive, or drop it to the roller.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to MASTER the Pick & Roll (Simple But Deadly!)",
+              "url": "https://www.youtube.com/watch?v=qvzzv-t_AeA",
+              "channel": "Basketball Scoring Coach",
+              "duration": "10 min",
+              "youtube_id": "qvzzv-t_AeA",
+              "note": "How to read the two defenders in the pick-and-roll and punish each choice: if they both chase you, drive; if the big sags, pull up; if the defense helps, the roller is wide open. The phrase to internalize — 'make the defense make a decision, then make them wrong.' This is where the pick-and-roll stops being a play and becomes an advantage."
+            }
+          ]
+        },
+        {
+          "id": "pick-and-roll-defense",
+          "title": "Pick-and-Roll Defense",
+          "description": "Three ways to defend the ball screen — and the communication it takes to make any of them work.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "3 Ways To Guard The Pick and Roll | How To Play Defense | Pro Training Basketball",
+              "url": "https://www.youtube.com/watch?v=2buV1couSp4",
+              "channel": "Pro Training Basketball",
+              "duration": "8 min",
+              "youtube_id": "2buV1couSp4",
+              "note": "The three standard coverages — going over the screen, going under, and switching — with when to use each. The real skill is deciding with your teammate out loud: 'over!' or 'switch!' changes everything. A screen is only a problem if you let it be; talk to your teammate and the play dies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "team-play-conditioning",
+      "title": "Team Play, Transition & Conditioning",
+      "description": "Cut without the ball, space the floor, run the break, and build the engine to keep doing it all game.",
+      "lessons": [
+        {
+          "id": "off-ball-movement",
+          "title": "Off-Ball Movement & Cutting",
+          "description": "Half of offense happens without the ball — the cuts, fakes, and timing that create easy baskets.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The Ultimate Guide to Off Ball Movement (Add Easy Points)",
+              "url": "https://www.youtube.com/watch?v=aQdfHAlyPKI",
+              "channel": "By Any Means Basketball",
+              "duration": "13 min",
+              "youtube_id": "aQdfHAlyPKI",
+              "note": "The complete off-ball movement guide: V-cuts to free yourself, backdoor cuts when you're overplayed, and the timing that makes the pass easy. The core idea — move with a purpose, not randomly, and you'll get open looks without ever touching the ball. This is the skill that makes casual players look like they know the game."
+            }
+          ]
+        },
+        {
+          "id": "spacing",
+          "title": "Spacing: Being in the Right Spot",
+          "description": "The invisible geometry of offense — spread out, stay in your spots, and the floor opens up for everyone.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "The Ultimate Guide to Spacing (How to Always Be in the Right Spot)",
+              "url": "https://www.youtube.com/watch?v=ukOTVfR2_k4",
+              "channel": "Vision Driven Basketball",
+              "duration": "14 min",
+              "youtube_id": "ukOTVfR2_k4",
+              "note": "Why teams that spread the floor score more: the space between players is what makes driving lanes and open shots exist. The rule to take to pickup games — never stand closer to the ball than you need to, and stay out of the paint unless you're finishing or rebounding. Spacing is free offense; nobody has to be athletic to do it."
+            }
+          ]
+        },
+        {
+          "id": "transition-offense",
+          "title": "Transition Offense & the Fast Break",
+          "description": "Score before the defense gets set — the lanes, the outlet pass, and the numbers advantage of the break.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Fast Break Transition Offense In Basketball",
+              "url": "https://www.youtube.com/watch?v=_vvHUH94v4s",
+              "channel": "Basketball Coach Allen",
+              "duration": "12 min",
+              "youtube_id": "_vvHUH94v4s",
+              "note": "A former coach's breakdown of transition offense: run the wings, fill the lanes, and attack the basket before the defense recovers. The key habit for beginners — sprint the middle lane and fill wide; the fast break is won by lanes, not by dribbling. Watch how the ball moves faster than any player can run."
+            }
+          ]
+        },
+        {
+          "id": "conditioning",
+          "title": "Basketball Conditioning",
+          "description": "The 20-minute at-home circuit that builds the engine for a full game — no court required.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "20 Min At-Home Basketball Conditioning Workout - Get in Shape FAST!",
+              "url": "https://www.youtube.com/watch?v=rvPV8Kwj4YM",
+              "channel": "BreakthroughBBall",
+              "duration": "20 min",
+              "youtube_id": "rvPV8Kwj4YM",
+              "note": "A follow-along 20-minute circuit of jumping jacks, squats, and full-body work designed to build basketball stamina at home. Basketball fitness is stop-and-go, so interval-style work beats steady jogging. Do this three times a week and the fourth quarter stops being where you disappear."
+            }
+          ]
+        },
+        {
+          "id": "warm-up",
+          "title": "Warm-Up & Injury Prevention",
+          "description": "The dynamic warm-up that gets your legs live before every session — and keeps you off the injured list.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Follow Along  Pre-Workout or Pre-Game Stretch | Dynamic Stretching Routine | Pro Training Basketball",
+              "url": "https://www.youtube.com/watch?v=ut9uYMbziwk",
+              "channel": "Pro Training Basketball",
+              "duration": "12 min",
+              "youtube_id": "ut9uYMbziwk",
+              "note": "A follow-along dynamic stretching routine for before games and workouts — leg swings, lunges, and movements that mimic the game. Static stretching belongs after play, not before; this video gets that right. Make it a non-negotiable 10 minutes before every session, and your ankles and hamstrings will thank you."
+            }
+          ]
+        },
+        {
+          "id": "solo-workout",
+          "title": "The Solo Workout: Putting It Together",
+          "description": "A complete one-person practice — ball handling, form shooting, layups, and free throws — to run when you're alone.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The Best Solo Dribbling & Shooting Drills (Basketball Drills To Do Alone)",
+              "url": "https://www.youtube.com/watch?v=aWuh9lNkMk8",
+              "channel": "ILoveBasketballTV",
+              "duration": "13 min",
+              "youtube_id": "aWuh9lNkMk8",
+              "note": "Six solo drills that combine everything this course taught you — handle, finishing, and shooting — into one repeatable workout. This is your template for every solo session: ball handling first, then form shots close, then finish with free throws. Follow it as a circuit and you'll improve every time you step on a court alone."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

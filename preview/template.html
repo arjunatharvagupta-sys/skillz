@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Skillz — learn anything, one best video at a time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shantell+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/drawably@0.1.1/style.css">
+<style>
+  :root {
+    --paper: #FAF5EB;
+    --paper-2: #F1EAD9;
+    --card: #FFFDF7;
+    --ink: #2B2419;
+    --ink-2: #6B6152;
+    --ink-3: #9A8F7C;
+    --pencil: #C9BFA9;
+    --marker-red: #E4573D;
+    --marker-blue: #3C7DF0;
+    --marker-green: #2FA86A;
+    --marker-yellow: #F5C542;
+    --marker-purple: #8D6EC9;
+    --marker-orange: #F28C28;
+    --font-display: 'Shantell Sans', 'Comic Sans MS', cursive;
+    --font-sketch: 'Caveat', 'Comic Sans MS', cursive;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: var(--font-display);
+    font-size: 16px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  body .drawably-host { font-family: var(--font-display); }
+  .hl {
+    background: linear-gradient(100deg, transparent 2%, rgba(245,197,66,.6) 3%, rgba(245,197,66,.6) 97%, transparent 98%);
+    border-radius: 5px;
+    padding: 0 5px;
+    box-decoration-break: clone;
+    -webkit-box-decoration-break: clone;
+  }
+
+  /* ---------- nav ---------- */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(250,245,235,.94);
+    backdrop-filter: blur(6px);
+    border-bottom: 2px solid var(--pencil);
+  }
+  .nav-inner { max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; gap: 28px; }
+  .logo { font-weight: 700; font-size: 26px; letter-spacing: .5px; text-decoration: none; color: var(--ink); position: relative; }
+  .logo svg { position: absolute; left: 0; right: 0; bottom: -6px; width: 100%; height: 8px; }
+  .nav-links { display: flex; gap: 22px; margin-left: auto; align-items: center; }
+  .nav-links a { text-decoration: none; color: var(--ink-2); font-weight: 500; font-size: 16px; position: relative; }
+  .nav-links a:hover { color: var(--ink); }
+  .nav-links a.active { color: var(--ink); }
+  .nav-links a.active::after { content: ""; position: absolute; left: 2px; right: 2px; bottom: -3px; height: 3px; border-radius: 3px; background: var(--marker-yellow); transform: rotate(-1deg); }
+
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+  #view { min-height: 60vh; }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 64px 0 36px; }
+  .hero-eyebrow { font-family: var(--font-sketch); font-size: 22px; color: var(--marker-red); transform: rotate(-1.5deg); display: inline-block; margin-bottom: 10px; }
+  .hero h1 { font-size: clamp(34px, 5.4vw, 54px); font-weight: 700; line-height: 1.12; max-width: 760px; }
+  .hero-sub { margin-top: 22px; max-width: 560px; color: var(--ink-2); font-size: 18px; }
+  .hero-cta { margin-top: 30px; display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+  .hero-note { font-family: var(--font-sketch); font-size: 20px; color: var(--ink-2); transform: rotate(-1deg); }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    background: none;
+    border-radius: 12px;
+    padding: 12px 26px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform .15s ease;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .btn:hover { transform: rotate(-1.5deg) scale(1.02); }
+  .btn-sm { padding: 9px 18px; font-size: 14px; }
+
+  /* ---------- sections ---------- */
+  section { padding: 40px 0; }
+  .sec-head { display: flex; align-items: baseline; gap: 18px; margin-bottom: 24px; flex-wrap: wrap; }
+  .sec-head h2 { font-size: 28px; font-weight: 700; position: relative; display: inline-block; }
+  .sec-head .sketch { font-family: var(--font-sketch); font-size: 20px; color: var(--ink-3); transform: rotate(-1deg); }
+
+  /* ---------- cards ---------- */
+  .card {
+    background: var(--card);
+    border-radius: 20px;
+    padding: 26px !important;
+    position: relative;
+    transition: transform .18s ease;
+  }
+  .tilt { transform: rotate(-1.1deg); }
+  .tilt2 { transform: rotate(.9deg); }
+  .card:hover { transform: rotate(.4deg) translateY(-4px); }
+  .tilt:hover, .tilt2:hover { transform: rotate(.4deg) translateY(-4px); }
+
+  .tag {
+    font-family: var(--font-sketch);
+    font-size: 16px;
+    font-weight: 600;
+    background: var(--paper-2);
+    border: 1.5px dashed var(--pencil);
+    border-radius: 999px;
+    padding: 2px 12px;
+    display: inline-block;
+  }
+  .tag:nth-child(odd) { transform: rotate(-1.4deg); }
+  .tag:nth-child(even) { transform: rotate(1.2deg); }
+
+  /* ---------- progress ---------- */
+  .progress { position: relative; height: 20px; background: var(--paper-2); border-radius: 999px; border: 1.5px dashed var(--pencil); overflow: hidden; }
+  .progress-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--marker-blue), #6FA3FF); transition: width .3s ease; }
+  .progress-label { font-family: var(--font-sketch); font-size: 19px; color: var(--ink-2); display: block; margin-top: 6px; transform: rotate(-.6deg); }
+
+  /* ---------- landing how-it-works ---------- */
+  .how-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+  @media (max-width: 860px) { .how-grid { grid-template-columns: 1fr; } }
+  .how-num { font-family: var(--font-sketch); font-size: 24px; font-weight: 700; color: var(--marker-purple); margin-bottom: 8px; }
+  .how-text { color: var(--ink-2); font-size: 15px; }
+
+  /* ---------- course overview ---------- */
+  .course-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 10px; }
+  .course-head h1 { font-size: 34px; font-weight: 700; }
+  .course-tagline { color: var(--ink-2); margin-top: 6px; font-size: 17px; }
+  .course-desc { color: var(--ink-2); max-width: 640px; margin-top: 14px; }
+  .course-actions { margin-top: 24px; }
+  .course-art { width: 100%; height: 220px; object-fit: cover; border-radius: 16px; margin-top: 18px; }
+  .lib-thumb .art { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+
+  /* ---------- all lessons ---------- */
+  .lessons-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin-bottom: 22px; }
+  .lessons-head h1 { font-size: 30px; font-weight: 700; }
+  .lessons-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .module { margin-bottom: 30px; }
+  .module-title { font-size: 20px; font-weight: 700; display: flex; align-items: baseline; gap: 10px; margin-bottom: 6px; }
+  .module-title .mnum { font-family: var(--font-sketch); color: var(--marker-purple); font-size: 22px; font-weight: 700; }
+  .module-desc { color: var(--ink-3); font-size: 14px; margin-bottom: 10px; }
+  .lesson-row {
+    display: flex; align-items: center; gap: 14px;
+    background: var(--card);
+    border-radius: 16px;
+    padding: 12px 16px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    position: relative;
+    transition: transform .15s ease;
+  }
+  .lesson-row:hover { transform: translateX(4px) rotate(.3deg); }
+  .lesson-row .done-box { flex-shrink: 0; }
+  .lesson-row .lr-num { font-family: var(--font-sketch); font-size: 18px; color: var(--ink-3); width: 30px; flex-shrink: 0; }
+  .lesson-row .lr-main { flex: 1; min-width: 0; }
+  .lesson-row .lr-title { font-weight: 600; font-size: 15.5px; line-height: 1.3; }
+  .lesson-row.done .lr-title { color: var(--ink-3); text-decoration: line-through 2px rgba(47,168,106,.6); }
+  .lesson-row.now .lr-title { color: var(--marker-red); }
+  .lesson-row .lr-meta { font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+  .lesson-row .lr-go { font-family: var(--font-sketch); font-size: 18px; color: var(--marker-blue); flex-shrink: 0; }
+
+  /* ---------- lesson view ---------- */
+  .crumbs { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: 14px; color: var(--ink-3); margin: 26px 0 18px; }
+  .crumbs a { color: var(--marker-blue); text-decoration: none; font-weight: 600; }
+  .crumbs a:hover { text-decoration: underline 2px; text-decoration-style: wavy; }
+  .crumbs .sep { color: var(--pencil); }
+  .lesson-layout { display: grid; grid-template-columns: 1fr 330px; gap: 26px; align-items: start; padding-bottom: 60px; }
+  @media (max-width: 900px) { .lesson-layout { grid-template-columns: 1fr; } }
+  .lesson-card h1 { font-size: 27px; font-weight: 700; }
+  .lesson-card .l-desc { color: var(--ink-2); margin: 10px 0 18px; }
+  .embed { position: relative; width: 100%; padding-top: 56.25%; border-radius: 14px; overflow: hidden; background: #14161c; box-shadow: 0 6px 18px rgba(0,0,0,.18); }
+  .embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .l-meta { margin-top: 12px; font-size: 14px; color: var(--ink-3); display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .l-meta a { color: var(--marker-blue); }
+  .note { margin-top: 18px; background: rgba(245,197,66,.16); border: 2px dashed rgba(228,87,61,.35); border-radius: 14px; padding: 14px 16px; transform: rotate(-.4deg); }
+  .note-label { font-family: var(--font-sketch); font-weight: 700; font-size: 19px; color: var(--marker-red); display: block; margin-bottom: 4px; }
+  .note p { font-size: 14.5px; }
+  .lesson-actions { margin-top: 20px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+  .watched-row { display: flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 600; }
+  .watched-toggle { display: inline-block; flex-shrink: 0; }
+  .side-title { font-size: 18px; font-weight: 700; margin-bottom: 12px; }
+  .side-lessons { list-style: none; margin-top: 12px; max-height: 58vh; overflow-y: auto; }
+  .side-lessons::-webkit-scrollbar { width: 10px; }
+  .side-lessons::-webkit-scrollbar-thumb { background: var(--pencil); border-radius: 8px; border: 3px solid var(--card); }
+  .side-lessons li { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; cursor: pointer; font-size: 14px; color: var(--ink-2); border-bottom: 1px dashed rgba(201,191,169,.5); }
+  .side-lessons li:hover { background: var(--paper-2); }
+  .side-lessons li .n { font-family: var(--font-sketch); color: var(--ink-3); width: 24px; flex-shrink: 0; }
+  .side-lessons li.current { background: rgba(60,125,240,.12); color: var(--ink); font-weight: 600; }
+  .side-lessons li.watched .tick { margin-left: auto; color: var(--marker-green); font-weight: 700; }
+  .upnext { margin-top: 18px; background: var(--paper-2); border-radius: 14px; padding: 14px 16px; }
+  .upnext .un-label { font-family: var(--font-sketch); font-size: 18px; color: var(--marker-orange); font-weight: 700; }
+  .upnext .un-title { font-weight: 600; margin-top: 2px; }
+  .upnext .un-meta { font-size: 13px; color: var(--ink-3); }
+  .upnext a { color: var(--marker-blue); text-decoration: none; }
+  .upnext.advancing { box-shadow: 0 0 0 3px rgba(245,197,66,.4); }
+  .note.complete-note { background: rgba(47,168,106,.14); border-color: rgba(47,168,106,.55); }
+
+  /* ---------- library ---------- */
+  .lib-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+  @media (max-width: 900px) { .lib-grid { grid-template-columns: 1fr; } }
+  .lib-thumb { height: 110px; border-radius: 14px; margin-bottom: 16px; position: relative; overflow: hidden; }
+  .lib-thumb .word { font-family: var(--font-sketch); font-weight: 700; font-size: 44px; position: absolute; left: 18px; top: 26px; transform: rotate(-3deg); }
+  .lib-card .card-title { font-size: 20px; font-weight: 700; }
+  .lib-card .card-meta { font-size: 13.5px; color: var(--ink-3); margin-top: 6px; }
+  .soon { opacity: .75; }
+  .soon .soon-label { font-family: var(--font-sketch); font-size: 18px; color: var(--ink-3); margin-top: 14px; display: inline-block; transform: rotate(-1deg); }
+
+  /* ---------- search ---------- */
+  .search-head { text-align: center; margin-bottom: 28px; }
+  .search-head h1 { font-size: 32px; font-weight: 700; }
+  .search-head .sketch { font-family: var(--font-sketch); font-size: 20px; color: var(--ink-3); transform: rotate(-1deg); display: inline-block; margin-top: 4px; }
+  .search-box { width: 100%; }
+  .search-box input { padding: 15px 20px; font-size: 17px; }
+  .search-hint { font-family: var(--font-sketch); font-size: 19px; color: var(--ink-3); text-align: center; margin-top: 14px; transform: rotate(-.5deg); }
+  .search-group-title { font-size: 18px; font-weight: 700; margin: 28px 0 12px; }
+  .search-group-title .sg-sketch { font-family: var(--font-sketch); font-weight: 600; font-size: 18px; color: var(--marker-blue); margin-left: 6px; }
+  .search-result { display: flex; align-items: center; gap: 14px; background: var(--card); border-radius: 16px; padding: 14px 18px; margin-bottom: 10px; cursor: pointer; transition: transform .15s ease; }
+  .search-result:hover { transform: translateX(4px) rotate(.3deg); }
+  .sr-main { flex: 1; min-width: 0; }
+  .sr-title { font-weight: 600; font-size: 15.5px; line-height: 1.35; }
+  .sr-meta { font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+  .sr-tag { font-family: var(--font-sketch); font-size: 15px; font-weight: 600; color: var(--marker-purple); flex-shrink: 0; transform: rotate(1.2deg); }
+  .sr-tag.course { color: var(--marker-blue); }
+  .sr-match { background: rgba(245,197,66,.6); border-radius: 4px; padding: 0 2px; }
+  .search-empty { text-align: center; padding: 56px 0 40px; color: var(--ink-2); }
+  .search-empty .big { font-size: 40px; margin-bottom: 8px; }
+
+  .doodle-divider { display: block; height: 12px; margin: 8px 0; border: 0; background: none; }
+  footer { padding: 40px 0 56px; color: var(--ink-3); font-size: 14px; }
+  .foot-row { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; align-items: center; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+    html { scroll-behavior: auto; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a class="logo" href="#/">Skillz
+      <svg viewBox="0 0 120 8" preserveAspectRatio="none"><path d="M2 6 C 25 2, 45 7, 65 4 S 100 6, 118 4" fill="none" stroke="#F5C542" stroke-width="4" stroke-linecap="round"/></svg>
+    </a>
+    <div class="nav-links">
+      <a href="#/" id="nav-home">Home</a>
+      <a href="#/courses" id="nav-courses">Courses</a>
+      <a href="#/search" id="nav-search">Search</a>
+      <button id="nav-cta" class="btn btn-sm">Start learning</button>
+    </div>
+  </div>
+</nav>
+
+<div id="view"></div>
+
+<footer class="wrap">
+  <hr class="doodle-divider" aria-hidden="true">
+  <div class="foot-row">
+    <span><strong style="color:var(--ink)">Skillz</strong> — the best resources on the internet, in the right order.</span>
+    <span>✏️ sketched with <a href="https://drawably-site.pages.dev/" style="color:var(--marker-blue)">drawably</a> · progress saved on your device</span>
+  </div>
+</footer>
+
+<script type="module">
+import { drawablyButton, drawablyCard, drawablyDivider, drawablyCheckbox, drawablyToggle, drawablyInput } from "https://unpkg.com/drawably@0.1.1/dist/index.js";
+
+const courses = /*__COURSES_JSON__*/;
+
+// ---------- state ----------
+const WATCH_KEY = id => "skillz:" + id + ":watched";
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const byCourse = id => courses.find(c => c.id === id);
+function flat(course) {
+  return course.modules.flatMap((m, mi) => m.lessons.map(l => ({ ...l, module: m.title, moduleId: m.id, mi, courseId: course.id })));
+}
+function loadWatched(courseId) { return new Set(JSON.parse(localStorage.getItem(WATCH_KEY(courseId)) || "[]")); }
+
+// ---------- search index ----------
+// one flat, pre-built index: every course + every lesson (with its videos), lowercased haystack
+const SEARCH_INDEX = courses.flatMap(course => {
+  const courseHit = {
+    type: "course",
+    course,
+    hay: [course.title, course.tagline, course.description, course.category, course.difficulty, ...(course.tags || [])].join(" ").toLowerCase()
+  };
+  const lessonHits = flat(course).map((lesson, idx) => ({
+    type: "lesson",
+    course,
+    lesson,
+    idx,
+    hay: [lesson.title, lesson.description, lesson.module, ...(lesson.videos || []).flatMap(v => [v.title, v.channel, v.note])].join(" ").toLowerCase()
+  }));
+  return [courseHit, ...lessonHits];
+});
+
+// wrap case-insensitive occurrences of q in a marker-highlight span (escaping-safe)
+function highlight(text, q) {
+  const raw = String(text);
+  if (!q) return esc(raw);
+  const lower = raw.toLowerCase();
+  const out = [];
+  let i = 0;
+  while (true) {
+    const j = lower.indexOf(q, i);
+    if (j === -1) { out.push(esc(raw.slice(i))); break; }
+    out.push(esc(raw.slice(i, j)), '<span class="sr-match">' + esc(raw.slice(j, j + q.length)) + "</span>");
+    i = j + q.length;
+  }
+  return out.join("");
+}
+
+function buildResultsHtml(q) {
+  const terms = q.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!terms.length) {
+    return '<div class="search-empty"><div class="big">🔎</div><p>Type a topic, a channel, or a lesson title to search every course.</p></div>';
+  }
+  const hits = SEARCH_INDEX.filter(it => terms.every(t => it.hay.includes(t)));
+  if (!hits.length) {
+    return '<div class="search-empty"><div class="big">🤷</div><p>Nothing matches “' + esc(q.trim()) + '”. Try a broader topic or a channel name.</p></div>';
+  }
+  const qq = q.trim();
+  const courseCards = hits.filter(h => h.type === "course").map(h => `
+    <div class="search-result" data-card data-goto="#/course/${esc(h.course.id)}">
+      <div class="sr-main">
+        <div class="sr-title">📚 ${highlight(h.course.title, qq)}</div>
+        <div class="sr-meta">${flat(h.course).length} lessons · ${esc(h.course.difficulty)} · ${esc(h.course.tagline)}</div>
+      </div>
+      <span class="sr-tag course">course</span>
+    </div>`).join("");
+  const lessonsHit = hits.filter(h => h.type === "lesson");
+  const lessonCards = lessonsHit.map(h => {
+    const v = (h.lesson.videos || [])[0];
+    return `
+    <div class="search-result" data-card data-goto="#/course/${esc(h.course.id)}/${esc(h.lesson.id)}">
+      <div class="sr-main">
+        <div class="sr-title">${highlight(h.lesson.title, qq)}</div>
+        <div class="sr-meta">📚 ${esc(h.course.title)} · ${esc(h.lesson.module)} · lesson ${h.idx + 1} of ${flat(h.course).length}${v ? " · " + esc(v.channel) : ""}</div>
+      </div>
+      <span class="sr-tag">lesson</span>
+    </div>`;
+  }).join("");
+  return (courseCards ? '<div class="search-group-title">Courses <span class="sg-sketch">(' + hits.filter(h => h.type === "course").length + ')</span></div>' + courseCards : "")
+       + (lessonCards ? '<div class="search-group-title" style="margin-top:30px">Lessons <span class="sg-sketch">(' + lessonsHit.length + ')</span></div>' + lessonCards : "");
+}
+let current = null; // { course, lessons, watched }
+function save() { if (current) localStorage.setItem(WATCH_KEY(current.course.id), JSON.stringify([...current.watched])); }
+function pct() { return current ? Math.round(current.watched.size / current.lessons.length * 100) : 0; }
+function nextUp() { return current ? current.lessons.find(l => !current.watched.has(l.id)) : null; }
+
+function searchView() {
+  return `
+  <section class="wrap" style="padding-top:40px;padding-bottom:60px">
+    <div style="max-width:720px;margin:0 auto">
+      <div class="search-head">
+        <h1>Search <span class="hl">Skillz</span></h1>
+        <span class="sketch">every course, lesson &amp; video — in the right order</span>
+      </div>
+      <div class="search-box" data-input><input id="search-q" class="search-input" type="search" placeholder="try “loops”, “serve”, “Corey Schafer”…" autocomplete="off" spellcheck="false" aria-label="Search courses and lessons"></div>
+      <div class="search-hint" id="search-hint">type to search across every course</div>
+      <div id="search-results" style="margin-top:24px">${buildResultsHtml("")}</div>
+    </div>
+  </section>`;
+}
+
+// per-course colors (Python blue, Tennis green, Physics purple, ...)
+const COURSE_COLORS = ["#3C7DF0", "#2FA86A", "#8D6EC9", "#F28C28", "#E4573D"];
+const COURSE_TINTS = ["#E3ECFF", "#E2F3E9", "#EEE9F8", "#FDEBD2", "#FBE3DE"];
+
+// course art — real photos from Wikimedia Commons (stable, hotlink-friendly); the word block is the fallback
+const ART = {
+  "learn-python": "https://commons.wikimedia.org/wiki/Special:FilePath/Python-logo-notext.svg?width=640",
+  "learn-tennis": "https://commons.wikimedia.org/wiki/Special:FilePath/Tennis_Racket_and_Balls.jpg?width=640"
+};
+function artUrl(course) { return ART[course.id] || ""; }
+
+// ---------- auto-advance (YouTube IFrame API) ----------
+// when a video ends: mark the lesson watched, then move to the next lesson automatically
+window.onYouTubeIframeAPIReady = () => initPlayers();
+function ensureYtApi() {
+  if (window.YT && window.YT.Player) { initPlayers(); return; }
+  if (!document.getElementById("yt-api")) {
+    const s = document.createElement("script");
+    s.id = "yt-api";
+    s.src = "https://www.youtube.com/iframe_api";
+    document.head.appendChild(s);
+  }
+}
+function initPlayers() {
+  if (!window.YT || !YT.Player || !current) return;
+  const iframe = document.querySelector("#view .embed iframe[data-player]");
+  if (!iframe || iframe.dataset.playerInit) return;
+  const card = iframe.closest("[data-id]");
+  if (!card) return;
+  const lessonId = card.dataset.id;
+  iframe.dataset.playerInit = "1";
+  try {
+    player = new YT.Player(iframe, {
+      events: {
+        onStateChange: e => { if (e.data === 0) onVideoEnded(lessonId); } // 0 = ENDED
+      }
+    });
+  } catch (err) { console.warn("Skillz: player init failed", err); }
+}
+function onVideoEnded(id) {
+  if (!current) return;
+  if (!current.watched.has(id)) { current.watched.add(id); save(); updateUI(); }
+  if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
+  const lessons = current.lessons;
+  const i = lessons.findIndex(l => l.id === id);
+  const next = lessons[i + 1]; // the next lesson in the curriculum — matches the "up next" box
+  if (next) {
+    const label = document.querySelector(".upnext .un-label");
+    if (label) label.textContent = "auto-advancing →";
+    advanceTimer = setTimeout(() => { location.hash = "#/course/" + current.course.id + "/" + next.id; }, 1800);
+  } else if (document.querySelector(".lesson-card")) {
+    const box = document.querySelector(".upnext");
+    const banner = document.createElement("div");
+    banner.className = "note complete-note";
+    banner.innerHTML = '<span class="note-label">🎉 course complete</span><p>You watched every lesson in this course — review any lesson or start again. Progress is saved on your device.</p><a href="#/course/' + esc(current.course.id) + '" style="color:var(--marker-blue);font-weight:600">back to the course →</a>';
+    if (box) box.replaceWith(banner); else document.querySelector(".lesson-card").append(banner);
+  }
+}
+
+// ---------- drawably ----------
+const PENCIL = "#C9BFA9";
+let viewHandles = [];
+let resultHandles = []; // live-updated search result cards (re-sketch without a full re-render)
+let player = null;      // active YouTube player (auto-advance)
+let advanceTimer = null; // pending auto-advance navigation
+function sketch(root) {
+  root.querySelectorAll("[data-card]").forEach(el => viewHandles.push(drawablyCard(el, { stroke: PENCIL, width: 2.5, roughness: 1.3, boil: 0.4 })));
+  root.querySelectorAll("[data-input]").forEach(el => viewHandles.push(drawablyInput(el, { stroke: PENCIL, width: 2.5, roughness: 1.3, boil: 0.3 })));
+  root.querySelectorAll("[data-btn]").forEach(el => {
+    const o = {};
+    if (el.dataset.variant) o.variant = el.dataset.variant;
+    if (el.dataset.color) { o.stroke = el.dataset.color; o.fill = el.dataset.color; }
+    if (el.dataset.paper) o.paper = el.dataset.paper;
+    if (el.dataset.tone) o.tone = el.dataset.tone;
+    viewHandles.push(drawablyButton(el, o));
+  });
+  root.querySelectorAll("[data-check]").forEach(el => viewHandles.push(drawablyCheckbox(el, { stroke: "#2FA86A", fill: "#2FA86A", width: 2.5, roughness: 1.4, boil: 0.3 })));
+  root.querySelectorAll("[data-toggle]").forEach(el => viewHandles.push(drawablyToggle(el, { stroke: "#2FA86A", fill: "#2FA86A", width: 2.5, roughness: 1.4, boil: 0.3 })));
+  root.querySelectorAll("[data-divider]").forEach(el => viewHandles.push(drawablyDivider(el, { stroke: PENCIL, width: 2, roughness: 1.6, boil: 0.3 })));
+}
+function destroyView() {
+  if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
+  if (player) { try { player.destroy(); } catch (e) {} player = null; }
+  viewHandles.forEach(h => h.destroy && h.destroy()); viewHandles = [];
+  resultHandles.forEach(h => h.destroy && h.destroy()); resultHandles = [];
+}
+
+// persistent chrome (nav, footer)
+drawablyButton(document.getElementById("nav-cta"), { variant: "solid", stroke: "#E4573D", fill: "#E4573D", paper: "#fff" });
+document.getElementById("nav-cta").addEventListener("click", () => { location.hash = "#/courses"; });
+document.querySelectorAll("footer .doodle-divider").forEach(el => drawablyDivider(el, { stroke: PENCIL, width: 2, roughness: 1.6, boil: 0.3 }));
+
+// ---------- templates ----------
+function progressBlock() {
+  return '<div class="progress"><div class="progress-fill" style="width:' + pct() + '%"></div></div>' +
+         '<span class="progress-label">' + pct() + '% · ' + current.watched.size + ' / ' + current.lessons.length + ' videos watched</span>';
+}
+
+function homeView() {
+  return `
+  <header class="hero wrap">
+    <span class="hero-eyebrow">✏️ not another playlist</span>
+    <h1>Learn anything.<br/>One <span class="hl">best video</span> at a time.</h1>
+    <p class="hero-sub">We hunt down the single best YouTube video for every topic, sequence the picks into a real curriculum, and tell you what to focus on. Skillz turns a pile of bookmarks into a course.</p>
+    <div class="hero-cta">
+      <button class="btn" data-btn data-variant="solid" data-color="#E4573D" data-paper="#fff" data-goto="#/courses">🎬 Browse the courses</button>
+      <a class="btn" data-btn data-variant="outline" href="#/courses">See the library</a>
+      <span class="hero-note">free forever · progress saved on your device</span>
+    </div>
+  </header>
+
+  <section class="wrap">
+    <div class="sec-head"><h2><span class="hl">How Skillz works</span></h2><span class="sketch">← curation over creation</span></div>
+    <div class="how-grid">
+      <div class="card tilt" data-card>
+        <div class="how-num">1 · we curate</div>
+        <p class="how-text">For every topic we find the <strong>single best video</strong> on YouTube — not the popular one, the best one — and annotate it with what to focus on.</p>
+      </div>
+      <div class="card tilt2" data-card>
+        <div class="how-num">2 · we sequence</div>
+        <p class="how-text">The picks are ordered into modules and lessons with a real arc, so it feels like a <strong>course, not a playlist</strong>.</p>
+      </div>
+      <div class="card tilt" data-card>
+        <div class="how-num">3 · you progress</div>
+        <p class="how-text">Tick lessons watched and we save your progress on your device — <strong>resume where you left off</strong>, no account needed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div class="sec-head"><h2><span class="hl">Pick a course</span></h2><span class="sketch">the library is growing</span></div>
+    <p class="hero-sub" style="margin-top:0">Every course is a full curriculum of hand-picked videos — jump in anywhere.</p>
+    <div class="hero-cta" style="margin-top:20px">
+      <button class="btn" data-btn data-variant="solid" data-color="#3C7DF0" data-paper="#fff" data-goto="#/courses">Go to the library →</button>
+    </div>
+  </section>`;
+}
+
+function coursesView() {
+  const cards = courses.map((c, i) => {
+    const n = flat(c).length;
+    const w = loadWatched(c.id);
+    const p = Math.round(w.size / n * 100);
+    const word = c.title.replace(/^learn\s+/i, "").toLowerCase();
+    return `
+    <div class="card lib-card tilt" data-card style="cursor:pointer" data-goto="#/course/${esc(c.id)}">
+      <div class="lib-thumb" style="background:${COURSE_TINTS[i % COURSE_TINTS.length]}"><span class="word" style="color:${COURSE_COLORS[i % COURSE_COLORS.length]}">${esc(word)}</span>${artUrl(c) ? '<img class="art" src="' + artUrl(c) + '" alt="' + esc(c.title) + ' illustration" loading="lazy" onerror="this.remove()">' : ""}</div>
+      <div class="card-title">${esc(c.title)}</div>
+      <div class="card-meta">${n} curated videos · ${esc(c.difficulty)}</div>
+      <div class="card-meta">${esc(c.tagline)}</div>
+      <span class="tag" style="margin-top:12px">${p}% done</span>
+    </div>`;
+  }).join("");
+  const soon = `
+    <div class="card lib-card soon tilt2" data-card>
+      <div class="lib-thumb" style="background:#EEE9F8"><span class="word" style="color:#8D6EC9">physics</span></div>
+      <div class="card-title">Learn Physics</div>
+      <div class="card-meta">from Newton to orbit</div>
+      <span class="soon-label">in the works ✏️</span>
+    </div>`;
+  return `
+  <section class="wrap" style="padding-top:34px">
+    <div class="lessons-head">
+      <div>
+        <h1>The library</h1>
+        <span class="progress-label" style="transform:none">${courses.length} courses · one best video per topic</span>
+      </div>
+    </div>
+    <div class="lib-grid">${cards}${soon}</div>
+  </section>`;
+}
+
+function courseView(course) {
+  const lessons = flat(course);
+  const nu = nextUp();
+  const continueTarget = nu ? "#/course/" + course.id + "/" + nu.id : "#/course/" + course.id;
+  const mods = course.modules.map((m, mi) => `
+    <div class="module">
+      <div class="module-title"><span class="mnum">${mi + 1}</span> ${esc(m.title)}</div>
+      <div class="module-desc">${esc(m.description || "")}</div>
+      ${m.lessons.map(l => {
+        const g = lessons.findIndex(x => x.id === l.id);
+        const v = (l.videos || [])[0];
+        return `
+        <div class="lesson-row ${current.watched.has(l.id) ? "done" : ""}" data-id="${esc(l.id)}" data-goto="#/course/${esc(course.id)}/${esc(l.id)}">
+          <span class="done-box" data-check><input type="checkbox" ${current.watched.has(l.id) ? "checked" : ""} aria-label="Mark '${esc(l.title)}' watched"></span>
+          <span class="lr-num">${g + 1}</span>
+          <div class="lr-main">
+            <div class="lr-title">${esc(l.title)}</div>
+            <div class="lr-meta">${v ? esc(v.channel) + " · " + esc(v.duration) + " · 🎥" : ""}</div>
+          </div>
+          <span class="lr-go">watch →</span>
+        </div>`;
+      }).join("")}
+    </div>`).join("");
+  return `
+  <div class="wrap" style="padding-bottom:60px">
+    <div class="crumbs"><a href="#/courses">← the library</a><span class="sep">/</span><span>${esc(course.title)}</span></div>
+    <div class="course-head">
+      <div>
+        <h1>${esc(course.title)}</h1>
+        <div class="course-tagline">${esc(course.tagline)}</div>
+      </div>
+      <div class="lessons-actions">
+        <button class="btn btn-sm" data-btn data-variant="solid" data-color="#2FA86A" data-paper="#fff" data-markall>✓ mark all watched</button>
+        <button class="btn btn-sm" data-btn data-variant="outline" data-tone="danger" data-reset>reset progress</button>
+      </div>
+    </div>
+    ${artUrl(course) ? '<img class="course-art" src="' + artUrl(course) + '" alt="' + esc(course.title) + ' illustration" onerror="this.remove()">' : ""}
+    <p class="course-desc">${esc(course.description)}</p>
+    <div class="course-actions">
+      <button class="btn" data-btn data-variant="solid" data-color="#3C7DF0" data-paper="#fff" data-goto="${continueTarget}">${nu ? "Continue →" : "🎉 all done — review the course"}</button>
+    </div>
+    <div style="max-width:480px;margin:26px 0">${progressBlock()}</div>
+    ${mods}
+  </div>`;
+}
+
+function lessonView(course, id) {
+  const lessons = flat(course);
+  const l = lessons.find(x => x.id === id);
+  const i = lessons.indexOf(l);
+  const prev = lessons[i - 1];
+  const next = lessons[i + 1];
+  const v = l.videos[0];
+  const done = current.watched.has(id);
+  return `
+  <div class="wrap">
+    <div class="crumbs">
+      <a href="#/course/${esc(course.id)}">← all lessons</a>
+      <span class="sep">/</span><span>${esc(l.module)}</span>
+      <span class="sep">/</span><span>lesson ${i + 1} of ${lessons.length}</span>
+    </div>
+    <div class="lesson-layout">
+      <div class="lesson-main">
+        <div class="card lesson-card" data-card data-id="${esc(id)}">
+          <h1>${esc(l.title)}</h1>
+          <p class="l-desc">${esc(l.description)}</p>
+          <div class="embed">
+            <iframe data-player src="https://www.youtube-nocookie.com/embed/${esc(v.youtube_id)}?rel=0&enablejsapi=1" referrerpolicy="strict-origin-when-cross-origin" title="${esc(v.title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <div class="l-meta">
+            <span>🎥 ${esc(v.title)}</span>
+            <span>·</span><span>${esc(v.channel)}</span>
+            <span>·</span><span>${esc(v.duration)}</span>
+            <span>·</span><a href="${esc(v.url)}" target="_blank" rel="noopener">watch on YouTube ↗</a>
+          </div>
+          <div class="note">
+            <span class="note-label">✏️ what to focus on</span>
+            <p>${esc(v.note || "")}</p>
+          </div>
+          <div class="lesson-actions">
+            <label class="watched-row">
+              <span class="watched-toggle" data-toggle><input type="checkbox" ${done ? "checked" : ""} aria-label="Mark as watched"></span>
+              <span class="watched-text">${done ? "✓ watched" : "mark as watched"}</span>
+            </label>
+            ${prev ? '<button class="btn btn-sm" data-btn data-variant="outline" data-goto="#/course/' + esc(course.id) + '/' + esc(prev.id) + '">← ' + esc(prev.title.split(":")[0]) + '</button>' : ""}
+            ${next ? '<button class="btn btn-sm" data-btn data-variant="outline" data-goto="#/course/' + esc(course.id) + '/' + esc(next.id) + '">' + esc(next.title.split(":")[0]) + ' →</button>' : ""}
+          </div>
+          ${next ? `
+          <div class="upnext">
+            <div class="un-label">up next ✏️</div>
+            <div class="un-title">${esc(next.title)}</div>
+            <div class="un-meta">${esc(next.videos[0].channel)} · ${esc(next.videos[0].duration)}</div>
+            <a href="#/course/${esc(course.id)}/${esc(next.id)}">watch it →</a>
+          </div>` : ""}
+        </div>
+      </div>
+      <aside>
+        <div class="card" data-card>
+          <div class="side-title">Course progress</div>
+          ${progressBlock()}
+          <div class="side-title" style="margin-top:18px">All ${lessons.length} lessons</div>
+          <ul class="side-lessons">
+            ${lessons.map((x, xi) => `
+              <li class="${x.id === id ? "current" : ""} ${current.watched.has(x.id) ? "watched" : ""}" data-id="${esc(x.id)}" data-goto="#/course/${esc(course.id)}/${esc(x.id)}">
+                <span class="n">${xi + 1}</span><span>${esc(x.title)}</span>
+                ${current.watched.has(x.id) ? '<span class="tick">✓</span>' : ""}
+              </li>`).join("")}
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>`;
+}
+
+// ---------- routing ----------
+function parseRoute() {
+  const h = location.hash || "#/";
+  let m;
+  if ((m = h.match(/^#\/course\/([\w-]+)\/([\w-]+)$/))) return { view: "lesson", courseId: decodeURIComponent(m[1]), id: decodeURIComponent(m[2]) };
+  if ((m = h.match(/^#\/course\/([\w-]+)$/))) return { view: "course", courseId: decodeURIComponent(m[1]) };
+  if (h === "#/courses") return { view: "courses" };
+  if (h === "#/search") return { view: "search" };
+  return { view: "home" };
+}
+
+function render() {
+  destroyView();
+  const route = parseRoute();
+  const view = document.getElementById("view");
+  if (route.view === "lesson") {
+    const course = byCourse(route.courseId);
+    const lesson = course && flat(course).find(l => l.id === route.id);
+    if (course && lesson) {
+      current = { course, lessons: flat(course), watched: loadWatched(course.id) };
+      view.innerHTML = lessonView(course, route.id);
+      document.title = lesson.title + " — " + course.title + " | Skillz";
+    } else { current = null; view.innerHTML = coursesView(); document.title = "Courses | Skillz"; }
+  } else if (route.view === "course") {
+    const course = byCourse(route.courseId);
+    if (course) {
+      current = { course, lessons: flat(course), watched: loadWatched(course.id) };
+      view.innerHTML = courseView(course);
+      document.title = course.title + " | Skillz";
+    } else { current = null; view.innerHTML = coursesView(); document.title = "Courses | Skillz"; }
+  } else if (route.view === "courses") {
+    current = null;
+    view.innerHTML = coursesView();
+    document.title = "Courses | Skillz";
+  } else if (route.view === "search") {
+    current = null;
+    view.innerHTML = searchView();
+    document.title = "Search | Skillz";
+  } else {
+    current = null;
+    view.innerHTML = homeView();
+    document.title = "Skillz — learn anything, one best video at a time";
+  }
+  document.getElementById("nav-home").classList.toggle("active", route.view === "home");
+  document.getElementById("nav-courses").classList.toggle("active", route.view === "courses");
+  document.getElementById("nav-search").classList.toggle("active", route.view === "search");
+  bind(view);
+  sketch(view);
+  if (route.view === "lesson") ensureYtApi();
+  window.scrollTo(0, 0);
+}
+
+function bind(view) {
+  view.querySelectorAll("[data-goto]").forEach(el => el.addEventListener("click", () => { location.hash = el.dataset.goto; }));
+  view.querySelectorAll("[data-check] input, [data-toggle] input").forEach(inp => {
+    inp.addEventListener("change", () => {
+      const row = inp.closest("[data-id]");
+      const id = row ? row.dataset.id : null;
+      if (!id || !current) return;
+      if (inp.checked) current.watched.add(id); else current.watched.delete(id);
+      save();
+      updateUI();
+    });
+  });
+  const qEl = view.querySelector("#search-q");
+  if (qEl) {
+    qEl.addEventListener("input", () => {
+      const res = view.querySelector("#search-results");
+      const hint = view.querySelector("#search-hint");
+      if (hint) hint.style.display = qEl.value.trim() ? "none" : "";
+      if (!res) return;
+      res.innerHTML = buildResultsHtml(qEl.value);
+      resultHandles.forEach(h => h.destroy && h.destroy());
+      resultHandles = [];
+      res.querySelectorAll("[data-card]").forEach(el => resultHandles.push(drawablyCard(el, { stroke: PENCIL, width: 2.5, roughness: 1.3, boil: 0.4 })));
+      res.querySelectorAll("[data-goto]").forEach(el => el.addEventListener("click", () => { location.hash = el.dataset.goto; }));
+    });
+  }
+  const markAll = view.querySelector("[data-markall]");
+  if (markAll) markAll.addEventListener("click", () => { if (!current) return; current.lessons.forEach(l => current.watched.add(l.id)); save(); render(); });
+  const reset = view.querySelector("[data-reset]");
+  if (reset) reset.addEventListener("click", () => { if (!current) return; if (confirm("Reset all progress?")) { current.watched.clear(); save(); render(); } });
+}
+
+function updateUI() {
+  if (!current) return;
+  const lessons = current.lessons, watched = current.watched;
+  document.querySelectorAll(".progress-fill").forEach(el => el.style.width = pct() + "%");
+  document.querySelectorAll(".progress-label").forEach(el => el.textContent = pct() + "% · " + watched.size + " / " + lessons.length + " videos watched");
+  document.querySelectorAll("[data-id]").forEach(row => {
+    const done = watched.has(row.dataset.id);
+    row.classList.toggle("done", done);
+    row.classList.toggle("watched", done);
+  });
+  document.querySelectorAll(".side-lessons li").forEach(li => {
+    const done = watched.has(li.dataset.id);
+    li.classList.toggle("watched", done);
+    let tick = li.querySelector(".tick");
+    if (done && !tick) { tick = document.createElement("span"); tick.className = "tick"; tick.textContent = "✓"; li.appendChild(tick); }
+    else if (!done && tick) tick.remove();
+  });
+  const card = document.querySelector(".lesson-card");
+  const wt = document.querySelector(".watched-text");
+  if (wt) wt.textContent = (card && watched.has(card.dataset.id)) ? "✓ watched" : "mark as watched";
+  document.querySelectorAll(".watched-toggle input").forEach(inp => { if (card) inp.checked = watched.has(card.dataset.id); });
+}
+
+// start
+window.addEventListener("hashchange", render);
+render();
+</script>
+
+</body>
+</html>

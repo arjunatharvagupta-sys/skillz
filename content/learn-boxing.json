@@ -1,0 +1,707 @@
+{
+  "id": "learn-boxing",
+  "title": "Learn Boxing",
+  "tagline": "The single best YouTube video for every boxing skill, sequenced into a real fight-ready curriculum.",
+  "description": "Boxing looks like two people swinging, but it's a sport of angles, timing, and geometry — and the fundamentals are best learned from the people who have done it at the highest level. This is a complete beginner-to-intermediate course built the Skillz way: for every skill — stance, the four punches, footwork and angles, head movement, combinations, bag and pad work, sparring, and conditioning — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Expect a mix of Olympic medalists, world champions, national governing bodies, and elite fight trainers — whoever genuinely teaches the skill best, regardless of channel. You'll need hand wraps, gloves, and ideally a heavy bag and a jump rope; pad work and sparring require a partner or a gym. The videos teach the technique — but boxing is learned with your body, so shadow the movements, drill every lesson, and only then move on.",
+  "category": "boxing",
+  "difficulty": "beginner",
+  "estimated_time": "12–15 hours",
+  "prerequisites": [],
+  "tags": ["boxing", "sport", "beginner", "punches", "footwork", "defense", "sparring", "conditioning"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Gear, hand wraps, the rules, and how fights are scored — everything you need before you throw your first punch.",
+      "lessons": [
+        {
+          "id": "gloves",
+          "title": "Gloves: What Weight & Why",
+          "description": "The only gear decision that actually matters early: how glove weight works, and how to pick yours for training.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Boxing Gloves Explained: How to Choose the Right Weight (Oz)",
+              "url": "https://www.youtube.com/watch?v=ls7MDqVWEEk",
+              "channel": "Hayabusa",
+              "duration": "8 min",
+              "youtube_id": "ls7MDqVWEEk",
+              "note": "A clear explainer from a glove maker that actually teaches you to choose, not just to buy theirs: what the ounce rating means, how body weight maps to glove weight, and the difference between bag gloves and sparring gloves. Take away the rule — beginners should train in 14–16 oz — and ignore the brand pushes. For sparring you want heavier (16 oz+) and for the bag you can go lighter; never buy before you've tried with wraps on."
+            }
+          ]
+        },
+        {
+          "id": "hand-wraps",
+          "title": "Wrapping Your Hands",
+          "description": "The 15 minutes of every session that protects months of your training — the two standard wrap styles, step by step.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Step-by-Step Guide to Wrap Your Hands | Boxing Basics for Beginners",
+              "url": "https://www.youtube.com/watch?v=O7-yMjiX0uQ",
+              "channel": "TITLE Boxing Club",
+              "duration": "10 min",
+              "youtube_id": "O7-yMjiX0uQ",
+              "note": "Coach Justin Blackwell walks through both the traditional and quick hand wraps, shown clearly enough to follow along the first time. This is the video to watch with your wraps out — pause at every step and do it on your own hands. The two non-negotiables: the wrist gets firm support, and the knuckle padding stays put while you make a fist. Wrap every session, no exceptions; a broken hand ends your training for months."
+            }
+          ]
+        },
+        {
+          "id": "rules",
+          "title": "The Rules of Boxing",
+          "description": "Rounds, knockouts, knockdowns, TKOs, fouls, and how a fight is decided — the full rulebook in five minutes.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "The Rules of Boxing - EXPLAINED!",
+              "url": "https://www.youtube.com/watch?v=TCu4S6kuVCE",
+              "channel": "Ninh Ly",
+              "duration": "5 min",
+              "youtube_id": "TCu4S6kuVCE",
+              "note": "The clearest rules primer on YouTube from Ninh Ly, whose explainer series is used by beginners worldwide. Covers the round structure, what counts as a legal punch, the referee's role, knockdowns, TKO, and the ways a fight ends. Two things to actually memorize: you can only punch with a closed glove and never below the belt or on the back of the head, and a knockdown starts a count that ends the fight if you don't beat it."
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "title": "How Fights Are Scored",
+          "description": "The 10-point must system, straight from the governing body — so you can watch boxing with understanding.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How Boxing is Scored: WBC Scoring System Explained | Mauricio Sulaimán | BOXCAST",
+              "url": "https://www.youtube.com/watch?v=EiMbyJI11sM",
+              "channel": "World Boxing Council",
+              "duration": "9 min",
+              "youtube_id": "EiMbyJI11sM",
+              "note": "Scoring explained by the president of the WBC himself on the governing body's official channel — the most authoritative source you'll find. Learn the 10-point must system: the winner of a round gets 10, the loser 9 or less, with deductions for knockdowns and fouls, and judges score clean punches, effective aggression, defense, and ring generalship. Watch once now; revisit it later when you start sparring and suddenly care what 'winning a round' means."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stance-fundamentals",
+      "title": "Stance & Fundamentals",
+      "description": "The platform everything else is built on: your stance, your guard, your shadowboxing practice, and the footwork that starts it all.",
+      "lessons": [
+        {
+          "id": "stance",
+          "title": "The Boxing Stance",
+          "description": "Where your feet, hips, and hands go — the stance that lets you punch, defend, and move without crossing yourself up.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Boxing Stance | Beginner Step-By-Step Tutorial",
+              "url": "https://www.youtube.com/watch?v=SjLXzCpRS8U",
+              "channel": "FightCamp",
+              "duration": "9 min",
+              "youtube_id": "SjLXzCpRS8U",
+              "note": "A patient, step-by-step stance build from FightCamp's trainers: feet shoulder-width, back foot turned out, weight on the balls of your feet, lead hand out, rear hand at the cheek. Stand in front of a mirror and match every checkpoint before touching a bag — the stance is the foundation of everything that follows, and bad stance habits are the hardest to break later. If you're left-handed, mirror everything and you're fighting southpaw; that's fine."
+            }
+          ]
+        },
+        {
+          "id": "guard",
+          "title": "The Guard: Keeping Your Hands Up",
+          "description": "Your hands are your armor — the high guard, why hands drop, and the habits that keep them where they belong.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How to Properly Hold Hands up in a Fight (in Guard)",
+              "url": "https://www.youtube.com/watch?v=edoOw4w3UN0",
+              "channel": "fightTIPS",
+              "duration": "7 min",
+              "youtube_id": "edoOw4w3UN0",
+              "note": "fightTIPS breaks down why everyone drops their hands and how to actually keep them up — elbows in, rear hand glued to the cheek, chin tucked behind the lead shoulder. The key insight: your guard only works if your shoulders are raised and your chin is down, and every punch you throw should snap back to that guard. Drill it in the mirror until returning to guard after every punch feels automatic."
+            }
+          ]
+        },
+        {
+          "id": "shadowboxing",
+          "title": "Shadowboxing: Your Practice Medium",
+          "description": "The boxer's mirror — where you rehearse everything in this course before you ever touch a bag or a partner.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Shadow Box 101 | Complete Shadowboxing Tutorial for Beginners",
+              "url": "https://www.youtube.com/watch?v=fWfsbL2ulj8",
+              "channel": "Tony Jeffries",
+              "duration": "10 min",
+              "youtube_id": "fWfsbL2ulj8",
+              "note": "Olympic bronze medalist Tony Jeffries teaches shadowboxing the way it's meant to be done — not just punching air, but moving, defending, and imagining a real opponent in front of you. This is your homework for every lesson in this course: watch a technique video, then shadow it for three minutes. Shadowboxing is where bad form becomes good form because you can actually see yourself — do it in front of a mirror."
+            }
+          ]
+        },
+        {
+          "id": "footwork-basics",
+          "title": "Footwork: The Four Directions",
+          "description": "Forward, back, left, right — the step that keeps your stance intact and your balance yours to control.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "LEARN Boxing Footwork (In 7 Minutes!!)",
+              "url": "https://www.youtube.com/watch?v=DD9w2ZDdGN4",
+              "channel": "Hitfit",
+              "duration": "7 min",
+              "youtube_id": "DD9w2ZDdGN4",
+              "note": "A tight 7-minute primer on the four movement directions — step with the lead foot first going forward, rear foot first going back — and the golden rule of boxing footwork: never cross your feet or let them come together. All offense and defense starts from your feet, so drill these steps slowly before speeding up. This video's pace is perfect for beginners; don't skip ahead until you can move in every direction without looking at your feet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-four-punches",
+      "title": "The Four Punches",
+      "description": "The entire vocabulary of boxing: the jab, cross, hook, and uppercut — each taught by the coach who explains it best.",
+      "lessons": [
+        {
+          "id": "jab",
+          "title": "The Jab",
+          "description": "The most important punch in boxing — a rangefinder, a distraction, and a weapon, all from the lead hand.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Throw the Perfect Jab in Boxing",
+              "url": "https://www.youtube.com/watch?v=71nmi6nGcrY",
+              "channel": "Tony Jeffries",
+              "duration": "6 min",
+              "youtube_id": "71nmi6nGcrY",
+              "note": "The definitive jab tutorial — Tony Jeffries covers the four things that make a jab good: extension, rotation of the lead hand, returning to guard, and staying protected as you throw. The jab is your most-used punch, so get it right now: snap it out, don't push it; turn your fist over at full extension; bring it straight back to your cheek. Shadow it for a hundred reps and your jab will already be better than most casual boxers'."
+            }
+          ]
+        },
+        {
+          "id": "cross",
+          "title": "The Cross",
+          "description": "Your rear-hand straight — the power punch that travels down the center line, driven by rotation, not arm strength.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Throw The Perfect Cross Punch In Boxing | Coaching The Perfect Cross + Mittwork",
+              "url": "https://www.youtube.com/watch?v=mS334URVH-o",
+              "channel": "Glenn Holmes Boxing Fitness",
+              "duration": "10 min",
+              "youtube_id": "mS334URVH-o",
+              "note": "Glenn Holmes, a pro coach who trains fighters and coaches alike, breaks the cross into its mechanics — rear heel pivots, hips rotate, the arm follows — then shows it live on the mitts. The cue that matters most for beginners: the punch is thrown with the back foot and hips, not the shoulder; your arm is just the delivery system. Watch for how his chin stays down and his rear hand stays glued to the cheek until the moment of extension."
+            }
+          ]
+        },
+        {
+          "id": "hook",
+          "title": "The Hook",
+          "description": "The short, arcing power punch for close range — thrown with the whole body, not a swing of the arm.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How to Throw the Perfect Hook | Boxing Basics for Beginners",
+              "url": "https://www.youtube.com/watch?v=ywzNGhZi3hg",
+              "channel": "TITLE Boxing Club",
+              "duration": "7 min",
+              "youtube_id": "ywzNGhZi3hg",
+              "note": "Coach Justin Blackwell gives a step-by-step breakdown of both hooks — the lead hook and the rear hook — with the mistakes beginners actually make. The single most important cue: the hook is a rotation of the hips and shoulders with the elbow up and the fist horizontal, not an arm swing that loops wide. Start it slow in the mirror, elbow at shoulder height, pivot on the ball of your front foot — speed comes after the shape is right."
+            }
+          ]
+        },
+        {
+          "id": "uppercut",
+          "title": "The Uppercut",
+          "description": "The vertical punch for when your opponent's guard is up or your range is short — thrown from the legs, straight up through the target.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The Killer Shot - How to Get Your Boxing Uppercut Technique Right",
+              "url": "https://www.youtube.com/watch?v=fxNB7yn3DSQ",
+              "channel": "MyBoxingCoach",
+              "duration": "12 min",
+              "youtube_id": "fxNB7yn3DSQ",
+              "note": "The best single uppercut lesson on YouTube: technique, the common faults that ruin it, and the setups that make it land. The key points — dip your knees and drive up through them, palm faces you, and the punch travels up the center, never looping out wide. Beginners almost always throw the uppercut with just the arm; watch how the power comes from straightening the legs and rotating up through the hips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footwork-angles",
+      "title": "Footwork & Angles",
+      "description": "Moving is the skill that makes everything else work — drills, the pivot, and creating angles that your opponent can't answer.",
+      "lessons": [
+        {
+          "id": "footwork-drills",
+          "title": "Footwork Drills",
+          "description": "The daily drills that turn footwork from a concept into a reflex — simple movements, done correctly, forever.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Boxing Footwork Drills for Beginners",
+              "url": "https://www.youtube.com/watch?v=zhWfajP4EVU",
+              "channel": "Tony Jeffries",
+              "duration": "11 min",
+              "youtube_id": "zhWfajP4EVU",
+              "note": "Tony Jeffries demonstrates the footwork drills he gives actual beginners in his gym — stepping in every direction, maintaining stance and distance, with the mistakes called out as you go. This is a workout to do, not just watch: run the drill circuit three times a week for ten minutes and your feet will start doing the right thing without your brain. Keep your hands up while you move — that's the part everyone forgets."
+            }
+          ]
+        },
+        {
+          "id": "footwork-guide",
+          "title": "The Footwork Deep Dive",
+          "description": "A full tour of how good footwork actually looks — circling, cutting angles, and moving while staying ready to strike.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "The Ultimate Boxing Footwork Tutorial",
+              "url": "https://www.youtube.com/watch?v=bIkRT1gcfJ4",
+              "channel": "Oracle Boxing",
+              "duration": "11 min",
+              "youtube_id": "bIkRT1gcfJ4",
+              "note": "Oracle Boxing's complete footwork tutorial — how to circle toward your power hand, why you move after you punch, and how to maintain your stance through movement. This fills in the 'why' behind the drills: you don't move to dance, you move to find angles and avoid the opponent's power. Watch it after you can do the basic steps, and let it upgrade your shadowboxing from the first round."
+            }
+          ]
+        },
+        {
+          "id": "pivot",
+          "title": "The Pivot",
+          "description": "The step that changes everything — turning off your front foot to step around your opponent and attack from a new angle.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Pivot in Boxing 101 | step by step Tutorial",
+              "url": "https://www.youtube.com/watch?v=72M0E5LM92M",
+              "channel": "Tony Jeffries",
+              "duration": "9 min",
+              "youtube_id": "72M0E5LM92M",
+              "note": "A proper step-by-step pivot tutorial — where the weight goes, which foot turns, and how to pivot both directions, with the beginner mistakes shown side by side. The pivot is the single highest-leverage move in boxing: it takes you off the line of attack and sets up every angle. Walk through it slowly with hands up until you can pivot without lifting your feet or losing your stance — then add it to the end of your combinations."
+            }
+          ]
+        },
+        {
+          "id": "angles",
+          "title": "Creating Angles",
+          "description": "The payoff of footwork — stepping off the line so your punches land where your opponent isn't looking.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Create Angles w/ Drop Step | Footwork Loma Style",
+              "url": "https://www.youtube.com/watch?v=MFqejojiPgQ",
+              "channel": "Precision Striking",
+              "duration": "6 min",
+              "youtube_id": "MFqejojiPgQ",
+              "note": "Precision Striking's Johnny Nguyen teaches the drop step — the footwork pattern that Lomachenko made famous — and shows how a single step off the line turns a straight exchange into an attack from the side. This is the moment footwork becomes offense: watch how the angle changes where the opponent's defense faces. Don't rush to copy the speed; learn the step, then speed it up in shadowboxing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defense-head-movement",
+      "title": "Defense & Head Movement",
+      "description": "Boxing's other half: slipping, rolling, blocking, parrying, and countering — the skills that let you fight without getting hit.",
+      "lessons": [
+        {
+          "id": "slip-roll",
+          "title": "Slip & Roll",
+          "description": "The two foundational head movements — moving your head off the line, and rolling under hooks — with drills to groove them.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "How To: Slip & Roll",
+              "url": "https://www.youtube.com/watch?v=je0MSMSOof0",
+              "channel": "Legends Boxing",
+              "duration": "3 min",
+              "youtube_id": "je0MSMSOof0",
+              "note": "A short, sharp demonstration of the slip and the roll — slip by moving your head just off the center line (small, not big), and roll by bending your knees and turning under the punch. Short on purpose: these are simple movements that need practice, not more explanation. Shadow them against an imaginary jab and hook before you ever do them with a partner."
+            }
+          ]
+        },
+        {
+          "id": "head-movement-drills",
+          "title": "Head Movement Drills",
+          "description": "Six drills that make head movement a habit — because in a fight, you can't think your head out of the way.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "6 Head Movement Drills That Will Make You IMPOSSIBLE To Hit",
+              "url": "https://www.youtube.com/watch?v=HVTTZI_7Lvw",
+              "channel": "Oracle Boxing",
+              "duration": "8 min",
+              "youtube_id": "HVTTZI_7Lvw",
+              "note": "Oracle Boxing's six progressive head movement drills, from stationary slipping to moving your head while your feet work. The insight that matters: head movement must be connected to footwork, or you just move your head into a worse spot. Do these drills in front of a mirror daily — the goal is that when a punch comes, your head moves without you deciding to move it."
+            }
+          ]
+        },
+        {
+          "id": "block-parry",
+          "title": "Blocking & Parrying",
+          "description": "The active defenses — using your gloves to stop punches and deflect them — taught by a world champion, then drilled step by step.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "How to Block and Parry | Anthony Crolla Masterclass | Boxing for Beginners",
+              "url": "https://www.youtube.com/watch?v=-ENwP_Ypsyw",
+              "channel": "Sky Sports Boxing",
+              "duration": "9 min",
+              "youtube_id": "-ENwP_Ypsyw",
+              "note": "Former world champion Anthony Crolla teaches blocking and parrying with the help of another world-class fighter — the Sky Sports masterclass format means you get real pro technique, not theory. The core idea: a parry redirects the punch with a small hand movement, a block absorbs it with your gloves or arms; both are small, quiet movements that leave you in position to answer back."
+            },
+            {
+              "title": "How To Block Punches In Boxing l Step By Step Tutorial",
+              "url": "https://www.youtube.com/watch?v=_wlSoYWIrbI",
+              "channel": "FightCamp",
+              "duration": "8 min",
+              "youtube_id": "_wlSoYWIrbI",
+              "note": "After Crolla shows you the concepts, this FightCamp tutorial breaks the blocks into drills you can practice alone — catch, parry, and the shell-up that covers your chin. Watch the concept video first, then follow this one with your gloves on. Drill each defense slowly against imaginary punches; you're building reactions, and reactions are built with repetition."
+            }
+          ]
+        },
+        {
+          "id": "slip-line",
+          "title": "The Slip Line: Head Movement Drill",
+          "description": "A piece of tape and a boring-looking drill that builds the most important defensive habit in boxing.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Slip Line | Improve Head Movement and Boxing Technique",
+              "url": "https://www.youtube.com/watch?v=k2M_aDFbFOw",
+              "channel": "Tony Jeffries",
+              "duration": "6 min",
+              "youtube_id": "k2M_aDFbFOw",
+              "note": "Tony Jeffries teaches the slip line — a tape line on the floor that you slip under, teaching your head to move off the center line without your feet leaving their stance. This is a foundational drill in real boxing gyms, and it's exactly the kind of boring drill that makes you hard to hit. Run it daily for a few minutes; it will quietly fix the biggest beginner defensive flaw, which is moving your whole body instead of just your head."
+            }
+          ]
+        },
+        {
+          "id": "counter-punching",
+          "title": "Counter-Punching",
+          "description": "Defense becomes offense — the art of making your opponent pay for every punch they throw.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Boxing Counter-Punching [FULL GUIDE]",
+              "url": "https://www.youtube.com/watch?v=gNNZUt0xrwM",
+              "channel": "Oracle Boxing",
+              "duration": "12 min",
+              "youtube_id": "gNNZUt0xrwM",
+              "note": "Oracle Boxing's full guide to counter-punching: how to read a jab coming, slip and answer with your own shot, and which counters work against which punches. The mental model to take with you — you don't counter the punch, you counter the moment after it misses, while your opponent is still committed. Start with the simplest counter (slip the jab, throw your cross) and build from there; this is the skill that separates boxers from punchers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "combinations",
+      "title": "Combinations",
+      "description": "Punches in sequence — the 1-2, the classic combos every beginner must own, and how combinations actually flow on the mitts.",
+      "lessons": [
+        {
+          "id": "one-two",
+          "title": "The 1-2 (Jab-Cross)",
+          "description": "The most important combination in boxing — two punches, one rhythm, drilled by two top coaches from two angles.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Throw a 1 - 2 / Jab - Cross in Boxing",
+              "url": "https://www.youtube.com/watch?v=vyTaKpylOcU",
+              "channel": "Tony Jeffries",
+              "duration": "5 min",
+              "youtube_id": "vyTaKpylOcU",
+              "note": "Tony Jeffries on the 1-2 — the combination that is probably 40% of all punches thrown in boxing. The key detail most beginners miss: the jab sets the range and hides the cross, so the cross should come as one continuous motion, not two separate punches with a reset in between. Shadow it until the two punches blur into one rhythm."
+            },
+            {
+              "title": "How to Punch: Jab & Cross Beginner Boxing Tutorial",
+              "url": "https://www.youtube.com/watch?v=YsFK1MMDQgk",
+              "channel": "FightCamp",
+              "duration": "8 min",
+              "youtube_id": "YsFK1MMDQgk",
+              "note": "A second coach's look at the same two punches — FightCamp breaks down the stance-to-punch sequence for absolute beginners, including the weight transfer that powers the cross. Watching two different coaches teach the same combo is the fastest way to find the cue that clicks for you. Use this one to check your weight shift: you should feel the weight move from back foot to front foot through the cross."
+            }
+          ]
+        },
+        {
+          "id": "five-combos",
+          "title": "Five Combos Every Beginner Needs",
+          "description": "The standard combinations of the sport — 1-2-3, 1-1-2, and the others — practiced with or without a bag.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "5 Boxing Combos every beginner NEEDS to learn (with or without a punching bag)",
+              "url": "https://www.youtube.com/watch?v=kzOuIDYXCHg",
+              "channel": "FightCamp",
+              "duration": "9 min",
+              "youtube_id": "kzOuIDYXCHg",
+              "note": "FightCamp's five foundational combinations, each demonstrated cleanly and slowly enough to follow. This is your combination vocabulary — 1-2-3, 1-1-2, 1-2-3-2 and the rest — the same combos you'll hear called on mitts in every boxing gym. Learn the numbers (1 jab, 2 cross, 3 lead hook, 4 rear hook, 5 lead uppercut, 6 rear uppercut) because coaches call punches by number. Do each combo on the bag or in shadowboxing until it flows without thinking."
+            }
+          ]
+        },
+        {
+          "id": "padwork-flow",
+          "title": "Combinations in Flow: Padwork",
+          "description": "How real combinations feel — a coach calling punches on the mitts and a beginner building rhythm, not just memorizing sequences.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Build A Padwork Flow For Boxing Training | Basic Beginner Boxing Combo Mittwork Flow Tutorial",
+              "url": "https://www.youtube.com/watch?v=7HwtoAgCkdI",
+              "channel": "Glenn Holmes Boxing Fitness",
+              "duration": "10 min",
+              "youtube_id": "7HwtoAgCkdI",
+              "note": "Glenn Holmes shows how beginner combos turn into a flowing padwork round — the exact transition from memorizing sequences to boxing in rhythm. This is what a good pad session should feel like: punches chained together, footwork between them, hands returning to guard. If you don't have a partner, shadow the flow alone; when you do get on the mitts, this video is the blueprint for the round."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bag-pad-work",
+      "title": "Bag & Pad Work",
+      "description": "The gym's training tools — heavy bag drills for power and stamina, follow-along bag rounds, and the mitt work that sharpens your timing.",
+      "lessons": [
+        {
+          "id": "heavy-bag-drills",
+          "title": "Heavy Bag Drills",
+          "description": "Six drills that teach you to work the bag like a boxer — moving around it, not just standing and hitting it.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "6 Heavy Bag Boxing Drills for Beginners",
+              "url": "https://www.youtube.com/watch?v=aPtehDspmf0",
+              "channel": "Tony Jeffries",
+              "duration": "12 min",
+              "youtube_id": "aPtehDspmf0",
+              "note": "Tony Jeffries' six heavy bag drills — the same progression he gives beginners in his gym — covering stance maintenance, movement around the bag, and punch selection. The common beginner crime this fixes: standing square to the bag and wailing on it like a heavy bag is a punching machine, not an opponent. Every drill assumes you move between punches and return to guard after every shot."
+            }
+          ]
+        },
+        {
+          "id": "heavy-bag-workout",
+          "title": "Heavy Bag Workout: Follow Along",
+          "description": "A full 25-minute bag session with a coach calling the rounds — your first complete bag workout.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Heavy Bag Workout | 25-Minute Follow-Along Boxing Workout",
+              "url": "https://www.youtube.com/watch?v=wDH2iJwK6Uw",
+              "channel": "FightCamp",
+              "duration": "25 min",
+              "youtube_id": "wDH2iJwK6Uw",
+              "note": "A structured 25-minute follow-along bag session with a FightCamp coach calling combos and rounds — warm-up, work rounds, and the rest between them built in. This is your first chance to put the whole course together on the bag: stance, punches, combos, movement, conditioning. Don't try to hit hard — hit clean, with your technique from the earlier lessons, and keep your guard up between punches."
+            }
+          ]
+        },
+        {
+          "id": "mitts-basics",
+          "title": "Mitt Work Basics",
+          "description": "The mitts — boxing's second language. How a pad session works and the habits coaches are looking for.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "The Basics of Mitt Work | 7 Boxing Training Tips",
+              "url": "https://www.youtube.com/watch?v=gqSS8DtBsoQ",
+              "channel": "FightCamp",
+              "duration": "8 min",
+              "youtube_id": "gqSS8DtBsoQ",
+              "note": "FightCamp's seven tips for your first mitt session — punch through the mitts, not at them, keep your hands up between punches, and move your feet even in place. Mitt work is where technique gets sharpened because the pads give you instant feedback on range and timing. The habit coaches love: snapping every punch back to your guard instead of letting your hands float."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sparring",
+      "title": "Sparring Basics",
+      "description": "The step that makes it real — what to expect, the rules of engagement, how to prepare, and how to survive your first rounds.",
+      "lessons": [
+        {
+          "id": "first-sparring",
+          "title": "First Time Sparring",
+          "description": "Everything you need to know before your first sparring session — gear, expectations, and how to stay safe and learn.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "First Time Sparring? Here's Everything You Need To Know",
+              "url": "https://www.youtube.com/watch?v=PdsBhYe1hgQ",
+              "channel": "Oracle Boxing",
+              "duration": "10 min",
+              "youtube_id": "PdsBhYe1hgQ",
+              "note": "Oracle Boxing's complete first-sparring guide: the gear you need, how sparring actually works, and the mindset that keeps you learning instead of panicking. The three things to remember — breathe, keep your guard up, and don't try to win; sparring is practice, and your only job is to use your technique. First sparring should be light, controlled, and done with someone you trust; if a gym puts you in hard sparring as a beginner, that's a red flag."
+            }
+          ]
+        },
+        {
+          "id": "start-sparring",
+          "title": "How to Start Sparring",
+          "description": "Eight practical tips for your first sessions — from a coach who runs beginner programs.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Start Sparring | 8 Tips For Your First Ever Sparring Session",
+              "url": "https://www.youtube.com/watch?v=CBl-nLp-yog",
+              "channel": "FightCamp",
+              "duration": "8 min",
+              "youtube_id": "CBl-nLp-yog",
+              "note": "FightCamp's eight tips for the first sparring session, including the ones nobody thinks to say — like communicating with your partner before the round and keeping the pace at a level where you can actually think. Sparring is a conversation, not a fight: you and your partner are both practicing. Start rounds at 30-40% intensity and let the pace build only as your technique does."
+            }
+          ]
+        },
+        {
+          "id": "sparring-prep",
+          "title": "Getting Ready to Spar",
+          "description": "The step-by-step preparation — wrapping, gearing up, and what the minutes before your first round should look like.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Getting Ready to Spar (A step by step guide for beginners)",
+              "url": "https://www.youtube.com/watch?v=tmMP8b4HDH4",
+              "channel": "Fight your way Fit",
+              "duration": "8 min",
+              "youtube_id": "tmMP8b4HDH4",
+              "note": "Everlast trainer Mike Gales walks through the full pre-sparring routine — how to wrap for sparring, what gear goes on in what order, and how to check your setup before the bell. The unglamorous truth: most beginner sparring problems are gear problems — loose wraps, the wrong gloves, no mouthguard. Get the prep right and you can focus on the actual boxing. Note the minimums: 16 oz gloves for sparring, mouthguard always."
+            }
+          ]
+        },
+        {
+          "id": "sparring-tips",
+          "title": "Ten Sparring Tips",
+          "description": "The top ten lessons for your first sparring — the mistakes every beginner makes and the habits that fix them.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Sparring Tips in Boxing - Beginners Should Know before First Fight",
+              "url": "https://www.youtube.com/watch?v=zmS5Id0bV_4",
+              "channel": "Tony Jeffries",
+              "duration": "8 min",
+              "youtube_id": "zmS5Id0bV_4",
+              "note": "Tony Jeffries' ten sparring tips for beginners — the things an Olympic medalist wishes he'd known early, from keeping your eyes open to not panicking when you get hit. The biggest one: get hit, stay calm, and keep boxing — beginners who flinch and close their eyes get hit more, not less. Watch this the night before your first sparring session; it's the closest thing to a coach in your corner before you have one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conditioning",
+      "title": "Conditioning",
+      "description": "Boxing fitness — the jump rope, shadowboxing workouts, and the warm-up routine that build the engine for three-minute rounds.",
+      "lessons": [
+        {
+          "id": "jump-rope",
+          "title": "The Boxer's Jump Rope",
+          "description": "The boxer's skip — the classic conditioning tool and footwork trainer, learned properly from the start.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Jump Rope Exercise Tutorial - Boxer Step from Crossrope",
+              "url": "https://www.youtube.com/watch?v=qwi-8Td0nh8",
+              "channel": "Crossrope Jump Ropes",
+              "duration": "4 min",
+              "youtube_id": "qwi-8Td0nh8",
+              "note": "The boxer step — alternating feet with a slight bounce — taught by the company that makes the ropes boxers actually use. The boxer step is different from normal jumping: you're always shifting weight like you're in your stance, which is why it trains boxing footwork, not just cardio. Start with 3-minute rounds and build up; every boxing gym on earth uses the rope to warm up, so this is the skill that makes you look like you belong."
+            }
+          ]
+        },
+        {
+          "id": "shadowbox-workout",
+          "title": "Shadowboxing Workout",
+          "description": "A 10-minute follow-along shadowboxing session — conditioning and technique in one, no equipment needed.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "10 Minute SHADOW BOXING WORKOUT for Beginners at Home",
+              "url": "https://www.youtube.com/watch?v=KidSVNv0WcY",
+              "channel": "NateBowerFitness",
+              "duration": "10 min",
+              "youtube_id": "KidSVNv0WcY",
+              "note": "A follow-along 10-minute shadowboxing session designed for beginners — combos called out over music, no equipment, just you and your form. This is the workout to do on days between gym sessions, because it builds the conditioning and the technique at the same time. Keep your punches technical even when you're tired — the moment your form breaks is the moment you're training bad habits."
+            }
+          ]
+        },
+        {
+          "id": "shadowbox-hiit",
+          "title": "Shadowboxing HIIT",
+          "description": "A 30-minute no-equipment HIIT session — the kind of conditioning that gets you through three-minute rounds without dying.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "Shadow Boxing HIIT Workout - No Equipment needed",
+              "url": "https://www.youtube.com/watch?v=Xyvpj1qmWEw",
+              "channel": "NateBowerFitness",
+              "duration": "30 min",
+              "youtube_id": "Xyvpj1qmWEw",
+              "note": "A 30-minute shadowboxing HIIT session — work intervals pushing your heart rate up, active recovery keeping you moving, all without equipment. Boxing conditioning is interval-based, exactly like this: short bursts of work with short rests, because that's what three-minute rounds are. Do this twice a week and the difference in your sparring stamina will be dramatic — this is the session that makes the fourth round survivable."
+            }
+          ]
+        },
+        {
+          "id": "warm-up",
+          "title": "The Boxing Warm-Up",
+          "description": "Eight warm-ups used by actual boxing coaches — the routine that gets your body ready before every session.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "The BEST Warm-Ups For Boxing",
+              "url": "https://www.youtube.com/watch?v=5zxeeBhm_aY",
+              "channel": "BoxingwithEddie",
+              "duration": "8 min",
+              "youtube_id": "5zxeeBhm_aY",
+              "note": "Eight boxing warm-ups demonstrated by a coach, covering the shoulders, wrists, neck, and hips — the joints boxing actually loads. Warming up isn't optional: cold shoulders are how you get injured throwing hooks, and boxing injuries end training for months. Run a shortened version of this before every session in this course — including shadowboxing days — and your body will last long enough to get good."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "putting-it-together",
+      "title": "Putting It Together",
+      "description": "Full sessions that combine everything — a coach-guided beginner workout, a realistic day-one blueprint, and a complete 30-minute class.",
+      "lessons": [
+        {
+          "id": "guided-workout",
+          "title": "The Coach-Guided Beginner Workout",
+          "description": "A complete beginner session with a coach talking you through every step — the first workout you can just press play on.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "Beginner Boxing Workout | I guide you at each step",
+              "url": "https://www.youtube.com/watch?v=nTLuZwkW0xU",
+              "channel": "Precision Striking",
+              "duration": "30 min",
+              "youtube_id": "nTLuZwkW0xU",
+              "note": "Precision Striking's Johnny Nguyen guides you through a full beginner boxing workout, explaining each drill as you go — stance checks, punch practice, footwork, and conditioning in one session. This is the template for a complete training session: warm-up, shadowboxing, technique, bag work, and conditioning. Do this workout once a week as your progress check — you should see your technique holding up better each time."
+            }
+          ]
+        },
+        {
+          "id": "day-one",
+          "title": "What a Day-One Session Looks Like",
+          "description": "The drills a real first session at a boxing gym runs — know what's coming before you walk in.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Day 1 Boxing Drills For Beginners",
+              "url": "https://www.youtube.com/watch?v=MOLio2wtT5M",
+              "channel": "BoxingwithEddie",
+              "duration": "12 min",
+              "youtube_id": "MOLio2wtT5M",
+              "note": "A realistic walkthrough of day-one drills — stance, basic punches, and simple combinations in the order most gyms teach them. Watching this before your first real gym session takes the anxiety out of it: you'll recognize every drill and already know the fundamentals. This is also a good check on your own progress — if these drills feel easy by the time you finish this course, you're exactly where you should be."
+            }
+          ]
+        },
+        {
+          "id": "full-session",
+          "title": "The Complete 30-Minute Session",
+          "description": "The final exam — a full 30-minute boxing class with a coach, everything you've learned, in one session.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "30 MINUTE IN HOME BOXING WORKOUT | Follow Along",
+              "url": "https://www.youtube.com/watch?v=9juyjyRBE7M",
+              "channel": "FightCamp",
+              "duration": "30 min",
+              "youtube_id": "9juyjyRBE7M",
+              "note": "A complete 30-minute boxing class with a FightCamp coach calling every round — shadowboxing, combos, conditioning, the works. This is your final project: complete this session with proper technique, and you've graduated from the course. Do it once now, then again in a month and compare — the difference in your footwork, your guard, and your stamina is the proof the course worked."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

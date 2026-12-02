@@ -1,0 +1,770 @@
+{
+  "id": "learn-russian",
+  "title": "Learn Russian",
+  "tagline": "The single best video for every Russian skill, sequenced into a real curriculum — from your first Cyrillic letter to your first real conversation.",
+  "description": "Russian looks terrifying from the outside — an unfamiliar alphabet, six cases, verbs that come in pairs, and words like здравствуйте that seem impossible to pronounce. The good news: the alphabet takes days, not months; the sound system follows a handful of rules that natives actually apply; and the case system is mechanical once you see it as endings doing the job that word order does in English. This is a beginner-to-conversational course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll learn to read Cyrillic first (it unlocks everything), then the sound system — soft consonants, the famous ы, stress and vowel reduction — then gender and the personal pronouns, then the case system one case at a time (accusative, prepositional, genitive, dative, instrumental), then the verb system: conjugation, aspect (the big one — Russian verbs come in imperfective/perfective pairs), past and future tenses, and the unique verbs of motion. From there it's numbers, time and dates, vocabulary by theme, and finally real listening: street interviews, slow comprehensible input, and native speakers introducing themselves. Each video comes with a note on what to focus on and why it's the one. Expect to speak out loud from day one — Russian pronunciation is learnable, and the alphabet is the door.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["russian", "language", "beginner", "grammar", "cases", "pronunciation", "cyrillic", "vocabulary", "conversation", "culture"],
+  "modules": [
+    {
+      "id": "cyrillic-and-reading",
+      "title": "The Cyrillic Alphabet & Reading",
+      "description": "Cyrillic looks like Greek wearing a disguise — but it's the fastest win in all of Russian: 33 letters, a few false friends, and you can read. These lessons get you reading real Russian words out loud, correctly, from day one.",
+      "lessons": [
+        {
+          "id": "the-alphabet",
+          "title": "The Alphabet & Reading Rules",
+          "description": "All 33 letters, the sounds they make, and the reading rules that let you pronounce any Russian word — plus the memory tricks that make the shapes stick.",
+          "duration": "41 min",
+          "videos": [
+            {
+              "title": "Lesson 1 | The Russian alphabet ESSENTIAL GUIDE TO RUSSIAN PRONUNCIATION FOR BEGINNERS",
+              "url": "https://www.youtube.com/watch?v=bJ-8juaraCs",
+              "channel": "Natasha RusNow",
+              "duration": "30 min",
+              "youtube_id": "bJ-8juaraCs",
+              "note": "The complete alphabet lesson from Natasha, a native Russian teacher: every letter with its name and sound, plus the reading rules and peculiarities that let you pronounce whole words — not just isolated letters. What makes this the one: it covers the false friends that trip everyone (В is V, Н is N, Р is R, С is S, Х is H), the pairs of hard/soft vowels, and the basics of stress, in a single coherent guide rather than scattered clips. Say every letter out loud as she does; the goal of this video is to finish it able to sound out any Russian word, even ones you've never seen."
+            },
+            {
+              "title": "MEMORIZE the CYRILLIC alphabet (in 10 minutes)",
+              "url": "https://www.youtube.com/watch?v=oKO-jx5JKak",
+              "channel": "Nelson Dellis",
+              "duration": "11 min",
+              "youtube_id": "oKO-jx5JKak",
+              "note": "The memory layer: Nelson Dellis is a four-time USA Memory Champion, and he applies real memory techniques — visual associations for each letter shape — to Cyrillic. This is the perfect complement to Natasha's pronunciation guide: her video teaches you the sounds, this one makes the 33 shapes actually stick in your head instead of slipping out overnight. Watch it right after the guide, and make your own associations for the letters that don't click. Two videos, twenty-four hours, and the alphabet is simply no longer a problem."
+            }
+          ]
+        },
+        {
+          "id": "vowel-letters",
+          "title": "The 10 Vowel Letters",
+          "description": "Russian writes ten vowel letters for five vowel sounds — the extra five (я, ё, ю, е) are the switch that flips a preceding consonant from hard to soft.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Lesson 4: How to Pronounce Russian Vowels 🇷🇺 Beginner Basics | Russian Comprehensive",
+              "url": "https://www.youtube.com/watch?v=W4Hc6eQOt1o",
+              "channel": "Russian Comprehensive",
+              "duration": "8 min",
+              "youtube_id": "W4Hc6eQOt1o",
+              "note": "The ten vowel letters arranged in their five pairs — а/я, о/ё, у/ю, э/е, ы/и — with the key insight that each pair shares one vowel sound and the 'soft' member marks a soft consonant before it. This pairing is the Rosetta Stone of Russian spelling: once you see that ня and на both contain the same 'a' sound but tell you different things about the н, reading clicks into place. Native teacher, clear on-screen text, and it drills each pair so you hear the difference. This is the single concept that explains why Russian spelling works the way it does."
+            }
+          ]
+        },
+        {
+          "id": "tricky-consonant-letters",
+          "title": "The Tricky Consonant Letters: Ж, З, Х, Ц, Ч, Ш, Щ",
+          "description": "The consonant letters with no English equivalent, and the ones that lie about their sound — plus the always-hard and always-soft rules that govern spelling.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Lesson 2: How to Pronounce Ж, З, Х, Ц, Ч, Ш, Щ 🇷🇺 Russian Alphabet | Russian Comprehensive",
+              "url": "https://www.youtube.com/watch?v=e1BtwBa1iR8",
+              "channel": "Russian Comprehensive",
+              "duration": "6 min",
+              "youtube_id": "e1BtwBa1iR8",
+              "note": "The seven letters that sound nothing like their Latin look-alikes and have no clean English equivalent: ж (the 's' in pleasure), х (the ch in Bach), ц (ts), ч (ch), ш (sh), щ (a long, soft shch), and з (a voiced z). Russian Comprehensive's native teacher explains each with the tongue position and drills the pairs that English speakers mix up — especially the ш/щ contrast, which is pure muscle memory. This is the lesson that stops you from sounding like someone reading Cyrillic as if it were Latin."
+            }
+          ]
+        },
+        {
+          "id": "soft-and-hard-signs",
+          "title": "The Soft Sign ь & the Hard Sign ъ",
+          "description": "Two letters that make no sound of their own — ь softens the consonant before it, ъ separates. They're rare in words but everywhere in the rules.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Lesson 30: Ъ vs Ь: Russian Letters That Don't Make a Sound 😳 | Russian Comprehensive",
+              "url": "https://www.youtube.com/watch?v=76Zqi9to-yc",
+              "channel": "Russian Comprehensive",
+              "duration": "8 min",
+              "youtube_id": "76Zqi9to-yc",
+              "note": "The two silent letters, explained once and for all: ь (soft sign) turns the consonant before it soft — мать vs мат, брать vs брат — and ъ (hard sign) does the opposite job, blocking softening between a consonant and a soft vowel. The video also covers the spelling rules that follow (why жи/ши are written with и but pronounced ы, why ча/ща take а) — the '7-letter rule' that decides most tricky spellings. English speakers can't hear these distinctions at first, which is exactly why this deserves its own lesson before you start meeting real words."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sound-system",
+      "title": "The Sound System",
+      "description": "Russian pronunciation is not chaos — it's four big rules: soft vs hard consonants, the ы sound, stress with vowel reduction, and voiced vs voiceless consonants. Learn these and you'll pronounce Russian like you mean it.",
+      "lessons": [
+        {
+          "id": "hard-vs-soft",
+          "title": "Hard vs Soft Consonants (Palatalization)",
+          "description": "Nearly every Russian consonant comes in a hard and a soft version — the difference between мал and мял. This is the heart of Russian pronunciation.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Lesson 5: RUSSIAN PRONUNCIATION: Hard vs Soft Consonants (Palatalization) | Russian Comprehensive",
+              "url": "https://www.youtube.com/watch?v=YrOFy4u7cyM",
+              "channel": "Russian Comprehensive",
+              "duration": "10 min",
+              "youtube_id": "YrOFy4u7cyM",
+              "note": "Palatalization — raising the middle of your tongue toward the hard palate — is the single biggest difference between Russian and English consonants, and it changes meaning: мал (small) vs мял (he crumpled), нос (nose) vs нёс (he carried). Russian Comprehensive explains the physical tongue position with clear diagrams, lists which consonants always stay hard (ж, ш, ц) and which always stay soft (ч, щ), and drills minimal pairs you can repeat out loud. English speakers' default is to ignore it; this video makes it impossible to ignore. Watch it twice — once for understanding, once repeating every pair aloud."
+            }
+          ]
+        },
+        {
+          "id": "the-y-sound",
+          "title": "The ы Sound",
+          "description": "The vowel that exists in almost no other language — halfway between 'ee' and 'uh' — and the three tricks that get your mouth into it.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Russian Ы – Learn it ONCE AND FOR ALL!",
+              "url": "https://www.youtube.com/watch?v=yGy4A78pMIs",
+              "channel": "Real Russian Club",
+              "duration": "6 min",
+              "youtube_id": "yGy4A78pMIs",
+              "note": "Ы is the sound English speakers dread most, and Daria Molchanova — a native teacher who has coached hundreds of foreigners — gives the three concrete 'cheats' that get your tongue there: smile-and-pull-back, the 'uh-ee' glide, and the hand-position trick. It's the rare video that doesn't just tell you ы is hard; it hands you drills that work. Listen for ы in real words (мы, ты, сыр, рыба) and repeat until the pull-back feels natural. This one sound shows up in the most basic words, so five minutes now saves you years of saying 'ми' instead of 'мы.'"
+            }
+          ]
+        },
+        {
+          "id": "stress-and-reduction",
+          "title": "Stress & Vowel Reduction",
+          "description": "Russian stress is unpredictable and must be memorized — and unstressed vowels change sound. The famous 'o sounds like a' rule, explained properly.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Russian Sound System: Stress. Stressed and Unstressed Vowels",
+              "url": "https://www.youtube.com/watch?v=RjkqCye-nss",
+              "channel": "Amazing Russian",
+              "duration": "8 min",
+              "youtube_id": "RjkqCye-nss",
+              "note": "Two facts that explain half of Russian pronunciation: stress is free (it can fall on any syllable and moves between forms — молоко́, мо́локо is a different word) and unstressed vowels reduce, most famously о→а, which is why молоко́ sounds like 'mala-KO' and Москва́ like 'Maska-VA'. Olga from Amazing Russian — a university-trained native teacher — covers which vowels reduce and how, with plenty of examples to shadow. The habit to build: when you learn a new Russian word, learn it WITH its stress. Dictionaries and apps mark it; your brain won't guess it."
+            }
+          ]
+        },
+        {
+          "id": "voiced-voiceless",
+          "title": "Voiced vs Voiceless Consonants & Devoicing",
+          "description": "Russian pairs consonants into voiced/voiceless teams (б-п, в-ф, г-к...) and then devoices the end of words — so хлеб is pronounced 'hlyep.'",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Lesson 31: VOICED vs VOICELESS consonants (Assimilation) | Russian Comprehensive",
+              "url": "https://www.youtube.com/watch?v=imiXGhO-Kc0",
+              "channel": "Russian Comprehensive",
+              "duration": "10 min",
+              "youtube_id": "imiXGhO-Kc0",
+              "note": "The last big pronunciation rule: Russian consonants come in voiced/voiceless pairs (б/п, в/ф, г/к, д/т, з/с, ж/ш), voiced consonants go voiceless at the end of a word (хлеб → 'hlyep', друг → 'druk'), and nearby consonants pull each other along (вокзал → 'vagzal'). Russian Comprehensive walks through the pairs, the final-devoicing rule, and the assimilation cases with words you'll actually say. This is why Russians seem to 'swallow' word endings — and once you hear it, your Russian instantly sounds more native."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender-pronouns-sentences",
+      "title": "Gender, Pronouns & the Sentence",
+      "description": "Every Russian noun is masculine, feminine, or neuter; there are six personal pronouns; nouns pluralize by pattern; adjectives agree. The building blocks of every sentence.",
+      "lessons": [
+        {
+          "id": "noun-gender",
+          "title": "Noun Gender",
+          "description": "Masculine, feminine, and neuter — Russian nouns carry a gender you can mostly guess from the ending, and everything else agrees with it.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Grammatical Gender of Nouns",
+              "url": "https://www.youtube.com/watch?v=IOyUbcK2g4k",
+              "channel": "Amazing Russian",
+              "duration": "10 min",
+              "youtube_id": "IOyUbcK2g4k",
+              "note": "The gender system, from a university-level native teacher: masculine nouns end in a consonant (стол), feminine in -а/-я (книга, неделя), neuter in -о/-е (окно, море) — and the traps, like soft-sign nouns that can be either (день is masculine, ночь is feminine) and loanwords like кофе that break the rules. Unlike Romance languages, Russian gender is mostly predictable from spelling, which makes it far easier than it looks. The habit: learn every noun with its gender from day one — 'стол (m),' never bare 'стол' — because adjectives, pronouns, and past-tense verbs all bow to it."
+            }
+          ]
+        },
+        {
+          "id": "personal-pronouns",
+          "title": "Personal Pronouns & the Zero 'To Be'",
+          "description": "Я, ты, он, она, мы, вы, они — and the liberating fact that Russian says 'I — Anna' with no verb at all.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Personal Pronouns",
+              "url": "https://www.youtube.com/watch?v=XDJWEUdzS6M",
+              "channel": "Amazing Russian",
+              "duration": "9 min",
+              "youtube_id": "XDJWEUdzS6M",
+              "note": "All six personal pronouns with pronunciation and the ты/вы split — ты for friends and family, вы for strangers and anyone you want to respect (the same вы is also 'you all'). Olga also covers the great beginner relief: the present tense of 'to be' is simply omitted, so 'I am Anna' is just 'Я — Анна' and 'You are a student' is 'Ты — студент.' No conjugation to memorize for the verb you'd use most in English. This is also where you'll see the first hint of the case system, because pronouns change shape in other cases (меня, мне...) — don't worry about those yet; they get their own lessons."
+            }
+          ]
+        },
+        {
+          "id": "plurals",
+          "title": "Plural Forms of Nouns",
+          "description": "Книга → книги, стол → столы, окно → окна — the plural patterns, including the spelling rule that decides -ы vs -и.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Plural Forms of Nouns",
+              "url": "https://www.youtube.com/watch?v=fK_OqJ85kck",
+              "channel": "Amazing Russian",
+              "duration": "10 min",
+              "youtube_id": "fK_OqJ85kck",
+              "note": "Russian plurals are mostly mechanical: masculine -ы (стол → столы) or -и after certain letters, feminine -ы/-и, neuter -а/-я (окно → окна), with the famous '7-letter rule' deciding when и becomes ы. Olga covers the regular patterns, the spelling rule, and the common irregulars (человек → люди, друг → друзья) with example sentences. Plurals matter more than they look: they're the first taste of endings changing, which is exactly what the case system will do on a bigger scale in the next two modules."
+            }
+          ]
+        },
+        {
+          "id": "adjectives",
+          "title": "Adjectives & Agreement",
+          "description": "Новый, новая, новое, новые — Russian adjectives change their ending to match the noun's gender and number. One pattern, four forms.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: First Adjectives",
+              "url": "https://www.youtube.com/watch?v=NAfGZSpaVy0",
+              "channel": "Amazing Russian",
+              "duration": "9 min",
+              "youtube_id": "NAfGZSpaVy0",
+              "note": "Adjectives agree with their noun in gender and number: новый стол, новая книга, новое окно, новые книги — the -ый/-ая/-ое/-ые endings on the most useful adjectives (большой, маленький, хороший, красивый, интересный). Olga teaches the agreement pattern with real phrases, and the bonus is that the same ending logic extends to possessive pronouns (мой/моя/моё/мои) and will later extend to cases. Practice by describing everything in your room out loud, forcing the ending to change with the noun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cases-i",
+      "title": "The Case System I: What, Where, Of",
+      "description": "Russian uses endings instead of word order to show who does what to whom. First the big picture, then the three cases you'll meet in your first week: accusative, prepositional, genitive.",
+      "lessons": [
+        {
+          "id": "what-are-cases",
+          "title": "What Cases Are (The Big Picture)",
+          "description": "Why Russian nouns change their endings, and the six-case map you'll spend the rest of the course filling in.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The basics of cases - Understanding Cases #1",
+              "url": "https://www.youtube.com/watch?v=_4eoFu-hAL8",
+              "channel": "Be Fluent in Russian",
+              "duration": "10 min",
+              "youtube_id": "_4eoFu-hAL8",
+              "note": "Before the endings, the concept: Fedor — who learned English himself, so he knows exactly which mental blocks foreigners hit — explains what cases ARE and why Russian needs them: the ending tells you the word's job in the sentence, so you can scramble the word order and the meaning survives. He walks through all six cases with their functions (nominative subject, accusative direct object, genitive of/possession, dative to, instrumental with/by, prepositional about/in) using simple examples. Watch this one first and the individual case lessons that follow will feel like filling in a table you already understand, not memorizing random endings."
+            }
+          ]
+        },
+        {
+          "id": "accusative",
+          "title": "The Accusative: Direct Objects",
+          "description": "Я вижу стол. Я вижу книгу. — the case for the thing the action happens to, and the merciful rule that inanimate nouns often keep their own form.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Accusative Case. Introduction",
+              "url": "https://www.youtube.com/watch?v=qaQQUQQ8mO0",
+              "channel": "Amazing Russian",
+              "duration": "11 min",
+              "youtube_id": "qaQQUQQ8mO0",
+              "note": "The first real case: the accusative marks the direct object — Я вижу стол (I see the table), Я читаю книгу (I read a book). The beginner-friendly news: inanimate masculine nouns keep the nominative form (стол stays стол), while feminine nouns change -а to -у (книга → книгу). Olga explains the endings with the animate exception previewed (people and animals take -а/-я) and plenty of example sentences you can shadow. This is the moment Russian stops being a code and starts being a system."
+            }
+          ]
+        },
+        {
+          "id": "prepositional",
+          "title": "The Prepositional: Location & About",
+          "description": "В Москве, на работе, о книге — the case that only exists after prepositions: where things are, and what you're talking about.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Prepositional Case: Introduction",
+              "url": "https://www.youtube.com/watch?v=Venl1L-HS5g",
+              "channel": "Amazing Russian",
+              "duration": "8 min",
+              "youtube_id": "Venl1L-HS5g",
+              "note": "The prepositional is the easiest case to recognize because it never appears without a preposition: в and на for location (в Москве, на работе, в школе) and о/об for 'about' (о книге, об учёбе). The ending is nearly always -е, which makes it the least scary case in the language. Olga introduces the forms with the in/on split that matters for every sentence you'll say about where things are — and once you know this case, you can answer the question every Russian asks first: Где ты живёшь? (Where do you live?)."
+            }
+          ]
+        },
+        {
+          "id": "genitive",
+          "title": "The Genitive: Possession & 'Of'",
+          "description": "У меня есть книга. Книга моего брата. — the case for possession, 'of', and the word 'нет' (there is no...).",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Basic Russian 2️⃣: Genitive Case Singular Nouns and Modifiers",
+              "url": "https://www.youtube.com/watch?v=0So19oX1mgo",
+              "channel": "Amazing Russian",
+              "duration": "13 min",
+              "youtube_id": "0So19oX1mgo",
+              "note": "The genitive is the workhorse case: it expresses possession and 'of' (книга брата — my brother's book, literally 'the book of the brother'), powers the everyday structure у меня есть (I have — literally 'by me there is'), and is required after нет (у меня нет времени — I have no time). Endings: masculine -а/-я, feminine -ы/-и. Olga covers the singular forms for nouns and their modifiers together, which is what makes it stick — you learn 'у меня нет времени' as a unit you can reuse forever. This is the case you'll use most after the nominative, so it's worth watching twice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cases-ii",
+      "title": "The Case System II: To, With, and the Whole Picture",
+      "description": "The last two cases — dative for indirect objects, instrumental for 'with' and 'by means of' — then the entire six-case system in one pass.",
+      "lessons": [
+        {
+          "id": "dative",
+          "title": "The Dative: Indirect Objects & Age",
+          "description": "Я даю книгу брату. Мне двадцать лет. — the case for 'to', for giving and helping, and for saying how old you are.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Basic Russian 2️⃣: Dative Case for Indirect Objects. Common Verbs",
+              "url": "https://www.youtube.com/watch?v=xRHxCrizxmY",
+              "channel": "Amazing Russian",
+              "duration": "14 min",
+              "youtube_id": "xRHxCrizxmY",
+              "note": "The dative answers 'to whom?': the indirect object of giving, telling, helping — Я помогаю брату (I help my brother), Я звоню другу (I call a friend). Endings: masculine -у/-ю, feminine -е. Olga also covers the dative pronouns (мне, тебе, ему, ей, нам, вам, им) and the age structure (мне двадцать лет — 'to me is twenty years'), which Russians use instead of 'I am twenty.' Knowing this case plus надо/нужно (from Module 7) unlocks a huge share of everyday sentences."
+            }
+          ]
+        },
+        {
+          "id": "instrumental",
+          "title": "The Instrumental: With & By Means Of",
+          "description": "Я пишу ручкой. Я иду с другом. — the case for 'with', for tools, and for the verb работать.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Basic Russian 2️⃣: Instrumental Case. Preposition WITH: С ЧЕМ? С КАКИМ?",
+              "url": "https://www.youtube.com/watch?v=eZVIwjBN9Dc",
+              "channel": "Amazing Russian",
+              "duration": "15 min",
+              "youtube_id": "eZVIwjBN9Dc",
+              "note": "The instrumental does two everyday jobs: 'with' (я иду с другом — I'm going with a friend, кофе с молоком — coffee with milk) and 'by means of' (я пишу ручкой — I write with a pen). Endings: masculine -ом/-ем, feminine -ой/-ей. Olga covers the с + instrumental combos that answer С чем? and С кем? — the questions you'll hear constantly — and the fact that работать (to work as) takes this case too (я работаю врачом — I work as a doctor). This is the last case to learn, and with it the six-case table is complete."
+            }
+          ]
+        },
+        {
+          "id": "cases-review",
+          "title": "The Six Cases, All at Once",
+          "description": "The whole system in one sweep — watching it again with all six cases under your belt makes the map finally snap into focus.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Learn the Russian Case System | Russian Cases Explained",
+              "url": "https://www.youtube.com/watch?v=4JPOYXRxNy0",
+              "channel": "Russian Readers",
+              "duration": "10 min",
+              "youtube_id": "4JPOYXRxNy0",
+              "note": "The second look, and the one that lands: Russian Readers walks a single noun (собака — dog) through all six cases with a clean table of endings and a real sentence for each, so you finally see the whole system as one connected picture instead of six separate lessons. Watch it as a review after the individual case lessons — it's deliberately the same ground as Module 4's introduction, but now it should feel like a recap you already know. If you can predict the ending before the table appears, you've internalized the case system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-i",
+      "title": "Verbs I: Conjugation, Aspect, Past & Future",
+      "description": "The Russian verb system: two conjugations, the -ся reflexive verbs, a past tense that's almost too easy, and the big one — aspect, the imperfective/perfective pair that every verb comes in.",
+      "lessons": [
+        {
+          "id": "conjugation",
+          "title": "Present Tense Conjugation",
+          "description": "Russian verbs conjugate in two families (е-conjugation and и-conjugation), and the pattern covers nearly every verb you'll meet.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Introduction to Verb Conjugation",
+              "url": "https://www.youtube.com/watch?v=sHymWiKTjPk",
+              "channel": "Amazing Russian",
+              "duration": "8 min",
+              "youtube_id": "sHymWiKTjPk",
+              "note": "The template that unlocks every Russian verb: take the infinitive, drop the ending, add the person endings — the е-family (я читаю, ты читаешь, он читает...) and the и-family (я говорю, ты говоришь...), plus the handful of irregulars you'll say constantly (есть — to eat, пить — to drink, хотеть — to want). Olga explains how to tell which family a verb belongs to and drills the endings with common verbs. Conjugate each new verb out loud in all six persons once, and the pattern becomes automatic."
+            }
+          ]
+        },
+        {
+          "id": "reflexive-verbs",
+          "title": "Reflexive Verbs: -ся & -сь",
+          "description": "Учиться, заниматься, одеваться — the verbs with -ся/-сь glued on the end, covering routines, studying, and 'each other'.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Intermediate Russian: Reflexive Verbs",
+              "url": "https://www.youtube.com/watch?v=dBt6isSsB80",
+              "channel": "Amazing Russian",
+              "duration": "16 min",
+              "youtube_id": "dBt6isSsB80",
+              "note": "Reflexive verbs are everywhere in daily Russian: умываться (to wash up), одеваться (to get dressed), учиться (to study), заниматься (to do/engage in) — formed by adding -ся (or -сь after a vowel) to the verb. Olga covers the forms, the meanings (self-directed actions, reciprocal 'each other' like встречаться — to meet), and the verbs that only exist in reflexive form (нравиться — to be liked, which pairs with the dative you just learned). This is the first place the verb system and the case system collide, and it's worth the full 16 minutes."
+            }
+          ]
+        },
+        {
+          "id": "past-tense",
+          "title": "The Past Tense",
+          "description": "The easiest tense in Russian: drop the infinitive ending, add -л/-ла/-ло/-ли to match the subject's gender and number. No person endings at all.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: The Past Tense: Introduction",
+              "url": "https://www.youtube.com/watch?v=T-gyTofPdjc",
+              "channel": "Amazing Russian",
+              "duration": "9 min",
+              "youtube_id": "T-gyTofPdjc",
+              "note": "Russian's past tense is famously kind: one set of endings for everyone — я читал (he/I), я читала (she/I), оно читало, они читали — agreeing in gender and number but NOT in person, so the same form works for я, ты, and он. Olga introduces the formation (чита-ть → читал) and the common irregulars (идти → шёл, есть → ел, жить → жил). Within an hour of this lesson you can narrate your whole day in the past, which is exactly what you'll do in your first real conversations."
+            }
+          ]
+        },
+        {
+          "id": "aspect",
+          "title": "Verbal Aspect: The Imperfective/Perfective Split",
+          "description": "Russian verbs come in pairs: читал (was reading, ongoing) vs прочитал (read, finished). Aspect is the concept that makes Russian verbs make sense.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Basic Russian 2️⃣: Verbal Aspect: Two Past Tenses",
+              "url": "https://www.youtube.com/watch?v=6upG32BeUKU",
+              "channel": "Amazing Russian",
+              "duration": "14 min",
+              "youtube_id": "6upG32BeUKU",
+              "note": "The single most important concept in Russian verbs: every verb exists in an imperfective/perfective pair, and the pair shows up in the past as 'was doing / did (and finished)'. Я читал книгу (I was reading / used to read) vs Я прочитал книгу (I read it, done). Olga explains the distinction through the two past tenses with pairs you'll use daily — делать/сделать, читать/прочитать, писать/написать — and the key fact that perfective verbs have no present tense (if it's finished, it can't be happening now). Learn to hear the difference first; producing it correctly is the single biggest sign of a non-beginner."
+            }
+          ]
+        },
+        {
+          "id": "future-tense",
+          "title": "The Future Tense (Two of Them)",
+          "description": "Russian expresses the future two ways — буду + imperfective infinitive for 'will be doing', and the conjugated perfective for 'will do'.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Basic Russian 2️⃣: Verbal Aspect: Two Future Tenses",
+              "url": "https://www.youtube.com/watch?v=CE8aYwTkMv4",
+              "channel": "Amazing Russian",
+              "duration": "14 min",
+              "youtube_id": "CE8aYwTkMv4",
+              "note": "The future completes the aspect picture: imperfective verbs build the future with буду + infinitive (я буду читать — I will read/will be reading), while perfective verbs conjugate like a present-tense verb but mean the future (я прочитаю — I will read it, and finish). Olga shows both systems side by side so the aspect logic finally lands: imperfective = process or habit, perfective = completed result. After this lesson you can talk about yesterday, today, and tomorrow — the full timeline of a beginner speaker."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-ii-motion",
+      "title": "Verbs II: Motion Verbs & Obligation",
+      "description": "Russian has a whole category English doesn't: verbs of motion that distinguish one-way trips from habitual round trips, and walking from riding. Plus the four words for must/can/may not.",
+      "lessons": [
+        {
+          "id": "motion-on-foot",
+          "title": "Motion on Foot: Идти vs Ходить",
+          "description": "Я иду в магазин (going there now) vs Я хожу в магазин (I go there habitually) — the pair that makes Russian motion verbs famous.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Verbs of Motion. Going on Foot: ИДТИ-ХОДИТЬ",
+              "url": "https://www.youtube.com/watch?v=cGkq9_8hRm8",
+              "channel": "Amazing Russian",
+              "duration": "17 min",
+              "youtube_id": "cGkq9_8hRm8",
+              "note": "The first motion pair, and the concept that trips up every Russian learner: идти for a single one-way trip happening now (я иду в магазин — I'm going to the store, on my way), ходить for habitual or round-trip movement (я хожу в магазин каждый день — I go to the store every day). Olga teaches the conjugations, the prepositions that travel with them (в/на + accusative for destination), and drills the choice with realistic questions — Куда ты идёшь? — so you practice making the decision, not just recognizing it. Learn this pair cold; every other motion verb follows the same logic."
+            }
+          ]
+        },
+        {
+          "id": "motion-by-transport",
+          "title": "Motion by Transport: Ехать vs Ездить",
+          "description": "Я еду на метро (riding now) vs Я езжу на метро (I ride habitually) — the vehicle pair, and how Russians say you go by bus, train, or car.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Basic Russian 1️⃣: Verbs of Motion. Going by Transport: ЕХАТЬ-ЕЗДИТЬ",
+              "url": "https://www.youtube.com/watch?v=yfjcH7Nnn90",
+              "channel": "Amazing Russian",
+              "duration": "14 min",
+              "youtube_id": "yfjcH7Nnn90",
+              "note": "The same one-way/habitual logic, applied to vehicles: ехать (я еду на работу — I'm driving/riding to work now) vs ездить (я езжу на работу на метро — I commute by metro). Olga covers the conjugations, the на + vehicle pattern (на автобусе, на машине, на поезде — Russians ride 'on' transport), and the в/на destination choice. Watch this right after the идти/ходить lesson and practice narrating your own commute both ways: 'я иду пешком' (I walk) vs 'я еду на автобусе' (I take the bus)."
+            }
+          ]
+        },
+        {
+          "id": "obligation",
+          "title": "Obligation & Permission: Можно, Нельзя, Надо, Нужно",
+          "description": "The four everyday words that express may / may not / must — always with a dative person: Мне можно? Мне надо работать.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Можно & Нельзя - Learn Russian Grammar with Stories",
+              "url": "https://www.youtube.com/watch?v=TwDNJ2vo_9Q",
+              "channel": "Practical Russian",
+              "duration": "10 min",
+              "youtube_id": "TwDNJ2vo_9Q",
+              "note": "Four words carry a huge share of everyday Russian: можно (may/is it allowed), нельзя (may not/it's forbidden), надо and нужно (must/need). Practical Russian teaches them inside a simple story — which is how you remember them — with the structure that matters: the person goes in the dative, so 'I must' is мне надо, and 'you may' is тебе можно. You already know the dative from Module 5, so this lesson should feel like a payoff, not a new system. After this, you can navigate a cafe, a shop, and most everyday permissions: Можно меню? — Can I have the menu?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-time-dates",
+      "title": "Numbers, Time & Dates",
+      "description": "Counting to a billion, telling the time, and saying dates — the part of Russian that's unforgiving because there's no context to guess from, and the part you'll use every single day.",
+      "lessons": [
+        {
+          "id": "numbers",
+          "title": "Numbers: From Zero to a Billion",
+          "description": "Один, два, три... — the counting system, including the one/two agreement quirks and the stress shifts that make numbers tricky.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Lesson 27: RUSSIAN NUMBERS: Count From 0 to a Billion! 🇷🇺 | Russian Comprehensive",
+              "url": "https://www.youtube.com/watch?v=4EcXV_n4jsg",
+              "channel": "Russian Comprehensive",
+              "duration": "12 min",
+              "youtube_id": "4EcXV_n4jsg",
+              "note": "The complete number system in one video: 0–10, the teens (one word: тринадцать), the tens, hundreds, thousands, and up to a billion — with the pronunciation traps (why двенадцать and двадцать sound so similar) and the stress shifts that move when numbers combine. Russian Comprehensive covers everything with clear on-screen digits and native audio. Numbers are the one topic where there's no context to guess from, so drill by counting out loud and by saying prices, ages, and years to yourself whenever you see them."
+            }
+          ]
+        },
+        {
+          "id": "telling-time",
+          "title": "Telling Time",
+          "description": "Который час? Сколько времени? — asking and telling the time on the hour, the everyday time words, and the 24-hour clock.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Basic Russian: Telling Time on the Hour",
+              "url": "https://www.youtube.com/watch?v=nuuA8IzjZmM",
+              "channel": "Amazing Russian",
+              "duration": "6 min",
+              "youtube_id": "nuuA8IzjZmM",
+              "note": "The time structures you'll actually use: Который час? / Сколько времени? (What time is it?), Сейчас час (it's one o'clock), Сейчас два часа / пять часов (it's two / five o'clock — note how the number changes the noun that follows), and At what time? with в (в два часа — at two). Olga keeps it to the on-the-hour basics, which is exactly what a beginner needs before the minute-level forms. Practice by announcing the time in Russian every time you glance at a clock today."
+            }
+          ]
+        },
+        {
+          "id": "dates",
+          "title": "Days, Months & Dates",
+          "description": "Сегодня первое января. — saying full dates with ordinal numbers, and the month names that only appear in their genitive form.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Basic Russian 3️⃣: Expressing Dates: Day + Month + Year",
+              "url": "https://www.youtube.com/watch?v=hvGldy14eDo",
+              "channel": "Amazing Russian",
+              "duration": "13 min",
+              "youtube_id": "hvGldy14eDo",
+              "note": "Full dates, the Russian way: the day is an ordinal number in the neuter (первое, второе...) and the month appears in the genitive — сегодня первое января (today is January 1st), and years use a genitive construction too (в две тысячи двадцать четвёртом году — in 2024). Olga walks through day + month + year with the ordinals you need (первый through тридцать первый) and plenty of real dates to read aloud. This is also where the days of the week (понедельник, вторник...) get anchored — learn them as a chant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-by-theme",
+      "title": "Vocabulary by Theme",
+      "description": "Greetings, introductions, family, food — the word banks that let you say what you actually mean, plus the long-term reference drill that builds your vocabulary for months.",
+      "lessons": [
+        {
+          "id": "greetings",
+          "title": "Greetings: Formal & Informal",
+          "description": "Здравствуйте vs привет, доброе утро, до свидания — the greeting system, with the formal/informal split that matters socially.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Learn Basic Russian Greetings | Can Do #7",
+              "url": "https://www.youtube.com/watch?v=f8PUjIaoSyQ",
+              "channel": "Learn Russian with RussianPod101.com",
+              "duration": "7 min",
+              "youtube_id": "f8PUjIaoSyQ",
+              "note": "The greeting system from native teachers: здравствуйте (formal hello — and yes, that first з is silent), привет (hi), the time-of-day greetings (доброе утро, добрый день, добрый вечер), and goodbyes (до свидания, пока). RussianPod101's Can Do format teaches each phrase with its pronunciation and the social rule underneath: use the вы-form with strangers and the ты-form with friends, and always greet before asking for anything — walking into a shop without здравствуйте is considered rude. Learn these as chunks with their melody, not as words."
+            }
+          ]
+        },
+        {
+          "id": "introductions",
+          "title": "Introducing Yourself",
+          "description": "Меня зовут... Я из... Я работаю... — the script for your first meeting, formal and casual.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "SELF INTRODUCTION | How to Introduce Yourself in Russian",
+              "url": "https://www.youtube.com/watch?v=HYC74gS8jYw",
+              "channel": "Learn Russian with RussianPod101.com",
+              "duration": "4 min",
+              "youtube_id": "HYC74gS8jYw",
+              "note": "The four sentences that cover every first meeting: Меня зовут... (my name is, literally 'they call me'), Я из... (I'm from...), Я работаю... (I work as...), and Очень приятно (nice to meet you). Note the structure hiding inside: меня is actually the accusative pronoun, so you're already using the case system without noticing. RussianPod101's teachers keep it to the essentials with pronunciation and subtitles — four minutes, then practice your own version out loud until it flows without translating."
+            }
+          ]
+        },
+        {
+          "id": "family-possessives",
+          "title": "Family & Possessive Pronouns",
+          "description": "Моя мама, мой папа, мои родители — family vocabulary with the possessive pronouns that change with gender and number.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Lesson 5 | Russian Possessive Pronouns & Family Vocabulary",
+              "url": "https://www.youtube.com/watch?v=2mkyferTeqk",
+              "channel": "Natasha RusNow",
+              "duration": "10 min",
+              "youtube_id": "2mkyferTeqk",
+              "note": "Family words plus the possessives that travel with them, from Natasha (the same native teacher as the alphabet lesson): мама, папа, брат, сестра, бабушка, дедушка, родители — and мой/моя/моё/мои, твой/твоя, наш/наша, which agree with the noun exactly like adjectives. The pattern you already learned in Module 3 pays off here: моя сестра, мой брат, моё окно, мои родители. Draw your own family tree in Russian and label it — then introduce two family members out loud using мой/моя."
+            }
+          ]
+        },
+        {
+          "id": "food-eating-out",
+          "title": "Food & Eating Out",
+          "description": "Можно меню? Я хочу кофе. Счёт, пожалуйста. — the restaurant script, from ordering to paying, plus the food words you'll say daily.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "HOW TO ORDER FOOD IN RUSSIAN: phrases for tourists traveling to Russia | Restaurant vocabulary",
+              "url": "https://www.youtube.com/watch?v=iksk_OmSAiU",
+              "channel": "Russian with Dasha",
+              "duration": "8 min",
+              "youtube_id": "iksk_OmSAiU",
+              "note": "The full eating-out script from Dasha, a native Russian teacher: asking for a table, ordering (я хочу... / можно...), drinks and dishes, asking for the bill (счёт, пожалуйста), and the polite frames that make you sound human instead of textbook. You'll reuse the можно structure from Module 7 constantly — Можно меню? Can I have the menu? Rehearse the whole script out loud before you go anywhere: order a starter, a main, a drink, and pay — in Russian."
+            }
+          ]
+        },
+        {
+          "id": "word-drill",
+          "title": "The 2,000-Word Pronunciation Drill",
+          "description": "The 2,000 most common Russian words, each spoken by native speakers — your long-term reference drill.",
+          "duration": "5 h 30 min",
+          "videos": [
+            {
+              "title": "2000 Words Every Russian Beginner Must Know",
+              "url": "https://www.youtube.com/watch?v=zoP-OKJfTmg",
+              "channel": "Learn Russian with RussianPod101.com",
+              "duration": "5 h 30 min",
+              "youtube_id": "zoP-OKJfTmg",
+              "note": "Do NOT watch this in one sitting — that's not what it's for. This is the reference drill: the 2,000 most common Russian words, each spoken by a native with the Cyrillic and a translation on screen. Do 10–15 minutes a day, repeat each word, and notice the sounds you've studied — soft consonants, ы, stress and reduction, devoicing — showing up in real vocabulary. Revisiting this across months is worth more than any other single habit in this course; it's the difference between a vocabulary you recognize and one you can pronounce."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-real-russian",
+      "title": "Listening & Real Russian",
+      "description": "The half of language learning everyone skips: understanding Russian as it's actually spoken. These videos are your immersion gym — street interviews, slow vlogs, and comprehensible input built for learners.",
+      "lessons": [
+        {
+          "id": "street-russian",
+          "title": "Street-Level Russian for Absolute Beginners",
+          "description": "Easy Russian's Super Easy series slows real street conversations to a pace beginners can actually follow — subtitled, visual, and completely real.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "POV: You JUST Started Learning Russian | Super Easy Russian 54",
+              "url": "https://www.youtube.com/watch?v=-yT45RqTsho",
+              "channel": "Easy Russian",
+              "duration": "7 min",
+              "youtube_id": "-yT45RqTsho",
+              "note": "The closest thing to a comprehensible-input classroom you'll find free: Easy Russian's street team slows real conversations down for absolute beginners, with subtitles and visual context carrying the meaning. This episode is built around exactly where you are — someone who has just started — so the vocabulary is the same words you've learned in the grammar modules, appearing in natural sentences for the first time. Watch once with subtitles to understand, once without to test yourself. This is your first taste of Russian as a living language rather than a textbook."
+            }
+          ]
+        },
+        {
+          "id": "slow-vlog",
+          "title": "A Slow Russian Vlog: Max's Morning Routine",
+          "description": "A certified Russian teacher narrates his own morning in slow, natural Russian — the everyday-vocabulary immersion that works.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Slow Russian - My Morning Routine (Ru / Eng / Sp subtitles)",
+              "url": "https://www.youtube.com/watch?v=8OlKzxWUlBk",
+              "channel": "Russian With Max",
+              "duration": "10 min",
+              "youtube_id": "8OlKzxWUlBk",
+              "note": "Max is a certified Russian teacher who built his channel on comprehensible input, and this video is the genre at its best: he narrates his real morning routine — waking up, making coffee, getting ready — in Russian that's slowed down but still natural, with subtitles in Russian, English, and Spanish. Because it's about an everyday routine, you already know most of the vocabulary from this course; the win is hearing it flow as connected speech with stress and reduction doing their thing. Watch twice: once with Russian subtitles, once shadowing him out loud."
+            }
+          ]
+        },
+        {
+          "id": "super-slow-a1",
+          "title": "Super-Slow Listening at A1",
+          "description": "A super-slow, super-clear monologue about a usual day — listening practice pitched exactly at the level this course builds to.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Super Slow Russian | How I spend my usual day | Comprehensible Input | Listening practice Level A1",
+              "url": "https://www.youtube.com/watch?v=kVZdzJR2tR4",
+              "channel": "Sergey Storyteller",
+              "duration": "9 min",
+              "youtube_id": "kVZdzJR2tR4",
+              "note": "Sergey (formerly In Russian From Afar) makes the most learner-friendly comprehensible input on YouTube, and this is the A1-level entry point: a super-slow, clearly spoken account of how he spends his day, with visuals and his signature patience. The speech is slow enough to catch every word — which is the point: you should be able to follow 100% by now, and that feeling of full comprehension is exactly what builds confidence for the faster content ahead. Listen first without subtitles, then with, then replay the parts that escaped you."
+            }
+          ]
+        },
+        {
+          "id": "guided-conversation",
+          "title": "Your First Guided Conversation",
+          "description": "A Comprehensible Russian teacher walks you through introducing yourself — speaking along with her is the bridge from understanding to producing.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Your First Russian Conversation | Introduce Yourself in 1 Minute",
+              "url": "https://www.youtube.com/watch?v=KZcPkVxlRTc",
+              "channel": "Comprehensible Russian",
+              "duration": "5 min",
+              "youtube_id": "KZcPkVxlRTc",
+              "note": "Comprehensible Russian's Daria is one of the best pure-CI teachers for Russian, and this video is the production bridge: she models introducing yourself — name, where you're from, what you like — entirely in simple Russian, then pauses for YOU to say your own version. This is where understanding turns into speaking: by the end of five minutes you've produced a real self-introduction in Russian, using exactly the chunks from the vocabulary module. Do it out loud, don't skip the pauses, and redo it until it feels smooth."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-fluency",
+      "title": "Culture & Fluency",
+      "description": "The social rules that language courses skip — the etiquette that makes Russians enjoy talking to you, the habits that make you think in Russian instead of translating, and the capstone: introducing yourself like a human being.",
+      "lessons": [
+        {
+          "id": "culture-etiquette",
+          "title": "Culture & Etiquette: What to Know",
+          "description": "The unwritten rules — shoes off indoors, no smiles for strangers, the давай culture — from an insider who lives there.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "9 Things You Should Know Before Visiting Russia",
+              "url": "https://www.youtube.com/watch?v=NygKQw6lXy4",
+              "channel": "Jonny Tickle",
+              "duration": "11 min",
+              "youtube_id": "NygKQw6lXy4",
+              "note": "Jonny Tickle is a British journalist who has lived in Moscow for years, which makes him the ideal translator between cultures: he explains the nine practical things that surprise foreigners — taking shoes off indoors, why Russians don't smile at strangers on the street, the three-kiss greeting, the tea culture, the bureaucracy, and how to order at a стolовая. Russians forgive grammar mistakes instantly but notice cultural missteps, so this video is worth more than another grammar lesson before your first real conversation. Watch it before you travel, not after."
+            }
+          ]
+        },
+        {
+          "id": "thinking-in-russian",
+          "title": "How to Start Thinking in Russian",
+          "description": "Translation is the crutch that keeps you slow — the four daily habits that switch your inner monologue into Russian.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "4 Simple Habits to Start Thinking in Russian Today  | Slow Russian Podcast",
+              "url": "https://www.youtube.com/watch?v=SGT0D0gsPkQ",
+              "channel": "RuRuLand, learn Russian",
+              "duration": "14 min",
+              "youtube_id": "SGT0D0gsPkQ",
+              "note": "The fluency ceiling isn't vocabulary — it's translation. This slow Russian podcast episode from RuRuLand gives four concrete habits for starting to think in Russian: narrate what you see around you, name objects out loud, use Russian for your internal to-do list, and let Russian own its own grammar instead of borrowing English's. It's spoken slowly enough to follow and doubles as listening practice. Start with the 'name everything in your room' exercise today; it's the highest-leverage fluency move in the whole course."
+            }
+          ]
+        },
+        {
+          "id": "capstone",
+          "title": "Capstone: Introduce Yourself Like a Human",
+          "description": "The final exam: real Muscovites introducing themselves on camera — watch, then do it yourself with everything you've learned.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Introduce Yourself in Russian | Super Easy Russian 28",
+              "url": "https://www.youtube.com/watch?v=3rcBCMlVxSc",
+              "channel": "Easy Russian",
+              "duration": "9 min",
+              "youtube_id": "3rcBCMlVxSc",
+              "note": "The capstone: Easy Russian's team asks real people in Moscow to introduce themselves — name, age, where they're from, what they do — with subtitles and beginner-friendly pacing. This is exactly the conversation you'll have in your first week, and it's your final exam: by now, every sentence they say should feel familiar — Меня зовут... Я из... Я работаю... Watch it once with subtitles, once without, then introduce yourself out loud using the same script with your own details. If you can do that without translating in your head, you've finished this course ready to talk. Поздравляю!"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

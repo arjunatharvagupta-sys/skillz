@@ -1,0 +1,13 @@
+{
+  "name": "skillz",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Skillz — the best resources on the internet, in the right order.",
+  "scripts": {
+    "build:preview": "node scripts/build-preview.mjs"
+  },
+  "dependencies": {
+    "drawably": "^0.1.1"
+  }
+}

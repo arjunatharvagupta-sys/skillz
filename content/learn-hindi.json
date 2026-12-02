@@ -1,0 +1,739 @@
+{
+  "id": "learn-hindi",
+  "title": "Learn Hindi",
+  "tagline": "Devanagari to Bollywood — the single best video for every Hindi topic, sequenced into a real curriculum.",
+  "description": "Hindi is the third most-spoken language on earth — the lingua franca of India, the language of Bollywood, and the key to one of the world's most fascinating cultures. This is a complete beginner-to-intermediate course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll start with the Devanagari script, build the grammar that makes Hindi tick (gender, postpositions, the verb hona, every tense), load up on everyday vocabulary, and finish speaking in real situations — markets, restaurants, and Bollywood dialogues. Each video comes with a note on what to focus on and why it's the one. No filler, no 'watch this whole 4-hour course' — just the best, in the right order.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "15–18 hours",
+  "prerequisites": [],
+  "tags": ["hindi", "language", "devanagari", "beginner", "bollywood", "india"],
+  "modules": [
+    {
+      "id": "devanagari-script",
+      "title": "The Devanagari Script",
+      "description": "Hindi is written in Devanagari — a phonetic script where every letter has exactly one sound. This module takes you from zero to reading real words.",
+      "lessons": [
+        {
+          "id": "the-big-picture",
+          "title": "The Big Picture: Your First 30 Minutes of Hindi",
+          "description": "A fast tour of greetings, numbers, and basic sentences — the lay of the land before you dive into the script.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "Learn Hindi in 30 Minutes - ALL the Basics You Need",
+              "url": "https://www.youtube.com/watch?v=1lrz11BbqCA",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "26 min",
+              "youtube_id": "1lrz11BbqCA",
+              "note": "The famous 30-minute tour — greetings, numbers, phrases, and a first taste of how Hindi sentences work. Don't try to memorize anything; the goal is a map of the terrain the rest of the course builds. Rewatch it when you finish and smile at how much of it now clicks."
+            }
+          ]
+        },
+        {
+          "id": "vowels-consonants",
+          "title": "The Alphabet: Vowels & Consonants",
+          "description": "Meet Devanagari's 46 letters — how each one looks and sounds.",
+          "duration": "35 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Reading Writing Part 1 of 5 - Vowels & Consonants, Hindi Script Alphabets",
+              "url": "https://www.youtube.com/watch?v=TeDB2qSNz1Y",
+              "channel": "Shachi Chotia",
+              "duration": "35 min",
+              "youtube_id": "TeDB2qSNz1Y",
+              "note": "A real Hindi teacher (HindiHour's lead faculty) walks the whole alphabet — letter by letter, sound by sound. Watch with a pen: copy every letter as she introduces it. Hindi is written exactly as it sounds, so once the letters click, reading unlocks fast."
+            }
+          ]
+        },
+        {
+          "id": "consonants-deep",
+          "title": "Consonants Deep Dive",
+          "description": "The sounds that don't exist in English — aspirated and retroflex consonants.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Reading Writing Part 3 of 5 - Hindi script consonants",
+              "url": "https://www.youtube.com/watch?v=cGjdf3j847I",
+              "channel": "Shachi Chotia",
+              "duration": "22 min",
+              "youtube_id": "cGjdf3j847I",
+              "note": "Consonants are where Hindi's sound system differs most from English: aspirated sounds (kh, gh, chh) and retroflex t/d you pronounce with a curled tongue. She teaches them in the logical Sanskrit order (velar to labial), which makes the patterns stick far better than random memorization."
+            }
+          ]
+        },
+        {
+          "id": "matras",
+          "title": "Matras: How Vowels Attach to Consonants",
+          "description": "The clever part of Devanagari — vowel signs that modify consonants to make syllables.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Reading Writing Part 5 of 5 - Matras / Vowel symbols explained",
+              "url": "https://www.youtube.com/watch?v=76ES63_L-HQ",
+              "channel": "Shachi Chotia",
+              "duration": "17 min",
+              "youtube_id": "76ES63_L-HQ",
+              "note": "Without matras you can read letters but not words. Watch for how each vowel sign transforms a consonant (ka → ki → ke) — this is the piece that turns alphabet knowledge into actual reading. Pause and write the examples yourself."
+            }
+          ]
+        },
+        {
+          "id": "reading-words",
+          "title": "Read Your First Hindi Words",
+          "description": "Put it all together — decode real two-letter words and feel the script click.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Reading Writing Part 4 of 5 - Hindi Script Writing Two Letter Words",
+              "url": "https://www.youtube.com/watch?v=6jAw9yG700M",
+              "channel": "Shachi Chotia",
+              "duration": "8 min",
+              "youtube_id": "6jAw9yG700M",
+              "note": "The 'aha' lesson: reading actual Hindi words after just four lessons. By the end you can decode real words like namaste and paani. Read out loud — your mouth needs the practice just as much as your eyes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sounds-first-words",
+      "title": "Pronunciation & First Words",
+      "description": "Pronunciation, greetings, numbers, and question words — everything you need to say your first sentences and be understood.",
+      "lessons": [
+        {
+          "id": "pronunciation",
+          "title": "Pronunciation: Sounds English Doesn't Have",
+          "description": "Train the sounds that make the difference between being understood and not — retroflex t/d, aspirates, and nasal vowels.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Introduction to Hindi Pronunciation",
+              "url": "https://www.youtube.com/watch?v=yJHjjjWe0s4",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "10 min",
+              "youtube_id": "yJHjjjWe0s4",
+              "note": "Covers the sounds English lacks — retroflex t/d (tongue curled back), aspirated kh/gh, and nasal vowels. Do the call-and-repeat: pronunciation is a muscle skill, not a theory. This is the lesson that decides whether Indians understand you."
+            }
+          ]
+        },
+        {
+          "id": "greetings",
+          "title": "Greetings & Politeness",
+          "description": "Namaste, how are you, and the politeness levels that structure every Hindi conversation.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Learn Hindi - Hindi in Three Minutes - Greetings",
+              "url": "https://www.youtube.com/watch?v=zQlQWjr8VxA",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "4 min",
+              "youtube_id": "zQlQWjr8VxA",
+              "note": "The essential greetings with the respect levels that matter in India — aap kaise hain? versus tum kaise ho? Three minutes of pure high-value material. Repeat the phrases aloud; nailing the long 'aa' in aap and kaise is one of the first things native speakers notice."
+            }
+          ]
+        },
+        {
+          "id": "numbers",
+          "title": "Numbers 1–100",
+          "description": "Count to a hundred and handle prices, phone numbers, and dates.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Pronounce Hindi Numbers | Count to 100 in Hindi | Hindi Pronunciation Practice",
+              "url": "https://www.youtube.com/watch?v=Zs48BzeGPZE",
+              "channel": "Language of Earth",
+              "duration": "11 min",
+              "youtube_id": "Zs48BzeGPZE",
+              "note": "Counting to 100 with Devanagari, Romanized spelling, and slow native pronunciation. Hindi numbers hide a few irregulars (11, 20, 90) that this video flags naturally. Numbers are pure repetition practice — count out loud during the day until the teens stop tripping you."
+            }
+          ]
+        },
+        {
+          "id": "how-much",
+          "title": "Asking Prices: 'How Much?'",
+          "description": "The market phrase kitne ka hai? — your first real-world sentence.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Learn Hindi - Hindi in Three Minutes - How Much?",
+              "url": "https://www.youtube.com/watch?v=JFGz0e0hftU",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "4 min",
+              "youtube_id": "JFGz0e0hftU",
+              "note": "The phrase you'll use in every Indian market: yeh kitne ka hai? ('how much is this?'). Pair it with the numbers lesson and you can already handle prices — the foundation for the bargaining lesson later in the course."
+            }
+          ]
+        },
+        {
+          "id": "question-words",
+          "title": "Question Words: Kya, Kaun, Kahan, Kab, Kyon, Kaise",
+          "description": "The WH-words that unlock 80% of beginner conversations.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to use Question words & Prepositions in conversation | Hindi Grammar",
+              "url": "https://www.youtube.com/watch?v=uD_j1GjegFE",
+              "channel": "Hindi Sumvaad",
+              "duration": "15 min",
+              "youtube_id": "uD_j1GjegFE",
+              "note": "The question words (kya, kaun, kahan, kab, kyon, kaise) taught alongside prepositions — because in real speech they travel together. Watch for the word order: in Hindi the question word stays in place; you just change the intonation."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "building-sentences",
+      "title": "Building Sentences",
+      "description": "How Hindi puts sentences together: word order, pronouns, and possession.",
+      "lessons": [
+        {
+          "id": "sentence-structure",
+          "title": "Sentence Structure: Subject–Object–Verb",
+          "description": "Hindi's word order is backwards from English — the single biggest mental shift for new learners.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Grammar - Structure of Hindi Sentence -Learn to make Hindi Sentence",
+              "url": "https://www.youtube.com/watch?v=RSyupggOfCE",
+              "channel": "Anil Mahato",
+              "duration": "14 min",
+              "youtube_id": "RSyupggOfCE",
+              "note": "Hindi word order is subject-object-verb: 'I tea drink', not 'I drink tea'. Get this now and every sentence you build from here is correct. The video also shows why the verb always goes last — the rule that makes Hindi sentences actually predictable."
+            }
+          ]
+        },
+        {
+          "id": "make-sentences",
+          "title": "Practice: Making Sentences Easily",
+          "description": "Plug-and-play sentence patterns you can build on from day one.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Learn How to Make Hindi Sentences Easily #1",
+              "url": "https://www.youtube.com/watch?v=jzbJ_vpcZPQ",
+              "channel": "Watch and Learn Hindi",
+              "duration": "13 min",
+              "youtube_id": "jzbJ_vpcZPQ",
+              "note": "Watch and Learn Hindi is one of the best channels for English speakers, and this is their sentence-building primer — practical patterns you can drop new words into. Pause and build your own sentences before she reveals the answer; that's where it sticks."
+            }
+          ]
+        },
+        {
+          "id": "main-vs-mujhe",
+          "title": "Main vs Mujhe & Chahta vs Chahiye",
+          "description": "The classic beginner confusion: 'I' versus 'to me', and 'I want' versus 'I need'.",
+          "duration": "24 min",
+          "videos": [
+            {
+              "title": "Difference between main and mujhe & chahta and chahiye | Hindi Grammar",
+              "url": "https://www.youtube.com/watch?v=CCiVmr1SEpo",
+              "channel": "Hindi Sumvaad",
+              "duration": "24 min",
+              "youtube_id": "CCiVmr1SEpo",
+              "note": "One video untangles four of the most confusing words in beginner Hindi: main ('I', the doer) vs mujhe ('to me', the receiver), and chahta hoon ('I want to') vs chahiye ('I need'). Getting these right is the difference between saying 'I want tea' and accidentally saying 'tea wants me'."
+            }
+          ]
+        },
+        {
+          "id": "mera-meri",
+          "title": "Possession: Mera, Meri, Mere",
+          "description": "Possessives change with the gender of the thing owned — a pattern English speakers get wrong forever.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The Hindi Tutorials 23 - English - Mera, Mere, Meri - When to use - Singular/Plural/Formal/Informal",
+              "url": "https://www.youtube.com/watch?v=ucx2jO_2Bok",
+              "channel": "The Hindi Tutorials",
+              "duration": "10 min",
+              "youtube_id": "ucx2jO_2Bok",
+              "note": "Possession agrees with the owned thing's gender: mera ghar ('my house'), meri kitab ('my book'), mere dost ('my friends'). A focused 10 minutes with everyday examples — the a/a i/ e endings here are the same ones you'll meet again in adjectives and past tense."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nouns-gender-postpositions",
+      "title": "Nouns, Gender & Postpositions",
+      "description": "Every Hindi noun has a gender, and postpositions (ko, se, mein, par) do the work English prepositions do. This is the grammar that makes Hindi Hindi.",
+      "lessons": [
+        {
+          "id": "gender",
+          "title": "Gender: Masculine & Feminine Nouns",
+          "description": "Hindi has two genders, and they infect adjectives, possessives, and verbs — so this matters everywhere.",
+          "duration": "55 min",
+          "videos": [
+            {
+              "title": "Masculine vs Feminine Nouns In Hindi",
+              "url": "https://www.youtube.com/watch?v=xVbSc3jZ_u0",
+              "channel": "hindiuniversity",
+              "duration": "55 min",
+              "youtube_id": "xVbSc3jZ_u0",
+              "note": "A thorough live class on the most important noun rule in Hindi. Focus on the first ~20 minutes for the rules and tips (the -a ending usually means masculine, -i usually feminine, and the exceptions), then treat the rest as practice. Gender leaks into adjectives, possessives, and past tense — internalize it here."
+            }
+          ]
+        },
+        {
+          "id": "postposition-ko",
+          "title": "Postpositions I: The Many Jobs of Ko",
+          "description": "The little word ko does four different jobs — the workhorse of Hindi grammar.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "ADVANCE HINDI GRAMMAR LESSON - 4 RULES to Use KO (को)  in HINDI",
+              "url": "https://www.youtube.com/watch?v=ftn1qXvjnVg",
+              "channel": "Anil Mahato",
+              "duration": "6 min",
+              "youtube_id": "ftn1qXvjnVg",
+              "note": "Postpositions come AFTER the noun in Hindi (unlike English prepositions), and ko is the busiest one: direct object, 'to', specific time, and 'for'. One tight 6-minute video with all four rules laid out — this is the postposition you'll use most after se."
+            }
+          ]
+        },
+        {
+          "id": "oblique-case",
+          "title": "Postpositions II: The Oblique Case",
+          "description": "The secret rule of Hindi: nouns change form before postpositions — and why 'ladka' becomes 'ladke'.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Through English - Lesson 11",
+              "url": "https://www.youtube.com/watch?v=KBuovcLlvY0",
+              "channel": "Your Hindi Coach",
+              "duration": "21 min",
+              "youtube_id": "KBuovcLlvY0",
+              "note": "The oblique case is the rule that makes postpositions feel manageable: before ko, se, mein, and par, nouns take a special form (ladka → ladke, kamra → kamre). Your Hindi Coach explains it with clear tables and examples. Once this clicks, postpositions stop being scary."
+            }
+          ]
+        },
+        {
+          "id": "adjectives",
+          "title": "Adjectives & Agreement",
+          "description": "Adjectives match the noun's gender and number — accha, acchi, acche.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Hindi Adjectives (Introduction) - Lesson 1",
+              "url": "https://www.youtube.com/watch?v=6RwbUgnAt5g",
+              "channel": "Anil Mahato",
+              "duration": "5 min",
+              "youtube_id": "6RwbUgnAt5g",
+              "note": "Adjectives agree with what they describe: accha ladka, acchi ladki, acche ladke. This intro covers the types and the agreement rules with examples. Notice the -a/-i/-e endings — the same pattern you saw in mera/meri/mere, because in Hindi the same endings repeat everywhere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verb-to-be-present",
+      "title": "The Verb Hona & Present Tense",
+      "description": "The verb 'to be' (hona) is the backbone of Hindi. Master it, meet the verbs you'll conjugate, and learn the present tense.",
+      "lessons": [
+        {
+          "id": "hona",
+          "title": "Hona: The Verb 'To Be'",
+          "description": "Hai, hoon, hain — the most important verb in Hindi, as a main verb and as the helper that expresses moods.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Use \"Hona\" in Hindi - 01",
+              "url": "https://www.youtube.com/watch?v=cJrIFRM2nfM",
+              "channel": "hindiuniversity",
+              "duration": "10 min",
+              "youtube_id": "cJrIFRM2nfM",
+              "note": "Hona ('to be') is the verb you'll use more than any other — main hoon, tum ho, woh hai. Ashu Ji shows it both as the main verb and as the helper that expresses states like happy or tired. Master hona and half of Hindi grammar falls into place."
+            }
+          ]
+        },
+        {
+          "id": "common-verbs",
+          "title": "The 10 Verbs You'll Use Every Day",
+          "description": "Learn the roots — jana, aana, karna, khana, pina — before the tense lessons turn them into full sentences.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "The 10 Most Important Hindi Verbs You Need to Know TODAY!",
+              "url": "https://www.youtube.com/watch?v=aETQsq87zDg",
+              "channel": "India with Jessica",
+              "duration": "5 min",
+              "youtube_id": "aETQsq87zDg",
+              "note": "The ten verb roots you'll actually use daily — jana (go), aana (come), karna (do), khana (eat), pina (drink), dekhna (see), bolna (speak), sunna (hear), dena (give), lena (take). Jessica learned Hindi as an adult, so she explains them the way a learner thinks. Learn these roots and the tense lessons ahead become plug-and-play."
+            }
+          ]
+        },
+        {
+          "id": "tenses-overview",
+          "title": "The Tenses Map: Present, Past & Future Side by Side",
+          "description": "See all three tenses at once — the clearest way to understand how Hindi verb endings shift.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Tenses in Hindi -  Simple Present, Past & Future - Learn Hindi through English",
+              "url": "https://www.youtube.com/watch?v=xFd5e_Qh3XY",
+              "channel": "Watch and Learn Hindi",
+              "duration": "10 min",
+              "youtube_id": "xFd5e_Qh3XY",
+              "note": "The big map: simple present, past, and future shown side by side — one of the most-watched Hindi grammar videos on YouTube, and it earns it. Don't try to master everything; this is the trailer for the tense lessons in this module and the next."
+            }
+          ]
+        },
+        {
+          "id": "present-indefinite",
+          "title": "Present Indefinite: 'I Go'",
+          "description": "The habitual present with its gender agreement — karta hoon versus karti hoon.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Learn Hindi Tenses Lessons 2 - Present Indefinite Tense  सामान्य वर्तमानकाल Simple Present Tense",
+              "url": "https://www.youtube.com/watch?v=yoTpcx4e0Co",
+              "channel": "Anil Mahato",
+              "duration": "13 min",
+              "youtube_id": "yoTpcx4e0Co",
+              "note": "The tense for habits and facts: main jaata hoon ('I go'), with the masculine/feminine split (jaata vs jaati). Follow along and build the full paradigm for one verb, then do jana, khana, and pina yourself. The gender agreement is the part English speakers forget — drill it."
+            }
+          ]
+        },
+        {
+          "id": "present-continuous",
+          "title": "Present Continuous: 'I Am Going'",
+          "description": "The 'right now' tense — root + raha/rahi + hoon.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Present Continuous Tense (Hindi) - Lesson 1",
+              "url": "https://www.youtube.com/watch?v=H7FmYi6Ee5k",
+              "channel": "Anil Mahato",
+              "duration": "8 min",
+              "youtube_id": "H7FmYi6Ee5k",
+              "note": "The 'right now' tense: main ja raha hoon ('I am going'), wo kha raha hai ('he is eating'). Simple pattern — verb root + raha/rahi + present of hona. Practice building it from the ten verbs you learned two lessons ago."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "past-future-commands",
+      "title": "Past, Future & Commands",
+      "description": "Past and future tenses, the mysterious ne, and how to give commands and requests.",
+      "lessons": [
+        {
+          "id": "past-tense",
+          "title": "Past Tense in 50 Real Sentences",
+          "description": "Absorb the past tense the way you'd hear it — sentence after sentence at natural pace.",
+          "duration": "29 min",
+          "videos": [
+            {
+              "title": "50 Hindi Sentences in Past Tense for Everyday Conversation",
+              "url": "https://www.youtube.com/watch?v=Arnl-7F8jN8",
+              "channel": "Watch and Learn Hindi",
+              "duration": "29 min",
+              "youtube_id": "Arnl-7F8jN8",
+              "note": "Fifty real past-tense sentences at natural pace — the fastest way to absorb the patterns, including the gender agreement you saw in present tense (gaya for men, gayi for women). Replay and shadow: repeat each sentence aloud a half-second behind her. The repetition does the teaching."
+            }
+          ]
+        },
+        {
+          "id": "ne-ergative",
+          "title": "The Ne Rule: Hindi's Famous Surprise",
+          "description": "Transitive past-tense sentences add ne after the subject — maine, usne, tumne.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "LEARN HINDI GRAMMAR RULES : TRICK TO USE NE (ने)",
+              "url": "https://www.youtube.com/watch?v=fVZO9Q1qY4I",
+              "channel": "Anil Mahato",
+              "duration": "9 min",
+              "youtube_id": "fVZO9Q1qY4I",
+              "note": "Hindi's famous ergative construction: in past tense, transitive sentences put ne after the subject — maine khaya ('I ate'), usne dekha ('he saw'). Anil Mahato's rule-based trick makes the 'when to use ne' decision mechanical. This is the #1 grammar surprise for English speakers — worth real focus."
+            }
+          ]
+        },
+        {
+          "id": "future-tense",
+          "title": "Future Tense: 'I Will Go'",
+          "description": "The last tense block — jaunga, jaogi, jayenge — for full conversational range.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "Simple future tense | Regular and irregular verb conjugations with examples",
+              "url": "https://www.youtube.com/watch?v=tg98vtFWFVM",
+              "channel": "Hindi Sumvaad",
+              "duration": "21 min",
+              "youtube_id": "tg98vtFWFVM",
+              "note": "The future with regular and irregular verbs, presented cleanly with on-screen examples. The -unga/-ungi/-enge endings are the last tense block you need. Build your own predictions as you watch — main kal jaunga ('I'll go tomorrow') is a sentence you'll say within a week."
+            }
+          ]
+        },
+        {
+          "id": "imperatives",
+          "title": "Commands & Requests: Imperatives",
+          "description": "Learn karo versus kijiye the fun way — through real Indian recipe instructions.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "UNDERSTAND HINDI RECIPE INSTRUCTIONS - Imperative sentences in Hindi",
+              "url": "https://www.youtube.com/watch?v=zTSzkX180bA",
+              "channel": "Hindi Sumvaad",
+              "duration": "13 min",
+              "youtube_id": "zTSzkX180bA",
+              "note": "Commands and polite requests taught through actual Indian cooking instructions — a clever way to learn karo/kijiye ('do / please do') while picking up food vocabulary. After this you can both follow and give instructions in Hindi, and you'll understand the recipes your Indian friends share."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-vocabulary",
+      "title": "Core Vocabulary",
+      "description": "The words you'll use daily: family, colors, and time.",
+      "lessons": [
+        {
+          "id": "family-words",
+          "title": "Family Vocabulary",
+          "description": "Family is central to Indian culture — and the words are wonderfully specific.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Hindi Family Vocabulary",
+              "url": "https://www.youtube.com/watch?v=YyD7tibcvSE",
+              "channel": "VirtualPreSkool",
+              "duration": "5 min",
+              "youtube_id": "YyD7tibcvSE",
+              "note": "Family terms grouped visually: chacha (paternal uncle) vs mama (maternal uncle), bhabhi, saas, and more. These are the words you'll be asked about first when you meet an Indian family — knowing them is a social superpower. Note the gender of each term; it matters when you describe your own family."
+            }
+          ]
+        },
+        {
+          "id": "family-conversation",
+          "title": "Talking About Your Family",
+          "description": "Put the family words into real dialogue with the right possessives and gender agreement.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Conversation About Family - Hindi Conversational Phrases",
+              "url": "https://www.youtube.com/watch?v=m8fysqiM6AE",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "6 min",
+              "youtube_id": "m8fysqiM6AE",
+              "note": "Family words in real conversation — meri maa ('my mother'), mere bhai ('my brother') — using the possessives from Module 3. 'How many siblings do you have?' is one of the first questions a new Indian acquaintance will ask; this video preps the answer."
+            }
+          ]
+        },
+        {
+          "id": "colors",
+          "title": "Colors",
+          "description": "Rang, lal, hara, peela — colors double as everyday adjectives.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Colors in English and Hindi",
+              "url": "https://www.youtube.com/watch?v=hyyG5P5eb7I",
+              "channel": "Watch and Learn Hindi",
+              "duration": "4 min",
+              "youtube_id": "hyyG5P5eb7I",
+              "note": "A quick, visual color lesson — rang, lal (red), hara (green), peela (yellow), neela (blue). Colors are also adjectives, so you'll use them constantly when describing things in markets, shops, and everyday small talk."
+            }
+          ]
+        },
+        {
+          "id": "time-days-dates",
+          "title": "Time, Days & Dates",
+          "description": "The calendar and clock words — including the classic trap that kal means both yesterday and tomorrow.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "30 + Important & Common Hindi Vocabulary - Time, Days & Dates",
+              "url": "https://www.youtube.com/watch?v=3XdwZOEky3s",
+              "channel": "Anil Mahato",
+              "duration": "7 min",
+              "youtube_id": "3XdwZOEky3s",
+              "note": "The 30 words you need to schedule anything: days of the week (somvar, mangalvar, budhvar...), months, and time words. Watch out for kal — it means BOTH 'yesterday' and 'tomorrow', disambiguated by tense. That one trap alone makes this lesson worth it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "real-life-hindi",
+      "title": "Real-Life Hindi",
+      "description": "Real situations: introducing yourself, eating out, bargaining, and finding your way around.",
+      "lessons": [
+        {
+          "id": "self-introduction",
+          "title": "Introduce Yourself",
+          "description": "Name, home, work — your first real 'performance piece' in Hindi.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "SELF INTRODUCTION | How to Introduce Yourself in Hindi",
+              "url": "https://www.youtube.com/watch?v=lh-0ps7qV5k",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "14 min",
+              "youtube_id": "lh-0ps7qV5k",
+              "note": "Introduce yourself properly — mera naam hai ('my name is'), where you're from, what you do — with the polite aap forms. After this lesson you can genuinely meet someone in Hindi. Practice it until it's automatic; it's the first thing you'll do in any conversation."
+            }
+          ]
+        },
+        {
+          "id": "restaurant",
+          "title": "At the Restaurant",
+          "description": "Order lunch in real, native-speed Hindi — a true listening workout.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "Hindi Listening Practice - Ordering Lunch at a Restaurant in India",
+              "url": "https://www.youtube.com/watch?v=ucG3kx3mDJ4",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "2 min",
+              "youtube_id": "ucG3kx3mDJ4",
+              "note": "A real conversation of ordering lunch at native speed — the closest thing to sitting in a Delhi restaurant without leaving home. It's short on purpose: replay it three or four times until you catch every word, then practice the waiter and customer lines yourself."
+            }
+          ]
+        },
+        {
+          "id": "bargaining",
+          "title": "Shopping & Bargaining",
+          "description": "The market skills that turn a tourist into a participant.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Bargaining in Hindi for beginners — Learn Hindi through English",
+              "url": "https://www.youtube.com/watch?v=qo1Gd2YceHA",
+              "channel": "Speak Hindi Today",
+              "duration": "5 min",
+              "youtube_id": "qo1Gd2YceHA",
+              "note": "The essential market script: yeh kitne ka hai? ('how much is this?'), bahut mehnga hai ('too expensive!'), thoda kam karo ('reduce it a bit'). Bargaining is a genuine life skill in Indian markets, and doing it in Hindi changes how you're treated — this video gives you the whole routine."
+            }
+          ]
+        },
+        {
+          "id": "location-directions",
+          "title": "Asking Where Things Are",
+          "description": "X kahan hai? — the pattern that gets you around any Indian city.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Learn Hindi 34 - How to Ask Location in Hindi",
+              "url": "https://www.youtube.com/watch?v=c3mX5YKCtd4",
+              "channel": "Anil Mahato",
+              "duration": "4 min",
+              "youtube_id": "c3mX5YKCtd4",
+              "note": "Asking where things are: station kahan hai? ('where is the station?'), plus the location words idhar/udhar (here/there) and andar/bahar (inside/outside). Combine this pattern with the question words from Module 2 and you can navigate anywhere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hindi-in-the-wild",
+      "title": "Hindi in the Wild",
+      "description": "Hindi as it's actually spoken — Bollywood, everyday phrases, and ear training.",
+      "lessons": [
+        {
+          "id": "bollywood",
+          "title": "Bollywood Hindi",
+          "description": "Learn real Hindi through one of Bollywood's most beloved films.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "Learn Hindi with Bollywood movie romantic dialogues | Kal Ho Na Ho",
+              "url": "https://www.youtube.com/watch?v=lqB40ucuzNY",
+              "channel": "Hindi Sumvaad",
+              "duration": "23 min",
+              "youtube_id": "lqB40ucuzNY",
+              "note": "Romantic dialogues from Kal Ho Naa Ho broken down line by line. Bollywood mixes formal Sanskrit-derived Hindi with everyday Urdu-flavored speech — this video shows you the everyday version movies actually use, plus the cultural context that makes it land. Pause and repeat the dialogues; you'll be quoting them."
+            }
+          ]
+        },
+        {
+          "id": "100-phrases",
+          "title": "100 Everyday Phrases",
+          "description": "The phrases you'll hear constantly — the way Indians actually speak.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "100 Hindi Phrases & Sentences for Everyday Conversation - Learn Hindi through English",
+              "url": "https://www.youtube.com/watch?v=K9e14tm9kSY",
+              "channel": "Watch and Learn Hindi",
+              "duration": "26 min",
+              "youtube_id": "K9e14tm9kSY",
+              "note": "The everyday phrases of real Indian speech — including the English words everyone casually sprinkles in (Hinglish is normal, not cheating). Do it in two passes: first listen, then repeat aloud. This is the video to keep on in the background until the phrases feel automatic."
+            }
+          ]
+        },
+        {
+          "id": "listening",
+          "title": "Listening Comprehension Workout",
+          "description": "Short dialogs at natural speed with questions — train your ear so real conversations don't blur.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "20 Minutes of Hindi Listening Comprehension for Absolute Beginners",
+              "url": "https://www.youtube.com/watch?v=aNjcA1KEwTg",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "21 min",
+              "youtube_id": "aNjcA1KEwTg",
+              "note": "A graded listening workout: short dialogs at natural speed, each followed by questions. This is where comprehension actually gets built — don't skip it. If a dialog goes by too fast, replay it; understanding fast speech is a skill you train, not a talent you have."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-push",
+      "title": "The Final Push",
+      "description": "Learning strategy, a full review, and a vocabulary library for the months ahead.",
+      "lessons": [
+        {
+          "id": "learning-strategy",
+          "title": "How to Keep Learning: Strategy",
+          "description": "Karl Rock's field-tested advice on what to prioritize — and what not to obsess over.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How To Learn Hindi Faster Than I Did! #RocksLearnHindi",
+              "url": "https://www.youtube.com/watch?v=YCkY_yo_wgU",
+              "channel": "Karl Rock",
+              "duration": "7 min",
+              "youtube_id": "YCkY_yo_wgU",
+              "note": "Karl Rock moved to India and learned Hindi by immersion; his advice on what to prioritize — speak early, don't hide behind the script, embrace mistakes — is the best learner-strategy talk on YouTube. Watch it before the review so you know how to use everything you've built."
+            }
+          ]
+        },
+        {
+          "id": "full-review",
+          "title": "The Full Review: Hindi in 3 Hours",
+          "description": "The entire course condensed — script, vocabulary, and grammar — as a checkpoint, not a binge.",
+          "duration": "3 hr",
+          "videos": [
+            {
+              "title": "Learn Hindi in 3 Hours - ALL the Hindi Basics You Need",
+              "url": "https://www.youtube.com/watch?v=7OnHomPRu6w",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "3 hr",
+              "youtube_id": "7OnHomPRu6w",
+              "note": "Everything from the course in one comprehensive review. Don't binge it — treat it as a checkpoint: watch in 30-minute chunks and pause whenever something doesn't feel solid, then go back to that module's lesson for the deep dive. Passing this review means you're ready for real conversations."
+            }
+          ]
+        },
+        {
+          "id": "vocabulary-library",
+          "title": "Your Vocabulary Library: 600 Words",
+          "description": "A reference library of everyday words to grow with you for months.",
+          "duration": "5 hr",
+          "videos": [
+            {
+              "title": "600 Hindi Words for Everyday Life - Basic Vocabulary #30",
+              "url": "https://www.youtube.com/watch?v=mc7IrQykD7E",
+              "channel": "Learn Hindi with HindiPod101.com",
+              "duration": "5 hr",
+              "youtube_id": "mc7IrQykD7E",
+              "note": "Your reference library: 600 everyday words organized by topic. This is not a binge-watch — treat it like a dictionary you keep on hand. Skim the topics you need before trips and conversations, and let it quietly grow your passive vocabulary over the coming months."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,748 @@
+{
+  "id": "learn-korean",
+  "title": "Learn Korean",
+  "tagline": "The single best video for every Korean skill, sequenced into a real curriculum — from your first Hangul syllable to understanding K-dramas without subtitles.",
+  "description": "Korean is the language of the fastest-rising alphabet in history — Hangul, designed in the 1440s to be learnable in a day — and of a grammar that looks alien at first (subject-object-verb, particles glued to words, verbs that change their ending to show respect) but turns out to be eerily regular once you see the system. This is a beginner-to-conversational course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll read Hangul first — the consonants, vowels, and batchim final consonants that let you sound out any word — then the sound-change rules that make spoken Korean flow, then sentence structure and the particle system (topic 은/는 vs subject 이/가, object 을/를, location 에/에서), then verb conjugation: present, past, and future in the polite 요 form. From there it's the two speech levels that define Korean social life — jondaemal (polite speech) and banmal (casual speech), with the honorific verbs and titles that show respect — then the two number systems (Sino-Korean and native Korean) with counters, time, and dates, then vocabulary by theme: greetings, introductions, food, and the 100 phrases you'll actually use. Along the way you get the K-culture layer: what foreigners get wrong in Korea, the K-drama lines you've already heard a hundred times, and the slang natives actually use. You finish with real listening — comprehensible input, street interviews, and slow podcasts — because everything before that exists to get you understanding Korean as it's actually spoken. Each video comes with a note on what to focus on and why it's the one. Expect to speak out loud from day one — Korean pronunciation is learnable, and the alphabet is the door.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "14–18 hours",
+  "prerequisites": [],
+  "tags": ["korean", "language", "beginner", "hangul", "reading", "grammar", "particles", "verbs", "honorifics", "numbers", "vocabulary", "k-culture", "conversation"],
+  "modules": [
+    {
+      "id": "hangul-reading",
+      "title": "Hangul: Read Korean in a Day",
+      "description": "Hangul is the world's most scientific alphabet — 24 letters designed to be learned in an hour, stacked into syllable blocks that build like bricks. These four lessons get you reading real Korean words out loud, correctly, from day one.",
+      "lessons": [
+        {
+          "id": "the-complete-alphabet",
+          "title": "The Complete Alphabet, Start to Finish",
+          "description": "The entire Hangul system — consonants, vowels, syllable blocks — from the video that has taught more people to read Korean than any other.",
+          "duration": "2 h 2 min",
+          "videos": [
+            {
+              "title": "Learn Hangul in 90 Minutes - Start to Finish [Complete Series]",
+              "url": "https://www.youtube.com/watch?v=s5aobqyEaMQ",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "1 h 32 min",
+              "youtube_id": "s5aobqyEaMQ",
+              "note": "The definitive Hangul lesson — the one video r/learnkorean sends every newcomer to first, and for good reason. Billy (a certified Korean teacher) walks the whole system from the history of the alphabet through every consonant, vowel, and syllable block, ending with reading practice. The key insight he makes click: Hangul letters are designed — each consonant's shape mimics the mouth position that makes it, so ㄱ looks like the tongue blocking the throat. Pause and repeat each letter out loud as he teaches it; the goal is to finish able to sound out any Korean word, even ones you've never seen."
+            },
+            {
+              "title": "Learn Hangeul 한글 (Korean Alphabet) in 30 minutes",
+              "url": "https://www.youtube.com/watch?v=85qJXvyFrIc",
+              "channel": "Korean with Miss Vicky",
+              "duration": "30 min",
+              "youtube_id": "85qJXvyFrIc",
+              "note": "The reinforcement pass, from a native teacher: a tighter, visual run through the same letters — consonants, basic vowels, compound vowels — with on-screen reading drills between each section. Watch this the day after Billy's lesson and you'll be amazed at how much stuck. The drill segments (she reads real words, you read them back) are the part that builds reading speed. Two passes, two teachers, and Hangul is simply no longer a problem."
+            }
+          ]
+        },
+        {
+          "id": "batchim",
+          "title": "Batchim: The Final Consonants",
+          "description": "Korean syllables can end in a consonant — 받침 — and that final letter follows its own pronunciation rules. The piece of Hangul that trips everyone, handled properly.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "All About 받침 (Batchim): Korean Final Consonants | ㄱ to ㅎ Reading Practice (Part#1)",
+              "url": "https://www.youtube.com/watch?v=yE6p6V7UpEY",
+              "channel": "Korean with Miss Vicky",
+              "duration": "17 min",
+              "youtube_id": "yE6p6V7UpEY",
+              "note": "The best full treatment of batchim on YouTube: which consonants can sit at the bottom of a syllable, how they reduce to just seven representative sounds (ㄱ, ㄴ, ㄷ, ㄹ, ㅁ, ㅂ, ㅇ), and double batchim — the two-consonant bottoms like 앉 and 읽 that only pronounce one of them. Miss Vicky is a native teacher who paces everything with reading practice, so you learn the rule and immediately apply it to real words. This is where most self-taught learners get stuck and give up; one focused hour here prevents months of mispronouncing."
+            }
+          ]
+        },
+        {
+          "id": "sound-change-rules",
+          "title": "Sound Change Rules",
+          "description": "Written letters are the map, but spoken Korean changes sounds at syllable boundaries — aspirating, tensing, and merging. The rules that make reading sound like speaking.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Billy Go's Beginner Korean Course | #9: Sound Change Rules for 한글",
+              "url": "https://www.youtube.com/watch?v=VbOWbrPoW00",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "10 min",
+              "youtube_id": "VbOWbrPoW00",
+              "note": "Right after finishing the alphabet, this is the bridge from 'reading letters' to 'pronouncing words like a Korean': the essential sound-change rules — why 좋아 sounds like 조아, why 않다 sounds like 안타, and the basic aspiration and tensing effects that happen when sounds collide. Billy explains each rule with common words you'll actually say, so you're not memorizing theory — you're learning why 밥 먹어 sounds like 'bam meogeo.' Watch this before you start building vocabulary, or you'll learn words with the wrong sounds and have to unlearn them."
+            }
+          ]
+        },
+        {
+          "id": "reading-from-zero",
+          "title": "Reading from Zero: All the Basics",
+          "description": "A complete, slower second pass through reading Korean — letters, syllable construction, and the pronunciation that ties it together — for total reinforcement.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "How to read Korean from 0 - All the Basics you need | Korean Alphabet - Hangul",
+              "url": "https://www.youtube.com/watch?v=QV1NwXVBpAA",
+              "channel": "Pronounce Korean",
+              "duration": "18 min",
+              "youtube_id": "QV1NwXVBpAA",
+              "note": "The gap-filling lesson: a different teacher, a different angle, the same goal — making reading automatic. Pronounce Korean (a channel built entirely around pronunciation) walks the alphabet with extra attention to the sounds English speakers get wrong, then reads whole words with you so reading stops being letter-by-letter decoding. If Billy's 90-minute pass left any letter fuzzy, this is where it gets nailed down. Try reading the words before she does, then check yourself — that self-testing is what builds real reading speed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-sound-system",
+      "title": "The Sound System",
+      "description": "Korean pronunciation runs on a handful of rules — consonant assimilation, tensed and aspirated consonants, and a few sounds that don't exist in English. Learn them and your Korean stops sounding like reading and starts sounding like speaking.",
+      "lessons": [
+        {
+          "id": "all-the-rules",
+          "title": "All the Rules of Korean Pronunciation",
+          "description": "The complete pronunciation rulebook in one pass — tensing, aspiration, linking, and the sound changes that make written Korean sound the way it actually does.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "All The Rules Of Korean Pronunciation",
+              "url": "https://www.youtube.com/watch?v=RMGy33xcIIo",
+              "channel": "Talk To Me In Korean",
+              "duration": "25 min",
+              "youtube_id": "RMGy33xcIIo",
+              "note": "Talk To Me In Korean's pronunciation rules, compiled into one definitive guide — the same material behind their paid Pronunciation Guide course, free. It covers the full set: why certain consonant clusters collapse, when ㅂ sounds like ㅁ, how linking works across syllable boundaries, and the stress pattern that makes Korean sentences rise and fall. TTMIK's teachers are native speakers who've taught thousands of foreigners, so every rule comes with the 'why' and plenty of example words. Watch this once for the map, then return to it whenever a new word surprises you — that's what it's for."
+            }
+          ]
+        },
+        {
+          "id": "consonant-assimilation",
+          "title": "Consonant Assimilation & Linking",
+          "description": "The big one: when a final consonant meets a following sound, Korean merges them — 신라 becomes 'silla,' 없어 becomes 'eopseo.' The rule that changes how whole phrases sound.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Korean 자음동화 (Consonant Assimilation) & Pronunciation Practice",
+              "url": "https://www.youtube.com/watch?v=x3kwxK1b94I",
+              "channel": "Korean with Miss Vicky",
+              "duration": "18 min",
+              "youtube_id": "x3kwxK1b94I",
+              "note": "Assimilation is why written Korean and spoken Korean feel like two different languages until someone shows you the pattern — and Miss Vicky's video is the one that shows it best. 신라 (Silla), 맛없다 (madaeopda), 종로 (Jongno): she walks each assimilation type (ㄴ-insertion, ㄹ-linking, ㅂ→ㅁ, and more) with slow pronunciation practice so you hear and produce the merged sounds. This is the single biggest step between reading Hangul and sounding like a person instead of a robot — give it the full attention it deserves."
+            }
+          ]
+        },
+        {
+          "id": "ne-vs-mwo",
+          "title": "Two Sounds Everyone Mangles: 네 & 뭐",
+          "description": "The two most common words in beginner Korean — 'yes' and 'what' — and the pronunciation shift that makes them sound like 'de' and 'bwo.'",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Korean Pronunciation Guide - 네 (NE or DE?) & 뭐 (MWO or BWO?) [TalkToMeInKorean]",
+              "url": "https://www.youtube.com/watch?v=zhf9NWKHjqE",
+              "channel": "Talk To Me In Korean",
+              "duration": "4 min",
+              "youtube_id": "zhf9NWKHjqE",
+              "note": "A four-minute classic from TTMIK that saves you from a lifetime of sounding like a textbook: 네 (yes) is often pronounced closer to 'de' and 뭐 (what) closer to 'bwo' in natural speech, because the consonant is pronounced with a lighter touch between vowels. This is one of those videos every Korean learner eventually wishes they'd seen in week one. Short enough to rewatch until the sounds feel normal — and the payoff is immediate: you'll stop mishearing natives and start sounding less robotic yourself."
+            }
+          ]
+        },
+        {
+          "id": "double-consonants",
+          "title": "Tensed & Double Consonants",
+          "description": "The 'double' consonants — ㄲ, ㄸ, ㅃ, ㅆ, ㅉ — are made with tensed, pressed vocal cords, not more force. The video that gets the physical feel right.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Pronounce Korean Double Consonants - Batchim Sound Part 3",
+              "url": "https://www.youtube.com/watch?v=JNLAGw6wZGU",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "6 min",
+              "youtube_id": "JNLAGw6wZGU",
+              "note": "Double consonants are the sound English speakers find hardest — and this KoreanClass101 lesson explains the trick that actually works: the difference isn't volume, it's tension. ㄲ, ㄸ, ㅃ, ㅆ, ㅉ are pronounced with the vocal cords tensed and the air held back, like the 'k' you make before you actually say it. Short, focused, and full of minimal pairs (달 vs 딸) so you can hear and practice the contrast. Six minutes now prevents the single most common 'foreign accent' marker in Korean."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sentence-structure-particles",
+      "title": "Sentence Structure & Particles",
+      "description": "Korean sentences end with the verb, and the small words glued onto nouns — the particles — tell you each noun's job: topic, subject, object, location. This is the skeleton of every sentence you'll ever build.",
+      "lessons": [
+        {
+          "id": "sov-structure",
+          "title": "SOV: How Korean Sentences Work",
+          "description": "Subject, object, verb — the verb goes last, and the words in between can move around because the particles carry the meaning. The big-picture map.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Korean Sentence Structure BROKEN DOWN | Korean FAQ",
+              "url": "https://www.youtube.com/watch?v=Dvn7QOMaz7w",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "12 min",
+              "youtube_id": "Dvn7QOMaz7w",
+              "note": "Before any grammar, the concept: Korean is SOV (subject-object-verb), so the verb — the thing that carries tense and politeness — always comes last, and everything before it can shuffle around without changing meaning. Billy breaks down the full pattern (topic + subject + object + location + verb) with real sentences, so you see how the pieces fit before you learn the pieces. Watch this first and every particle lesson that follows will feel like filling in a chart you already understand instead of memorizing random rules."
+            }
+          ]
+        },
+        {
+          "id": "ida-to-be",
+          "title": "이다: The Korean 'To Be'",
+          "description": "Korean's copula — the verb that says 'X is Y' — attaches to the end of nouns and comes in two politeness flavors: 이에요/예요 (polite) and 입니다 (formal).",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Billy Go's Beginner Korean Course | #18: This and That",
+              "url": "https://www.youtube.com/watch?v=QVbTHskzcig",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "9 min",
+              "youtube_id": "QVbTHskzcig",
+              "note": "This and That: 이거 (this), 그거 (that), 저거 (that over there) — the three words you'll point at constantly — combined with 이다, the 'to be' verb, to make your first real sentences: 이거 뭐예요? (What is this?). Billy introduces the polite forms 예요/이에요 with the rule that decides between them (consonant ending → 이에요, vowel ending → 예요). This is the exact sentence pattern you'll use a hundred times a day in Korea, so get it automatic here."
+            },
+            {
+              "title": "Learn Korean Grammar Ep. 1 | 입니다 vs 이에요 vs 예요 – What's the difference?",
+              "url": "https://www.youtube.com/watch?v=vadff8RZiHM",
+              "channel": "Real Korean Speaking",
+              "duration": "8 min",
+              "youtube_id": "vadff8RZiHM",
+              "note": "The follow-up that finishes the picture: 이에요/예요 are the everyday polite forms, but 입니다 is the formal polite form — the one you hear in news, announcements, and business settings, and the one K-dramas use for maximum respect. This video sets all three side by side with the same sentences so you hear the difference in register, not just theory. Knowing when to switch between 이에요 and 입니다 is your first real taste of Korean's politeness system — which Module 5 builds out fully."
+            }
+          ]
+        },
+        {
+          "id": "topic-vs-subject",
+          "title": "Topic vs Subject: 은/는 vs 이/가",
+          "description": "Korean marks the topic (what the sentence is about) and the subject (who does the action) with different particles. The distinction that makes Korean make sense.",
+          "duration": "30 min",
+          "videos": [
+            {
+              "title": "One-Stop Guide to Korean Particles - 은/는/이/가 (Subject & Topic Markers)",
+              "url": "https://www.youtube.com/watch?v=fCxLNRLntc0",
+              "channel": "Talk To Me In Korean",
+              "duration": "17 min",
+              "youtube_id": "fCxLNRLntc0",
+              "note": "The question every beginner asks within a week: when do I use 은/는 and when 이/가? TTMIK's one-stop guide lays out the difference with the mental model that finally makes it click: 은/는 marks the topic — what the sentence is about, often already known or being introduced for contrast — while 이/가 marks the subject, the doer of the action, often new information. They walk sentence pairs ('저는 학생이에요' vs '제가 학생이에요') until the nuance is obvious. This is the most important conceptual distinction in beginner Korean, and this is the clearest treatment of it."
+            },
+            {
+              "title": "Learn Korean Ep. 9: Topic and Subject Markers | 은/는 vs. 이/가",
+              "url": "https://www.youtube.com/watch?v=UO37JB72QcM",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "13 min",
+              "youtube_id": "UO37JB72QcM",
+              "note": "A second pass from a different angle, which is exactly what this topic needs: Billy explains 은/는 and 이/가 with emphasis on the contrast reading — 저는 커피 좋아해요 (as for me, I like coffee) vs 커피가 좋아요 (it's coffee that I like) — and the practical rules natives actually use (topic for general statements, subject for specifics and questions like 누가 왔어요? who came?). Watch this after TTMIK's guide: two teachers, two framings, and the distinction finally locks in."
+            }
+          ]
+        },
+        {
+          "id": "object-particle",
+          "title": "The Object Particle: 을/를",
+          "description": "The thing the action happens to gets marked with 을 (after a consonant) or 를 (after a vowel). The particle that completes the core sentence.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Korean Grammar: 을/를 (Object Marking Particles)",
+              "url": "https://www.youtube.com/watch?v=IzBMHt-nHPk",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "8 min",
+              "youtube_id": "IzBMHt-nHPk",
+              "note": "The object particle — 을 after consonants (물을 마셔요 — I drink water), 를 after vowels (커피를 마셔요 — I drink coffee) — completes the skeleton: subject does verb to object. KoreanClass101's lesson keeps it to exactly what you need: the two forms, the choice rule, and plenty of example sentences showing the particle in action. Once you have topic + subject + object particles, you can build an enormous range of sentences — this is the last piece of the core frame."
+            }
+          ]
+        },
+        {
+          "id": "location-particles",
+          "title": "Location: 에 vs 에서",
+          "description": "Two particles both mean 'at' — 에 for where something exists or is going, 에서 for where an action happens. Getting them right is the difference between 'I'm at home' and 'I'm doing it at home.'",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Difference Between Particles 에 and 에서 | Korean Grammar",
+              "url": "https://www.youtube.com/watch?v=RhiEK8dkKdY",
+              "channel": "Your Korean Saem",
+              "duration": "11 min",
+              "youtube_id": "RhiEK8dkKdY",
+              "note": "에 and 에서 are the classic beginner confusion: both translate as 'at,' but 에 marks where something exists or is headed (학교에 있어요 — I'm at school; 학교에 가요 — I'm going to school), while 에서 marks where an action takes place (학교에서 공부해요 — I study at school). Your Korean Saem explains the distinction with the mental frame that makes it obvious — existence vs action — plus 에's other job marking time (3시에 — at 3 o'clock). Master this and you can talk about where you are, where you're going, and what you do anywhere."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "verbs-tenses",
+      "title": "Verbs & Tenses",
+      "description": "One stem, a few endings, and you can say anything: present (아요/어요), past (았/었어요), future (ㄹ 거예요), plus have/there-is (있다/없다), want (~고 싶어요), and the connectors that join ideas.",
+      "lessons": [
+        {
+          "id": "conjugation-big-picture",
+          "title": "Conjugation: The Big Picture",
+          "description": "Korean verbs don't conjugate for person — the same ending works for I, you, and they. One polite ending family, all three tenses, in one clearly explained pass.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Korean Verb Conjugation CLEARLY EXPLAINED (present, past, and future tense)",
+              "url": "https://www.youtube.com/watch?v=oKYa7Haf6SQ",
+              "channel": "FluentU Korean",
+              "duration": "20 min",
+              "youtube_id": "oKYa7Haf6SQ",
+              "note": "The most relieving fact about Korean verbs, front and center: no person conjugation — 가요 means I go, you go, they go. FluentU's lesson then walks the single polite ending family across all three tenses: present 아요/어요 (the ㅏ/ㅗ vowel rule that decides which), past 았/었어요, and future ㄹ 거예요, with tables you can actually follow. Watch this once for the whole map before diving into individual tenses — knowing the shape of the system makes every detail lesson easier. Conjugate every new verb you meet in all three tenses out loud, and the pattern becomes automatic."
+            }
+          ]
+        },
+        {
+          "id": "past-future-tense",
+          "title": "Past & Future Tense in Depth",
+          "description": "The finer points: irregular verbs that refuse to follow the pattern (ㄷ, ㅂ, 르, ㅎ verbs), and the future form that means 'I will' vs 'I'm going to.'",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Past & Future Tense Verb Conjugation in Korean",
+              "url": "https://www.youtube.com/watch?v=aNJ_18Y5FVE",
+              "channel": "Korean with Miss Vicky",
+              "duration": "16 min",
+              "youtube_id": "aNJ_18Y5FVE",
+              "note": "The deep dive that turns conjugation from a rule into a reflex. Miss Vicky covers the past tense (았/었어요 with the contraction rules — 가다 becomes 갔어요) and the future (ㄹ 거예요 plus the immediate-future difference), then the irregular verbs that every learner stumbles on: why 돕다 becomes 도와요 (ㅂ irregular), 듣다 becomes 들어요 (ㄷ irregular), and 빠르다 becomes 빨라요 (르 irregular). Native teacher, clear tables, example sentences to shadow. After this, you can narrate your whole day — yesterday, today, and tomorrow — which is exactly what your first real conversations demand."
+            }
+          ]
+        },
+        {
+          "id": "itda-eopda",
+          "title": "있다/없다: Have & There Is",
+          "description": "One verb pair does double duty: 있다 means both 'to have' and 'there is,' and 없다 both 'to not have' and 'there isn't.' The most useful verbs in the language.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Learn how to Say HAVE and DON'T HAVE in Korean: Using 있다 and 없다 | Korean for Beginners Lesson 16",
+              "url": "https://www.youtube.com/watch?v=7x8lGJT82-Y",
+              "channel": "Learn Korean with Hyunok Jang",
+              "duration": "11 min",
+              "youtube_id": "7x8lGJT82-Y",
+              "note": "있다 and 없다 are the workhorses: 시간이 있어요 (I have time), 집에 있어요 (I'm at home — literally 'at home I exist'), 친구가 없어요 (I don't have friends). Hyunok Jang — a native teacher who explains in clear English — covers both meanings (possession and existence), the subject particle that travels with them (이/가, which you already know from Module 3), and lots of example sentences you can reuse. Learn these two verbs cold: they appear in half of everyday Korean conversation."
+            }
+          ]
+        },
+        {
+          "id": "want",
+          "title": "Saying What You Want: ~고 싶어요",
+          "description": "Stick ~고 싶어요 onto any verb stem and you've said 'I want to...': 가고 싶어요 (I want to go), 먹고 싶어요 (I want to eat). The phrase that gets you through every conversation.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Learn Korean Ep. 3: \"Want~\" and \"Want to~\" 원하다 vs. ~고 싶다",
+              "url": "https://www.youtube.com/watch?v=cNh-Nb7m97k",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "10 min",
+              "youtube_id": "cNh-Nb7m97k",
+              "note": "The structure that unlocks desires: verb stem + 고 싶어요 = I want to (verb). Billy also covers the trap — 원해요 (to want a noun) sounds like a natural translation but natives rarely use it; 고 싶어요 is the everyday way. With examples like 한국에 가고 싶어요 (I want to go to Korea) and 보고 싶어요 (I want to see you / I miss you — the phrase from every K-drama), you'll walk away able to say what you want about everything. Practice by announcing your wants in Korean all day: 뭐 하고 싶어요? What do you want to do?"
+            }
+          ]
+        },
+        {
+          "id": "connecting-sentences",
+          "title": "Connecting Sentences: And, But, Because",
+          "description": "From single sentences to real speech: 고 (and), 지만 (but), 아서/어서 (so/because) — the endings that let you say more than one thing at a time.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "How to connect sentences in Korean! And -고, Or -거나, But -지만, -는데, If -으면, While -으면서",
+              "url": "https://www.youtube.com/watch?v=Xoev4E8PQ1w",
+              "channel": "Alpha Korean Class",
+              "duration": "18 min",
+              "youtube_id": "Xoev4E8PQ1w",
+              "note": "The connector map: 고 (and), 거나 (or), 지만 (but), 는데 (though/and so), 으면 (if), 으면서 (while) — all the main ways Korean chains two clauses together, in one systematic lesson with example sentences for each. Alpha Korean Class is a native teacher who structures this exactly the way a learner's brain wants it: here's the ending, here's the pattern, here are real sentences. You don't need to master all six today — get 고 and 지만 solid, meet the rest, and come back as you need them."
+            },
+            {
+              "title": "How to Say \"Because\" Using 아서/어서 - Korean Grammar",
+              "url": "https://www.youtube.com/watch?v=O1jhWMfJFdE",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "8 min",
+              "youtube_id": "O1jhWMfJFdE",
+              "note": "아서/어서 is the everyday 'so/because': 배가 아파서 병원에 가요 (I'm going to the hospital because my stomach hurts) — and it's the same 아/어 ending family you already learned for the present tense, so this builds directly on what you know. KoreanClass101 walks the pattern with the reason-then-result ordering and useful example sentences. Combine this with the connector lesson and you can finally explain yourself: what you want, why, and what you'll do about it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "honorifics-speech-levels",
+      "title": "Honorifics & Speech Levels",
+      "description": "Korean doesn't just say what you mean — it shows who you're talking to. Polite speech (존댓말) and casual speech (반말), the honorific verbs and titles, and when to switch: the social grammar that makes Korean Korean.",
+      "lessons": [
+        {
+          "id": "politeness-levels",
+          "title": "Politeness Levels: The Big Picture",
+          "description": "Korean has multiple speech levels — casual, polite, formal, honorific, humble. The map of the system, so you know what you're choosing and why.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "What are Politeness Levels? | Korean FAQ",
+              "url": "https://www.youtube.com/watch?v=efVRgB9BZHo",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "10 min",
+              "youtube_id": "efVRgB9BZHo",
+              "note": "Before you memorize endings, understand the system: Korean speech levels tell your listener where they stand socially. Billy walks the practical levels you'll actually meet — casual speech (반말, with friends), the polite 요 form (your default with strangers), formal 합니다 form (presentations, news, older people in formal settings), and the honorific verbs that show respect to the person you're talking about. The essential takeaway for a beginner: start polite, and let Koreans invite you down to casual — never up. Ten minutes and the whole 'why does Korean do this' question is answered."
+            }
+          ]
+        },
+        {
+          "id": "speaking-politely",
+          "title": "Speaking Politely: Your Default Mode",
+          "description": "The 요 form and its partners — 주세요 (please give), 감사합니다 (thank you) — the polite toolkit that works with strangers, stores, and anyone older than you.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Speak Korean Politely",
+              "url": "https://www.youtube.com/watch?v=fZBku977Qj8",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "10 min",
+              "youtube_id": "fZBku977Qj8",
+              "note": "The practical politeness toolkit: the polite ending 요 on everything, 주세요 for polite requests (물 주세요 — water, please), the formal 입니다 for the highest politeness, and the phrases that show respect even when your grammar is still basic — 감사합니다 (thank you), 죄송합니다 (I'm sorry). KoreanClass101 frames it around real situations — ordering, asking directions, greeting an elder — so you learn the phrases as scripts you can deploy. This is the register to default to for your first months: it's never wrong to be too polite in Korea, and it's often wrong to be too casual."
+            }
+          ]
+        },
+        {
+          "id": "honorific-verbs-titles",
+          "title": "Honorific Verbs & Titles",
+          "description": "드시다 (to eat, honorific), 계시다 (to be, honorific), and the title system — 오빠, 언니, 누나, 형, 씨, 님 — that tells you exactly how to address everyone.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Don't be Rude! Use Korean Honorifics! (oppa, eonni, nuna...)",
+              "url": "https://www.youtube.com/watch?v=gGZkQ6M_Yqo",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "12 min",
+              "youtube_id": "gGZkQ6M_Yqo",
+              "note": "Two honorific systems in one video: the title words that replace names — 오빠 (older brother, said by a woman), 언니 (older sister, said by a woman), 누나 (older sister, said by a man), 형 (older brother, said by a man), plus 씨 (Mr./Ms.) and 님 (respect suffix on titles like 선생님) — and the honorific verb forms that show respect to who you're talking about: 드시다 (to eat/drink), 계시다 (to be present), 주시다 (to give). This is the vocabulary of respect itself, and the video every K-drama fan half-knows already. The rule that matters: when in doubt about someone's age or rank, use the honorific — it's the polite mistake."
+            }
+          ]
+        },
+        {
+          "id": "banmal",
+          "title": "Banmal: Casual Speech",
+          "description": "The informal register — for friends, family, and anyone who's said 'let's speak casually.' How it's formed, when it's used, and why you should never start with it.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Casual/Informal Language in Korean [TalkToMeInKorean]",
+              "url": "https://www.youtube.com/watch?v=B8DmI6s4vBQ",
+              "channel": "Talk To Me In Korean",
+              "duration": "8 min",
+              "youtube_id": "B8DmI6s4vBQ",
+              "note": "반말 is the casual register you hear in K-dramas between friends: endings like 해, 봐, and the banmal versions of everything you learned polite (가요 → 가, 먹어요 → 먹어). TTMIK teaches it with the crucial social context: you use banmal with close friends, family, and people younger than you — and you let the other person offer it to you first (the famous '우리 반말할까요?' — shall we speak casually?). You don't need to produce banmal early, but you must understand it: dramas, music, and friends will all throw it at you."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-time-dates",
+      "title": "Numbers, Time & Dates",
+      "description": "Korean counts twice: Sino-Korean numbers for dates, prices and phone numbers, native Korean numbers for counting people and things — and knowing which is which is the difference between 'three hours' and '3 o'clock.'",
+      "lessons": [
+        {
+          "id": "sino-korean-numbers",
+          "title": "Sino-Korean Numbers",
+          "description": "일, 이, 삼, 사 — the Chinese-derived number system used for dates, money, phone numbers, and anything above 99. Logical, regular, and built from 10 digits.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Learn Korean Ep. 97: Korean Numbers Part 1 (Sino-Korean)",
+              "url": "https://www.youtube.com/watch?v=hEI_wjzIY00",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "12 min",
+              "youtube_id": "hEI_wjzIY00",
+              "note": "The first of Billy's famous two-part number system, and the key fact up front: Korean has TWO number systems and they are not interchangeable. Sino-Korean (일, 이, 삼...) handles dates, minutes, money, phone numbers, and everything above 99 — and it's beautifully regular, built by just combining digits (12 is 십이, literally 'ten-two'). Billy teaches 1–100+ with the combinations and pronunciation, plus where each system lives so you know which one you're learning and why. Count prices and dates in your head all day — it's the system you'll use most in daily life."
+            }
+          ]
+        },
+        {
+          "id": "native-korean-numbers",
+          "title": "Native Korean Numbers",
+          "description": "하나, 둘, 셋 — the indigenous system used for counting people and objects (with counters), telling hours, and saying your age. Irregular, but only up to 99.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Learn Korean Ep. 98: Korean Numbers Part 2 (Pure Korean)",
+              "url": "https://www.youtube.com/watch?v=hdE-Gig5o4w",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "10 min",
+              "youtube_id": "hdE-Gig5o4w",
+              "note": "The second system: native Korean numbers (하나, 둘, 셋, 넷...), used for counting things and people, telling the hour, and saying your age — with the irregulars that everyone trips on: 1–4 and 20 are special forms (하나, 둘, 셋, 넷, 스물) that only appear with counters, and there's no native number above 99. Billy explains the forms and exactly where natives use them, with examples you'll use the moment you meet anyone (몇 살이에요? — how old are you?). After this lesson, the two-system mystery is solved: it's not arbitrary, each system owns specific territory."
+            }
+          ]
+        },
+        {
+          "id": "counters",
+          "title": "Counters: 개, 명, and More",
+          "description": "Korean counts nouns with counting words — 개 for things, 명 for people, 마리 for animals, and a dozen more. Native numbers + counter = 'three apples.'",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Learn Korean Ep. 99: Korean Counters (개, 명, 마리, 살, 장, 권, and more)",
+              "url": "https://www.youtube.com/watch?v=aVLFeMoOOdQ",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "13 min",
+              "youtube_id": "aVLFeMoOOdQ",
+              "note": "The last piece of the counting system, and the one that makes you sound native: Korean always counts with a counter word — 사과 세 개 (three apples, literally 'apple three units'), 친구 두 명 (two friends), 고양이 한 마리 (one cat). Billy covers the essential counters (개 for things, 명 for people, 마리 for animals, 살 for age, 장 for paper, 권 for books, 병 for bottles) with the native numbers that attach to them — including the famous contractions (하나 → 한, 둘 → 두, 셋 → 세, 넷 → 네 before counters). After this, you can order three coffees, ask for two people, and count everything in between."
+            }
+          ]
+        },
+        {
+          "id": "telling-time",
+          "title": "Telling Time",
+          "description": "Hours use native numbers, minutes use Sino-Korean — the crossover moment that makes time the ultimate two-system test: 세 시 십오 분 (3:15).",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Time in Korean | 시, 분, 시간",
+              "url": "https://www.youtube.com/watch?v=QM75FAgAi8k",
+              "channel": "Korean with Miss Vicky",
+              "duration": "13 min",
+              "youtube_id": "QM75FAgAi8k",
+              "note": "Time is where the two number systems collide in one word: the hour takes native numbers (세 시 — 3 o'clock, with the 하나→한 contraction), the minutes take Sino-Korean (십오 분 — 15 minutes), and 시간 (hours, as a duration) takes native numbers again (세 시간 — three hours). Miss Vicky lays out the whole system with 오전/오후 (AM/PM) and plenty of practice clocks, so you learn to read the time naturally. This is the perfect payoff lesson for the two number modules — and a daily-life skill you'll use constantly: 몇 시예요? What time is it?"
+            }
+          ]
+        },
+        {
+          "id": "dates-days-months",
+          "title": "Dates, Days & Months",
+          "description": "Days of the week, months, and full dates — 오늘은 월요일이에요. The calendar vocabulary that anchors your week in Korean.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Learn How To Read Dates in Korean",
+              "url": "https://www.youtube.com/watch?v=FzFuPObWmg4",
+              "channel": "Talk To Me In Korean",
+              "duration": "8 min",
+              "youtube_id": "FzFuPObWmg4",
+              "note": "The date system in one short video from TTMIK: how to read full dates (year, month, day) using Sino-Korean numbers — 2024년 8월 17일 — plus the days of the week (월요일, 화요일, 수요일...) which are simple number + 요일. The trick that makes it easy: months are just Sino-Korean numbers + 월 (일월 through 십이월), and days are numbers + 일. TTMIK's teachers make it stick with the pattern and examples. Learn the days of the week as a chant — they're pure frequency vocabulary you'll use every day."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-by-theme",
+      "title": "Vocabulary by Theme",
+      "description": "Greetings, introductions, food, questions, and the 100 phrases you'll actually use — the word banks that let you say what you mean instead of pointing.",
+      "lessons": [
+        {
+          "id": "greetings",
+          "title": "Greetings: Formal & Casual",
+          "description": "안녕하세요, 안녕히 가세요, 잘 지내요? — the greeting system, from the everyday hello to the farewells that depend on who's leaving.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "🤗Greeting Expressions - Essential for Korean Beginners",
+              "url": "https://www.youtube.com/watch?v=RzQQAs_PuZw",
+              "channel": "Hailey _Your Korean Friend",
+              "duration": "10 min",
+              "youtube_id": "RzQQAs_PuZw",
+              "note": "The greeting system from Hailey, a native Korean teacher who explains in slow, clear English: 안녕하세요 (hello, polite), 안녕 (hi, casual), the farewell pair that flips depending on who leaves (안녕히 가세요 — 'go in peace,' said to the one leaving; 안녕히 계세요 — 'stay in peace,' said to the one staying), plus how are you (잘 지내요?) and the responses. Learn these as chunks with their melody, not as translated words — greetings carry the social warmth of the language, and Koreans notice foreigners who get them right."
+            }
+          ]
+        },
+        {
+          "id": "introductions",
+          "title": "Introducing Yourself",
+          "description": "저는...예요, 만나서 반가워요 — the script for your first meeting: name, nationality, job, and the polite phrases that frame it all.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "SELF INTRODUCTION | How to Introduce Yourself in Korean",
+              "url": "https://www.youtube.com/watch?v=gwObbXUJkBY",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "5 min",
+              "youtube_id": "gwObbXUJkBY",
+              "note": "The four-sentence script that covers every first meeting: 저는 [name]예요 (I am...), 저는 [country] 사람이에요 (I'm from...), 제 직업은...이에요 (my job is...), and 만나서 반가워요 (nice to meet you). Note what's hiding inside: 저는 is the humble 'I' with the topic particle you learned in Module 3, and 예요/이에요 is the 이다 copula — you're already using the grammar. KoreanClass101's native teachers keep it to the essentials with on-screen text. Five minutes, then practice your own version out loud until it flows without translating."
+            }
+          ]
+        },
+        {
+          "id": "food-restaurant",
+          "title": "Food & Eating Out",
+          "description": "이거 주세요, 계산해 주세요, 맛있어요 — the restaurant script from ordering to paying, plus the food words that make eating in Korea a pleasure instead of a guessing game.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "10 Must-Know Restaurant Phrases in Korean for Tourists #koreanlanguage",
+              "url": "https://www.youtube.com/watch?v=ZBozSnrAKZA",
+              "channel": "Korean with Ina",
+              "duration": "13 min",
+              "youtube_id": "ZBozSnrAKZA",
+              "note": "The eating-out script from Ina, a native Korean speaker: the ten phrases that carry every restaurant visit — 이거 주세요 (this, please), 메뉴 주세요 (menu, please), 주문할게요 (I'll order), 맛있어요 (it's delicious), 계산해 주세요 (the check, please), and the question that saves you from spicy disasters: 매워요? (is it spicy?). Rehearse the whole script out loud before you go anywhere — order a dish, praise it, and pay, all in Korean. You'll reuse the 주세요 request pattern (from Module 5) constantly."
+            }
+          ]
+        },
+        {
+          "id": "question-words",
+          "title": "Question Words: 뭐, 누구, 어디, 언제",
+          "description": "What, who, where, when, how — the question words that turn every sentence into a conversation, with the 누구/누가 subtlety that separates learners from speakers.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Question Words (뭐, 누구/누가, 어디, 언제, 어떻게, 무슨, 어떤) | Live Class Abridged",
+              "url": "https://www.youtube.com/watch?v=Agqsz83ZJP0",
+              "channel": "Learn Korean with GO! Billy Korean",
+              "duration": "20 min",
+              "youtube_id": "Agqsz83ZJP0",
+              "note": "The complete question-word toolkit in one place: 뭐 (what), 누구 (who) and the 누구/누가 distinction (누구 is 'who' as a standalone, 누가 is 'who' as the subject — 누가 왔어요? who came?), 어디 (where), 언제 (when), 왜 (why), 어떻게 (how), and 무슨 vs 어떤 (what kind vs which). Billy teaches each with example sentences so you see them working in real questions. By the end you can ask everything you need to know — which is exactly what a language learner does all day."
+            }
+          ]
+        },
+        {
+          "id": "hundred-phrases",
+          "title": "100 Phrases for Absolute Beginners",
+          "description": "The essential phrase bank — greetings, politeness, daily needs — spoken by a native, in the formal register that's always safe.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "100 Must-know Korean phrases for absolute beginners (formal) - learn korean, korean podcast",
+              "url": "https://www.youtube.com/watch?v=pfWqfxRa-T0",
+              "channel": "Learn Korean with Hoya",
+              "duration": "15 min",
+              "youtube_id": "pfWqfxRa-T0",
+              "note": "The reference phrase bank: 100 phrases every beginner must know — from 안녕하세요 to 길을 잃었어요 (I'm lost) — all in the formal polite register, spoken slowly by a native with text on screen and English subtitles. This is the right way to build a phrase stockpile: not memorizing lists cold, but absorbing high-frequency chunks you can reuse everywhere. Do a 5-minute daily pass, shadowing each phrase aloud, until the rhythm of Korean sentences stops feeling foreign. Keep it as your quick reference for the whole course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k-culture",
+      "title": "K-Culture & Modern Korean",
+      "description": "The language stops being a textbook when you know the culture: what foreigners get wrong in Korea, the K-drama lines you've heard a hundred times, the slang natives actually use — and a 20-minute full-basics review that proves how far you've come.",
+      "lessons": [
+        {
+          "id": "etiquette",
+          "title": "Etiquette: What Foreigners Get Wrong",
+          "description": "The unwritten rules — when to bow, how to use two hands, the age hierarchy that decides everything — from a Korean who explains them properly.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "7 Things Foreigners Often Get Wrong in Korea",
+              "url": "https://www.youtube.com/watch?v=WM95HVMMApE",
+              "channel": "Korea, Properly",
+              "duration": "9 min",
+              "youtube_id": "WM95HVMMApE",
+              "note": "Language and culture are one system in Korea, and this is the video that connects them: the seven social mistakes foreigners make — from how to receive with two hands to why age hierarchy shapes every interaction (the reason jondaemal exists) — explained by a Korean for whom these rules are daily life. This isn't travel fluff: every item on the list maps directly to a language choice you'll make, from using 요 vs 반말 to knowing why Koreans ask your age immediately. Watch it early and the honorifics module will make cultural sense, not just grammatical sense."
+            }
+          ]
+        },
+        {
+          "id": "k-drama-korean",
+          "title": "K-Drama Korean",
+          "description": "The listening skill that makes dramas click: how to move from subtitles to understanding — with the real, fast, colloquial Korean that dramas speak.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to Learn Korean with K-DRAMA | Listen & Speak FAST Korean without Subtitles🎧",
+              "url": "https://www.youtube.com/watch?v=bmB9-dvaLrE",
+              "channel": "Real Korean with Morning",
+              "duration": "15 min",
+              "youtube_id": "bmB9-dvaLrE",
+              "note": "The method video for the world's favorite Korean-learning motivation: how to actually learn from K-dramas instead of just watching them. Morning, a Korean teacher, shows the technique — watching scenes in chunks, replaying without subtitles, mining the lines natives actually use — and demonstrates it with real drama clips so you hear the fast, contracted, colloquial Korean (and the banmal) that textbooks never teach. This is where your listening goes from 'following subtitles' to 'hearing the language.' Pair it with the earlier listening module for the full immersion habit."
+            }
+          ]
+        },
+        {
+          "id": "phrases-natives-use",
+          "title": "Phrases Native Koreans Actually Use",
+          "description": "The spoken shortcuts and fillers that never make it into textbooks — 대박, 진짜, 어쩌구저쩌구 — the seasoning that makes Korean sound Korean.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "25 Phrases Native Koreans Actually Use! (NOT IN TEXTBOOKS)",
+              "url": "https://www.youtube.com/watch?v=VcWWYdjePHE",
+              "channel": "Korean Unnie",
+              "duration": "13 min",
+              "youtube_id": "VcWWYdjePHE",
+              "note": "The gap between textbook Korean and living Korean, filled by a native speaker: 25 phrases Koreans genuinely use every day — the reactions (대박! awesome!), the fillers that buy thinking time, the ways of agreeing that aren't in your coursebook, and the casual phrasings you'll hear from the first K-drama minute. Korean Unnie teaches each with the situation you'd use it in, so you learn not just the phrase but when it fits. These are the expressions that make natives do a double-take: 'your Korean is really good' — because you sound like a person, not a phrasebook."
+            }
+          ]
+        },
+        {
+          "id": "all-the-basics-review",
+          "title": "Review: All the Basics in 20 Minutes",
+          "description": "The whole course so far in one fast sweep — alphabet, phrases, numbers, politeness — the perfect checkpoint to prove how far you've come.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Learn Korean in 20 Minutes - ALL the Basics You Need",
+              "url": "https://www.youtube.com/watch?v=ZinAK6n6cWU",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "20 min",
+              "youtube_id": "ZinAK6n6cWU",
+              "note": "The checkpoint: KoreanClass101's famous all-basics tour — the alphabet, essential phrases, numbers, and politeness, delivered fast by native teachers. Watch it as a review after the modules above, and the difference will be dramatic: the first time you see it, it's overwhelming; now, every segment should feel like a recap you already know. If anything still feels unfamiliar, that's your signal to revisit that module. This is the moment the course's whole arc — reading, particles, verbs, honorifics, numbers, culture — snaps into focus as one connected system."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-real-korean",
+      "title": "Listening & Real Korean",
+      "description": "The half of language learning everyone skips: understanding Korean as it's actually spoken. These videos are your immersion gym — comprehensible input, street interviews, slow podcasts, and a 2,000-word reference drill to revisit for months.",
+      "lessons": [
+        {
+          "id": "comprehensible-input",
+          "title": "Comprehensible Input for Absolute Beginners",
+          "description": "Slow, visual Korean built exactly for your level — the closest thing to a classroom where you understand everything without translating.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Easy Korean Comprehensible Input for absolute beginners🌸 Slow Korean | Korean listening Practice",
+              "url": "https://www.youtube.com/watch?v=Oh8fiYihNhM",
+              "channel": "Ria Korea 리아 코리아",
+              "duration": "12 min",
+              "youtube_id": "Oh8fiYihNhM",
+              "note": "The comprehensible-input experience, done right: Ria speaks slow, simple Korean with pictures and gestures carrying the meaning, so your brain acquires the language the way it acquires any language — by understanding messages, not by translating. This is the single most effective supplement to grammar study, and this channel is built for absolute beginners specifically. Watch once following along, then again without looking at any text, testing how much you now understand. Ten minutes of this a day compounds faster than an hour of memorizing."
+            }
+          ]
+        },
+        {
+          "id": "street-interviews",
+          "title": "Street Interviews: Super Easy Korean",
+          "description": "Real Koreans on the street, slowed down and subtitled — the language as it's actually spoken, made understandable for learners.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "15 must-know expressions when travelling in Korea | Super Easy Korean 21",
+              "url": "https://www.youtube.com/watch?v=in3QD4BzUB4",
+              "channel": "Easy Languages",
+              "duration": "8 min",
+              "youtube_id": "in3QD4BzUB4",
+              "note": "Easy Languages' Super Easy Korean series is the real thing: street interviews with real Koreans, slowed down for learners with subtitles in both Korean and English. This episode covers the 15 travel expressions you'd actually need — and the format is the point: hearing the language from everyday people, with all the contractions, fillers, and informality that classroom Korean strips away. Watch with subtitles to understand, then again with Korean subtitles only, testing how much you catch. This is your first taste of Korean as a living street language."
+            }
+          ]
+        },
+        {
+          "id": "slow-podcast",
+          "title": "Slow Korean Podcast: Daily Routine",
+          "description": "A native narrates a daily routine in slow, clear Korean — the everyday-vocabulary immersion that turns recognition into understanding.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Slow Korean Podcast For Beginners - Daily Routine | Comprehensible Input",
+              "url": "https://www.youtube.com/watch?v=FciY1CF7uOM",
+              "channel": "Pronounce Korean",
+              "duration": "13 min",
+              "youtube_id": "FciY1CF7uOM",
+              "note": "The everyday-immersion payoff: a slow Korean podcast built around a daily routine, so the vocabulary is exactly what you've been learning — waking up, eating, going to work, meeting friends — in natural connected sentences. Pronounce Korean paces it for beginners with clear pronunciation throughout, which makes it double as a listening comprehension test: can you follow the routine without subtitles? Play it twice — once to understand, once with your eyes closed to sharpen the ear. This is the format you'll grow with for months: same channel, endless comprehensible stories."
+            }
+          ]
+        },
+        {
+          "id": "two-thousand-word-drill",
+          "title": "The 2,000-Word Drill",
+          "description": "The 2,000 most common Korean words, each spoken by a native — your long-term reference drill for vocabulary and pronunciation.",
+          "duration": "5 h 30 min",
+          "videos": [
+            {
+              "title": "2000 Words Every Korean Beginner Must Know",
+              "url": "https://www.youtube.com/watch?v=mPQSQJa4LJI",
+              "channel": "Learn Korean with KoreanClass101.com",
+              "duration": "5 h 30 min",
+              "youtube_id": "mPQSQJa4LJI",
+              "note": "Do NOT watch this in one sitting — that's not what it's for. This is the reference drill: the 2,000 most common Korean words, each spoken by a native with Hangul and a translation on screen. Do 10–15 minutes a day, repeat each word, and notice everything you've studied — batchim, assimilation, tense consonants, the two number systems, politeness — showing up in real vocabulary. Revisiting this across months is worth more than any other single habit in this course; it's the difference between a vocabulary you recognize and one you can pronounce. Use it after every other lesson as your daily warm-up."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,811 @@
+{
+  "id": "learn-french",
+  "title": "Learn French",
+  "tagline": "The single best video for every French skill, sequenced into a real curriculum — from your first bonjour to real conversation.",
+  "description": "French looks familiar on paper and sounds nothing like it — which is exactly why the right teacher matters for every step. This is a beginner-to-conversational course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll build the sound system first (silent letters, the R, nasal vowels, liaison), then gender and articles, the essential verbs, the past and future tenses, and finally real listening and culture — because in French, how you say things and what you don't say are half the language. Each video comes with a note on what to focus on and why it's the one. Expect to speak out loud from day one — watching alone is how French stays a textbook language in your head.",
+  "category": "language",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["french", "language", "beginner", "grammar", "pronunciation", "vocabulary", "conversation", "culture"],
+  "modules": [
+    {
+      "id": "sounds-of-french",
+      "title": "The Sounds of French",
+      "description": "The sound system first: French spelling is a code, and these five lessons give you the decoder ring.",
+      "lessons": [
+        {
+          "id": "french-alphabet",
+          "title": "The Alphabet & Accent Marks",
+          "description": "Learn the letter names and the accent marks (é, è, ê, ç...) that change how words sound.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "FRENCH ALPHABET PRONUNCIATION | FRENCH ABC | L'alphabet en français",
+              "url": "https://www.youtube.com/watch?v=N0woSj5XaX4",
+              "channel": "Learn French With Frencheezi",
+              "duration": "3 min",
+              "youtube_id": "N0woSj5XaX4",
+              "note": "Short, so don't blink: drill the letters out loud, especially the ones that lie to you — i says 'ee', u is nothing like 'you', and g/j/w/y are completely different animals. Pause and repeat each letter name; that's the whole lesson. French speakers spell their names out loud constantly, so this is practical, not ceremonial."
+            }
+          ]
+        },
+        {
+          "id": "silent-letters",
+          "title": "Silent Letters: Why French Isn't Written Like It Sounds",
+          "description": "Most final consonants and many other letters are never pronounced. Learn the code for what actually comes out of your mouth.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Mastering Silent Letters in French (Ultimate Guide for Beginners)",
+              "url": "https://www.youtube.com/watch?v=l_uCUZzFbBs",
+              "channel": "Learn French with Lexie",
+              "duration": "10 min",
+              "youtube_id": "l_uCUZzFbBs",
+              "note": "The single clearest guide to silent letters on YouTube: silent final consonants, the silent e, and the tricky h (muet vs aspiré). This one insight fixes your pronunciation more than any other — if you pronounce every letter in French, nobody will understand you, even though you're 'correct.' Watch twice: once to absorb, once to repeat the example words out loud."
+            }
+          ]
+        },
+        {
+          "id": "the-french-r",
+          "title": "The French R",
+          "description": "The R is made in the throat, not with the tongue tip. Get the mechanism, then drill it with a real native speaker.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "How to finally master the French R sound",
+              "url": "https://www.youtube.com/watch?v=cfqUNtnzO3k",
+              "channel": "The Travelling Linguist",
+              "duration": "2 min",
+              "youtube_id": "cfqUNtnzO3k",
+              "note": "Two minutes, and it's the best explanation of the mechanism out there: English speakers roll the R with the tongue tip, French makes it at the back of the throat with the uvula. He shows exactly which muscles to move and why the 'gargle' comparison is (and isn't) right. Watch it twice before you try anything — then move straight to the practice video."
+            },
+            {
+              "title": "French Pronunciation Practice With a Real French Speaker",
+              "url": "https://www.youtube.com/watch?v=wFBcx1-0VWc",
+              "channel": "Comme une Française",
+              "duration": "16 min",
+              "youtube_id": "wFBcx1-0VWc",
+              "note": "Now the actual drilling: Géraldine, a native Parisian, walks you through repeat-after-me practice (ra re ri ro ru, bonjour, merci...) and shows you the mouth shapes on camera. Say everything out loud — don't just mouth it. If your R sounds forced, slow down; a relaxed wrong sound beats a tense correct one. Record yourself and compare."
+            }
+          ]
+        },
+        {
+          "id": "nasal-vowels",
+          "title": "Nasal Vowels: The Sound That Makes French French",
+          "description": "An, in, on, un — the four nasal vowels that have no English equivalent. This is the hill every learner dies on, so take it slowly.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Master the 4 French Nasal Vowels: AN IN ON (UN) | Complete Pronunciation Guide 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=81_IUit_LLA",
+              "channel": "The perfect French with Dylane",
+              "duration": "15 min",
+              "youtube_id": "81_IUit_LLA",
+              "note": "The most complete nasal-vowel guide anywhere: all four sounds (an, in, on, un), every spelling each one can take, the IPA, and step-by-step mouth positioning from a native speaker. This is the hardest part of French pronunciation for English speakers — plan to rewatch it and drill over several days, not once. The 'n is not pronounced' moment is the one that unlocks your accent."
+            }
+          ]
+        },
+        {
+          "id": "liaison",
+          "title": "Liaison: Connecting Words Like a Native",
+          "description": "Sometimes a silent final consonant comes alive before a vowel: les amis becomes 'lez-amis.' Learn when to link and when not to.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Rules & Examples for using the French liaison",
+              "url": "https://www.youtube.com/watch?v=ZdCImVP8zQ8",
+              "channel": "Comme une Française",
+              "duration": "8 min",
+              "youtube_id": "ZdCImVP8zQ8",
+              "note": "The liaison is what makes French flow instead of sounding choppy — and getting it wrong is how you sound like a textbook. Géraldine breaks down the required liaisons (the ones natives always make) and the forbidden ones (the mistakes that scream foreigner). Focus on the required list only; the optional ones come later. Practice by reading French text aloud and hunting for the links."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gender-articles",
+      "title": "Gender & Articles",
+      "description": "Every French noun is masculine or feminine, and the article system hangs off that one fact. Learn it properly now and everything else gets easier.",
+      "lessons": [
+        {
+          "id": "noun-gender",
+          "title": "Masculine or Feminine? Noun Gender",
+          "description": "Why un livre is masculine and une chaise is feminine — and the endings that let you guess correctly most of the time.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "French Gender of Nouns - Masculine and Feminine / French Grammar Course Lesson 3",
+              "url": "https://www.youtube.com/watch?v=_uhFV3lD_wg",
+              "channel": "The perfect French with Dylane",
+              "duration": "19 min",
+              "youtube_id": "_uhFV3lD_wg",
+              "note": "The definitive gender lesson: the full set of ending patterns that predict masculine vs feminine (most of the time), the exceptions that matter, and how to change nouns and adjectives across genders. Other videos teach a few endings; this one teaches the whole system. The habit to build: always learn a noun with its article — 'la table,' never just 'table.'"
+            }
+          ]
+        },
+        {
+          "id": "definite-indefinite-articles",
+          "title": "Definite & Indefinite Articles",
+          "description": "Le, la, les (the) and un, une, des (a, some) — the words that mark gender and number on every noun.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Le La Les (L') - French Definite Articles // French Grammar Course // Lesson 6 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=OCs_5X5c0YA",
+              "channel": "The perfect French with Dylane",
+              "duration": "11 min",
+              "youtube_id": "OCs_5X5c0YA",
+              "note": "Le/la/les are not just 'the' — French uses them where English uses nothing (j'aime le café, le lundi). Dylane covers the rules, the l' contraction before vowels, and the cases where English speakers get them wrong. This is the grammar foundation; get it solid before moving on."
+            },
+            {
+              "title": "How to Use Articles in French | The Language Tutor *Lesson 6*",
+              "url": "https://www.youtube.com/watch?v=RO4d-3Pmg3k",
+              "channel": "The Language Tutor - French",
+              "duration": "9 min",
+              "youtube_id": "RO4d-3Pmg3k",
+              "note": "The same territory from a different angle — built for English speakers, so it zeroes in on where English habits will trip you (a/an vs some, and the fact that every noun needs an article in French). Watching both videos is deliberate: Dylane gives the complete rules, Danny gives the English-mindset shortcuts. Together they make the system stick."
+            }
+          ]
+        },
+        {
+          "id": "partitive-articles",
+          "title": "Partitive Articles: du, de la, des",
+          "description": "Some water, some bread, some patience — French needs a word for 'some' that English barely has.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Du De la De l' Des - French Partitive Articles // French Grammar Course // Lesson 7 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=9rufc-nQj_M",
+              "channel": "The perfect French with Dylane",
+              "duration": "5 min",
+              "youtube_id": "9rufc-nQj_M",
+              "note": "Five minutes, one concept, no filler: du, de la, de l', des — the words for 'some' that English speakers constantly forget to say. She also covers the crucial switch to plain 'de' after negation (je n'ai pas de café) and after quantities. This is the article that makes your French sound like French, so drill the examples until du/de la/des come out without thinking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "essential-verbs",
+      "title": "Essential Verbs",
+      "description": "Être, avoir, regular -er verbs, aller, and the ten verbs that carry almost all of everyday French.",
+      "lessons": [
+        {
+          "id": "etre",
+          "title": "Être: To Be",
+          "description": "The most important verb in French: je suis, tu es, il est... and how to actually use it.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Conjugate the Verb Être in French | The Language Tutor *Lesson 5*",
+              "url": "https://www.youtube.com/watch?v=0HoMvKbZTjs",
+              "channel": "The Language Tutor - French",
+              "duration": "8 min",
+              "youtube_id": "0HoMvKbZTjs",
+              "note": "The cleanest être lesson for absolute beginners: the full conjugation with pronunciation help (the final consonants are mostly silent — 'ils sont' sounds like 'il son'), plus the core uses. Danny teaches in a way that assumes you know nothing, which is exactly the right level for the verb you'll use in every single conversation. Repeat each form out loud."
+            }
+          ]
+        },
+        {
+          "id": "avoir",
+          "title": "Avoir: To Have",
+          "description": "Conjugation plus the everyday expressions that run on avoir — including j'ai faim and il y a.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "AVOIR - Present tense, Every day Expressions and Idioms // French conjugation course // Lesson 8",
+              "url": "https://www.youtube.com/watch?v=JFBw0-d1z48",
+              "channel": "The perfect French with Dylane",
+              "duration": "9 min",
+              "youtube_id": "JFBw0-d1z48",
+              "note": "Avoir is half about the conjugation and half about the idioms that English speakers get wrong: you don't 'be hungry' in French, you 'have hunger' (j'ai faim) — same for age, thirst, fear, and need. Dylane covers both halves, plus il y a ('there is'). Learn the idioms as whole chunks; they're the difference between textbook French and usable French."
+            }
+          ]
+        },
+        {
+          "id": "er-verbs",
+          "title": "Regular -er Verbs",
+          "description": "Parler, manger, habiter — the -er pattern covers about 90% of French verbs. Learn it once, apply it everywhere.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to conjugate regular -er verbs in the Present Tense // French Conjugation Course // Lesson 3",
+              "url": "https://www.youtube.com/watch?v=5WiTJJ4N2jQ",
+              "channel": "The perfect French with Dylane",
+              "duration": "5 min",
+              "youtube_id": "5WiTJJ4N2jQ",
+              "note": "Five focused minutes on the one pattern that unlocks thousands of verbs: drop the -er, add -e, -es, -e, -ons, -ez, -ent. The key insight she drives home: je/parle, tu/parles, il/parle all sound identical — the endings are mostly silent. That's why listening practice matters. Conjugate three verbs out loud (parler, manger, habiter) until the endings feel automatic."
+            }
+          ]
+        },
+        {
+          "id": "aller",
+          "title": "Aller & the Prepositions au, à la, aux, en, chez",
+          "description": "The verb 'to go' and the contractions that follow it — au cinéma, à la plage, en France, chez moi.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "ALLER And Prepositions (au - à la - aux - à - en - chez) // French Grammar Course // Lesson 17 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=DS4n5KH48mQ",
+              "channel": "The perfect French with Dylane",
+              "duration": "4 min",
+              "youtube_id": "DS4n5KH48mQ",
+              "note": "Aller (je vais, tu vas, il va...) is irregular, essential, and the engine of the near future — and it drags the prepositions along with it: au (à + le), aux (à + les), à la, à l', en, chez. Four minutes to nail the pattern that lets you say where you're going, which is one of the first things you'll actually need. Say the example destinations out loud."
+            }
+          ]
+        },
+        {
+          "id": "ten-verbs",
+          "title": "The 10 Verbs That Do All the Work",
+          "description": "Faire, pouvoir, vouloir, devoir, savoir, dire... the irregular verbs that carry everyday conversation.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "10 verbs to master when you start learning French | Where to start in French",
+              "url": "https://www.youtube.com/watch?v=t35dqt4EzdY",
+              "channel": "The perfect French with Dylane",
+              "duration": "11 min",
+              "youtube_id": "t35dqt4EzdY",
+              "note": "Skip memorizing verb lists — these ten (être, avoir, faire, aller, falloir, mettre, vouloir, pouvoir, devoir, dire) account for an enormous share of real spoken French. Dylane runs through each one's present tense and the everyday phrase it powers (je veux, je peux, il faut, je dois). Don't try to master all ten today; pick two per day and use them in sentences."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pronouns-sentences",
+      "title": "Pronouns & Sentence Building",
+      "description": "Tu vs vous, saying no, asking questions, object pronouns, and reflexive verbs — the machinery of real sentences.",
+      "lessons": [
+        {
+          "id": "tu-vs-vous",
+          "title": "Tu vs Vous",
+          "description": "French has two words for 'you' — and picking the wrong one is a social mistake, not a grammar one.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "TU vs VOUS in French | Master Formal & Informal French Easily! - A2",
+              "url": "https://www.youtube.com/watch?v=NIrk-MCcewk",
+              "channel": "lingoni FRENCH",
+              "duration": "8 min",
+              "youtube_id": "NIrk-MCcewk",
+              "note": "The rule is simple and the stakes are social: tu for friends, family, and kids; vous for strangers, elders, and anyone you don't know well. This lesson covers the full picture — including the tutoiement/vouvoiement etiquette and when the French actually switch from vous to tu. Getting this wrong reads as rude in a way that bad grammar never does, so take it seriously."
+            }
+          ]
+        },
+        {
+          "id": "negation",
+          "title": "Negation: Saying No",
+          "description": "Ne...pas, ne...plus, ne...jamais — the two-part negation system, and why spoken French drops the 'ne.'",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The French Negation Ne .. pas, and more! // French Grammar Course // Lesson 12 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=40ZnnWck0Zk",
+              "channel": "The perfect French with Dylane",
+              "duration": "12 min",
+              "youtube_id": "40ZnnWck0Zk",
+              "note": "Negation in one complete lesson: ne...pas (not), ne...plus (no longer), ne...jamais (never), ne...rien (nothing), ne...personne (nobody) — with where each piece goes around the verb. The gold nugget for listening: in everyday spoken French the 'ne' disappears, so 'je sais pas' is what you'll actually hear. Watch for the sentence placement rules; they apply to every tense you'll learn later."
+            }
+          ]
+        },
+        {
+          "id": "questions",
+          "title": "Asking Questions",
+          "description": "Three ways to ask anything in French: intonation, est-ce que, and inversion.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to ask questions in French | Est-ce que | Inversion | Intonation 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=N8kuQTOt5QI",
+              "channel": "Elizabeth Nkere",
+              "duration": "8 min",
+              "youtube_id": "N8kuQTOt5QI",
+              "note": "The three question methods, ranked by register: rising intonation (casual), est-ce que (neutral, your default), and inversion (formal). Elizabeth teaches all three with the question words (qui, quoi, où, quand, comment, pourquoi, combien) and when each is appropriate. Master est-ce que first — it's the one that works everywhere and with everyone, including the vous register."
+            }
+          ]
+        },
+        {
+          "id": "object-pronouns",
+          "title": "Object Pronouns: le, la, lui, leur",
+          "description": "Je le vois, je lui parle, je leur dis — the little words that replace objects and move before the verb.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "How to use Direct Object Pronouns in French 🇫🇷",
+              "url": "https://www.youtube.com/watch?v=2aFGlzmmVu4",
+              "channel": "Learn French With Alexa",
+              "duration": "12 min",
+              "youtube_id": "2aFGlzmmVu4",
+              "note": "Start here: the direct object pronouns (me, te, le, la, nous, vous, les) and the big pattern — they go BEFORE the verb, unlike English ('je le vois,' not 'je vois le'). Alexa works through lots of examples so the word order becomes instinct. This is the concept that makes your sentences stop sounding like translated English."
+            },
+            {
+              "title": "How To Use Direct, Indirect Object Pronouns, Y and, En Together / French Grammar Course / Lesson 34",
+              "url": "https://www.youtube.com/watch?v=K066-1c-48Q",
+              "channel": "The perfect French with Dylane",
+              "duration": "9 min",
+              "youtube_id": "K066-1c-48Q",
+              "note": "Once the direct pronouns click, watch the whole system assemble: indirect pronouns (lui, leur), y, and en — and the exact order they stack in before the verb. Don't try to use all of them at once; the goal is just to recognize the pattern when you hear it. Come back to this video when you meet 'y' and 'en' in real French."
+            }
+          ]
+        },
+        {
+          "id": "reflexive-verbs",
+          "title": "Reflexive Verbs",
+          "description": "Se lever, se laver, s'appeler — actions you do to yourself, with the 'se' that marks them.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "French REFLEXIVE VERBS - The Complete Lesson // French conjugation Course // Lesson 19",
+              "url": "https://www.youtube.com/watch?v=AwcaupnQGiY",
+              "channel": "The perfect French with Dylane",
+              "duration": "17 min",
+              "youtube_id": "AwcaupnQGiY",
+              "note": "The complete reflexive-verb lesson: what se does, laver vs se laver, the daily-routine verbs you'll use constantly (se lever, se coucher, s'habiller), and the negation and question forms. Reflexive verbs are everywhere in spoken French, so learning them as a system now saves you from years of confusion. Practice by narrating your own morning routine in French."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-past",
+      "title": "The Past: Passé Composé & Imparfait",
+      "description": "French has two main past tenses that work as a pair. Build each one, then learn how they team up.",
+      "lessons": [
+        {
+          "id": "passe-compose-avoir",
+          "title": "Passé Composé with Avoir",
+          "description": "The most common past tense: have + past participle. J'ai mangé, tu as parlé, il a fini.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to build the PASSÉ COMPOSÉ with AVOIR // French conjugation course // Lesson 21",
+              "url": "https://www.youtube.com/watch?v=muVni0GxE48",
+              "channel": "The perfect French with Dylane",
+              "duration": "5 min",
+              "youtube_id": "muVni0GxE48",
+              "note": "The formula that opens the entire past: conjugate avoir in the present, add the past participle (regular verbs: -er → é, -ir → i, -re → u). Five minutes, no padding. Pause after each example verb and form the past tense yourself — j'ai parlé, tu as parlé, elle a parlé. You'll use this construction in almost every story you ever tell in French."
+            }
+          ]
+        },
+        {
+          "id": "passe-compose-etre",
+          "title": "Passé Composé with Être",
+          "description": "A small family of movement verbs uses être instead — and their participles agree with the subject.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to build the PASSÉ COMPOSÉ with ÊTRE // French conjugation course // Lesson 22",
+              "url": "https://www.youtube.com/watch?v=iUBHlOT48w0",
+              "channel": "The perfect French with Dylane",
+              "duration": "9 min",
+              "youtube_id": "iUBHlOT48w0",
+              "note": "About fifteen verbs (aller, venir, arriver, partir, monter, descendre...) build the passé composé with être — and their past participles must agree in gender and number: elle est allée. Dylane explains which verbs, the agreement rule, and why it matters. This is the classic trap that separates intermediate French from beginner French."
+            },
+            {
+              "title": "3 EASY WAYS to Remember ÊTRE VERBS for the PASSÉ COMPOSÉ",
+              "url": "https://www.youtube.com/watch?v=T7KCvnpW7hA",
+              "channel": "Fernweh & Beyond",
+              "duration": "6 min",
+              "youtube_id": "T7KCvnpW7hA",
+              "note": "The memory aids that make the être-verbs list stick: the classic Dr. & Mrs. Vandertramp mnemonic plus two more systems that actually work. You don't need all three — pick the one that lands. This short video exists to do one thing: make sure you never blank on whether it's 'j'ai allé' or 'je suis allé' again."
+            }
+          ]
+        },
+        {
+          "id": "imparfait",
+          "title": "The Imparfait",
+          "description": "The other past tense: was -ing, used to, ongoing description. Je jouais, il faisait, nous étions.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to build the IMPARFAIT in French // French conjugation course // Lesson 27",
+              "url": "https://www.youtube.com/watch?v=CFSZqYHqnvA",
+              "channel": "The perfect French with Dylane",
+              "duration": "8 min",
+              "youtube_id": "CFSZqYHqnvA",
+              "note": "The imparfait is easier to build than the passé composé: take the nous form, drop -ons, add -ais, -ais, -ait, -ions, -iez, -aient. The trick is understanding what it's FOR: descriptions, habits, and ongoing actions in the past ('I used to play,' 'it was raining'). Dylane covers formation and the uses together, with the être exception (nous étions) that catches everyone."
+            }
+          ]
+        },
+        {
+          "id": "pc-vs-imparfait",
+          "title": "Passé Composé vs Imparfait",
+          "description": "The decision that English speakers find hardest: when each past tense is right — and when they work together.",
+          "duration": "38 min",
+          "videos": [
+            {
+              "title": "French Past Tenses | passé composé vs. imparfait",
+              "url": "https://www.youtube.com/watch?v=_32yogzWVvU",
+              "channel": "Parapluie French",
+              "duration": "38 min",
+              "youtube_id": "_32yogzWVvU",
+              "note": "The definitive treatment of the biggest decision in French past tenses. Parapluie French is built specifically for English speakers, and this lesson translates the intuition: the imparfait is your 'was -ing / used to' background, the passé composé is the completed event in the foreground. Watch in two sittings, and focus on the sections where both tenses appear in one story — that's the real French pattern. You'll come back to this one."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future-conditional",
+      "title": "The Future & The Conditional",
+      "description": "Going to, will, and would — the three tenses that let you talk about what's next and what could be.",
+      "lessons": [
+        {
+          "id": "futur-proche",
+          "title": "Le Futur Proche: Going To",
+          "description": "The easy future: aller + infinitive. Je vais manger, tu vas voir — zero irregulars.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The near future in French | Le futur proche | Learn French | French grammar",
+              "url": "https://www.youtube.com/watch?v=4h7qBm6-oAo",
+              "channel": "The perfect French with Dylane",
+              "duration": "10 min",
+              "youtube_id": "4h7qBm6-oAo",
+              "note": "The easiest tense in French, and the one natives actually use for most future talk: aller + infinitive (je vais faire = I'm going to do). No exceptions, no irregulars — you already know aller from the verbs module. Dylane works through everyday sentences. This is your default future tense; use it freely and sound natural."
+            }
+          ]
+        },
+        {
+          "id": "futur-simple",
+          "title": "Le Futur Simple: Will",
+          "description": "The 'real' future: -ai, -as, -a, -ons, -ez, -ont — plus the irregular stems (ser-, aur-, fer-).",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "French Made Easy: Le Futur Simple",
+              "url": "https://www.youtube.com/watch?v=2cYZfyeySVA",
+              "channel": "Learn French With Alexa",
+              "duration": "7 min",
+              "youtube_id": "2cYZfyeySVA",
+              "note": "The futur simple in seven digestible minutes: take the infinitive, add the endings, and memorize the handful of irregular stems (être → ser-, avoir → aur-, faire → fer-, aller → ir-). Alexa keeps it beginner-paced with clear examples. Use futur proche for everyday plans, futur simple for promises and less immediate futures — the video's examples show the contrast."
+            }
+          ]
+        },
+        {
+          "id": "conditionnel",
+          "title": "Le Conditionnel: Would",
+          "description": "Je voudrais, tu pourrais, il faudrait — would, could, should, and polite requests.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "The CONDITIONNEL = would to in English // French conjugation course // Lesson 33",
+              "url": "https://www.youtube.com/watch?v=lfvXXk6nU_0",
+              "channel": "The perfect French with Dylane",
+              "duration": "17 min",
+              "youtube_id": "lfvXXk6nU_0",
+              "note": "The conditional is the politeness engine of French: je voudrais un café is how you order anything, and it's built from the futur stems plus the imparfait endings. Dylane covers formation, the irregular stems you already know, and the everyday uses — polite requests, advice (tu devrais), and si clauses (si j'avais le temps, je voyagerais). Master je voudrais this week; it's the first word of half your real conversations."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describing-your-world",
+      "title": "Describing Your World",
+      "description": "Adjectives, prepositions, telling time, and the spoken-French 'on' — the grammar for describing what you see and when.",
+      "lessons": [
+        {
+          "id": "adjectives",
+          "title": "Adjectives: Agreement & Placement",
+          "description": "Most adjectives go after the noun — and all of them must agree in gender and number.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "French adjectives: BEFORE or AFTER the noun?",
+              "url": "https://www.youtube.com/watch?v=I1RUF472SFY",
+              "channel": "Learn French With Alexa",
+              "duration": "7 min",
+              "youtube_id": "I1RUF472SFY",
+              "note": "The placement rule in one clean lesson: in French, adjectives mostly come AFTER the noun (un livre intéressant), and the ones that come before are a small memorable set. Alexa teaches the rule with a trick to remember the exceptions. This is one of those patterns that makes you sound instantly more French."
+            },
+            {
+              "title": "French Basics #31: The POSITION of the French adjectives. BANGS adjectives.",
+              "url": "https://www.youtube.com/watch?v=_5Ir79PP-zc",
+              "channel": "Irwin's French Class",
+              "duration": "16 min",
+              "youtube_id": "_5Ir79PP-zc",
+              "note": "The deeper pass: the BANGS acronym (Beauty, Age, Number, Goodness, Size) for the adjectives that go before the noun, plus agreement in gender and number (bon → bonne, beau → belle). Irwin works slowly with lots of examples, which is what this topic needs. Practice by describing objects around you: 'une belle maison, un petit chat.'"
+            }
+          ]
+        },
+        {
+          "id": "prepositions",
+          "title": "Prepositions of Place",
+          "description": "Dans, sur, sous, devant, derrière, entre — where things are, and why 'dans' means more than 'in.'",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Practise your French Prepositions Part 2 - \"Dans, sous, sur, devant...\"",
+              "url": "https://www.youtube.com/watch?v=T17zerugsDI",
+              "channel": "Learn French With Alexa",
+              "duration": "9 min",
+              "youtube_id": "T17zerugsDI",
+              "note": "The location prepositions taught with active practice built in — you answer out loud as Alexa quizzes you, which is how prepositions actually stick. Dans (inside, but also 'in' for time and containers), sur, sous, devant, derrière, entre. This is a practice video, so get a piece of paper ready and actually respond before she does."
+            }
+          ]
+        },
+        {
+          "id": "telling-time",
+          "title": "Telling Time",
+          "description": "Il est trois heures, et quart, et demie, moins le quart — and the 24-hour clock the French actually use.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Telling the time in French! [Perfect for beginners]",
+              "url": "https://www.youtube.com/watch?v=K4wskRR0cxs",
+              "channel": "Learn French With Alexa",
+              "duration": "10 min",
+              "youtube_id": "K4wskRR0cxs",
+              "note": "The complete time-telling lesson for beginners: il est + heure, the halves and quarters (et demie, moins le quart), and the 24-hour clock that dominates French schedules — 18h is 'six in the evening,' not 'eighteen o'clock.' Practice by checking your own clock and saying the time in French every time you look at it today."
+            }
+          ]
+        },
+        {
+          "id": "on-vs-nous",
+          "title": "Spoken French: On vs Nous",
+          "description": "Real French speakers almost never say 'nous' — they say 'on.' Learn the habit that instantly makes you sound native.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Modern Spoken French: How to Use \"On\" Part 1",
+              "url": "https://www.youtube.com/watch?v=Mm71N_0ezwk",
+              "channel": "Comme une Française",
+              "duration": "16 min",
+              "youtube_id": "Mm71N_0ezwk",
+              "note": "Textbook French says 'nous allons'; real French says 'on va.' This is the single biggest gap between classroom French and the French you'll actually hear — 'on' replaces 'nous' in everyday speech and even in casual writing. Géraldine explains when and how to use it, with examples. Start using 'on' today; it's the cheapest native-sounding habit you'll ever adopt."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vocabulary-by-theme",
+      "title": "Vocabulary by Theme",
+      "description": "Numbers, greetings, food, family, travel — the word banks that let you say what you actually mean.",
+      "lessons": [
+        {
+          "id": "numbers",
+          "title": "Numbers 1–100",
+          "description": "The pattern is simple until 69 — then French numbers get weird (and wonderful).",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "French numbers 1-100 (Learn French With Alexa)",
+              "url": "https://www.youtube.com/watch?v=CEx2fPn-_UE",
+              "channel": "Learn French With Alexa",
+              "duration": "4 min",
+              "youtube_id": "CEx2fPn-_UE",
+              "note": "The classic numbers video — short, clear, and complete through 100. The quirks to pay real attention to: soixante-dix (70 = sixty-ten), quatre-vingts (80 = four-twenties), quatre-vingt-dix (90 = four-twenties-ten). Drill by counting out loud in the shower and by saying prices to yourself. Numbers are unforgiving: there's no context to guess from when you mishear one."
+            }
+          ]
+        },
+        {
+          "id": "greetings-introductions",
+          "title": "Greetings & Introductions",
+          "description": "Bonjour, salut, ça va, enchanté — not as a list, but the way real people actually say them in the street.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "French Greetings Every Beginner Should Learn | Super Easy French 199",
+              "url": "https://www.youtube.com/watch?v=ymPWksz-UUc",
+              "channel": "Easy French",
+              "duration": "11 min",
+              "youtube_id": "ymPWksz-UUc",
+              "note": "Forget flashcard greetings — this is real Parisians greeting each other and explaining what they actually say. Super Easy French pairs slow, subtitle-supported street interviews with beginner-friendly explanation, so you hear the rhythm and intonation that no textbook can show. Repeat every phrase out loud right after the speaker; the goal is a greeting that sounds human, not rehearsed."
+            }
+          ]
+        },
+        {
+          "id": "food-restaurant",
+          "title": "Food & Drinks",
+          "description": "200 food and drink words with their genders — enough vocabulary to order, shop, and talk about eating.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "FOOD AND DRINKS - French vocabulary 200 words (with free PDF) - French basics for beginners",
+              "url": "https://www.youtube.com/watch?v=RUKmcVZHkec",
+              "channel": "The perfect French with Dylane",
+              "duration": "21 min",
+              "youtube_id": "RUKmcVZHkec",
+              "note": "The most complete food vocabulary lesson out there: 200 words, grouped by meal and food type, each shown with its article so you learn the gender for free. Don't try to absorb all 200 at once — learn the 40 that match what you actually eat, then come back. Combine with the partitive-article lesson: 'je voudrais du fromage' is the sentence this module is building toward."
+            }
+          ]
+        },
+        {
+          "id": "family",
+          "title": "Family Vocabulary",
+          "description": "La mère, le père, la sœur, le frère — and the extended family words beyond.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Family Words in French Part 1 (basic French vocabulary from Learn French With Alexa)",
+              "url": "https://www.youtube.com/watch?v=L5-3kpXaEi4",
+              "channel": "Learn French With Alexa",
+              "duration": "7 min",
+              "youtube_id": "L5-3kpXaEi4",
+              "note": "The core family vocabulary, clearly presented with the articles included (un père, une mère). Family is one of the first topics you'll actually discuss with new people — introducing your family is a standard early conversation — so learn these with the gender attached. Practice by drawing your family tree and labeling it in French."
+            }
+          ]
+        },
+        {
+          "id": "travel",
+          "title": "Travel Phrases",
+          "description": "The 23 phrases that get you through an airport — and the question patterns that work in every travel situation.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "23 French phrases to use in an \"AIRPORT\"",
+              "url": "https://www.youtube.com/watch?v=xCdAU9zu4nM",
+              "channel": "Learn French With Alexa",
+              "duration": "10 min",
+              "youtube_id": "xCdAU9zu4nM",
+              "note": "23 ready-to-use phrases for the airport, but the real lesson is the pattern: où est... (where is), je voudrais... (I'd like), je cherche... (I'm looking for) — learn those skeletons and you can travel anywhere in the francophone world. Alexa pairs each phrase with its English, so you internalize the structure, not just the sentence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "listening-conversation",
+      "title": "Listening & Conversation",
+      "description": "The underrated half of language learning: understanding real French at real speed. These four videos are your immersion gym.",
+      "lessons": [
+        {
+          "id": "everyday-conversation",
+          "title": "Everyday Conversation in Slow French",
+          "description": "A full, natural conversation slowed down for learners — subtitles on, repeat after them.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Everyday Conversation In Slow French | Super Easy French 161",
+              "url": "https://www.youtube.com/watch?v=aMx0d42wzBs",
+              "channel": "Easy French",
+              "duration": "7 min",
+              "youtube_id": "aMx0d42wzBs",
+              "note": "Real French people having an everyday conversation, slowed down and subtitled — the closest thing to a comprehensible-input classroom you'll find free. Watch once with subtitles to understand, once without to test yourself, then shadow the lines out loud. This is where everything from earlier modules (tu/vous, negation, on) shows up in the wild."
+            }
+          ]
+        },
+        {
+          "id": "innerfrench",
+          "title": "Comprehensible Input: Your First Podcast",
+          "description": "The first episode of InnerFrench — a podcast made for learners that teaches you to understand French naturally.",
+          "duration": "28 min",
+          "videos": [
+            {
+              "title": "E01 Apprendre le français naturellement",
+              "url": "https://www.youtube.com/watch?v=MHoDEP-rF4c",
+              "channel": "innerFrench",
+              "duration": "28 min",
+              "youtube_id": "MHoDEP-rF4c",
+              "note": "The legendary first episode of InnerFrench, where Hugo explains — in French — the method behind the podcast: comprehensible input, and why understanding language you mostly know beats memorizing language you don't. It's fully in French but carefully paced for learners, so it doubles as your first real listening test. Don't aim for 100% comprehension; aim for the feeling of following along."
+            }
+          ]
+        },
+        {
+          "id": "hundred-phrases",
+          "title": "100+ Phrases You'll Actually Use",
+          "description": "The phrases of real spoken French — the ones natives say, not the ones textbooks teach.",
+          "duration": "32 min",
+          "videos": [
+            {
+              "title": "Learn French in 30 minutes: The 100+ French Phrases You Need to Know",
+              "url": "https://www.youtube.com/watch?v=y-_NeZt97Ks",
+              "channel": "Comme une Française",
+              "duration": "32 min",
+              "youtube_id": "y-_NeZt97Ks",
+              "note": "A half-hour masterclass of the phrases French people actually say — greetings, reactions, filler words, and the small talk that keeps a conversation alive (c'est bon, pas de souci, du coup...). Géraldine teaches the modern, spoken versions that textbooks skip. Don't watch this passively: pause and repeat, and pick ten phrases to adopt this week."
+            }
+          ]
+        },
+        {
+          "id": "thousand-word-drill",
+          "title": "The 1,000-Word Pronunciation Drill",
+          "description": "The 1,000 most common French words, each pronounced by a native — your long-term reference drill.",
+          "duration": "2 h 49 min",
+          "videos": [
+            {
+              "title": "1000 Common French Words - Practice French Pronunciation [Vocabulary Drill]",
+              "url": "https://www.youtube.com/watch?v=9VPcfFqWcVw",
+              "channel": "Learn French with escargot",
+              "duration": "2 h 49 min",
+              "youtube_id": "9VPcfFqWcVw",
+              "note": "Do NOT watch this in one sitting — that's not what it's for. This is the reference drill: the 1,000 most common French words, each spoken by a native speaker with the French text on screen. Do 10–15 minutes a day: repeat each word, and pay attention to sounds you've already studied (nasals, silent letters, the R). Revisiting this video across weeks is worth more than any other single habit in this course."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "culture-fluency",
+      "title": "Culture & Fluency",
+      "description": "French is a culture as much as a language. Learn how to behave, how to think, and how to finish the course ready to talk.",
+      "lessons": [
+        {
+          "id": "culture-tips",
+          "title": "5 French Cultural Tips",
+          "description": "What to know before you interact with French people: greetings, etiquette, and the unwritten rules.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "5 French Cultural Tips to Know Before Visiting France",
+              "url": "https://www.youtube.com/watch?v=D7I4Rb13DSw",
+              "channel": "Comme une Française",
+              "duration": "9 min",
+              "youtube_id": "D7I4Rb13DSw",
+              "note": "Five practical culture rules that language courses never teach — from always greeting with bonjour before asking anything, to how the French handle politeness and personal space. Getting these right matters as much as the grammar: a French person forgives bad conjugation, but not rudeness. Watch this before your first real conversation, not after."
+            }
+          ]
+        },
+        {
+          "id": "meeting-people",
+          "title": "Meeting New People",
+          "description": "The French way of meeting someone: the bises, the questions, and the culture of first contact.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "French Culture: Meeting New People (French vs. American)",
+              "url": "https://www.youtube.com/watch?v=IthccNbBLC4",
+              "channel": "Comme une Française",
+              "duration": "6 min",
+              "youtube_id": "IthccNbBLC4",
+              "note": "Meeting someone in France is scripted differently than in the US or UK — and the script includes the cheek kisses (la bise), which are more about context than romance. Géraldine walks through the whole cultural script, French vs American. It's six minutes that prevent a decade of awkwardness, and it directly ties back to the tu/vous lesson: listen for when the vous switches to tu."
+            }
+          ]
+        },
+        {
+          "id": "think-in-french",
+          "title": "How to Think in French",
+          "description": "The fluency mindset: stop translating from English and start building sentences in French directly.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to THINK in French (and WHY you must!)",
+              "url": "https://www.youtube.com/watch?v=Kqw5xfjh__g",
+              "channel": "Comme une Française",
+              "duration": "15 min",
+              "youtube_id": "Kqw5xfjh__g",
+              "note": "Translation is a crutch that keeps you slow forever. Géraldine explains the method for thinking in French directly — naming what's around you, narrating your day, and letting French own its own grammar instead of borrowing English's. This is the shift that turns a learner into a speaker. Start the daily habit she suggests today; it's the highest-leverage fluency move in this course."
+            }
+          ]
+        },
+        {
+          "id": "shadowing",
+          "title": "Shadowing: The Missing Piece",
+          "description": "The pronunciation and fluency technique: speak along with native audio, in real time.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "French Shadowing: The Missing Piece to Fluency",
+              "url": "https://www.youtube.com/watch?v=31q4iEd6uGw",
+              "channel": "Comme une Française",
+              "duration": "9 min",
+              "youtube_id": "31q4iEd6uGw",
+              "note": "Shadowing — repeating native audio out loud as it plays — is how you turn all the sounds you've studied into muscle memory: rhythm, liaison, intonation. Géraldine explains exactly how to do it and what to shadow with. Combine it with the 1000-word drill: pick a small chunk, shadow it, move on. Ten minutes a day of shadowing beats an hour of silent watching."
+            }
+          ]
+        },
+        {
+          "id": "capstone",
+          "title": "Capstone: Introduce Yourself Like a Human",
+          "description": "Put everything together: introduce yourself, ask questions, and hold your first real French conversation.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "How to Introduce Yourself in French (as a normal human being)",
+              "url": "https://www.youtube.com/watch?v=cP7XPRDQnBc",
+              "channel": "Comme une Française",
+              "duration": "16 min",
+              "youtube_id": "cP7XPRDQnBc",
+              "note": "The capstone: introducing yourself the way actual French people do — not the robotic 'je m'appelle, j'habite à...' script, but with the natural phrasing, rhythm, and reactions that make you sound like a person. You have everything you need now: être and avoir, the questions module, tu/vous, the greetings. Watch it, write your own introduction, record yourself, then go find a French speaker — the course is the launchpad, not the finish line."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

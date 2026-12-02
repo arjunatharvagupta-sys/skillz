@@ -1,0 +1,746 @@
+{
+  "id": "learn-american-football",
+  "title": "Learn American Football",
+  "tagline": "The single best YouTube video for every football fundamental — throwing, catching, blocking, tackling — sequenced into a real gridiron curriculum.",
+  "description": "American football looks like controlled chaos, but it's a game of fundamentals: how you grip the ball, how you break off a route, how you strike a tackle. This course is built the Skillz way — for every skill (throwing, catching, route running, blocking, tackling, stance, coverage, run & pass concepts, special teams) we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Expect a mix of NFL and league-official instruction, Hall of Fame players teaching their own techniques, national football federations, and elite skills trainers — whatever genuinely teaches the skill best. No video made the cut because it was popular or convenient; each one is here because it's the clearest, most correct teaching of its topic on the internet. You'll need a football, a field or open space, and the willingness to actually do the drills — watching is only the first step.",
+  "category": "football",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["football", "american football", "gridiron", "sport", "beginner", "quarterback", "wide receiver", "tackling", "blocking", "defense", "special teams"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "The rules, the scoring, the positions, and the gear — everything you need to step onto a field and know what's happening.",
+      "lessons": [
+        {
+          "id": "rules-of-the-game",
+          "title": "Rules of the Game",
+          "description": "Downs, yardage, the flow of play, and the structure that makes football tick — explained for a first-timer.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "SPORTS 101 // Guide to American Football",
+              "url": "https://www.youtube.com/watch?v=uM9iLQJzMO0",
+              "channel": "Lurks Lessons",
+              "duration": "16 min",
+              "youtube_id": "uM9iLQJzMO0",
+              "note": "The best single all-in-one rules primer for a beginner: the field, the clock, downs, and how a play flows from snap to whistle. The mental model to take away — four downs to gain ten yards or the ball turns over — is the one sentence that unlocks the whole sport. Watch once now, then again before your first game."
+            }
+          ]
+        },
+        {
+          "id": "scoring",
+          "title": "Scoring: How Points Add Up",
+          "description": "Touchdowns, field goals, extra points, two-point conversions, and the safety — every way a team scores.",
+          "duration": "2 min",
+          "videos": [
+            {
+              "title": "What are the Different Ways to Score in American Football? | NFL Explained",
+              "url": "https://www.youtube.com/watch?v=1WvFzzLwDcA",
+              "channel": "NFL",
+              "duration": "2 min",
+              "youtube_id": "1WvFzzLwDcA",
+              "note": "Two minutes from the league's own channel covering all six ways to score, with clean visuals of each. Short on purpose — the numbers (6, 3, 2, 1) are the easy part; the situations are what to remember. The safety (2 points, defense scores) is the one everyone forgets."
+            }
+          ]
+        },
+        {
+          "id": "positions",
+          "title": "The Positions",
+          "description": "Quarterback to cornerback — what all 22 players on the field do, and how the offense, defense, and special teams divide up.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "SPORTS 101 // Guide to American Football Positions",
+              "url": "https://www.youtube.com/watch?v=KA_EFlU0CWY",
+              "channel": "Lurks Lessons",
+              "duration": "13 min",
+              "youtube_id": "KA_EFlU0CWY",
+              "note": "A thorough visual tour of every position on both sides of the ball, plus special teams. The key insight for a beginner: positions are jobs, and each job has one main responsibility — the quarterback throws, the offensive line protects, the secondary covers. Use it to speak the language of the game from day one."
+            }
+          ]
+        },
+        {
+          "id": "gear",
+          "title": "Gear: What You Actually Need",
+          "description": "Helmets, pads, gloves, cleats — how to pick the equipment that fits and keeps you safe, without overbuying.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Pick The BEST Football Gear",
+              "url": "https://www.youtube.com/watch?v=nTClhj6ovRc",
+              "channel": "First Down Training",
+              "duration": "11 min",
+              "youtube_id": "nTClhj6ovRc",
+              "note": "Former NFL quarterback Chase Daniel walks through the gear every position needs — helmet fit, pads, gloves, cleats — and what's worth spending on. Skip the product names (they date fast) and take the fit philosophy: a helmet that moves is a helmet that fails. If you're starting in flag or 7-on-7, note which pieces you can skip entirely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "throwing",
+      "title": "Throwing the Football",
+      "description": "The grip that makes the spiral, the motion that makes it accurate, and the footwork and drills that make it repeatable.",
+      "lessons": [
+        {
+          "id": "grip-and-spiral",
+          "title": "The Grip & the Spiral",
+          "description": "Where your fingers go on the laces, why the ball spins, and the release that sends it true.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Throw The Perfect Spiral | Football",
+              "url": "https://www.youtube.com/watch?v=8VXIkBtlQq4",
+              "channel": "Dimes",
+              "duration": "8 min",
+              "youtube_id": "8VXIkBtlQq4",
+              "note": "The clearest spiral tutorial on the internet: the two-finger lace grip, a flat wrist, and the finger-release that spins the ball off your hand. The cue that matters — let the ball roll off your fingers, don't palm it. Shadow the grip with no ball first, then throw into a wall or net; a wobbly ball is almost always a grip problem."
+            },
+            {
+              "title": "How do you throw the perfect spiral?",
+              "url": "https://www.youtube.com/watch?v=K0zA9HrnQpc",
+              "channel": "University of Richmond",
+              "duration": "5 min",
+              "youtube_id": "K0zA9HrnQpc",
+              "note": "A physics professor and a college quarterback team up to explain — with high-speed cameras — exactly why the spiral flies straight and far. This is the 'why' behind the 'how' from the video above: the spin creates gyroscopic stability and slices drag. Watch it after practicing the grip, and the mechanics will finally click."
+            }
+          ]
+        },
+        {
+          "id": "throwing-motion",
+          "title": "The Throwing Motion",
+          "description": "Shoulder, elbow, wrist, and follow-through — the full chain of a repeatable throw, from a former NFL quarterback.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "A Perfect QB Throwing Motion (Best QB Mechanics Video In 2025)",
+              "url": "https://www.youtube.com/watch?v=zeLwNhu_g44",
+              "channel": "First Down Training",
+              "duration": "11 min",
+              "youtube_id": "zeLwNhu_g44",
+              "note": "Chase Daniel, who spent 15 seasons as an NFL quarterback, breaks the throwing motion into its parts — elbow height, wrist snap, and the follow-through that ends across your body. Don't try to fix everything at once: pick the one flaw in your own throw (sidearm elbow? short follow-through?) and drill that alone for a week."
+            }
+          ]
+        },
+        {
+          "id": "qb-footwork",
+          "title": "Quarterback Footwork",
+          "description": "Throwing starts from the ground — the drops, steps, and hip drive that turn footwork into arm strength.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The Best Quarterback Footwork Drills",
+              "url": "https://www.youtube.com/watch?v=JK4TYT10eRA",
+              "channel": "First Down Training",
+              "duration": "12 min",
+              "youtube_id": "JK4TYT10eRA",
+              "note": "The footwork package every QB needs: the 3-step and 5-step drops, the hitch, and the plant-and-throw that transfers power from your legs. The mental model — your arm only throws as hard as your feet let it — is why this is the drill video, not another arm video. Do the drops without a ball first, then add throws."
+            }
+          ]
+        },
+        {
+          "id": "throwing-drills",
+          "title": "Throwing Drills: The Daily Routine",
+          "description": "A complete every-day throwing session that grooves accuracy — run it before you ever throw with a partner.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "QB Every Day Throwing Drills",
+              "url": "https://www.youtube.com/watch?v=ax-FxkjHHC4",
+              "channel": "The Spread Offense",
+              "duration": "9 min",
+              "youtube_id": "ax-FxkjHHC4",
+              "note": "A structured daily throwing progression — warm-up throws, target work, and route-simulating throws — from a coach who's taught QBs at every level. The value is the routine, not any single drill: ten minutes of deliberate throws every day beats an hour once a week. Put a target on a wall and make this your non-negotiable warm-up."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "catching",
+      "title": "Catching the Football",
+      "description": "Soft hands, proper framing, and the drills that turn drops into routine catches.",
+      "lessons": [
+        {
+          "id": "catching-fundamentals",
+          "title": "Catching Fundamentals",
+          "description": "Hands out front, thumbs and pinkies — the frame that makes every catch routine.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To CATCH A FOOTBALL",
+              "url": "https://www.youtube.com/watch?v=jmyHk9nQfMQ",
+              "channel": "First Down Training",
+              "duration": "9 min",
+              "youtube_id": "jmyHk9nQfMQ",
+              "note": "The definitive beginner catching lesson: hands out in front, thumbs together for balls above the waist, pinkies together below, and eyes on the point of the ball all the way in. The single biggest beginner mistake — watching the ball with your body, not your hands — is fixed by the frame. Practice against a wall until the frame feels automatic."
+            }
+          ]
+        },
+        {
+          "id": "hands-catching",
+          "title": "Soft Hands: Catching with Your Fingers",
+          "description": "How the NFL's all-time receptions leader catches — and why you should too.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How To Catch a Football with NFL Pro Tony Gonzalez - How To Be Awesome Ep. 5",
+              "url": "https://www.youtube.com/watch?v=jRkgGZ8-yyw",
+              "channel": "Awesomeness",
+              "duration": "5 min",
+              "youtube_id": "jRkgGZ8-yyw",
+              "note": "Hall of Fame tight end Tony Gonzalez — the NFL's all-time leader in receptions — teaches the soft-hands catch: give with the ball, never fight it, and catch with your fingers, not your palms. A pro's micro-demonstration is worth a hundred talking-heads explanations. The cue: your hands should 'cushion' the ball, not slap it."
+            }
+          ]
+        },
+        {
+          "id": "catching-drills",
+          "title": "Catching Drills That Stick",
+          "description": "The league's own progression for consistent, confident catches — from a partner or solo.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to Catch a Football | NFL FLAG Drills",
+              "url": "https://www.youtube.com/watch?v=803CND760i4",
+              "channel": "NFL FLAG",
+              "duration": "4 min",
+              "youtube_id": "803CND760i4",
+              "note": "The NFL's flag-football development channel demonstrates the catching drills every receiver runs — hand-position reps and ball-tracking work — in under four minutes. Short and directly applicable: these are the exact drills NFL receivers do in warm-ups. Do them with a partner twice a week and drops start disappearing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route-running",
+      "title": "Route Running",
+      "description": "The route tree, the breaks that create separation, and the releases that beat press coverage.",
+      "lessons": [
+        {
+          "id": "route-tree",
+          "title": "The Route Tree",
+          "description": "The nine named routes that make up every passing play — what they look like and when they're used.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "The Route Tree",
+              "url": "https://www.youtube.com/watch?v=3aZB8SkAUkE",
+              "channel": "First Down Training",
+              "duration": "14 min",
+              "youtube_id": "3aZB8SkAUkE",
+              "note": "A complete walkthrough of the route tree — slant, curl, comeback, out, dig, post, corner, fade, and go — with how each should be run and what it beats. This is the vocabulary of football offense; every concept later in this course references these names. Run each route on air until you can name-and-execute all nine without thinking."
+            }
+          ]
+        },
+        {
+          "id": "breaks",
+          "title": "Breaks: Winning at the Top of the Route",
+          "description": "The three steps that get you out of your break — where most receivers lose the battle.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Get Out Of Your Breaks In 3 STEPS",
+              "url": "https://www.youtube.com/watch?v=P2oMKAgBdnI",
+              "channel": "First Down Training",
+              "duration": "8 min",
+              "youtube_id": "P2oMKAgBdnI",
+              "note": "The break is where separation is won or lost, and this breaks it into three repeatable steps: plant, turn, and drive out of the cut. The common beginner flaw — rounding the break like a 'U' instead of cutting like a 'V' — is diagnosed clearly. Practice the plant-and-cut footwork on air before adding the ball."
+            }
+          ]
+        },
+        {
+          "id": "releases-press",
+          "title": "Releases: Beating Press Coverage",
+          "description": "When a cornerback lines up on your face, the release decides the play — here's how to win it.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "HOW TO BEAT PRESS COVERAGE AS A WIDE RECEIVER | WR FILM STUDY",
+              "url": "https://www.youtube.com/watch?v=LHNGUxGkukI",
+              "channel": "Scotty Sportperformance",
+              "duration": "11 min",
+              "youtube_id": "LHNGUxGkukI",
+              "note": "Film-study breakdown of how receivers beat the jam: attack the defender's hands, win with your feet, and dictate which side you release to. The core idea — you choose the release point, not the corner — changes how you think about the first two steps of every route. Watch it, then practice releases against a friend holding a shield or pad."
+            }
+          ]
+        },
+        {
+          "id": "separation",
+          "title": "Creating Separation: Drills from a Super Bowl MVP",
+          "description": "The release, route-running, and separation drills of one of the NFL's most precise route runners.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Cooper Kupp's WR Drills to Improve Route Running, Release & Creating Separation",
+              "url": "https://www.youtube.com/watch?v=b8Y-BrxoGQc",
+              "channel": "Play Football",
+              "duration": "8 min",
+              "youtube_id": "b8Y-BrxoGQc",
+              "note": "Super Bowl MVP Cooper Kupp demonstrates the exact drills he runs — from his signature releases to the footwork that makes his routes look effortless. Nobody in the modern game wins with route detail like Kupp, and this is him teaching it directly. The takeaway: precision beats speed. Run the drills slow and exact first."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "running-back",
+      "title": "Running Back Play",
+      "description": "Ball security, agility, and footwork — the unglamorous fundamentals that make a running back dangerous.",
+      "lessons": [
+        {
+          "id": "rb-agility-ball-security",
+          "title": "Agility & Ball Security",
+          "description": "Carry the ball high and tight, and make defenders miss — drills from one of the best backs in the game.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "RB Drills with Saquon Barkley to Improve Agility & Ball Security!",
+              "url": "https://www.youtube.com/watch?v=NwriG8DTzlo",
+              "channel": "Play Football",
+              "duration": "7 min",
+              "youtube_id": "NwriG8DTzlo",
+              "note": "Saquon Barkley demonstrates the agility and ball-security drills he does every week — carrying the ball high and tight, and making cuts that freeze defenders. The rule to internalize: five points of pressure on the ball, and it's never carried below the chest. Do the cone drills without a ball first, then add the carry."
+            }
+          ]
+        },
+        {
+          "id": "rb-footwork",
+          "title": "Quickness & Footwork",
+          "description": "The fast-feet drills that let a running back plant, cut, and explode through the hole.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "RB Drills w/ Christian McCaffrey to Improve Quickness and Footwork!",
+              "url": "https://www.youtube.com/watch?v=g9V6Rf6xPNg",
+              "channel": "Play Football",
+              "duration": "8 min",
+              "youtube_id": "g9V6Rf6xPNg",
+              "note": "Christian McCaffrey walks through his quickness and footwork circuit — ladder work, jump cuts, and the short-area burst that makes him impossible to tackle. The cue that matters: your feet set up your moves, so drills that shorten your steps make everything else faster. Run this circuit 2–3 times a week."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stance-line-play",
+      "title": "Stance & Offensive Line Play",
+      "description": "The stance everything starts from, the blocking techniques that protect the quarterback and open running lanes, and how the defensive line attacks back.",
+      "lessons": [
+        {
+          "id": "three-point-stance",
+          "title": "The Three-Point Stance",
+          "description": "Feet, hips, and the down hand — the five-step formula for a stance that fires off the ball.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Football Coaching Tools: Teaching the Three-Point Stance",
+              "url": "https://www.youtube.com/watch?v=AqLDSq_JR-Q",
+              "channel": "DICK'S",
+              "duration": "4 min",
+              "youtube_id": "AqLDSq_JR-Q",
+              "note": "The five-step teaching formula — feet, slide, squeeze, sink, down — that youth and high school coaches use to teach the three-point stance. Short, precise, and correct: your back flat, hips loaded, weight on the balls of your feet. Get the stance right before anything else; every block and rush starts from it."
+            }
+          ]
+        },
+        {
+          "id": "run-pass-blocking",
+          "title": "Run & Pass Blocking Fundamentals",
+          "description": "Two NFL legends — a Hall of Fame tackle and an All-Pro center — teach the techniques of the offensive line.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "O-Line Tips: Proper Technique for Run & Pass Blocking",
+              "url": "https://www.youtube.com/watch?v=hHyjR__k3XA",
+              "channel": "Play Football",
+              "duration": "9 min",
+              "youtube_id": "hHyjR__k3XA",
+              "note": "Orlando Pace (Hall of Fame tackle) and LeCharles Bentley (All-Pro center) teach run and pass blocking technique — hand placement, pad level, and footwork — straight from the NFL's own training series. The two cues to remember: punch with your hands inside, and win with your feet before your hands. This is the gold standard for line play instruction."
+            }
+          ]
+        },
+        {
+          "id": "ol-drills",
+          "title": "O-Line Drills: Footwork & Pass Pro",
+          "description": "The drill circuit of a franchise left tackle — run blocking, footwork, and pass protection reps.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "O-Line Drills with Tyron Smith to Improve Run Blocking, Footwork & Pass Pro!",
+              "url": "https://www.youtube.com/watch?v=0NW_9B1axjc",
+              "channel": "Play Football",
+              "duration": "9 min",
+              "youtube_id": "0NW_9B1axjc",
+              "note": "Tyron Smith, a decade-plus NFL starter at left tackle, demonstrates the drills he uses to keep his feet live and his pass set consistent. The pass-pro kick step — quick, balanced, never crossing your feet — is the one skill to take away. Do the kick-slide drill on air until it feels like walking."
+            }
+          ]
+        },
+        {
+          "id": "dl-stance-getoff",
+          "title": "Defensive Line Stance & Get-Off",
+          "description": "The defensive version of the stance — and the first step that decides whether you beat the block.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "🏈 How To: 3 POINT STANCE | Master Your Stance Fast! | DEFENSIVE LINE TECHNIQUES & FUNDAMENTALS",
+              "url": "https://www.youtube.com/watch?v=ZwMQEpDdCdQ",
+              "channel": "Five Star Linemen Academy",
+              "duration": "8 min",
+              "youtube_id": "ZwMQEpDdCdQ",
+              "note": "The defensive line's version of the three-point stance, taught by a DL-specific academy: weight on the down hand and the balls of your feet, and a first step that explodes through the offensive lineman's outside ear. The difference from the offensive stance — you're built to go forward and sideways, never backward. Drill the get-off until the ball-snap sound is the only trigger you need."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tackling-pass-rush",
+      "title": "Tackling & Pass Rush",
+      "description": "The safe, proven tackling system, how to finish in the open field, and the rush moves that get to the quarterback.",
+      "lessons": [
+        {
+          "id": "tackling-system",
+          "title": "The Tackling System",
+          "description": "The USA Football shoulder-tackling system — the NFL-endorsed way to tackle safely and effectively.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Shoulder Tackling System | USA Football",
+              "url": "https://www.youtube.com/watch?v=7NokhDeqYNE",
+              "channel": "USA Football",
+              "duration": "5 min",
+              "youtube_id": "7NokhDeqYNE",
+              "note": "The official USA Football shoulder-tackling system — the same curriculum the NFL and college programs use — covering head-across-the-bow, the strike zone, and why your head must never lead. This is the most important safety video in the course: the 'head out of the tackle' rule is non-negotiable. Practice the form on a bag before any live tackling."
+            }
+          ]
+        },
+        {
+          "id": "open-field-tackling",
+          "title": "Open-Field Tackling",
+          "description": "Angles, pursuit, and the finish — how to bring down a runner in space without getting juked.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Open Field TACKLING Masterclass in 7 Minutes",
+              "url": "https://www.youtube.com/watch?v=4_ntztxaqwU",
+              "channel": "Pick 6 Athletics",
+              "duration": "7 min",
+              "youtube_id": "4_ntztxaqwU",
+              "note": "Seven minutes on the hardest tackle in football: taking a runner one-on-one in the open field. The key concepts — take the angle that cuts off the sideline, break down, and tackle through the runner's near hip — are exactly what separates safeties who stop people from safeties who get juked. Do the angle-pursuit walkthroughs before adding contact."
+            }
+          ]
+        },
+        {
+          "id": "pass-rush",
+          "title": "Pass Rush: Winning the Edge",
+          "description": "The stance, first step, and the core rush moves — the fundamentals every defensive lineman needs.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "Pass Rush Basics All DL NEED - Pass Rush Bible Part 1",
+              "url": "https://www.youtube.com/watch?v=VHdO--A0p4w",
+              "channel": "Isaac Hadac",
+              "duration": "13 min",
+              "youtube_id": "VHdO--A0p4w",
+              "note": "A systematic pass-rush foundation: stance, alignment, get-off, and the three basic rush moves every lineman must have. The core idea — a rush move is only as good as your first step — is why the get-off is drilled first. Pick one move and master it before adding variety."
+            },
+            {
+              "title": "THE BULL RUSH | Pass Rush Moves | Defensive Line Drills | American Football Tutorial",
+              "url": "https://www.youtube.com/watch?v=17sHk6w_sB0",
+              "channel": "Five Star Linemen Academy",
+              "duration": "6 min",
+              "youtube_id": "17sHk6w_sB0",
+              "note": "The bull rush, taught move-by-move: low pad level, hands inside, and driving the offensive lineman back into the pocket. This is the move to learn first because it doesn't require elite speed — it requires leverage and relentlessness. The cue: win the hand battle, then drive the feet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "coverage",
+      "title": "Coverage",
+      "description": "Backpedal and ball skills, man and zone coverage, and how to press at the line — the defensive back's toolbox.",
+      "lessons": [
+        {
+          "id": "backpedal-coverage",
+          "title": "Backpedal & Coverage Footwork",
+          "description": "The stance and backpedal that let a defensive back run with any receiver — drills from an NFL safety.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Defensive Back Drills w/ Taylor Rapp to Improve Back Pedaling, Coverage & Technique!",
+              "url": "https://www.youtube.com/watch?v=YI7b26LyPqQ",
+              "channel": "Play Football",
+              "duration": "8 min",
+              "youtube_id": "YI7b26LyPqQ",
+              "note": "NFL safety Taylor Rapp demonstrates the backpedal and coverage drills every defensive back runs: a smooth, low backpedal, a quick transition to run, and the eyes-on-the-receiver discipline that keeps you in phase. The two rules — stay low in the pedal and flip your hips when the receiver breaks — are the whole position. Drill the pedal until it's automatic."
+            }
+          ]
+        },
+        {
+          "id": "zone-coverage",
+          "title": "Zone Coverage: Cover 1, 2, 3 & 4",
+          "description": "The four zone coverages that define modern defense — what each protects and where the seams are.",
+          "duration": "36 min",
+          "videos": [
+            {
+              "title": "Defensive Coverages Explained: Cover 1, 2, 3, and 4 | Understanding Football with Joel Klatt",
+              "url": "https://www.youtube.com/watch?v=ywFXMI1X-Ys",
+              "channel": "The Joel Klatt Show",
+              "duration": "30 min",
+              "youtube_id": "ywFXMI1X-Ys",
+              "note": "FOX's lead college football analyst — a former college QB — breaks down Cover 1, 2, 3, and 4 with diagrams and game film. The number in the coverage name tells you how many defenders guard the deep zones, and that one insight organizes everything else. This is the definitive coverage primer; watch it before you play a down of defense."
+            },
+            {
+              "title": "Gruden Explains Cover 3 Defense | Gruden's Glossary",
+              "url": "https://www.youtube.com/watch?v=aQZ4FqJ1c8g",
+              "channel": "Jon Gruden",
+              "duration": "6 min",
+              "youtube_id": "aQZ4FqJ1c8g",
+              "note": "Super Bowl-winning coach Jon Gruden draws up Cover 3 on the board — the three deep thirds, the underneath zones, and how offenses attack it. After Klatt's overview, this is the deep-dive on football's most common zone. The takeaway: in Cover 3, the deep middle is the crown jewel and the flats are the bait."
+            }
+          ]
+        },
+        {
+          "id": "man-coverage",
+          "title": "Man Coverage: Sticking to Your Man",
+          "description": "How to play man-to-man — the stance, the pedal, and the transition that keeps receivers covered.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Coach Man Coverage (CB Coaching Guide)",
+              "url": "https://www.youtube.com/watch?v=3m_qWSa1MyQ",
+              "channel": "vIQtory Sports",
+              "duration": "10 min",
+              "youtube_id": "3m_qWSa1MyQ",
+              "note": "A coach's guide to man coverage that's perfect for a player too: off-man stance, pedal mechanics, and the all-important transition when the receiver breaks. The mental model — in man coverage you mirror the receiver's every move, so your eyes stay on his hips, never his head — is the difference between covering and chasing."
+            }
+          ]
+        },
+        {
+          "id": "press-coverage",
+          "title": "Press Coverage: Winning at the Line",
+          "description": "Jamming the receiver at the snap and staying in his pocket — the aggressive side of coverage.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Football 🏈 Best Press Man Coverage Tips",
+              "url": "https://www.youtube.com/watch?v=RJJRyljKHcM",
+              "channel": "Team Eyeland",
+              "duration": "6 min",
+              "youtube_id": "RJJRyljKHcM",
+              "note": "A DB-specific breakdown of press-man technique: the jam at the line, re-routing the receiver, and the footwork that keeps you attached through the stem. The cue to remember — your jam is a punch with your hands, not a grab, and it's meant to disrupt timing, not to hold. Pair it with the receiver-side press video from the route-running module and you'll understand both sides of the battle."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "run-pass-concepts",
+      "title": "Run & Pass Concepts",
+      "description": "How offenses actually move the ball: zone and gap schemes, the passing concepts every team runs, and how quarterbacks read defenses.",
+      "lessons": [
+        {
+          "id": "run-blocking-schemes",
+          "title": "Run Blocking Schemes: Zone vs. Gap",
+          "description": "A three-time national champion coach explains the two families of run plays and how the line blocks each.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Breaking Down Run Blocking Schemes | Urban Analysis",
+              "url": "https://www.youtube.com/watch?v=oNIvclV57A0",
+              "channel": "Big Ten Network",
+              "duration": "7 min",
+              "youtube_id": "oNIvclV57A0",
+              "note": "Urban Meyer — three national titles as a head coach — breaks down the two styles of run blocking: zone (block an area, let the back pick the lane) and gap (everyone blocks a specific defender). This is the single best two-minute mental model for why running plays look different. Knowing which scheme a team runs tells you where the cut will be."
+            }
+          ]
+        },
+        {
+          "id": "inside-zone",
+          "title": "Inside Zone: The Universal Run Play",
+          "description": "The most-run play in football, explained — the blocking rules, the aiming points, and the back's read.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How To Run Inside Zone In American Football",
+              "url": "https://www.youtube.com/watch?v=pN4wQx1nr6I",
+              "channel": "American Football Academy",
+              "duration": "9 min",
+              "youtube_id": "pN4wQx1nr6I",
+              "note": "Inside zone is the foundation of almost every modern offense, and this video covers the full play: the line's zone-blocking rules, the back's aiming point, and how the cut is chosen. The core insight — the line blocks area, and the back reads the defense to find the lane — is why zone is so hard to stop. Watch it after the Meyer video and the two halves click together."
+            }
+          ]
+        },
+        {
+          "id": "pass-concepts",
+          "title": "Pass Concepts: The Building Blocks of the Air Raid",
+          "description": "The core passing concepts — mesh, four verticals, levels — that appear in every offense, at every level.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Air Raid Concepts You Can Use in Any Offensive System",
+              "url": "https://www.youtube.com/watch?v=JupzqYMKu0k",
+              "channel": "Coach Mitch Johnson",
+              "duration": "15 min",
+              "youtube_id": "JupzqYMKu0k",
+              "note": "A passing-game coach walks through the core concepts — mesh, four verticals, and the quick-game slants and hitches — with whiteboard and film. These aren't Air Raid gimmicks; they're the DNA of nearly every passing offense from high school to the NFL. The pattern to notice: every concept pairs two receivers to beat a zone or picks a matchup to beat man."
+            }
+          ]
+        },
+        {
+          "id": "reading-defenses",
+          "title": "Reading Defenses Like a Quarterback",
+          "description": "The pre-snap tells — safety alignment, box count, coverage cues — that reveal what the defense is doing.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Read Defenses Like A COLLEGE QB",
+              "url": "https://www.youtube.com/watch?v=MRe2Op-FZ3E",
+              "channel": "First Down Training",
+              "duration": "10 min",
+              "youtube_id": "MRe2Op-FZ3E",
+              "note": "How to identify coverage before the snap: count the safeties, read the corners' alignment, and spot man vs. zone tells. Even if you never play quarterback, this video changes how you watch football — every play becomes a puzzle you're solving. The habit to build: before every snap, answer 'how many safeties deep?' out loud."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "special-teams",
+      "title": "Special Teams",
+      "description": "Kicking, punting, and returns — the third of the game that decides field position and close games.",
+      "lessons": [
+        {
+          "id": "kicking-101",
+          "title": "Kicking 101: Kickoff, Field Goal & Punt",
+          "description": "The complete guide to the kicking game — what each kick is for, and the rules that govern it.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Kickoff, Field Goal, & Punt: The Complete Guide to NFL Kicking",
+              "url": "https://www.youtube.com/watch?v=BnKSpsk-cAY",
+              "channel": "NFL",
+              "duration": "6 min",
+              "youtube_id": "BnKSpsk-cAY",
+              "note": "The league's own explainer of all three kicks — kickoff, field goal, and punt — with the situations, rules, and strategy behind each. The big idea: special teams is a field-position game, and every kick is a bet about where the ball should be. Watch this before the technique videos so the 'why' of each kick is already in place."
+            }
+          ]
+        },
+        {
+          "id": "field-goal",
+          "title": "The Science of a Field Goal",
+          "description": "How an NFL kicker, punter, and long snapper turn a snap into three points — measured and explained.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "NFL Kicker Breaks Down The Science of a Field Goal",
+              "url": "https://www.youtube.com/watch?v=CVWKdqbNUqc",
+              "channel": "Philadelphia Eagles",
+              "duration": "8 min",
+              "youtube_id": "CVWKdqbNUqc",
+              "note": "Eagles kicker Jake Elliott, punter Braden Mann, and long snapper Rick Lovato break down the field goal from snap to kick — with the science (launch angle, spin, hang time) and the timing of the operation. The surprising lesson: the holder, snapper, and kicker must complete the whole play in about 1.3 seconds, so the rhythm matters as much as the leg."
+            }
+          ]
+        },
+        {
+          "id": "punting",
+          "title": "Punting: The Drop & the Kick",
+          "description": "The punting mechanics that produce distance and hang time — the drop is where it all starts.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Football Punting Made Simple!",
+              "url": "https://www.youtube.com/watch?v=6VuwxijKof0",
+              "channel": "My Football Mentor",
+              "duration": "10 min",
+              "youtube_id": "6VuwxijKof0",
+              "note": "Legendary kicking coach John Matich simplifies punting into its essentials — the drop, the step sequence, and the contact point — the same fundamentals he's taught to NFL punters. Punting feels awkward until it's broken into parts, and this does exactly that. Practice the drop alone first; a bad drop ruins every punt."
+            },
+            {
+              "title": "The Drop - How to Punt a Football Series by IMG Academy Football (2 of 5)",
+              "url": "https://www.youtube.com/watch?v=vuVkrSC69V0",
+              "channel": "IMG Academy",
+              "duration": "3 min",
+              "youtube_id": "vuVkrSC69V0",
+              "note": "IMG Academy's focused breakdown of the punt drop — the single most important and most-ignored part of punting. A 3-minute deep-dive on one skill beats a rambling general video: the ball should drop flat, laces up, into the kicking zone. Drill the drop until you can do it with your eyes closed, then put the foot to it."
+            }
+          ]
+        },
+        {
+          "id": "kickoff-return",
+          "title": "Kickoff Return: Punch & Drive",
+          "description": "The blocking technique that springs a return — every returner's wall is built by the first contact.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Special Teams: Punch & Drive for Kick Off Return",
+              "url": "https://www.youtube.com/watch?v=QEMjGu8Yp9U",
+              "channel": "Football Tutorials",
+              "duration": "3 min",
+              "youtube_id": "QEMjGu8Yp9U",
+              "note": "A tight, drill-based look at the punch-and-drive block that opens return lanes — hands inside, feet driving, and the shoulder-to-hip contact that turns a defender. Returns are won by five players blocking one guy correctly, not by one hero running. Three minutes, one skill, exactly what a beginner needs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "speed-conditioning",
+      "title": "Speed, Agility & Conditioning",
+      "description": "The athletic engine under every football skill — speed work, agility circuits, and the fast-feet drills that translate to the field.",
+      "lessons": [
+        {
+          "id": "speed-agility-session",
+          "title": "The Full Speed & Agility Session",
+          "description": "A complete training session, run the way an NFL cornerback trains — follow along and build your engine.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Speed and Agility Drills for Football | Full NFL Athlete Training Session",
+              "url": "https://www.youtube.com/watch?v=gc-Zrp6SyNc",
+              "channel": "The Movement System",
+              "duration": "12 min",
+              "youtube_id": "gc-Zrp6SyNc",
+              "note": "A complete speed and agility session filmed with NFL cornerback Rock Ya-Sin — acceleration drills, change-of-direction work, and the short-burst training football actually rewards. Football speed is stop-and-start speed, so the drills are all about first steps and cuts, not long runs. Run this twice a week and your first step on the field gets visibly quicker."
+            }
+          ]
+        },
+        {
+          "id": "fast-feet",
+          "title": "Fast Feet & Change of Direction",
+          "description": "The footwork circuit that builds quick feet and sharp cuts — the base for every skill position.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Fast Feet & Agility Training | How To Improve Your Speed For Football",
+              "url": "https://www.youtube.com/watch?v=rSlJU8cO9js",
+              "channel": "7mlc",
+              "duration": "12 min",
+              "youtube_id": "rSlJU8cO9js",
+              "note": "A follow-along fast-feet and change-of-direction session — ladder work, cone cuts, and the short-area burst that separates players at every position. The principle: quick feet are trained, not born, and ten minutes a day compounds fast. Do this as a warm-up before skill work and your routes and drops will thank you."
+            }
+          ]
+        },
+        {
+          "id": "agility-drills",
+          "title": "Agility Drills from the NFL",
+          "description": "The league's own agility circuit — simple drills, correct form, immediately useful.",
+          "duration": "3 min",
+          "videos": [
+            {
+              "title": "Agility Drills | NFL Flag Football Drills",
+              "url": "https://www.youtube.com/watch?v=yAbzl95xOIk",
+              "channel": "New Orleans Saints",
+              "duration": "3 min",
+              "youtube_id": "yAbzl95xOIk",
+              "note": "The New Orleans Saints' youth-development coaches demonstrate the basic agility ladder and cone drills every young player should own — in three minutes, with correct form. It's the perfect starter circuit if you're new to agility work. Run each drill slow and correct before adding speed; form first, always."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

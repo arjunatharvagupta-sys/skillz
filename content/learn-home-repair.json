@@ -1,0 +1,770 @@
+{
+  "id": "learn-home-repair",
+  "title": "Learn Home Repair",
+  "tagline": "The single best YouTube video for every home repair skill, sequenced into a curriculum that follows how a house actually breaks.",
+  "description": "Home repair is a set of small, learnable skills — and each one has a right way to do it. This is a complete beginner-to-intermediate course built the Skillz way: for every topic — safety, tools, measuring, patching walls, painting, caulking, drywall, plumbing, electrical, doors, windows, and seasonal maintenance — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum that follows how a house actually breaks, from the hole in the wall you've been staring at to the furnace filter you've been ignoring. Each video comes with a note on what to focus on and why it's the one: This Old House's working pros (Tom Silva, Richard Trethewey, Heath Eastman, Mauro Henrique) for the big repairs, drywall specialist Vancouver Carpenter for anything involving mud, professional painter Jeff Patterson at Home RenoVision for paint, licensed electrician Scott at Everyday Home Repairs for outlets and panels, a professional door installer for sticking doors, and a working plumber for leaks — never the most popular video, always the best one. You'll need a basic toolkit (covered in Module 1) and the willingness to actually fix something — watching is only the first step. The course ends with a final project: fix one real thing in your home, start to finish.",
+  "category": "home repair",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["home repair", "DIY", "handyman", "tools", "measuring", "painting", "drywall", "caulking", "plumbing", "electrical", "doors", "windows", "maintenance", "beginner"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started — Safety, Tools & the Basics",
+      "description": "The foundation: the safety rules that keep you alive, the ten tools that cover 90% of repairs, the right fastener for the job, and how to measure like you mean it.",
+      "lessons": [
+        {
+          "id": "safety-first",
+          "title": "Safety First: The Rules That Keep You Safe",
+          "description": "Two videos covering the two biggest DIY dangers — falls from ladders and misuse of power tools — plus the mindset that keeps you out of the emergency room.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "How to Use Ladders Safely | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=Ap243_DAijs",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "Ap243_DAijs",
+              "note": "Falls from ladders are the #1 cause of DIY injuries and deaths — more than power tools, more than electricity. This This Old House segment covers the rules that prevent almost every ladder accident: the 4-to-1 setup ratio, three points of contact, never standing on the top rungs, and keeping your hips between the rails. Watch it before you change your first light bulb — ladders are involved in far more repairs than you think."
+            },
+            {
+              "title": "10 Worst POWER TOOL Mistakes! (And How to AVOID THEM!)",
+              "url": "https://www.youtube.com/watch?v=C4OeG61FZBw",
+              "channel": "The Honest Carpenter",
+              "duration": "15 min",
+              "youtube_id": "C4OeG61FZBw",
+              "note": "Chad from The Honest Carpenter is a working carpenter, and this video walks through the ten power-tool mistakes that actually send people to the hospital — removing guards, loose clothing, wrong bits, rushing cuts. The two rules that matter most: eye protection is non-negotiable, and unplug the tool before you adjust or change anything. This sets the safety mindset for the entire course — watch it before you buy your first drill."
+            }
+          ]
+        },
+        {
+          "id": "essential-toolkit",
+          "title": "The Essential Toolkit: What to Buy First",
+          "description": "The starter toolkit from the people who fix houses for a living — without buying a shed full of tools you'll never use.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Tool Recommendations for New Homeowners | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=J49ZWFecVyU",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "J49ZWFecVyU",
+              "note": "This Old House's three working experts — general contractor Tom Silva, plumbing and heating expert Richard Trethewey, and landscape pro Jenn Nawada — each recommend the starter tools for a new homeowner. Take notes and build your kit in this order: hammer, tape measure, level, screwdrivers, adjustable wrench, drill/driver, utility knife, pliers. Skip the 200-piece 'everything' kits — buy the handful of tools these pros name, and add tools as repairs require them."
+            }
+          ]
+        },
+        {
+          "id": "fasteners",
+          "title": "Fasteners: Screws, Nails & the Right One for the Job",
+          "description": "Most home repair failures are fastener failures — the right screw or anchor turns a fix into a permanent fix.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How to Decode Screws | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=uq1L-bsRlwk",
+              "channel": "This Old House",
+              "duration": "7 min",
+              "youtube_id": "uq1L-bsRlwk",
+              "note": "Tom Silva decodes the screw aisle so you never guess again: drywall screws vs. wood screws vs. deck screws, what the numbers and head types mean, and which screw is right for which job. The rule that saves the most ruined projects: never use drywall screws to hold anything structural, and match the screw to the material. The wall-anchor side of fastening gets its own lesson in Module 9 — the two together cover every 'how do I attach this?' question you'll ever have."
+            }
+          ]
+        },
+        {
+          "id": "measuring-marking",
+          "title": "Measuring & Marking",
+          "description": "Measure twice, cut once only works if you can actually read the tape. The definitive tape measure lesson.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Learn How to Read Your Tape Measure!",
+              "url": "https://www.youtube.com/watch?v=j4GoNhTQJhs",
+              "channel": "Cabinet Talk",
+              "duration": "13 min",
+              "youtube_id": "j4GoNhTQJhs",
+              "note": "Cabinet Talk is a cabinetmaker's channel, and this is the clearest tape measure lesson on YouTube — every mark down to 1/16\", the hook styles, the 'black diamonds' for engineered lumber, the parallax error, and measuring between two surfaces. Pause and practice on a real tape before moving on — every cut in this course starts with a measurement. The same lesson carries to levels and squares: buy a good one, trust it, and never guess."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wall-repair",
+      "title": "Patching & Repairing Walls",
+      "description": "Holes happen. From nail holes to water damage, here's how to make a wall look like nothing ever happened — the skills behind 90% of painting prep.",
+      "lessons": [
+        {
+          "id": "small-holes",
+          "title": "Patching Small Holes & Dents",
+          "description": "Nail holes, screw holes, and dents — the five-minute fixes that stop your walls from looking like a rental.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Fix a Small Hole in the Wall - The Easy Way to Patch Drywall",
+              "url": "https://www.youtube.com/watch?v=uPm5sIMvlas",
+              "channel": "Home Repair Tutor",
+              "duration": "8 min",
+              "youtube_id": "uPm5sIMvlas",
+              "note": "Home Repair Tutor (Jeff Patterson, a professional drywall finisher) shows the right way to spackle small holes: sand the edges first, overfill slightly, let it dry, then sand flush with a sanding sponge. The detail that separates a pro patch from a visible one: don't wipe the spackle flush while wet — it shrinks. Two thin coats beat one thick coat, and you'll want to do this to every wall before you paint — it's the secret to that smooth 'freshly painted' look."
+            }
+          ]
+        },
+        {
+          "id": "medium-holes",
+          "title": "The California Patch: Medium Holes",
+          "description": "Door-knob holes and other palm-to-fist-sized holes — the patch method that needs no backing and disappears completely.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to repair a hole in drywall (california patch)",
+              "url": "https://www.youtube.com/watch?v=17awCvAA7Q0",
+              "channel": "Vancouver Carpenter",
+              "duration": "6 min",
+              "youtube_id": "17awCvAA7Q0",
+              "note": "Vancouver Carpenter is the best drywall teacher on YouTube, and his California patch (3.1 million views) is the method pros use for holes up to about 6 inches: cut a patch bigger than the hole, trim the paper back, and the paper itself becomes the backing. The keys to watch: making the patch slightly larger than the hole, feathering the mud far beyond the hole, and the two- or three-coat sanding rhythm. This is the single most useful drywall skill for a homeowner."
+            }
+          ]
+        },
+        {
+          "id": "water-damage",
+          "title": "Repairing Water-Damaged Drywall & Ceilings",
+          "description": "Stains, bubbles, and sagging from a past leak — how to cut out the damage and rebuild the ceiling so the stain never comes back.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "How To Repair WATER DAMAGED DRYWALL CEILING- Step by Step",
+              "url": "https://www.youtube.com/watch?v=6fCW69gXqfg",
+              "channel": "Paul Peck DrywallTube",
+              "duration": "26 min",
+              "youtube_id": "6fCW69gXqfg",
+              "note": "Paul Peck is a career drywall professional, and this is the complete water-damage repair: finding and stopping the leak first (non-negotiable), cutting out the damaged section back to the joists, installing new drywall, taping and mudding, matching the ceiling texture, and priming with a stain-blocking primer so the stain doesn't bleed through paint. Watch in two chunks. The lesson that matters most: fix the leak before the ceiling — a repaired ceiling under an active leak is just practice."
+            }
+          ]
+        },
+        {
+          "id": "wall-texture",
+          "title": "Matching Wall Texture",
+          "description": "The step everyone skips after patching — and why the patch stands out like a sore thumb. Match the texture and the repair disappears.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Simple Method to Match Knockdown Texture",
+              "url": "https://www.youtube.com/watch?v=U2aqBJgkyv8",
+              "channel": "Vancouver Carpenter",
+              "duration": "10 min",
+              "youtube_id": "U2aqBJgkyv8",
+              "note": "Vancouver Carpenter demonstrates how to blend a repair into a textured wall — the knockdown technique that makes a patch invisible. The principle transfers to orange peel and other textures: get the mud smooth first, then build texture back in thin layers, matching the spray pattern and depth of the original, and don't paint until it matches. Practice on a scrap board before you touch the wall — texture matching is 90% feel, and you want the feel on the scrap, not the wall."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "painting",
+      "title": "Painting",
+      "description": "The highest-value skill in the course: prep, cut in, roll, and finish — so the room looks like a pro did it, not like you did it.",
+      "lessons": [
+        {
+          "id": "prep",
+          "title": "Prepping a Room to Paint",
+          "description": "90% of a great paint job happens before the paint opens — the prep sequence that determines the finish.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Prep a Room For Paint (DIY For Beginners)",
+              "url": "https://www.youtube.com/watch?v=msoKy5-M2X4",
+              "channel": "Home RenoVision DIY",
+              "duration": "13 min",
+              "youtube_id": "msoKy5-M2X4",
+              "note": "Jeff Patterson is a professional painter who runs one of the most respected renovation channels on YouTube, and his prep video is the complete sequence: clear the room, wash the walls, patch holes (Module 2), sand, caulk the trim gaps (Module 4), prime where needed, and protect the floors. The lesson beginners hate but pros insist on: sanding between steps is what separates a 'painted' room from a 'professionally painted' room."
+            }
+          ]
+        },
+        {
+          "id": "painting-technique",
+          "title": "Cutting In & Rolling: The Technique",
+          "description": "The brushwork and rolling technique that turns a weekend chore into a pro finish — no tape required.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "How To Paint A Room | DIY For Beginners",
+              "url": "https://www.youtube.com/watch?v=bLbUIevOxzY",
+              "channel": "Home RenoVision DIY",
+              "duration": "25 min",
+              "youtube_id": "bLbUIevOxzY",
+              "note": "Jeff's 9.9-million-view complete room painting tutorial — the most-watched painting lesson on YouTube for a reason. Watch for the two techniques that decide the finish: cutting in with a loaded brush and a steady hand (he shows why tape is optional if you do this right), and rolling with a wet roller and overlapping W-patterns so you never get roller marks. This is the reference video for every painting project you'll ever do."
+            }
+          ]
+        },
+        {
+          "id": "trim-doors",
+          "title": "Painting Trim & Doors",
+          "description": "Baseboards, door frames, and doors are where amateur paint jobs show — the sequence that makes them look factory-finished.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "How To Paint Doors and Trim | DIY",
+              "url": "https://www.youtube.com/watch?v=diBvKzJHjM0",
+              "channel": "Home RenoVision DIY",
+              "duration": "26 min",
+              "youtube_id": "diBvKzJHjM0",
+              "note": "The companion to the room-painting lesson: how to paint trim and doors so the finish matches the walls. The key lessons — remove hardware or tape it precisely, sand and spot-prime first, use a small roller for flat surfaces and a brush for profiles, and paint doors in sections (panels first, then rails, then stiles) so you never leave brush marks in wet paint. Watch the 'how to avoid brush marks' section twice — that's the difference between trim that looks painted and trim that looks factory."
+            }
+          ]
+        },
+        {
+          "id": "choosing-paint",
+          "title": "Choosing Paint: Sheen, Finish & the Right Product",
+          "description": "Flat, eggshell, satin, semi-gloss — the sheen ladder, and why matching sheen to surface decides durability and look.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Simple Guide to Interior Paint Finishes | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=zhgAhkSKNyQ",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "zhgAhkSKNyQ",
+              "note": "Mauro Henrique, This Old House's painting expert, explains the sheen ladder in five minutes: flat hides imperfections but doesn't wash, eggshell is the wall default, satin for high-traffic areas, semi-gloss for trim and bathrooms. The rule to remember: sheen is a durability-and-cleanability tradeoff, and mixing finishes in one room is a feature — walls flat or eggshell, trim glossier — not a mistake. You'll use this knowledge every time you walk into a paint store."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caulking",
+      "title": "Caulking & Air Sealing",
+      "description": "The cheapest fix in home repair: a tube of caulk stops drafts, water damage, and the ugly gaps that make paint jobs look unfinished.",
+      "lessons": [
+        {
+          "id": "caulking-technique",
+          "title": "Caulking: The Technique",
+          "description": "Cut the tip, load the gun, pull a bead — the method that makes caulk joints look like a machine did them.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Caulk Around a Bathtub | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=AcgErpZ_D0c",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "AcgErpZ_D0c",
+              "note": "Tom Silva demonstrates the complete caulking technique on the hardest caulk job in the house — a bathtub. Watch for the three details that make or break every caulk joint: cut the tube tip at an angle to match the gap size, apply steady even pressure while pushing (not pulling) the gun, and tool the bead with a wet finger or tool for a smooth, concave finish. Bathtub or baseboard, the technique is identical — master it here and you've mastered it everywhere."
+            }
+          ]
+        },
+        {
+          "id": "choosing-caulk",
+          "title": "Choosing the Right Caulk",
+          "description": "Silicone, acrylic latex, paintable, mold-resistant — why there are a dozen caulks, and which one each job wants.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Picking the Best Caulk for the Job | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=t8gvv5xtZkc",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "t8gvv5xtZkc",
+              "note": "Tom Silva walks the caulk aisle and explains when each type wins: 100% silicone for wet areas you'll never paint (showers, windows), paintable acrylic latex for trim and drywall gaps (the kind that becomes invisible after paint), and the specialty mold-resistant formulas for bathrooms. The two rules that prevent 90% of caulk failures: don't use silicone where you plan to paint, and read the label for 'paintable' before you commit."
+            }
+          ]
+        },
+        {
+          "id": "air-sealing",
+          "title": "Air Sealing: Where the Drafts Come From",
+          "description": "Find the gaps, plug the gaps — the walkthrough that stops drafts, lowers bills, and keeps pests out.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Stop Cold-Air Leaks in Winter | This Old House",
+              "url": "https://www.youtube.com/watch?v=PYOhxK0yauE",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "PYOhxK0yauE",
+              "note": "Tom Silva's classic tour of the places homes actually leak air — baseboards, windows, door frames, pipes, outlets — and how to seal each with caulk and weatherstripping. The mental model that pays off forever: your house is a box, and every gap in the box is a hole in your heating bill. Walk your own house after watching and mark every gap with a pencil — then seal them one room at a time."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drywall",
+      "title": "Drywall",
+      "description": "The full drywall arc from the specialist who teaches it best — tools, hanging, taping, and the finish that makes seams invisible.",
+      "lessons": [
+        {
+          "id": "drywall-basics",
+          "title": "Drywall Basics & Tools",
+          "description": "What drywall is, how it's put up, and the bare-minimum tool set for finishing it — before you buy anything.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Drywall Taping Beginner Tool Set",
+              "url": "https://www.youtube.com/watch?v=caJO1l0p6uw",
+              "channel": "Vancouver Carpenter",
+              "duration": "10 min",
+              "youtube_id": "caJO1l0p6uw",
+              "note": "Vancouver Carpenter lists the bare-minimum tools to tape and finish drywall — the 6\" and 10\" or 12\" knives, a mud pan, a sanding pole, and the taping accessories — plus the bonus tools worth adding. The lesson in the middle of the video is the important one: don't buy a box of drywall tools to fix one hole — you already own most of what you need for repairs, and this is the list for bigger jobs."
+            }
+          ]
+        },
+        {
+          "id": "hanging-drywall",
+          "title": "Cutting & Hanging Drywall",
+          "description": "If you're going to hang a full sheet, do it right: orientation, fasteners, and the layout that makes taping easy.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "The Basics of Hanging Drywall",
+              "url": "https://www.youtube.com/watch?v=J8goDX_oRUU",
+              "channel": "Vancouver Carpenter",
+              "duration": "16 min",
+              "youtube_id": "J8goDX_oRUU",
+              "note": "Vancouver Carpenter's complete hanging lesson: how drywall is oriented (always break the vertical joints — seams should never line up), how to cut it cleanly (score and snap), how to drive screws to the perfect depth (dimpled but not broken), and the fastener spacing that prevents pops later. The detail that saves you the most rework: cut carefully around boxes and corners, because every mistake you make here you'll pay for twice in mud."
+            }
+          ]
+        },
+        {
+          "id": "taping-mudding",
+          "title": "Taping & Mudding",
+          "description": "The day-1 skills of a drywall finisher: bed the tape, coat the seams, and build the first coat of the three-coat system.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "Taping Drywall for Beginners Day 1",
+              "url": "https://www.youtube.com/watch?v=EASP7bIkk0k",
+              "channel": "Vancouver Carpenter",
+              "duration": "23 min",
+              "youtube_id": "EASP7bIkk0k",
+              "note": "The most-watched beginner taping video on YouTube (2 million views) — Vancouver Carpenter's Day 1 of his four-day beginner series. Watch for the two fundamentals: embedding paper tape in a bed of mud (never dry), and pressing it flat with a knife so no mud stays under the tape. This is where drywall either looks easy or looks terrible later — pause, rewatch the taping sections, and take notes on his knife angles."
+            }
+          ]
+        },
+        {
+          "id": "finishing-drywall",
+          "title": "Finishing: Final Coats & the Sanding Rhythm",
+          "description": "The second and third coats, feathering edges wider each time, and the finish that disappears before your eyes.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Taping Drywall for Beginners Day 3(Final Coat)",
+              "url": "https://www.youtube.com/watch?v=UKTKP3Exhuw",
+              "channel": "Vancouver Carpenter",
+              "duration": "25 min",
+              "youtube_id": "UKTKP3Exhuw",
+              "note": "The final-coat lesson from Vancouver Carpenter's beginner series: coating wider and thinner with each pass, feathering edges so the seam blends into the wall, and the inside corners done with the corner knife. The principle to internalize: drywall finishing is about building width, not thickness — each coat extends beyond the last until the seam is invisible. His Day 4 sanding video is the natural next watch in the same series — sanding is where the finish actually happens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "plumbing",
+      "title": "Plumbing Basics",
+      "description": "The plumbing module from the most trusted plumbing teacher on television: shutoffs, toilets, drains, faucets, and leaks.",
+      "lessons": [
+        {
+          "id": "plumbing-101",
+          "title": "How Your Plumbing Works & Shutting Off Water",
+          "description": "Before you touch a pipe: the two systems in your walls, where the shutoffs are, and what to do when something bursts.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Controlling Plumbing Emergencies | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=r_MxKynpHAc",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "r_MxKynpHAc",
+              "note": "Richard Trethewey, This Old House's plumbing and heating expert for four decades, walks through the most common plumbing emergencies and the first move in all of them: shutting off the water. Learn where your main shutoff is and how it works before you need it — then find and tag the shutoffs for the toilet, sinks, and water heater. This five-minute video could save your floors. Do the homework: locate every shutoff in your home this week."
+            }
+          ]
+        },
+        {
+          "id": "running-toilet",
+          "title": "Fixing a Running Toilet",
+          "description": "The most common, most annoying, most fixable problem in the house — a running toilet wastes hundreds of gallons a day.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Repair Toilet Tank Components | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=7ePc9cz__FM",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "7ePc9cz__FM",
+              "note": "Richard Trethewey opens a toilet tank and shows every failure point: the flapper, the fill valve, the chain length, and the overflow tube — and how to repair each. The diagnosis rule that fixes 80% of running toilets in ten minutes: if water is running into the bowl, it's the flapper; if it's running into the overflow tube, it's the fill valve. Watch this once, then fix yours — it's the classic first repair for a reason."
+            }
+          ]
+        },
+        {
+          "id": "unclogging-drains",
+          "title": "Unclogging Drains, the Right Way",
+          "description": "Sinks, tubs, toilets, and the tools that clear them — without calling a plumber or pouring chemicals down the drain.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "How to Unclog Any Drain | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=LpDLynrXln8",
+              "channel": "This Old House",
+              "duration": "9 min",
+              "youtube_id": "LpDLynrXln8",
+              "note": "Richard Trethewey demonstrates the right tools for every clog: the plunger and when it works, the auger (drain snake) and how to feed it without kinking, and the tub-toilet distinction that trips everyone up. The two lessons that save the most money: start with the simplest tool and escalate only if needed, and never use chemical drain cleaners as a first move — they're dangerous to you, to the pipes, and to the plumber who eventually has to work on them."
+            }
+          ]
+        },
+        {
+          "id": "replacing-faucet",
+          "title": "Replacing a Faucet",
+          "description": "The upgrade that transforms a bathroom or kitchen — supply lines, mounting nuts, and the two wrench types that make it easy.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How to Replace a Bathroom Faucet | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=_pmPoiQNYA4",
+              "channel": "This Old House",
+              "duration": "7 min",
+              "youtube_id": "_pmPoiQNYA4",
+              "note": "Richard Trethewey replaces a bathroom faucet step by step: shutting off the supply, disconnecting the supply lines, removing the old faucet from above and below the sink, and installing the new one with the gasket and mounting hardware. The professional touches to watch: a basin wrench for the hard-to-reach nuts, plumber's tape (Teflon) on threaded connections, and testing for leaks before you put everything back. This is the plumbing job that gives you the most confidence per hour."
+            }
+          ]
+        },
+        {
+          "id": "fixing-leaks",
+          "title": "Fixing Leaks Under the Sink",
+          "description": "Drips under the sink are usually one of three things — here's how to diagnose and fix each without a plumber.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How to Fix a Sink Leak (Supply Valve, Lines, & Faucet)",
+              "url": "https://www.youtube.com/watch?v=TwjwomAkVxI",
+              "channel": "The Vintage Pipefitter",
+              "duration": "15 min",
+              "youtube_id": "TwjwomAkVxI",
+              "note": "The Vintage Pipefitter is a working plumber who teaches without the fluff, and this video covers the three classic under-sink leaks: the supply valve, the supply lines, and the faucet base. The single most useful skill he shows: how a compression fitting actually seals and why a quarter-turn of a wrench fixes so many 'mystery' drips. First rule of leak repair: shut off the water, dry everything, then find the source — the dry-paper-towel test beats guessing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrical",
+      "title": "Electrical Basics",
+      "description": "The electrical module from the two best electrical teachers on YouTube: what you can safely do, how to do it right, and when to stop and call an electrician.",
+      "lessons": [
+        {
+          "id": "electrical-safety",
+          "title": "Electrical Safety & Your Breaker Panel",
+          "description": "The panel is the brain of your house — here's what every breaker means, how to test one, and the safety rules that govern all electrical work.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Circuit Breaker and Electrical Panel Basics",
+              "url": "https://www.youtube.com/watch?v=bGZVILwbyLo",
+              "channel": "Everyday Home Repairs",
+              "duration": "17 min",
+              "youtube_id": "bGZVILwbyLo",
+              "note": "Everyday Home Repairs (Scott, a licensed electrician) explains your breaker panel end to end: what each breaker does, single-pole vs. double-pole, how to identify circuits, and how to safely work around the panel. The rule that frames all electrical work in this course: shut off the breaker, then verify the power is off with a tester before touching anything — never trust the switch, always test. This video is your map; the rest of the module is the territory."
+            }
+          ]
+        },
+        {
+          "id": "outlets-switches",
+          "title": "Replacing Outlets & Switches",
+          "description": "The most common electrical job in the house: swap a cracked outlet or worn switch safely and to code.",
+          "duration": "19 min",
+          "videos": [
+            {
+              "title": "The Ultimate Outlet Replacement Guide: 10 Mistakes Everyone Needs to Avoid",
+              "url": "https://www.youtube.com/watch?v=cZPefXgaCbY",
+              "channel": "Everyday Home Repairs",
+              "duration": "19 min",
+              "youtube_id": "cZPefXgaCbY",
+              "note": "Scott's complete outlet replacement guide, built around the ten mistakes DIYers actually make: back-stabbing vs. side-screwing, reversed hot and neutral, forgetting the ground, and more. The two details that keep you safe and legal: connect the wires under the screws in the right direction (clockwise), and always match the amperage and type of the old outlet. If you replace one outlet after this video, you'll replace every outlet in your house — which is the point."
+            }
+          ]
+        },
+        {
+          "id": "light-fixtures",
+          "title": "Installing a Light Fixture",
+          "description": "Swap that dated ceiling fixture for something you love — safely, with the wiring sequence that never sparks.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Safely Replace a Ceiling Light | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=2I8BMtTbzJ8",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "2I8BMtTbzJ8",
+              "note": "Master electrician Heath Eastman replaces a ceiling light with the full safety sequence: shut off the breaker, test the wires, match black-to-black and white-to-white, and the ground connection that's too often skipped. The detail to pause on: how to support the fixture and connect the wires in the right order so nothing is live while you're working. This is the electrical job with the most visible payoff — a new light changes a room more than a gallon of paint."
+            }
+          ]
+        },
+        {
+          "id": "gfci",
+          "title": "GFCI Protection & Knowing Your Limits",
+          "description": "The outlets that save lives in bathrooms, kitchens, and outdoors — plus the honest line between DIY and calling an electrician.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Replacing A Standard Outlet With A GFCI Outlet",
+              "url": "https://www.youtube.com/watch?v=7aHeRgpfQhE",
+              "channel": "Everyday Home Repairs",
+              "duration": "10 min",
+              "youtube_id": "7aHeRgpfQhE",
+              "note": "Scott shows how to upgrade a standard outlet to a GFCI — the type required near water that trips before a shock can hurt you. The one detail that confuses everyone: LINE vs. LOAD terminals, and why getting them backwards means the outlet works but provides no protection (there's a test procedure to verify it's actually protecting). The bigger lesson this module closes with: if the panel, the wiring, or the job feels beyond these basics — or you smell anything burning — that's the moment to call an electrician. Knowing your limits is a repair skill."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doors-windows",
+      "title": "Doors & Windows",
+      "description": "Sticking, drafty, or rattling — doors and windows are the moving parts of your house, and almost everything that goes wrong with them is fixable.",
+      "lessons": [
+        {
+          "id": "sticking-doors",
+          "title": "Fixing a Sticking Door",
+          "description": "The door that sticks every summer — planing, hinge adjustment, and the diagnosis that tells you which one you need.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to Fix a Sticking Door",
+              "url": "https://www.youtube.com/watch?v=AzRqVgkjZaY",
+              "channel": "donnydoors",
+              "duration": "8 min",
+              "youtube_id": "AzRqVgkjZaY",
+              "note": "The most-watched sticking-door fix on YouTube (3 million views), from donnydoors, a professional door installer. The method: find where the door binds, then either adjust the hinges (if it's a hinge problem) or shave the edge with a plane or sander (if it's a swelling problem) — and know the difference before you remove any wood. The rule that prevents a ruined door: take off the least material possible and test after every pass."
+            }
+          ]
+        },
+        {
+          "id": "locksets",
+          "title": "Replacing a Lockset & Deadbolt",
+          "description": "New handles and deadbolts in twenty minutes — the four-screw swap that changes the look and security of your door.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Replace a Common Door Lock | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=dY68HwCwviA",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "dY68HwCwviA",
+              "note": "This Old House shows how to swap a standard entry lockset — the whole job is removing four screws and matching the new hardware's backset to the old. The two details that matter: measure the backset (2-3/8\" vs 2-3/4\") before you buy, and make sure the latch and deadbolt don't interfere with each other inside the door edge. If your new lock says 'rekeyable,' keep the old key — you can rekey the new cylinder to match it, so one key opens everything."
+            }
+          ]
+        },
+        {
+          "id": "door-weatherstripping",
+          "title": "Weatherstripping a Drafty Door",
+          "description": "The gap under and around your front door is a hole in your heating bill — the seal that stops it.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Weatherstrip a Wood Door | This Old House",
+              "url": "https://www.youtube.com/watch?v=JjmTlWE-6h8",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "JjmTlWE-6h8",
+              "note": "Tom Silva removes and replaces the weatherstripping on an older wood door — the classic setup where the seal fails one side at a time. Watch for the two checks that diagnose any drafty door: close the door on a piece of paper (if it slides out, the seal is done), and look for daylight around the edges. The technique — installing the new stripping with the door closed and the gap set right — is the part beginners get wrong."
+            }
+          ]
+        },
+        {
+          "id": "drafty-windows",
+          "title": "Sealing Drafty Windows",
+          "description": "Windows are the biggest air-leak source in most homes — the low-cost sealing techniques that pay for themselves in one winter.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Window Air Sealing Techniques | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=heizjoK2cHA",
+              "channel": "This Old House",
+              "duration": "7 min",
+              "youtube_id": "heizjoK2cHA",
+              "note": "Ross Trethewey (energy expert) and Nathan Gilbert (master carpenter) show the cost-effective ways to seal leaky windows: the removable caulk that's paintable and easy to reverse, and the weatherstripping that seals the sash without gluing the window shut. The principle that guides everything: seal the window, but keep it operable — a window you can't open is worse than a draft. Start with the worst window in the house and feel the difference."
+            }
+          ]
+        },
+        {
+          "id": "window-repair",
+          "title": "Window Repair: Sash Cords & Balance",
+          "description": "The window that won't stay up or drops with a bang — the sash cord fix that restores a double-hung window.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How to Repair Damaged Window Sash Cords | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=no7BjntkFsk",
+              "channel": "This Old House",
+              "duration": "7 min",
+              "youtube_id": "no7BjntkFsk",
+              "note": "Tom Silva repairs the broken sash cords on a double-hung window — the classic failure in older homes where the window suddenly won't stay open. Watch how he removes the stop, releases the sash, and replaces both cords with the counterweights re-tied at the right length so the window balances. If your windows use springs or balances instead of cords, the diagnosis lesson still applies: a window that won't stay up has a balance problem, and it's almost always fixable without replacing the window."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trim-floors",
+      "title": "Trim, Floors & Hanging",
+      "description": "The finish work that makes a house feel finished: baseboards that fit tight, floors that don't talk back, and things on the wall that stay there.",
+      "lessons": [
+        {
+          "id": "baseboard",
+          "title": "Installing Baseboard & Trim",
+          "description": "New baseboards transform a room — the complete A-to-Z from measuring and mitering to nailing and filling.",
+          "duration": "32 min",
+          "videos": [
+            {
+              "title": "How To Trim Doors Windows and Baseboards | A to Z",
+              "url": "https://www.youtube.com/watch?v=dyDJjPWbRHU",
+              "channel": "Home RenoVision DIY",
+              "duration": "32 min",
+              "youtube_id": "dyDJjPWbRHU",
+              "note": "Jeff Patterson's 3-million-view complete trim installation: measuring and cutting baseboard (including the cope vs. miter decision for inside corners), nailing into studs, and finishing — caulking the top seam, filling nail holes, and touching up so the trim looks factory-installed. Watch in two chunks. The three details that decide the job: cut inside corners with a coping saw if you can, drive nails where the studs are (he shows how to find them), and caulk the seam at the top — it hides every imperfection."
+            }
+          ]
+        },
+        {
+          "id": "squeaky-floors",
+          "title": "Fixing Squeaky Floors",
+          "description": "The creak that greets you every morning — silenced from above with the special screws and the joist-finding trick.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "DIY Fix for a Squeaky Floor | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=zOszlixXloI",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "zOszlixXloI",
+              "note": "Tom Silva's modern squeaky-floor fix: the breakaway-head screws that sink below the floor surface (no pilot hole, no countersinking), and the trick for finding the joist so the screw actually bites into structure. The diagnosis that matters: if the squeak is a floorboard rubbing, the screw pulls it down to the joist and it stops — if it's subfloor squeaking, drive a few more. This is a ten-minute fix for a noise you've lived with for years."
+            }
+          ]
+        },
+        {
+          "id": "hanging-things",
+          "title": "Hanging Things on Walls",
+          "description": "Pictures, mirrors, shelves — the stud-finder skills and anchor selection that keep heavy things on the wall and off the floor.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Hang a Heavy Mirror | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=LnZm1cMklMM",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "LnZm1cMklMM",
+              "note": "Tom Silva hangs a heavy mirror on three different wall types: into studs, into drywall with anchors, and with a two-piece French cleat for the really heavy stuff. The decision rule that covers every hanging job: find the stud and screw into it when you can; if you can't, match the anchor to the weight — toggle bolts and molly bolts for heavy, screw-in anchors for medium, and never a nail in drywall for anything over a picture frame. Combine this with Module 1's fastener lesson and you'll never drop a shelf again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seasonal",
+      "title": "Seasonal Maintenance",
+      "description": "The hour-a-season routine that prevents the expensive surprises: the checklist, gutters, water heater, winterizing, and the filter you keep forgetting.",
+      "lessons": [
+        {
+          "id": "maintenance-calendar",
+          "title": "The Homeowner's Maintenance Calendar",
+          "description": "The whole-house walkthrough a pro does with a new homeowner — the checklist that turns maintenance from panic into routine.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Home Maintenance and Tool Checklist for 1st-Time Homebuyers | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=V8n6N2IQoi4",
+              "channel": "This Old House",
+              "duration": "16 min",
+              "youtube_id": "V8n6N2IQoi4",
+              "note": "Carpenter Nathan Gilbert walks a new homeowner through her house with a checklist and a starter tool kit — showing the maintenance tasks and tools every homeowner needs. This is your maintenance calendar in action: what to check (filters, shutoffs, caulk, gutters, smoke detectors) and when. Do the exercise for real: take this video's checklist, walk your own home, and write down the five things on it that need doing — then schedule them into the next month."
+            }
+          ]
+        },
+        {
+          "id": "gutters",
+          "title": "Cleaning & Repairing Gutters",
+          "description": "Clogged gutters cause more water damage than storms do — the cleaning and repair routine that keeps water moving away from your house.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Repair a Gutter | This Old House",
+              "url": "https://www.youtube.com/watch?v=kXWyujQXb-s",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "kXWyujQXb-s",
+              "note": "Tom Silva shows how to maintain and repair aluminum gutters and downspouts: cleaning the debris (always start at the downspout so water can escape), checking the slope, and patching the small holes and leaks with the right sealant. The principle to carry into every storm season: gutters exist to move water away from your foundation — a clogged gutter is a free invitation for basement leaks. Twice a year, ladder work plus this video, and your house stays dry."
+            }
+          ]
+        },
+        {
+          "id": "water-heater",
+          "title": "Water Heater Maintenance & Flushing",
+          "description": "The annual flush that adds years to your water heater — and the signs that mean it's time to replace instead.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Flush a Water Heater | This Old House",
+              "url": "https://www.youtube.com/watch?v=PjwENIksoWE",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "PjwENIksoWE",
+              "note": "Richard Trethewey drains and flushes a sediment-filled water heater — the annual maintenance that keeps the tank heating efficiently and extends its life. The key steps: shut off the power or gas first, attach a hose to the drain valve, and flush until the water runs clear. Sediment at the bottom makes the heater work harder and die younger — this five-minute routine is the difference between a 10-year and a 15-year water heater."
+            }
+          ]
+        },
+        {
+          "id": "winterizing",
+          "title": "Winterizing: Pipes & Faucets",
+          "description": "Frozen pipes are a $5,000 surprise — the hour of prep that makes them almost impossible.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "How to Drain Pipes for the Winter | This Old House",
+              "url": "https://www.youtube.com/watch?v=nw0W4Bdta3g",
+              "channel": "This Old House",
+              "duration": "5 min",
+              "youtube_id": "nw0W4Bdta3g",
+              "note": "Richard Trethewey demonstrates how to drain exterior pipes and shut off outdoor faucets before freezing weather — the classic winterizing sequence: shut off the inside valve, open the outside spigot, and drain the line so no water remains to freeze and burst. The bigger lesson for cold climates: know which of your pipes run through unheated spaces (garages, crawlspaces, exterior walls) and protect them. An hour of this in November saves a flooded house in January."
+            }
+          ]
+        },
+        {
+          "id": "hvac-basics",
+          "title": "HVAC: Filters & Furnace Basics",
+          "description": "The single most important maintenance task in your house takes five minutes — plus the furnace checks you can safely do yourself.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Maintain a Furnace | Ask This Old House",
+              "url": "https://www.youtube.com/watch?v=x92uoKQMHmQ",
+              "channel": "This Old House",
+              "duration": "6 min",
+              "youtube_id": "x92uoKQMHmQ",
+              "note": "Richard Trethewey runs through the furnace maintenance every homeowner can do: replacing the filter every one to three months (the #1 cause of furnace failure is a clogged filter), checking the flame color, and keeping the area around the unit clear. The habit that matters: change the filter on a fixed schedule — same day every month — because a dirty filter makes the furnace work harder, run longer, and die younger. This video is the entire HVAC module for a reason: it's the 95% case."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "final-project",
+      "title": "The Final Project",
+      "description": "Everything you've learned, applied: watch a calm professional fix one thing after another — then fix one thing yourself.",
+      "lessons": [
+        {
+          "id": "capstone",
+          "title": "Final Project: Fix One Thing",
+          "description": "Your capstone: watch a master of calm repair work through faucets, fans, and doors — then pick one real repair in your home and do it start to finish.",
+          "duration": "60 min",
+          "videos": [
+            {
+              "title": "1 Hour of Home Fixes with Dad: Faucet, Ceiling Fan, Door & More!",
+              "url": "https://www.youtube.com/watch?v=YeYpPR8aS6s",
+              "channel": "Dad, how do I?",
+              "duration": "60 min",
+              "youtube_id": "YeYpPR8aS6s",
+              "note": "Rob Kenney of 'Dad, how do I?' — the channel built for people who never had anyone show them — works through a full hour of real home fixes: a leaky faucet, a wobbling ceiling fan, a sticking door, and more, calmly and methodically. Watch it as the summary of this entire course: you've learned all of these skills in Modules 6 through 8. Then comes the actual final project: pick one real repair in your home — a running toilet, a drafty door, a hole in the wall — and fix it end to end using the right video from this course as your reference. Congratulations: you've crossed from watching home repair to doing home repair. The course was the launchpad; your house is where the learning happens."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+{
+  "id": "learn-asl",
+  "title": "Learn American Sign Language",
+  "tagline": "The single best video for every ASL skill, sequenced into a real curriculum — from fingerspelling to fluent conversation.",
+  "description": "American Sign Language isn't signed English — it's a complete visual language with its own grammar, word order, and culture, which means the *right* video matters enormously. This is a beginner-to-conversational course built the Skillz way: for every skill we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. You'll learn from Deaf instructors wherever it matters most (Dr. Bill Vicars of ASL University, the ASLized! team) alongside the clearest hearing teachers for production details — because the rule here is the best video, not the most popular channel. From your first fingerspelled name to numbers, core vocabulary, question grammar, classifiers, and Deaf culture, each video comes with a note on what to focus on and why it's the one. You'll need your hands, a mirror or camera, and a willingness to practice daily — watching is only the first step.",
+  "category": "asl",
+  "difficulty": "beginner",
+  "estimated_time": "12–16 hours",
+  "prerequisites": [],
+  "tags": ["asl", "sign language", "american sign language", "language", "beginner", "fingerspelling", "deaf culture", "classifiers", "vocabulary"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "What ASL is, how signs are built, and fingerspelling — the foundation everything else rests on.",
+      "lessons": [
+        {
+          "id": "first-immersion",
+          "title": "Your First Immersion Lesson",
+          "description": "Jump straight into real ASL with a full immersion lesson from a Deaf professor — no sound, no English crutch.",
+          "duration": "44 min",
+          "videos": [
+            {
+              "title": "Learn Sign Language: Lesson 01 (ASL)",
+              "url": "https://www.youtube.com/watch?v=DaMjr4AfYA0",
+              "channel": "Bill Vicars",
+              "duration": "44 min",
+              "youtube_id": "DaMjr4AfYA0",
+              "note": "The best single place to start in all of ASL: Dr. Bill Vicars, a Deaf professor who runs ASL University (Lifeprint), teaching by full immersion. It's long, so work in chunks — pause, copy every sign, and don't worry about missing things; that's the point of immersion. He teaches with a real student, so you learn to read signs from a novice, not a polished performer."
+            }
+          ]
+        },
+        {
+          "id": "five-parameters",
+          "title": "The Five Parameters of a Sign",
+          "description": "Handshape, palm orientation, location, movement, and expression — the five parts every sign is made of.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "The 5 Rules for EVERY Sign in ASL | 5 Parameters of Sign",
+              "url": "https://www.youtube.com/watch?v=DrpLdkVAZ-I",
+              "channel": "Learn How to Sign",
+              "duration": "7 min",
+              "youtube_id": "DrpLdkVAZ-I",
+              "note": "Before you learn more signs, learn how signs are built. Meredith breaks down all five parameters — handshape, palm orientation, location, movement, and facial expression — with the rule that change any one and you change the meaning. This is the framework you'll use to self-diagnose every sign from here on, so treat it as the meta-lesson of the whole course."
+            }
+          ]
+        },
+        {
+          "id": "alphabet",
+          "title": "The Fingerspelled Alphabet",
+          "description": "The 26 handshapes that let you spell any name or word you don't know a sign for yet.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Learn the ASL Alphabet Fast | American Sign Language ABCs",
+              "url": "https://www.youtube.com/watch?v=DBQINq0SsAw",
+              "channel": "Learn How to Sign",
+              "duration": "9 min",
+              "youtube_id": "DBQINq0SsAw",
+              "note": "The alphabet taught cleanly with the camera kept tight on the handshapes, which is what matters most here. Watch it once through, then rewind and drill letter by letter. Fingerspelling is the #1 thing beginners under-practice, so get the shapes right before you chase speed — accuracy first."
+            }
+          ]
+        },
+        {
+          "id": "fingerspelling-production",
+          "title": "Fingerspelling Production & Clarity",
+          "description": "The details that make your fingerspelling readable: orientation, double letters, and rhythm.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "American Sign Language (ASL) fingerspelling",
+              "url": "https://www.youtube.com/watch?v=eeAq4gkOEUY",
+              "channel": "Bill Vicars",
+              "duration": "8 min",
+              "youtube_id": "eeAq4gkOEUY",
+              "note": "Dr. Bill's manual-alphabet primer from the Lifeprint program. Focus on palm orientation and the double-letters section — those are what trip everyone up, and no beginner-focused video explains them more clearly. Practice in a mirror so you see exactly what a viewer sees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "numbers-introductions",
+      "title": "Numbers & Introductions",
+      "description": "Numbers from 1 to the millions, then the greetings and self-introduction that open every conversation.",
+      "lessons": [
+        {
+          "id": "numbers-complete",
+          "title": "Numbers: The Complete System",
+          "description": "Cardinal numbers from 1 through the millions, plus the handshape rules that govern them all.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to Sign Numbers in ASL | Ultimate Guide",
+              "url": "https://www.youtube.com/watch?v=Y4stD_ypaAI",
+              "channel": "Learn How to Sign",
+              "duration": "12 min",
+              "youtube_id": "Y4stD_ypaAI",
+              "note": "The single best numbers video because it covers everything in one place: 1 through the millions, plus the small rules (like the bounce on 20s) that other videos skip. Pause after each section and drill until each number is automatic — numbers are unforgiving because there's no context to guess from when you're on the receiving end."
+            }
+          ]
+        },
+        {
+          "id": "numbers-review",
+          "title": "Numbers: Receptive Review",
+          "description": "Read numbers signed at you, not just shown to you — the skill you'll need for prices, ages, and phone numbers.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Numbers 1-100 American Sign Language (ASL) - REVIEW",
+              "url": "https://www.youtube.com/watch?v=4OZMbWjQFtA",
+              "channel": "ASLMeredith",
+              "duration": "10 min",
+              "youtube_id": "4OZMbWjQFtA",
+              "note": "A receptive review rather than another production demo: the numbers are signed at you, so you have to read them. Try to sign the number back before the answer appears. This is the half of number skill most people never practice, and it's what actually prepares you to understand prices, ages, and phone numbers."
+            }
+          ]
+        },
+        {
+          "id": "greetings",
+          "title": "Greetings & Farewells",
+          "description": "Hello, goodbye, please, thank you, sorry — the polite phrases every single conversation starts with.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Greetings, Farewells and Introductions in ASL",
+              "url": "https://www.youtube.com/watch?v=y9Rj_X0IsKY",
+              "channel": "Learn How to Sign",
+              "duration": "9 min",
+              "youtube_id": "y9Rj_X0IsKY",
+              "note": "Covers the full greeting set plus the polite phrases you'll use every conversation. The 'how are you' variants are the key section — in ASL the answer usually leads with how you actually feel rather than an automatic 'fine.' Practice each greeting in both directions (asking and answering) so it comes out without thinking."
+            }
+          ]
+        },
+        {
+          "id": "introducing-yourself",
+          "title": "Introducing Yourself",
+          "description": "Fingerspell your name, ask someone theirs, and say nice to meet you — your first real conversation script.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Sign 20 BEGINNER Introduction Phrases! American Sign Language",
+              "url": "https://www.youtube.com/watch?v=bQnKyFf0X4I",
+              "channel": "ASLMeredith",
+              "duration": "10 min",
+              "youtube_id": "bQnKyFf0X4I",
+              "note": "Twenty-plus ready-made introduction phrases, including fingerspelling your name, asking 'what's your name,' and signing 'nice to meet you.' Practice the full self-introduction loop until you can do it without pausing — this exact script is your ticket to a real first conversation, and it's clearer and better paced than any of the shorter clips."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "core-vocabulary",
+      "title": "Core Vocabulary",
+      "description": "The 100+ signs that do most of the daily work: conversation basics, family, and food.",
+      "lessons": [
+        {
+          "id": "fifty-basic-signs",
+          "title": "Your First 50 Conversational Signs",
+          "description": "Fifty high-frequency signs that let you start putting sentences together right away.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "50 Basic ASL Conversational Signs",
+              "url": "https://www.youtube.com/watch?v=CGqXy3JOZRs",
+              "channel": "Learn How to Sign",
+              "duration": "10 min",
+              "youtube_id": "CGqXy3JOZRs",
+              "note": "The fastest path to a working vocabulary: 50 signs chosen specifically for conversation, not for the dictionary. Don't try to memorize all 50 at once — learn 10, put them in sentences, then come back for the next 10. The chapter markers make it easy to return to specific words later."
+            }
+          ]
+        },
+        {
+          "id": "hundred-basic-signs",
+          "title": "100 Essential Signs",
+          "description": "The classic reference set of ASL — Dr. Bill's 100 signs, still the standard after a decade.",
+          "duration": "24 min",
+          "videos": [
+            {
+              "title": "100 Basic Signs (American Sign Language) (www.lifeprint.com)",
+              "url": "https://www.youtube.com/watch?v=ianCxd71xIo",
+              "channel": "Bill Vicars",
+              "duration": "24 min",
+              "youtube_id": "ianCxd71xIo",
+              "note": "Dr. Bill's classic 100-sign set — the video ASL students have been starting with for a decade, and still the reference. Watch it in three sittings and sign along. The real value isn't the individual words; it's watching a fluent Deaf signer link signs together into real sentences, which is the habit you're building."
+            }
+          ]
+        },
+        {
+          "id": "family-signs",
+          "title": "Family Signs",
+          "description": "Immediate and extended family vocabulary — everything you need to talk about your people.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Family Signs in ASL",
+              "url": "https://www.youtube.com/watch?v=VOnHnaNiVSM",
+              "channel": "Learn How to Sign",
+              "duration": "11 min",
+              "youtube_id": "VOnHnaNiVSM",
+              "note": "The complete family vocabulary: immediate family, extended family, and the signs for describing relationships. Pay attention to the two-part signs (brother and sister) — the gender part comes second, and missing that is the classic beginner error. Finish by signing your own family tree out loud to yourself."
+            }
+          ]
+        },
+        {
+          "id": "food-signs",
+          "title": "Food & Eating Out",
+          "description": "Restaurant and food signs — from ordering to describing how you like your meal.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "ASL Out to Eat Signs | Part 1 | Food Signs",
+              "url": "https://www.youtube.com/watch?v=B21yirL7poE",
+              "channel": "Learn How to Sign",
+              "duration": "10 min",
+              "youtube_id": "B21yirL7poE",
+              "note": "Part 1 of the best food-sign series: the restaurant and food vocabulary taught with clear, repeatable production. Learn the eat vs food distinction and the silverware handshape — you'll use both the first time you sign in a restaurant. Food is also your best conversation topic as a beginner, since everyone eats."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "describing-world",
+      "title": "Describing Your World",
+      "description": "Colors, emotions, pronouns, and time — the vocabulary for talking about what you see, feel, and when.",
+      "lessons": [
+        {
+          "id": "colors",
+          "title": "Colors",
+          "description": "The most common colors, built on a simple initial-handshape rule that makes them easy to remember.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Learn Your Colors in American Sign Language",
+              "url": "https://www.youtube.com/watch?v=U9KnRdcWL7Y",
+              "channel": "Learn How to Sign",
+              "duration": "8 min",
+              "youtube_id": "U9KnRdcWL7Y",
+              "note": "The most common colors taught with the initial-handshape rule that makes them click: most colors start with the letter the English word begins with. Learn the letter, and the color comes free. Then combine each color with the sign for 'favorite' so you're practicing vocabulary in real sentences instead of a list."
+            }
+          ]
+        },
+        {
+          "id": "emotions",
+          "title": "Emotions & Feelings",
+          "description": "Over 40 feeling signs — the vocabulary that makes your signing human instead of mechanical.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Emotions Feelings in ASL",
+              "url": "https://www.youtube.com/watch?v=lH8ROpDQamE",
+              "channel": "Learn How to Sign",
+              "duration": "13 min",
+              "youtube_id": "lH8ROpDQamE",
+              "note": "The most complete emotion lesson available: 46 feeling signs, from happy and sad to the shades in between. Watch how the facial expression changes with every sign — the face isn't decoration, it's part of the sign, and this video demonstrates it better than any other. Pair each sign with the matching expression or the sign doesn't work."
+            }
+          ]
+        },
+        {
+          "id": "pronouns",
+          "title": "Pronouns & Possession",
+          "description": "I, you, mine, yours — the handshape change and indexing that unlock every sentence.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "Personal vs. Possessive Pronouns | ASL - American Sign Language",
+              "url": "https://www.youtube.com/watch?v=7_1niIcqc-I",
+              "channel": "ASL THAT",
+              "duration": "4 min",
+              "youtube_id": "7_1niIcqc-I",
+              "note": "The essential pronoun lesson, short and precise: personal vs possessive is just a handshape change from index finger to flat palm. It also covers indexing — pointing to set people and places up in space. This one concept immediately upgrades every sentence you can produce, so watch it twice and practice the handshape switch."
+            }
+          ]
+        },
+        {
+          "id": "days-months-time",
+          "title": "Days, Months & Telling Time",
+          "description": "The calendar vocabulary and clock-telling that let you ask and answer 'when.'",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Days of the Week and Months of the Year in ASL",
+              "url": "https://www.youtube.com/watch?v=0M_33EKcPGE",
+              "channel": "Learn How to Sign",
+              "duration": "6 min",
+              "youtube_id": "0M_33EKcPGE",
+              "note": "Days and months in one tight video. The pattern is the point: months are fingerspelled abbreviations and days use a specific handshape system. Drill the 'day of the week' question until you can ask and answer it without stalling — 'when' is one of the first things you'll actually need in conversation."
+            },
+            {
+              "title": "How to Sign Time in ASL | Number Series",
+              "url": "https://www.youtube.com/watch?v=IxZtbUTnb70",
+              "channel": "Learn How to Sign",
+              "duration": "9 min",
+              "youtube_id": "IxZtbUTnb70",
+              "note": "Telling time builds directly on the numbers you already learned, and this lesson treats it as the number system it is. The key rule: time is signed in neutral space in front of your chest. Practice by looking at a clock and signing the time out loud to yourself — combine it with the days lesson to answer 'when' completely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions-negation",
+      "title": "Questions & Negation",
+      "description": "Ask anything and say no: yes/no questions, WH-questions, and negation, with the facial grammar that powers them.",
+      "lessons": [
+        {
+          "id": "yes-no-questions",
+          "title": "Yes/No Questions",
+          "description": "The raised-eyebrow rule that turns any statement into a question — the most important grammar in ASL.",
+          "duration": "4 min",
+          "videos": [
+            {
+              "title": "How to ask a Yes or No Question in American Sign Language",
+              "url": "https://www.youtube.com/watch?v=Zo_ArJY502s",
+              "channel": "ASLMeredith",
+              "duration": "4 min",
+              "youtube_id": "Zo_ArJY502s",
+              "note": "The single most important grammar rule in ASL: raised eyebrows turn a statement into a yes/no question, with no sign needed. Meredith isolates the non-manual marker and contrasts it with statements so you can see the difference clearly. Your face is doing grammatical work here — this is not optional decoration."
+            }
+          ]
+        },
+        {
+          "id": "wh-questions",
+          "title": "WH-Questions",
+          "description": "Who, what, when, where, why, how — the question words plus their lowered-eyebrow signature.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "WH-question signs and sentences with WHO, WHAT, WHEN, WHERE, WHY...",
+              "url": "https://www.youtube.com/watch?v=hnyLmsXkeUw",
+              "channel": "ASLMeredith",
+              "duration": "8 min",
+              "youtube_id": "hnyLmsXkeUw",
+              "note": "All the question words plus the rule that WH-questions lower the eyebrows — the opposite of yes/no questions. Build each question word into a real sentence as you watch; the worked sentence examples are the actual lesson. Pause after each and answer the question yourself so you practice both directions."
+            }
+          ]
+        },
+        {
+          "id": "negation",
+          "title": "Negation: No, Not, None",
+          "description": "Saying no — the signs and the head-shake that negates a whole sentence.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "ASL Negative Signs Explained | NO, NOT, NONE (CC)",
+              "url": "https://www.youtube.com/watch?v=y5T4OuHhq74",
+              "channel": "Learn How to Sign",
+              "duration": "6 min",
+              "youtube_id": "y5T4OuHhq74",
+              "note": "No, not, none, and the head-shake that goes with them. The trick beginners miss: you often don't need a separate sign at all — the head shake itself negates the sentence. Watch for where the shake happens (during the verb), because that placement is the native-signer pattern, and it's what makes negation feel natural rather than translated."
+            }
+          ]
+        },
+        {
+          "id": "question-practice",
+          "title": "Question & Answer Practice",
+          "description": "Dr. Bill's deeper pass on question formation — receptive practice that makes the eyebrow rules automatic.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "ASL: WH Questions in American Sign Language",
+              "url": "https://www.youtube.com/watch?v=eiqxPEIWGR8",
+              "channel": "Bill Vicars",
+              "duration": "7 min",
+              "youtube_id": "eiqxPEIWGR8",
+              "note": "Dr. Bill's pass on WH-questions, focused on the WH facial expression and question formation from a Deaf professor's perspective. Treat it as receptive practice: he signs, you answer out loud or back at him. If the eyebrow rules from the last two lessons still feel foreign, this is where they start to become automatic."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammar-structure",
+      "title": "Grammar & Structure",
+      "description": "How ASL sentences are built: word order, topic-comment, non-manual markers, and directional verbs.",
+      "lessons": [
+        {
+          "id": "sentence-structure",
+          "title": "Sentence Structure & Word Order",
+          "description": "The full picture of ASL word order — where it differs from English and why.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "ASL Sentence Structure Explained | American Sign Language for Beginners",
+              "url": "https://www.youtube.com/watch?v=fDV9Al8Fgjk",
+              "channel": "Learn How to Sign",
+              "duration": "11 min",
+              "youtube_id": "fDV9Al8Fgjk",
+              "note": "The complete picture of ASL word order in one lesson: topic-comment, time-topic-comment, and the object-subject-verb patterns that differ from English. Don't try to memorize rules — notice the patterns in the example sentences instead. This is the difference between translating English and actually signing ASL, so come back to it whenever your sentences feel stiff."
+            }
+          ]
+        },
+        {
+          "id": "topic-comment",
+          "title": "Topic-Comment Structure",
+          "description": "The backbone of ASL sentences: establish the topic first, then comment on it.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "ASL Word Order | Topic Comment Sentence Structure",
+              "url": "https://www.youtube.com/watch?v=rDR3TCT-gzY",
+              "channel": "Learn How to Sign",
+              "duration": "11 min",
+              "youtube_id": "rDR3TCT-gzY",
+              "note": "A focused, worked-example lesson on topic-comment, the structure behind most ASL sentences. Watch how the topic is established first, then commented on. Practice restating simple English sentences as topic-comment — that single conversion is the highest-leverage grammar skill you'll learn, and this video drills it harder than any other."
+            }
+          ]
+        },
+        {
+          "id": "non-manual-markers",
+          "title": "Non-Manual Markers & Expression",
+          "description": "Facial expression as grammar — the question eyebrows, the negation head-shake, and mouth shapes.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Learn to Sign with Expression | ASL | Non-Manual Signals",
+              "url": "https://www.youtube.com/watch?v=1uaF8CECxrc",
+              "channel": "Learn How to Sign",
+              "duration": "8 min",
+              "youtube_id": "1uaF8CECxrc",
+              "note": "Facial expression as grammar, taught explicitly rather than assumed. Learn the question eyebrows, the negation head-shake, and how mouth shapes modify signs. If your signing feels flat, this lesson is the fix — in ASL the face carries as much meaning as the hands, and this is the clearest dedicated treatment of it."
+            }
+          ]
+        },
+        {
+          "id": "directional-verbs",
+          "title": "Directional (Indicating) Verbs",
+          "description": "Give, help, show — the verbs that move through space from subject to object.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Directional Verbs in ASL (Dr. Bill Vicars and & Cäsar Jacobson)",
+              "url": "https://www.youtube.com/watch?v=iG_f0eH6JP8",
+              "channel": "Bill Vicars",
+              "duration": "10 min",
+              "youtube_id": "iG_f0eH6JP8",
+              "note": "Dr. Bill on directional (indicating) verbs like give, help, and show — the signs that move from subject to object through space. This is why signing space matters. Watch the direction of the movement flip the meaning of 'I give you' versus 'you give me' with zero extra signs; that economy is pure ASL and worth internalizing early."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "space-classifiers-storytelling",
+      "title": "Space, Classifiers & Storytelling",
+      "description": "Use the space around you: role shift, classifiers, and the visual storytelling that makes ASL a 3D language.",
+      "lessons": [
+        {
+          "id": "role-shift",
+          "title": "Using Space & Role Shift",
+          "description": "Shift your body, gaze, and expression to become each person in a conversation — the key to fluent stories.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "ASL Role Shift, Contrast & Eye Gaze Explained (CC)",
+              "url": "https://www.youtube.com/watch?v=tXV0D9fnHyE",
+              "channel": "Sign With Courtney",
+              "duration": "9 min",
+              "youtube_id": "tXV0D9fnHyE",
+              "note": "A clear intro to the technique that makes ASL stories come alive: shifting your body, gaze, and expression to become each character in turn. Even as a beginner, seeing this now will change how you read fluent signers. Focus on eye gaze — where the signer looks is where the action is, and that's the cue most learners never notice."
+            }
+          ]
+        },
+        {
+          "id": "classifiers",
+          "title": "Classifiers (Depicting Verbs)",
+          "description": "How ASL draws pictures in the air — handshapes that show what things look like and how they move.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Depicting verbs",
+              "url": "https://www.youtube.com/watch?v=WyxrJXH1jQ0",
+              "channel": "ASLized!",
+              "duration": "6 min",
+              "youtube_id": "WyxrJXH1jQ0",
+              "note": "From ASLized, the gold standard for ASL linguistics produced by and for the Deaf community. Depicting verbs (classifiers) use handshapes to show what something looks like or how it moves — a car, a person, an animal. This is how ASL 'draws' pictures in the air. It's dense, so watch it twice; this is the gateway to fluent, visual signing."
+            }
+          ]
+        },
+        {
+          "id": "classifier-stories",
+          "title": "Classifier Stories",
+          "description": "Watch a whole story told almost entirely in classifiers — and start to read fluent, visual ASL.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "The Giving Tree in American Sign Language",
+              "url": "https://www.youtube.com/watch?v=moUvQIsro_M",
+              "channel": "ASLized!",
+              "duration": "6 min",
+              "youtube_id": "moUvQIsro_M",
+              "note": "The classic ASLized retelling of 'The Giving Tree,' performed almost entirely in classifiers by a Deaf signer. Don't try to understand every sign — watch how the tree, the boy, and the apples are all shown with the same few handshapes in motion. This is what your signing is building toward, and it's the best single demonstration of classifiers in context."
+            }
+          ]
+        },
+        {
+          "id": "fingerspelling-practice",
+          "title": "Receptive Fingerspelling Drill",
+          "description": "Read fingerspelled words at learner speed — the receptive half of fingerspelling most people skip.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Fingerspelling Practice (Level 1) American Sign Language (ASL) (Charissa)",
+              "url": "https://www.youtube.com/watch?v=dKA7aHSSPuU",
+              "channel": "Bill Vicars",
+              "duration": "12 min",
+              "youtube_id": "dKA7aHSSPuU",
+              "note": "Dr. Bill's beginner receptive drill: words fingerspelled at you at a learner pace. Write down what you see, then check against the answer. Reading fingerspelling is a separate skill from producing it, and this is the best free drill for it. Repeat until you stop panicking at double letters — then you're ready for the next module's faster version."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conversation-daily-life",
+      "title": "Conversation & Daily Life",
+      "description": "Phrases and sentence patterns that turn your vocabulary into real back-and-forth.",
+      "lessons": [
+        {
+          "id": "useful-phrases",
+          "title": "25 Useful Phrases",
+          "description": "High-frequency phrases signed as whole units — the rhythm and chunking of real conversation.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "25 Useful ASL Phrases for Conversation | American Sign Language",
+              "url": "https://www.youtube.com/watch?v=E-gGacOpjCA",
+              "channel": "Learn How to Sign",
+              "duration": "14 min",
+              "youtube_id": "E-gGacOpjCA",
+              "note": "Twenty-five phrases you'll actually use, not just isolated words. Watch how each phrase is signed as one flowing unit, then repeat until it flows the same way. Phrases teach rhythm and chunking — the thing single-word vocabulary lists can never give you — and this set is the best-curated for real conversation."
+            }
+          ]
+        },
+        {
+          "id": "basic-phrases",
+          "title": "Basic Phrases for Beginners",
+          "description": "A slow, complete run-through of everyday phrases to build your first-exchange confidence.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "20+ Basic Sign Language Phrases for Beginners | ASL",
+              "url": "https://www.youtube.com/watch?v=v1desDduz5M",
+              "channel": "TakeLessons",
+              "duration": "13 min",
+              "youtube_id": "v1desDduz5M",
+              "note": "The most-viewed beginner phrase video for a reason: slow, clear, and complete. It's taught by hearing instructors, so use it for the phrases themselves and lean on the Deaf teachers elsewhere in this course for production nuance. It's the confidence-builder for your very first exchanges — memorize these and you'll survive a basic greeting."
+            }
+          ]
+        },
+        {
+          "id": "sentence-practice",
+          "title": "Putting Signs into Sentences",
+          "description": "Take vocabulary you already know and combine it into real sentences — the bridge from words to signing.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "100 Basic Signs (part 2: Sentence practice) ASL",
+              "url": "https://www.youtube.com/watch?v=BrY5HaezpQE",
+              "channel": "Bill Vicars",
+              "duration": "23 min",
+              "youtube_id": "BrY5HaezpQE",
+              "note": "Dr. Bill's follow-up to the 100 signs: the same vocabulary now used in real sentences. This is the bridge from 'knowing signs' to 'signing.' Pause before each sentence, try to produce it yourself, then compare with Dr. Bill. Doing the production yourself — not just watching — is where the learning actually happens."
+            }
+          ]
+        },
+        {
+          "id": "affirmation-negation",
+          "title": "Affirmation & Negation in Conversation",
+          "description": "Yes, no, agree, disagree, maybe — the small connectors that keep a conversation flowing.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Conversational Sign Language | Part 2 | Affirmation and Negation",
+              "url": "https://www.youtube.com/watch?v=DNePzomUmd8",
+              "channel": "Learn How to Sign",
+              "duration": "10 min",
+              "youtube_id": "DNePzomUmd8",
+              "note": "The conversational connectors — yes, no, agree, disagree, maybe — with the facial expressions that go with them. These small signs are what keep a conversation flowing, and beginners always under-learn them. Practice the back-and-forth with a partner or in the mirror, pairing each sign with its expression."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "receptive-fluency",
+      "title": "Receptive Skills & Fluency",
+      "description": "The underrated half of signing: understanding others at speed through fingerspelling drills and stories.",
+      "lessons": [
+        {
+          "id": "receptive-review",
+          "title": "Receptive Fingerspelling & Vocabulary Review",
+          "description": "A combined drill that tests both your fingerspelling reading and everything you've learned so far.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Fingerspelling Practice (beginner level) and vocabulary review",
+              "url": "https://www.youtube.com/watch?v=3c0xMpTgTT4",
+              "channel": "Bill Vicars",
+              "duration": "9 min",
+              "youtube_id": "3c0xMpTgTT4",
+              "note": "Dr. Bill's combined drill: fingerspelled words plus a review of the vocabulary you've built. Don't guess — if you miss one, rewind and watch the handshape again. This is maintenance practice that keeps your earlier lessons from fading, and it's the best single session for catching what you thought you'd learned."
+            }
+          ]
+        },
+        {
+          "id": "advanced-fingerspelling",
+          "title": "Faster Fingerspelling",
+          "description": "Read fingerspelling at a more natural pace — common words and letter transitions.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Fingerspelling (advanced receptive practice) (ASL) (Dr. Bill)",
+              "url": "https://www.youtube.com/watch?v=hIzx9gJx0AI",
+              "channel": "Bill Vicars",
+              "duration": "12 min",
+              "youtube_id": "hIzx9gJx0AI",
+              "note": "Faster fingerspelling with common English words, still taught by Dr. Bill. If Level 1 felt easy, this is your next step. Watch for the transitions between letters — fluent fingerspelling is read as movement shapes, not letter by letter, and this video pushes you toward that shift."
+            }
+          ]
+        },
+        {
+          "id": "story-comprehension",
+          "title": "Story Comprehension",
+          "description": "Four signed stories of increasing difficulty — pure receptive practice with no voice or captions.",
+          "duration": "33 min",
+          "videos": [
+            {
+              "title": "ASL Stories – Receptive Practice",
+              "url": "https://www.youtube.com/watch?v=1cXibrkx4aw",
+              "channel": "Sign With Robert",
+              "duration": "33 min",
+              "youtube_id": "1cXibrkx4aw",
+              "note": "Four signed stories that increase in difficulty, from Sign with Robert — pure receptive practice with no voice and no captions. Watch for the classifiers and role shift you learned earlier; you'll start to catch them in the wild. Rewatch each story until you can summarize it, then move to the next."
+            }
+          ]
+        },
+        {
+          "id": "speed-review",
+          "title": "100-Sign Speed Review",
+          "description": "A rapid refresher of your core vocabulary — the maintenance pass that locks it in.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "100 Essential ASL Signs in 5 Minutes",
+              "url": "https://www.youtube.com/watch?v=stCwx6SXgSA",
+              "channel": "Learn How to Sign",
+              "duration": "6 min",
+              "youtube_id": "stCwx6SXgSA",
+              "note": "A rapid-fire refresher of 100 essential signs — for review, not first-time learning. Play it at 0.75x and sign along. If any sign feels unfamiliar, go back to its original lesson rather than powering through; the point of a speed round is to find your gaps, not to hide them."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "deaf-culture-community",
+      "title": "Deaf Culture & Community",
+      "description": "The culture the language belongs to — etiquette, history, and how to respectfully put your ASL to use.",
+      "lessons": [
+        {
+          "id": "deaf-culture",
+          "title": "What Is Deaf Culture?",
+          "description": "Why 'Deaf' with a capital D is a culture, not a condition — and the norms you need to know.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Deaf Culture: What is Deaf culture?",
+              "url": "https://www.youtube.com/watch?v=1YYsZF_gF68",
+              "channel": "Learn How to Sign",
+              "duration": "10 min",
+              "youtube_id": "1YYsZF_gF68",
+              "note": "The essential culture lesson before you meet Deaf people. Learn why 'Deaf' with a capital D is a culture, not a condition, and the norms around eye contact, getting attention, and turn-taking. Knowing this changes how you behave, not just how you sign — and it's the difference between signing politely and signing like an outsider."
+            }
+          ]
+        },
+        {
+          "id": "deaf-etiquette",
+          "title": "Do's & Don'ts of Interacting",
+          "description": "The practical etiquette list: tap, don't shout; keep eye contact; don't fake understanding.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "Do's and Don'ts of Interacting with the Deaf",
+              "url": "https://www.youtube.com/watch?v=fVsBXWL5258",
+              "channel": "Learn How to Sign",
+              "duration": "7 min",
+              "youtube_id": "fVsBXWL5258",
+              "note": "The practical etiquette list to review right before your first real interaction: tap for attention, don't shout; maintain eye contact; never fake understanding. Most of these aren't about signing at all — they're about respect, and getting them wrong is worse than any vocabulary gap. Watch it once now, once more before you go out signing."
+            }
+          ]
+        },
+        {
+          "id": "deaf-culture-overview",
+          "title": "Deaf Culture: A Broader View",
+          "description": "An institutional perspective on Deaf language, values, and community — authoritative context beyond YouTube.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Introduction to Deaf Culture",
+              "url": "https://www.youtube.com/watch?v=5CFs_MdAPYU",
+              "channel": "MinnesotaDHS",
+              "duration": "15 min",
+              "youtube_id": "5CFs_MdAPYU",
+              "note": "A broader cultural overview from the Minnesota Department of Human Services covering language, values, and community norms. It's a government resource, so it's a little dry — but it's authoritative and adds the institutional perspective the YouTube teachers don't cover. Use it to round out what the faster-paced culture videos introduce."
+            }
+          ]
+        },
+        {
+          "id": "capstone-conversation",
+          "title": "Capstone: Put It All Together",
+          "description": "Introduce yourself, ask a question, answer one — then go use it with real people.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Learn 40 conversational words and phrases for beginners in American Sign Language",
+              "url": "https://www.youtube.com/watch?v=RhQvlq-mZtA",
+              "channel": "ASLMeredith",
+              "duration": "12 min",
+              "youtube_id": "RhQvlq-mZtA",
+              "note": "The capstone: 40 conversational words and phrases built around introducing yourself and meeting someone. Put everything together — fingerspell your name, sign your family, ask a question, and answer one. Then find a Deaf-run practice group or event and go use it; the course is only the launchpad, and real conversation is where ASL is actually learned."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

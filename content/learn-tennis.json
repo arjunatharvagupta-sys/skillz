@@ -1,0 +1,723 @@
+{
+  "id": "learn-tennis",
+  "title": "Learn Tennis",
+  "tagline": "The single best YouTube video for every tennis skill, sequenced into a real on-court curriculum.",
+  "description": "Tennis is learned with your body, not from a textbook — which makes the *right* video matter. This is a complete beginner-to-intermediate course built the Skillz way: for every stroke, movement pattern, and tactic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. Each video comes with a note on what to focus on and why it's the one. From your first grip to doubles tactics and the mental game, this is the whole sport, in the right order. You'll need a racquet, a court or wall, and a willingness to actually hit balls — watching is only the first step.",
+  "category": "tennis",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["tennis", "sport", "beginner", "forehand", "backhand", "serve", "strategy"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "Gear, grips, the ready position, and the rules — your first day on court, before you swing at a ball.",
+      "lessons": [
+        {
+          "id": "racquet-grip-size",
+          "title": "Choosing a Racquet & Grip Size",
+          "description": "The one piece of gear that matters: a racquet and grip size that fit your hand and your level.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Choose Your First Tennis Racquet (Beginner's Guide 2025)",
+              "url": "https://www.youtube.com/watch?v=3XhXu84tGAs",
+              "channel": "RacquetGuys",
+              "duration": "10 min",
+              "youtube_id": "3XhXu84tGAs",
+              "note": "A shop that sells racquets explaining how to pick one — refreshingly no-nonsense. Focus on the head-size and grip-size sections; don't overthink weight and strings yet. The grip-size finger test is the one thing to remember."
+            }
+          ]
+        },
+        {
+          "id": "tennis-grips",
+          "title": "The Basic Grips",
+          "description": "Continental, eastern, semi-western, western — how to hold the racquet and which grip belongs to which shot.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Tennis Grips Explained: The Best 10-Minute Guide",
+              "url": "https://www.youtube.com/watch?v=3PdLCrepTVM",
+              "channel": "GemTennis",
+              "duration": "10 min",
+              "youtube_id": "3PdLCrepTVM",
+              "note": "Covers every grip — continental for serves and volleys, eastern through western for groundstrokes — in one clear pass. Don't memorize bevel numbers; just learn to find each grip by feel. You'll revisit grips in almost every lesson after this."
+            }
+          ]
+        },
+        {
+          "id": "ready-position",
+          "title": "The Ready Position",
+          "description": "The athletic stance you return to before every shot — knees bent, weight forward, hands in front.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to have a Great Ready Position - All Tennis Players Should Do This!",
+              "url": "https://www.youtube.com/watch?v=ejSzOPD3X9Q",
+              "channel": "Patrick Smith Tennis Coaching",
+              "duration": "8 min",
+              "youtube_id": "ejSzOPD3X9Q",
+              "note": "Most club players are caught flat-footed, and this video fixes it. The takeaway: return to this exact position after every single shot. It's unglamorous but it's the difference between reaching balls and watching them pass."
+            }
+          ]
+        },
+        {
+          "id": "rules-scoring",
+          "title": "Rules, Scoring & Court Basics",
+          "description": "Points, games, sets, and the basic lines of the court — everything you need to play a real match.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Play Tennis for Beginners | Rules, Scoring, and Tips",
+              "url": "https://www.youtube.com/watch?v=ogYGv0g3VFA",
+              "channel": "Tennis with Coach Alfred",
+              "duration": "13 min",
+              "youtube_id": "ogYGv0g3VFA",
+              "note": "The clearest all-in-one rules and scoring breakdown for a first-timer. Pay attention to love-15-30-40, deuce, and the two-point lead rule — those trip everyone up. Watch it once now, then re-watch before your first real match."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "forehand",
+      "title": "The Forehand",
+      "description": "Your biggest weapon. Unit turn, topspin, footwork, power, and the mistakes that hold it back.",
+      "lessons": [
+        {
+          "id": "forehand-basics",
+          "title": "Forehand Fundamentals",
+          "description": "The full forehand from setup to follow-through: stance, unit turn, and a low-to-high swing.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Perfect Your Tennis Forehand in 8 Steps - Tennis Forehand Technique Lesson",
+              "url": "https://www.youtube.com/watch?v=yyQ-v4V3NU8",
+              "channel": "Online Tennis Instruction",
+              "duration": "13 min",
+              "youtube_id": "yyQ-v4V3NU8",
+              "note": "Eight clean steps that build the whole forehand in order. The unit turn (turning shoulders, not swinging the arm back) is the single most important concept — get that and the rest follows. Shadow the motion without a ball first."
+            }
+          ]
+        },
+        {
+          "id": "forehand-topspin",
+          "title": "Forehand Topspin",
+          "description": "Brush up the back of the ball so it dips in and kicks — the spin that lets you swing hard and still keep it in.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "How To Hit A Perfect Topspin Forehand (6 Easy Tennis Tips)",
+              "url": "https://www.youtube.com/watch?v=ncVrDdmRCuo",
+              "channel": "2MinuteTennis",
+              "duration": "7 min",
+              "youtube_id": "ncVrDdmRCuo",
+              "note": "Six tips, no filler. The key image is swinging low-to-high so the ball grips the strings and rotates forward. Don't try to 'roll your wrist' — that's the myth that ruins most topspins. Start at half speed and feel the brush."
+            }
+          ]
+        },
+        {
+          "id": "forehand-footwork",
+          "title": "Forehand Footwork & Spacing",
+          "description": "Get the right distance from the ball — most forehand errors are actually spacing errors, not swing errors.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How To Fix Your Forehand Spacing - Tennis Lesson for all levels",
+              "url": "https://www.youtube.com/watch?v=tTkRZz3P4WM",
+              "channel": "Meike Babel Tennis",
+              "duration": "10 min",
+              "youtube_id": "tTkRZz3P4WM",
+              "note": "A former WTA pro explains why your forehand breaks down — it's rarely the swing, it's where you stand. Learn to measure your ideal contact distance with small adjustment steps. Fix spacing and half your errors disappear overnight."
+            }
+          ]
+        },
+        {
+          "id": "forehand-power",
+          "title": "Forehand Power & Depth",
+          "description": "Turn rotation and weight transfer into a heavier, deeper ball — power without muscling it.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "3 Simple Tips for Deeper, More Powerful Forehands",
+              "url": "https://www.youtube.com/watch?v=kXn3tjGinOk",
+              "channel": "PlayYourCourt.com",
+              "duration": "8 min",
+              "youtube_id": "kXn3tjGinOk",
+              "note": "Three mechanical fixes for depth — not 'hit harder.' Notice how power comes from the legs and torso, not the arm. Depth beats pace every time at club level, so chase a deeper ball before a faster one."
+            }
+          ]
+        },
+        {
+          "id": "forehand-mistakes",
+          "title": "Common Forehand Mistakes & Fixes",
+          "description": "The five errors almost everyone makes on the forehand — and the cues that correct them.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To FIX - 5 Most COMMON Tennis Forehand Mistakes & Gain Massive Forehand Power — Tennis Forehand",
+              "url": "https://www.youtube.com/watch?v=05Ueg1vsMeM",
+              "channel": "Grant VanderHayden",
+              "duration": "11 min",
+              "youtube_id": "05Ueg1vsMeM",
+              "note": "Watch for the one you make — you almost certainly make at least one. Each mistake comes with a specific fix cue, which is what makes this useful rather than just descriptive. Re-check this list whenever your forehand goes off."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backhand",
+      "title": "The Backhand",
+      "description": "Both hands or one: the drive, the topspin, and the slice that gets you out of trouble.",
+      "lessons": [
+        {
+          "id": "two-handed-backhand",
+          "title": "Two-Handed Backhand Fundamentals",
+          "description": "The grip, turn, and contact that make the two-hander the most reliable stroke in the game.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "The Two Handed Tennis Backhand - The Fundamentals all Beginners need to have",
+              "url": "https://www.youtube.com/watch?v=3Y-bv7GpaXE",
+              "channel": "Meike Babel Tennis",
+              "duration": "12 min",
+              "youtube_id": "3Y-bv7GpaXE",
+              "note": "Built specifically for beginners and it shows — nothing assumed, everything shown. The non-dominant hand does most of the work, so pay attention to how the left hand (for righties) drives the swing. Start with two hands; it's simply the safer choice."
+            }
+          ]
+        },
+        {
+          "id": "two-handed-topspin",
+          "title": "Two-Handed Backhand Topspin",
+          "description": "Add the low-to-high brush to your two-hander so it clears the net with margin and kicks up.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "3 Steps To hitting Your Two Handed Backhand Topspin Drive Like Rafael Nadal",
+              "url": "https://www.youtube.com/watch?v=ARiwz1sD4Fk",
+              "channel": "Total Tennis Domination",
+              "duration": "8 min",
+              "youtube_id": "ARiwz1sD4Fk",
+              "note": "Three steps to a driving topspin two-hander. The 'windshield wiper' finish is the cue that generates the spin — let the racquet path do the work rather than muscling up at the ball. Slow motion first, then full speed."
+            }
+          ]
+        },
+        {
+          "id": "one-handed-backhand",
+          "title": "One-Handed Backhand",
+          "description": "The elegant alternative: one hand, more reach, and a freer swing — if you're willing to commit to it.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to Hit the One-Handed Backhand | Tennis Technique",
+              "url": "https://www.youtube.com/watch?v=YnW0LXfMOXI",
+              "channel": "Intuitive Tennis",
+              "duration": "10 min",
+              "youtube_id": "YnW0LXfMOXI",
+              "note": "A complete, patient breakdown of the one-hander — grip, turn, contact point, and finish. It's harder to time than two hands, so only commit to it if you love it. If you're already comfortable with two hands, treat this as optional exploration."
+            }
+          ]
+        },
+        {
+          "id": "slice-backhand",
+          "title": "The Slice Backhand",
+          "description": "The low, skidding shot that buys time, handles high balls, and never lets you down on defense.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Backhand Slice is The Easiest Shot in Tennis",
+              "url": "https://www.youtube.com/watch?v=2ZpAyZvQ39A",
+              "channel": "Intuitive Tennis",
+              "duration": "8 min",
+              "youtube_id": "2ZpAyZvQ39A",
+              "note": "Reframes the slice as the simplest stroke in tennis — because it is. The continental grip and a high-to-low, slightly open face are all you need. Learn it even if you hit a two-hander: it's your emergency shot for reach and low balls."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "title": "The Serve",
+      "description": "The only shot you fully control. Toss, motion, flat power, and the kick that makes second serves safe.",
+      "lessons": [
+        {
+          "id": "serve-toss",
+          "title": "The Serve Toss",
+          "description": "Every good serve starts with a toss that lands in the same spot every time. Get this right first.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Tennis Serve Ball Toss Masterclass",
+              "url": "https://www.youtube.com/watch?v=mPYobOWHAww",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "14 min",
+              "youtube_id": "mPYobOWHAww",
+              "note": "The toss is the root cause of most serve problems, and this masterclass treats it as its own skill. Practice the toss alone — no swing — until you can place it consistently. A repeatable toss makes every other serve lesson ten times easier."
+            }
+          ]
+        },
+        {
+          "id": "serve-fundamentals",
+          "title": "Serve Fundamentals: The Full Motion",
+          "description": "Grip, trophy position, and a loose throwing motion — the whole serve connected end to end.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Simple Tennis Serve Technique Masterclass for Beginners",
+              "url": "https://www.youtube.com/watch?v=IiRGdagtOKE",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "18 min",
+              "youtube_id": "IiRGdagtOKE",
+              "note": "A beginner-focused masterclass that connects the pieces into one fluid motion. Think 'throw the racquet,' not 'push the racquet' — the serve is a throw. Break it into the half-serve (toss to contact) before adding the full backswing."
+            }
+          ]
+        },
+        {
+          "id": "flat-serve",
+          "title": "The Flat Serve",
+          "description": "The first serve: straight, fast, and aimed at your opponent's weakness. Contact in front and up.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Hit A Flat Serve?",
+              "url": "https://www.youtube.com/watch?v=bnSf8XjTMuU",
+              "channel": "Intuitive Tennis",
+              "duration": "8 min",
+              "youtube_id": "bnSf8XjTMuU",
+              "note": "Clean, focused explanation of the flat serve's contact point and swing path. The toss lands slightly in front and inside, and you hit through the ball — no spin. Start slower than feels natural and build speed only when you're landing them in."
+            }
+          ]
+        },
+        {
+          "id": "kick-serve",
+          "title": "The Kick Serve",
+          "description": "Brush up and across the ball for a serve that arcs in and bounces high — your safe second serve.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to Hit The Perfect Kick Serve In 7 Steps (WITHOUT Losing Power)",
+              "url": "https://www.youtube.com/watch?v=FB1DsCJc5_o",
+              "channel": "RacquetFlex",
+              "duration": "12 min",
+              "youtube_id": "FB1DsCJc5_o",
+              "note": "Seven steps that demystify the kick serve, including how to keep pace while brushing up the back of the ball. The toss goes slightly behind your head — that's the biggest adjustment. Learn this and you'll never double-fault out of fear again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "return-of-serve",
+      "title": "Return of Serve",
+      "description": "The second most important shot in the game: get it back, get it deep, and punish weak serves.",
+      "lessons": [
+        {
+          "id": "return-basics",
+          "title": "Return Fundamentals & Positioning",
+          "description": "Where to stand, how to time the split step, and how to use a short backswing against pace.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Perfect Returns in 3 Steps - Perfect Tennis (Episode 4)",
+              "url": "https://www.youtube.com/watch?v=M0fs5W7rIrk",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "9 min",
+              "youtube_id": "M0fs5W7rIrk",
+              "note": "Three steps to a solid return. The core idea: against a fast serve you have no time for a backswing, so block and use the incoming pace. Stand deep enough to take the ball in your strike zone, and split-step as the server makes contact."
+            }
+          ]
+        },
+        {
+          "id": "return-variety",
+          "title": "Returning Different Serves",
+          "description": "Adjusting to flat, kick, and slice serves — reading the toss and reacting to the bounce.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Return of Serve Strategy + Examples | Tennis Lesson",
+              "url": "https://www.youtube.com/watch?v=zO90rScjNk0",
+              "channel": "Performance-Plus Tennis",
+              "duration": "12 min",
+              "youtube_id": "zO90rScjNk0",
+              "note": "Shows you how to anticipate and react to different serves with real examples. The kick serve bounces high, so step in; the slice moves away, so track it late. Watch the server's toss — it telegraphs the serve before it's even hit."
+            }
+          ]
+        },
+        {
+          "id": "attack-second-serve",
+          "title": "Attacking the Second Serve",
+          "description": "Step in and take control when the server is under pressure — the point is yours to seize.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Agressively Return Weak Second Serves | 4.0 NTRP Tennis Lesson",
+              "url": "https://www.youtube.com/watch?v=VlNgLdzxf_Y",
+              "channel": "Intuitive Tennis",
+              "duration": "11 min",
+              "youtube_id": "VlNgLdzxf_Y",
+              "note": "A real student lesson that shows the mindset shift: on a weak second serve, *you* are the aggressor. Move up, take the ball early, and run around your backhand to hit your forehand. Pressure a shaky second serve and you'll force double faults."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "net-game",
+      "title": "The Net Game",
+      "description": "Volleys, the overhead, and how to get to the net — finishing points instead of waiting to lose them.",
+      "lessons": [
+        {
+          "id": "forehand-volley",
+          "title": "The Forehand Volley",
+          "description": "Short, simple, and punched — no backswing, just a block with your body behind it.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Tennis Forehand Volley Technique Explained In 5 Steps",
+              "url": "https://www.youtube.com/watch?v=-R3NfN5Bbkw",
+              "channel": "Feel Tennis Instruction",
+              "duration": "11 min",
+              "youtube_id": "-R3NfN5Bbkw",
+              "note": "Five checkpoints that make the volley click. The golden rule: no backswing — the racquet stays in front and you step forward into contact. Most errors come from swinging too big. Keep it a punch, not a swing."
+            }
+          ]
+        },
+        {
+          "id": "backhand-volley",
+          "title": "The Backhand Volley",
+          "description": "The same short punch on the other wing — led by the non-dominant hand for control.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Tennis Backhand Volley Technique - 5 Checkpoints For Precise Volley Control",
+              "url": "https://www.youtube.com/watch?v=SXGrCkYcf4c",
+              "channel": "Feel Tennis Instruction",
+              "duration": "11 min",
+              "youtube_id": "SXGrCkYcf4c",
+              "note": "Pairs perfectly with the forehand volley lesson — same five-checkpoint framework. The non-dominant hand pulls back to control the racquet face. Firm wrist, punch forward, and let the incoming pace do the work."
+            }
+          ]
+        },
+        {
+          "id": "overhead",
+          "title": "The Overhead Smash",
+          "description": "Turn a lob into an easy winner — turn sideways, point, and hit the 'birthday hat.'",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "5 Tips For Awesome Overheads (Tennis Technique Explained)",
+              "url": "https://www.youtube.com/watch?v=rzggh0YNlzQ",
+              "channel": "2MinuteTennis",
+              "duration": "6 min",
+              "youtube_id": "rzggh0YNlzQ",
+              "note": "Five quick tips that fix the most missed shot in club tennis. Turn sideways with both hands on the racquet, reach up (don't point) with the off hand, and stay sideways through contact. You'll hit a lot of these in doubles."
+            }
+          ]
+        },
+        {
+          "id": "approach-shots",
+          "title": "Approach Shots & Coming to Net",
+          "description": "When and how to move forward — the approach shot is a transition, not just another groundstroke.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Tennis Approach Shot Guide - Technique, Footwork & Timing Tips",
+              "url": "https://www.youtube.com/watch?v=fTX-Z7Ebtp4",
+              "channel": "Feel Tennis Instruction",
+              "duration": "13 min",
+              "youtube_id": "fTX-Z7Ebtp4",
+              "note": "Technique, footwork, and timing for the approach shot all together. The key: approach on a ball you can hit down the line, then follow your shot in and close the angles. Don't sprint in blindly — come in behind a ball that forces a weak reply."
+            }
+          ]
+        },
+        {
+          "id": "drop-shot",
+          "title": "The Drop Shot & Touch",
+          "description": "Disguise a groundstroke and feather the ball just over the net — the shot that punishes a deep-lying opponent.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Hit Your Tennis Drop Shot like Carlos Alcaraz",
+              "url": "https://www.youtube.com/watch?v=-2Jn9sQxIxI",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "12 min",
+              "youtube_id": "-2Jn9sQxIxI",
+              "note": "Slow-motion breakdown of the modern drop shot. The secret is disguise — your preparation must look identical to a normal groundstroke until the last moment. Only play it when your opponent is behind the baseline; it's a finisher, not a rally shot."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "movement",
+      "title": "Movement & Footwork",
+      "description": "The split step, the right steps for the right distance, and recovering after every shot — the game is won with your feet.",
+      "lessons": [
+        {
+          "id": "split-step",
+          "title": "The Split Step & Recovery",
+          "description": "The tiny hop that loads your legs the instant your opponent hits — the foundation of all footwork.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How To Master The Split Step in 5 Minutes: Beginner to Pro",
+              "url": "https://www.youtube.com/watch?v=J1UhPl1UrYs",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "8 min",
+              "youtube_id": "J1UhPl1UrYs",
+              "note": "Time the split step to your opponent's contact, every single shot. It turns a flat-footed player into an explosive one, and it's the single highest-leverage footwork skill there is. Drill it until it's automatic — you'll feel the difference immediately."
+            }
+          ]
+        },
+        {
+          "id": "footwork-patterns",
+          "title": "Footwork Patterns: Shuffle & Crossover",
+          "description": "Shuffle for short distances, crossover for long ones — matching the step to the situation.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Transform Your Tennis Footwork: Cross-Over Steps and Shuffle Steps",
+              "url": "https://www.youtube.com/watch?v=jMe6q6jAgoQ",
+              "channel": "Online Tennis Instruction",
+              "duration": "11 min",
+              "youtube_id": "jMe6q6jAgoQ",
+              "note": "The two movement patterns that cover 90% of the court. Shuffle when the ball is close, crossover when you're covering real ground. Learning when to switch is what separates smooth movers from scramblers."
+            }
+          ]
+        },
+        {
+          "id": "recovery",
+          "title": "Recovering After You Hit",
+          "description": "Get back to the right spot after every shot — the point isn't over when you've hit the ball.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How To Move After You Hit The Ball (Tennis Recovery Footwork Explained)",
+              "url": "https://www.youtube.com/watch?v=cBLjBqN9v2Y",
+              "channel": "2MinuteTennis",
+              "duration": "6 min",
+              "youtube_id": "cBLjBqN9v2Y",
+              "note": "Quick and practical. Recover to the spot that bisects your opponent's best two options — not always dead center. Most players admire their shot and stand still; the ones who recover win the next ball."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "singles-strategy",
+      "title": "Singles Strategy",
+      "description": "Percentage tennis, the serve +1, building points patiently, and defending with depth — how to think during a match.",
+      "lessons": [
+        {
+          "id": "singles-basics",
+          "title": "Singles Strategy Fundamentals",
+          "description": "Aim crosscourt, keep it deep, and make your opponent hit one more ball — the math of percentage tennis.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Where To Aim To Win More Matches - Singles Tennis Strategy",
+              "url": "https://www.youtube.com/watch?v=wmj3lIYDnJ8",
+              "channel": "Patrick Smith Tennis Coaching",
+              "duration": "11 min",
+              "youtube_id": "wmj3lIYDnJ8",
+              "note": "The 'where to aim' map that wins matches. Crosscourt is the high-percentage shot because the net is lower and the court is longer. Don't go for down-the-line winners until you've earned a short ball — patience is a weapon."
+            }
+          ]
+        },
+        {
+          "id": "serve-plus-one",
+          "title": "Serve +1 Patterns",
+          "description": "Plan the shot after your serve — serve wide, then hit into the open court. Win in two shots.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Singles Tennis Lesson - Serve + 1 Strategy",
+              "url": "https://www.youtube.com/watch?v=4xN_N5yDLLo",
+              "channel": "Patrick Smith Tennis Coaching",
+              "duration": "11 min",
+              "youtube_id": "4xN_N5yDLLo",
+              "note": "Most points end in the first few shots, so plan the serve and the first ball as a unit. Serve out wide to open the court, then hit your +1 into the space. Rehearse the pattern — don't just serve and react."
+            }
+          ]
+        },
+        {
+          "id": "point-construction",
+          "title": "Rally Patience & Point Construction",
+          "description": "Work the point until you get the ball you want, then attack — instead of going for winners too early.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Play Smarter & Construct Your Points | Singles Tennis Tactics",
+              "url": "https://www.youtube.com/watch?v=lt3lZ4AuTDs",
+              "channel": "MINE! Tennis by Uros Budimac",
+              "duration": "10 min",
+              "youtube_id": "lt3lZ4AuTDs",
+              "note": "The mental model for building a point: move your opponent, find the short ball, then attack. The most common club error is trying to finish before you've earned the position. Hit three safe, deep balls before you think about a winner."
+            }
+          ]
+        },
+        {
+          "id": "consistency-defense",
+          "title": "Consistency & Defense",
+          "description": "When you're out of position, get the ball back deep with margin — defense that keeps you in the point.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Do This for Ultimate Tennis Consistency - How to Never Miss",
+              "url": "https://www.youtube.com/watch?v=F3YPBviGiy0",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "11 min",
+              "youtube_id": "F3YPBviGiy0",
+              "note": "The technical recipe for never missing: height over the net, margin inside the lines, and spin for safety. When you're defending, your job is one more ball back — depth and height neutralize the aggressor and often draw the error."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doubles",
+      "title": "Doubles",
+      "description": "Two courts, four players, one net — positioning, returning, poaching, and the tactics that win matches.",
+      "lessons": [
+        {
+          "id": "doubles-positioning",
+          "title": "Doubles Positioning & Formations",
+          "description": "Where to stand at net and at the baseline — control the net and you control the point.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Where To Stand At Net In Doubles | POSITIONING",
+              "url": "https://www.youtube.com/watch?v=q77d1sS22S0",
+              "channel": "Daily Tennis Lesson",
+              "duration": "6 min",
+              "youtube_id": "q77d1sS22S0",
+              "note": "The #1 doubles positioning question, answered precisely. Stand close enough to cut off the angle but not so close you get lobbed. The net player controls the court — get there and stay active rather than standing flat."
+            }
+          ]
+        },
+        {
+          "id": "doubles-return",
+          "title": "The Doubles Return",
+          "description": "Return low and crosscourt — make the server's net player volley from below the net.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "3 Doubles Return Tips To Win More Tennis Matches",
+              "url": "https://www.youtube.com/watch?v=pvj0cgW31Sc",
+              "channel": "Jeff Lewis Tennis",
+              "duration": "8 min",
+              "youtube_id": "pvj0cgW31Sc",
+              "note": "Three return tips that shift doubles points in your favor. Return crosscourt and low — that's the hardest ball for the incoming server. Consistency beats power here: a low, crosscourt return sets up your whole team."
+            }
+          ]
+        },
+        {
+          "id": "poaching",
+          "title": "Poaching & Communication",
+          "description": "Steal the ball in front of your partner at the net — the aggressive move that wins doubles.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "DOMINATE the net: Five poaching tips to win more doubles matches",
+              "url": "https://www.youtube.com/watch?v=vujrLA10CtY",
+              "channel": "StokkeTennis",
+              "duration": "9 min",
+              "youtube_id": "vujrLA10CtY",
+              "note": "Five tips for timing and committing to the poach. Poach when the return is weak and crosscourt — and signal your partner so you don't both cover the same ball. A well-timed poach wins the point outright and intimidates the returner."
+            }
+          ]
+        },
+        {
+          "id": "doubles-tactics",
+          "title": "Doubles Tactics",
+          "description": "The patterns and priorities that win doubles: first serves in, low returns, and taking the net.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How Amateurs Can Win More Doubles Matches (Tennis Strategy)",
+              "url": "https://www.youtube.com/watch?v=0Kcp9cLvPj0",
+              "channel": "2MinuteTennis",
+              "duration": "8 min",
+              "youtube_id": "0Kcp9cLvPj0",
+              "note": "The tactical checklist for club doubles. Get your first serve in, keep returns low, and move forward together as a team. Doubles is won by the pair that controls the net — everything else is a means to that end."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mental-match-play",
+      "title": "Mental Game & Match Play",
+      "description": "Between-point routines, adapting mid-match, practicing with purpose, and warming up right — the difference between practice and matches.",
+      "lessons": [
+        {
+          "id": "mental-toughness",
+          "title": "Mental Toughness & Between-Point Routines",
+          "description": "Use the time between points to reset, breathe, and plan — the habit of mentally tough players.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Tennis Mental Skills And Between Point Routines | Tennis Mind Game Tips",
+              "url": "https://www.youtube.com/watch?v=XAxoiz2wElU",
+              "channel": "Peak Performance Sports, LLC",
+              "duration": "15 min",
+              "youtube_id": "XAxoiz2wElU",
+              "note": "A sport-psychology take on the 20 seconds between points. Build a repeatable routine: turn away, breathe, decide your plan for the next point. Routine is what keeps your mind calm when the score tightens — adopt one and use it every point."
+            }
+          ]
+        },
+        {
+          "id": "match-tactics",
+          "title": "Adapting Mid-Match",
+          "description": "Read what's working and what isn't, and change your plan — the skill that wins matches you 'should' lose.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The Skill You MUST HAVE To Change Tactics In Your Next Tennis Match",
+              "url": "https://www.youtube.com/watch?v=7xg-n4tuveg",
+              "channel": "StokkeTennis",
+              "duration": "10 min",
+              "youtube_id": "7xg-n4tuveg",
+              "note": "How to diagnose a losing position and change course instead of doing the same thing harder. Ask between sets: where am I losing points, and what's the opposite? Small tactical shifts — depth, height, target — often swing a match."
+            }
+          ]
+        },
+        {
+          "id": "practice-planning",
+          "title": "Practice Planning & Training",
+          "description": "Stop hitting aimlessly — five drills that build real skills instead of just rallying for exercise.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Only 5 Drills You Need for Perfect Tennis",
+              "url": "https://www.youtube.com/watch?v=NWYy94KJvkA",
+              "channel": "Top Tennis Training - Pro Tennis Lessons",
+              "duration": "11 min",
+              "youtube_id": "NWYy94KJvkA",
+              "note": "Five drills that cover the essentials — structure your next practice around these instead of a casual rally. The pattern of the drills (depth, direction, consistency) is the real lesson: practice with a target, not just a rally."
+            }
+          ]
+        },
+        {
+          "id": "pre-match-routine",
+          "title": "Pre-Match Warm-Up Routine",
+          "description": "Arrive loose and ready — a dynamic warm-up and mini-tennis that prevent injury and cold starts.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Tennis Warm-Up Routine",
+              "url": "https://www.youtube.com/watch?v=T49azbMS6Ho",
+              "channel": "Intuitive Tennis",
+              "duration": "10 min",
+              "youtube_id": "T49azbMS6Ho",
+              "note": "A complete pre-match warm-up to copy before every session. Start slow with mini-tennis and ramp up gradually — never walk on cold and start hitting full pace. This is how you avoid the slow start and the pulled muscle."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

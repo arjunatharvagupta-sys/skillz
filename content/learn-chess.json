@@ -1,0 +1,747 @@
+{
+  "id": "learn-chess",
+  "title": "Learn Chess",
+  "tagline": "The single best YouTube video for every chess skill — rules, tactics, openings, endgames — sequenced into a real curriculum.",
+  "description": "Chess rewards the right teacher enormously: the difference between a lesson that clicks and one that confuses is the difference between improving and spinning your wheels. This is a complete beginner-to-intermediate course built the Skillz way: for every topic — piece movement, opening principles, tactics, checkmate patterns, openings, the middlegame, the endgame, calculation, and how to actually train — we hunted down the single best YouTube video on the internet and sequenced it into a curriculum. The picks mix channels freely and by merit alone: the official Chess.com and ChessKid lessons for rules, an International Master's structured lectures for tactics, the definitive opening-theory channel for the Italian and the French, Saint Louis Chess Club for opposition, a Grandmaster for rook endgames, and a head-of-content at Chess.com explaining the most famous game ever played move by move. Each video comes with a note on what to focus on and why it's the one. You'll need a board (a real one or an app like Lichess or Chess.com), and the willingness to actually play and do puzzles — watching is only the first step. The course ends with a final project: play a complete game of your own and analyze it.",
+  "category": "chess",
+  "difficulty": "beginner",
+  "estimated_time": "15–20 hours",
+  "prerequisites": [],
+  "tags": ["chess", "game", "beginner", "tactics", "openings", "endgames", "checkmate", "puzzles", "strategy"],
+  "modules": [
+    {
+      "id": "board-and-rules",
+      "title": "The Board & the Rules",
+      "description": "The board, the pieces, the special moves, and notation — everything you need to play a legal game before you try to win one.",
+      "lessons": [
+        {
+          "id": "board-and-pieces",
+          "title": "The Board & How the Pieces Move",
+          "description": "Set up the board, learn the coordinates, and see how every piece moves — the foundation everything else builds on.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Play Chess: Chess Rules for Beginners | ChessKid",
+              "url": "https://www.youtube.com/watch?v=YdnvlntAQH8",
+              "channel": "ChessKid",
+              "duration": "11 min",
+              "youtube_id": "YdnvlntAQH8",
+              "note": "ChessKid is Chess.com's education platform, and this animated rules video is the clearest first watch on the internet — better than the popular 30-minute guides because it teaches each piece in isolation with zero noise. Watch for the board setup (white square on your right, queen on her own color) and the moves of every piece, then set up a real board and move each piece yourself before moving on. You don't need to memorize piece values yet, just how they move."
+            }
+          ]
+        },
+        {
+          "id": "special-moves",
+          "title": "Special Moves: Castling, En Passant & Promotion",
+          "description": "The three rules that trip up every new player — and the two that are easy to forget mid-game.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Chess Lesson # 6: Special moves: promotion, castling, and en passant | How to play Chess correctly",
+              "url": "https://www.youtube.com/watch?v=0EqJeujhrpM",
+              "channel": "NM Robert Ramirez",
+              "duration": "10 min",
+              "youtube_id": "0EqJeujhrpM",
+              "note": "A National Master teaching the three special rules in one tight lesson — this is the video most people are missing when they claim they 'know the rules.' Focus hardest on the castling conditions: king and rook haven't moved, no pieces between them, and the king isn't in check, doesn't pass through check, and doesn't land on check. En passant is one move only — you can't take 'in passing' a turn later."
+            }
+          ]
+        },
+        {
+          "id": "check-checkmate-stalemate",
+          "title": "Check, Checkmate & Stalemate",
+          "description": "The goal of the game, the three ways a king can be attacked — and the draw that confuses everyone.",
+          "duration": "7 min",
+          "videos": [
+            {
+              "title": "CHECK vs CHECKMATE | Learn to Play Chess | Kids Academy",
+              "url": "https://www.youtube.com/watch?v=BwfYJG_KlWM",
+              "channel": "Kids Academy",
+              "duration": "4 min",
+              "youtube_id": "BwfYJG_KlWM",
+              "note": "An animated, example-driven look at when a king is merely in check versus when it's truly mated — the distinction that decides who wins. The examples of 'can it move, can it block, can it capture?' are worth rewatching until they're automatic."
+            },
+            {
+              "title": "Stalemate | How to Play Chess",
+              "url": "https://www.youtube.com/watch?v=DoGVxiU2VFI",
+              "channel": "Chess.com",
+              "duration": "2 min",
+              "youtube_id": "DoGVxiU2VFI",
+              "note": "The official Chess.com explainer of the single most misunderstood rule in chess: stalemate is a draw, not a win — the king isn't in check but has no legal move. Beginners throw away hundreds of won games this way. Watch this twice, then practice by setting up a lone-king position and forcing mate without stalemating."
+            }
+          ]
+        },
+        {
+          "id": "notation",
+          "title": "Chess Notation: Reading & Writing Moves",
+          "description": "The language of chess — how to read 1.e4 e5, record your own games, and follow any lesson from here on.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Learn Chess Notation - The Language of Chess! How to Read & Write Chess Moves! Basics for Beginners",
+              "url": "https://www.youtube.com/watch?v=b6PR885Rgb8",
+              "channel": "Chess Talk",
+              "duration": "14 min",
+              "youtube_id": "b6PR885Rgb8",
+              "note": "Algebraic notation is the alphabet of chess, and this is the most thorough beginner treatment of it: piece letters, square coordinates, captures, check, checkmate, castling (O-O), and promotion. Learn it now, not later — every opening lesson in this course assumes it. Bonus: write down the moves of your next real game; you'll need the habit for the analyzing-games lesson in Module 9."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opening-principles",
+      "title": "Opening Principles",
+      "description": "What to do in the first ten moves, the mistakes that lose games before the middlegame, and the traps to dodge.",
+      "lessons": [
+        {
+          "id": "opening-principles",
+          "title": "The Opening Principles",
+          "description": "Control the center, develop your pieces, castle early — the five rules that beat memorized openings at beginner level.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Chess Opening Tips For Beginners",
+              "url": "https://www.youtube.com/watch?v=ueVO4VFMRR8",
+              "channel": "Chess.com",
+              "duration": "5 min",
+              "youtube_id": "ueVO4VFMRR8",
+              "note": "The official Chess.com opening lesson — the five principles, cleanly and without filler. This is the most important 5 minutes in the whole course: control the center, develop pieces toward the center, castle early, don't move the same piece twice, and don't bring the queen out early. Internalize these and you'll outplay 90% of casual opponents in the opening without learning a single named line. You'll see them all applied in the last lesson of this module."
+            }
+          ]
+        },
+        {
+          "id": "opening-mistakes",
+          "title": "Opening Mistakes Every Beginner Makes",
+          "description": "The ten errors that explain most beginner losses — queen-out-early, ignoring king safety, no plan, and more.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "10 Most Common Beginner Mistakes in Chess",
+              "url": "https://www.youtube.com/watch?v=qGn555WUasw",
+              "channel": "Dina Belenkaya",
+              "duration": "16 min",
+              "youtube_id": "qGn555WUasw",
+              "note": "Women's Grandmaster Dina Belenkaya walks through the ten mistakes that keep beginners stuck — playing without a plan, bringing the queen out too early, ignoring king safety, forgetting the center. Use the chapter list: find the one you actually make (you make at least three), and fix them one at a time. The opening-principles lesson told you what to do; this is what happens when you don't."
+            }
+          ]
+        },
+        {
+          "id": "quick-checkmates",
+          "title": "The Quick Mates: Scholar's Mate & Fool's Mate",
+          "description": "The 2-move and 4-move checkmates — how they work, and exactly how to stop them.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "How to STOP the 4 move checkmate - 2 ways to prevent it!",
+              "url": "https://www.youtube.com/watch?v=NAdNHVFaMBk",
+              "channel": "Chess Vibes",
+              "duration": "8 min",
+              "youtube_id": "NAdNHVFaMBk",
+              "note": "Before anything else, you need to never lose to the Scholar's Mate again — it's how beginners get crushed in the first week. This video shows the mate itself and the two easy defenses (Nc6 or Qe7/Nf6). The deeper lesson: tricks like these lose to basic development, which is why the opening principles beat every trap. Also know the Fool's Mate (2 moves, f3/g4) so you never play those pawn moves."
+            }
+          ]
+        },
+        {
+          "id": "principles-in-practice",
+          "title": "Putting Principles into Practice",
+          "description": "Watch a Grandmaster play real games following only opening principles — thinking out loud the whole way.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "BUILDING HABITS to improve your chess | 0-500 ELO",
+              "url": "https://www.youtube.com/watch?v=axRvksIZpGc",
+              "channel": "chessbrah",
+              "duration": "25 min",
+              "youtube_id": "axRvksIZpGc",
+              "note": "GM Aman Hambleton's famous 'Building Habits' series starts here: he plays actual games against beginners while following a strict set of principles out loud — develop, control the center, castle, don't blunder. This is the bridge between knowing the rules and playing real chess, and no other video does it. Mimic his habits in your own games for a week and your rating will climb on its own."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "basic-tactics",
+      "title": "Basic Tactics",
+      "description": "How chess games are actually won: forks, pins, skewers, and discovered attacks — the motifs behind almost every combination.",
+      "lessons": [
+        {
+          "id": "the-fork",
+          "title": "The Fork",
+          "description": "Attack two pieces at once with a single move — the most common tactic in beginner chess, and the easiest to learn.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "The Fork | Chess Tactics | ChessKid",
+              "url": "https://www.youtube.com/watch?v=mgAbXPBeVEI",
+              "channel": "ChessKid",
+              "duration": "4 min",
+              "youtube_id": "mgAbXPBeVEI",
+              "note": "The clearest two-minute intro to the fork you'll find: one piece, two targets, and the defender can only save one. FM Mike Klein shows knight forks (the most common) and why forks win material. Watch this first to get the pattern, then go deeper with the next video."
+            },
+            {
+              "title": "Incredible Fork Tactics for Beginners in Chess | Chess Tactics | IM Alex Astaneh",
+              "url": "https://www.youtube.com/watch?v=mbiR0tcdqBY",
+              "channel": "Chessfactor",
+              "duration": "10 min",
+              "youtube_id": "mbiR0tcdqBY",
+              "note": "An International Master's structured lesson on fork patterns: every piece can fork, but knights and pawns do it most, and the 'royal fork' (king + queen) is a game-winner. After this, go solve fork puzzles on Lichess or Chess.com — you want to spot these on the board, not in theory."
+            }
+          ]
+        },
+        {
+          "id": "the-pin",
+          "title": "The Pin",
+          "description": "Freeze a piece in place by attacking something more valuable behind it — the most common tactic in the game.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "The Pin | Chess Tactics | ChessKid",
+              "url": "https://www.youtube.com/watch?v=sjpKC9SMvKs",
+              "channel": "ChessKid",
+              "duration": "4 min",
+              "youtube_id": "sjpKC9SMvKs",
+              "note": "The pin is the most common tactic in chess, and FM Mike Klein introduces it with the absolute pin (the king is behind — the piece legally cannot move) and the relative pin (only losing material). You'll be pinned and pinning in almost every game you play, so get this pattern solid first."
+            },
+            {
+              "title": "The 4 most important Pins in Chess | Chess Tactics | IM Alex Astaneh",
+              "url": "https://www.youtube.com/watch?v=VjwSudAqLn8",
+              "channel": "Chessfactor",
+              "duration": "10 min",
+              "youtube_id": "VjwSudAqLn8",
+              "note": "IM Alex Astaneh shows the four pins that actually show up in games — knight-to-king, bishop-to-king, rook-to-king, and the famous f-pawn pins — with real examples of exploiting each. Learn to both create pins and break free of them, and you'll stop losing games to a single frozen piece."
+            }
+          ]
+        },
+        {
+          "id": "the-skewer",
+          "title": "The Skewer",
+          "description": "The reverse of a pin: attack the valuable piece in front so it moves aside and exposes the one behind.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "The absolute and relative Skewer | Chess Tactics | IM Alex Astaneh",
+              "url": "https://www.youtube.com/watch?v=ZexQ1kow1MM",
+              "channel": "Chessfactor",
+              "duration": "10 min",
+              "youtube_id": "ZexQ1kow1MM",
+              "note": "Skewers are pins in reverse — the big piece is in front and gets attacked, so it must move, exposing the piece behind. IM Astaneh covers the absolute skewer (king in front) and relative skewer, and why bishops and rooks are the skewer pieces. The key skill is noticing the alignment before the opponent does — scan every open line for two enemy pieces on it."
+            }
+          ]
+        },
+        {
+          "id": "discovered-attacks",
+          "title": "Discovered Attacks & Double Checks",
+          "description": "Move one piece to uncover an attack from another — the motif that attacks two things at once and wins games.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "Discovered Attack Chess Tactic - Concepts, Principles and Examples",
+              "url": "https://www.youtube.com/watch?v=XTNplr3nwck",
+              "channel": "Chess Vibes",
+              "duration": "14 min",
+              "youtube_id": "XTNplr3nwck",
+              "note": "Nelson Lopez breaks down the discovered attack — the moving piece attacks one target while the piece it uncovers attacks another. The killer version is the discovered check, and the double check (both pieces check at once) is the most powerful single move in chess because the only reply is moving the king. After this video you'll start noticing discovered attacks in your own games — that's when the rating jump happens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "checkmate-fundamentals",
+      "title": "Checkmate Fundamentals",
+      "description": "How to finish games: the basic mates you must know by heart, and the mating patterns that end games in style.",
+      "lessons": [
+        {
+          "id": "fundamental-mates",
+          "title": "The Basic Mates: Ladder, Queen & Rook",
+          "description": "The three checkmates you'll use in most won games — and the technique to execute them without stalemating.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "BASIC CHECKMATES GUIDE: Queen & King, Lawnmower, Rook & King",
+              "url": "https://www.youtube.com/watch?v=2Y-NnCfjH_k",
+              "channel": "Volclus",
+              "duration": "9 min",
+              "youtube_id": "2Y-NnCfjH_k",
+              "note": "Every beginner throws away won games here: up a queen, and then a draw by stalemate. This animated guide covers the ladder mate (two rooks), queen and king, and rook and king — the mates you'll actually need. The key technique is shrinking the box around the enemy king with your queen or rook, then bringing your king up to deliver the final blow. Practice each against the practice bots on Lichess until it's automatic."
+            }
+          ]
+        },
+        {
+          "id": "back-rank-mate",
+          "title": "The Back Rank Mate",
+          "description": "The most common mate in beginner games: the king trapped behind its own pawns, executed by a rook or queen.",
+          "duration": "5 min",
+          "videos": [
+            {
+              "title": "Learn How To Back Rank Mate!",
+              "url": "https://www.youtube.com/watch?v=gQVn853U-EU",
+              "channel": "ChessKid",
+              "duration": "5 min",
+              "youtube_id": "gQVn853U-EU",
+              "note": "When you castle, your king can get boxed in by its own pawns — and a rook or queen on the back rank is mate. This ChessKid lesson shows the pattern and, just as important, the fix: give your king 'luft' by pushing a pawn early (h3 or g3). You'll see back-rank mates constantly at beginner level, so learn to deliver it and to never let it happen to you."
+            }
+          ]
+        },
+        {
+          "id": "smothered-mate",
+          "title": "The Smothered Mate",
+          "description": "The knight mate: the king suffocated by its own pieces — and the queen-plus-knight pattern that forces it.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Must-Know Smothered Mates in the Opening Stage | Chess Beginner Lecture",
+              "url": "https://www.youtube.com/watch?v=JaarusbXpJQ",
+              "channel": "Chessfactor",
+              "duration": "12 min",
+              "youtube_id": "JaarusbXpJQ",
+              "note": "The smothered mate — a knight delivering mate to a king boxed in by its own pieces — is the most beautiful pattern in chess, and the queen-sacrifice setup (the 'Philidor's Legacy' idea) is a classic that still works. This beginner lecture shows it arising from real opening positions, so you'll recognize the shape when it appears in your games. It's rare, but it's the pattern people remember their whole lives."
+            }
+          ]
+        },
+        {
+          "id": "mating-patterns-catalog",
+          "title": "The Full Catalog of Mating Patterns",
+          "description": "Every named checkmate pattern, ranked and explained — the survey that makes you recognize mates on sight.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "ALL 36 CHECKMATES RANKED || Examples, Puzzles, Explanations",
+              "url": "https://www.youtube.com/watch?v=Cnw34Dukyh8",
+              "channel": "Volclus",
+              "duration": "20 min",
+              "youtube_id": "Cnw34Dukyh8",
+              "note": "The definitive survey: all 36 named checkmate patterns (Anastasia, Arabian, Boden's, Hook, Damiano, and the rest) with examples and puzzles. Don't try to memorize all 36 — the goal is to absorb the top ones you'll actually see (back rank, smothered, Anastasia, Arabian) and to start recognizing 'mate shapes' automatically. Treat this as a fun tour: any pattern that surprises you is one to replay."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "common-openings",
+      "title": "Common Openings",
+      "description": "A first repertoire: two openings for White, two defenses for Black — chosen for being easy to learn and sound at any level.",
+      "lessons": [
+        {
+          "id": "italian-game",
+          "title": "The Italian Game (for White)",
+          "description": "The most natural opening in chess — 1.e4 e5 2.Nf3 Nc6 3.Bc4 — with the ideas and plans that make it work.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "Italian Game | Opening Basics and Common Variations",
+              "url": "https://www.youtube.com/watch?v=dP4qtaUAhWM",
+              "channel": "Hanging Pawns",
+              "duration": "22 min",
+              "youtube_id": "dP4qtaUAhWM",
+              "note": "Hanging Pawns is the definitive opening-theory channel, and this is the best introduction to the Italian anywhere: the move order, why White wants the bishop on c4 aiming at f7, and the main plans (c3/d3, central control, and the attack on the king's weakest point). Play it for your first few dozen games as White — it follows every principle from Module 2, so you'll learn good chess while playing a real opening."
+            }
+          ]
+        },
+        {
+          "id": "london-system",
+          "title": "The London System (for White)",
+          "description": "A system opening you can play against almost anything Black does — solid, simple, and surprisingly dangerous.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "The BEST Beginner Chess Opening",
+              "url": "https://www.youtube.com/watch?v=TemLSMDKSMw",
+              "channel": "GothamChess",
+              "duration": "13 min",
+              "youtube_id": "TemLSMDKSMw",
+              "note": "The London System (1.d4, 2.Bf4, 3.e3, 4.c3, 5.Nf3, 6.Nbd2) is the beginner's best friend: the same setup works against virtually any Black reply, so you never get caught in opening theory. This is the clearest London lesson on the internet — Levy shows the setup, the common traps, and the standard plans. If you want one opening you can play for a year without thinking, this is it."
+            }
+          ]
+        },
+        {
+          "id": "sicilian-defense",
+          "title": "The Sicilian Defense (for Black)",
+          "description": "The most popular reply to 1.e4: play c5, unbalance the position, and fight for the win instead of just surviving.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "The Sicilian Defense | 10-Minute Chess Openings",
+              "url": "https://www.youtube.com/watch?v=qM4e7g2RukI",
+              "channel": "GothamChess",
+              "duration": "11 min",
+              "youtube_id": "qM4e7g2RukI",
+              "note": "When White plays 1.e4, the Sicilian (1...c5) is Black's most ambitious answer — you fight for the center asymmetrically and get unbalanced positions with winning chances. This 10-minute intro covers the main lines (Open Sicilian, the Najdorf idea, the Dragon, the 2.c3 Alapin you'll actually face) without drowning you in theory. If e5 feels too quiet, this is your opening."
+            }
+          ]
+        },
+        {
+          "id": "french-defense",
+          "title": "The French Defense (for Black)",
+          "description": "The solid, positional reply to 1.e4: e6 then d5 — a rock-solid structure with clear plans and a famous bad bishop.",
+          "duration": "25 min",
+          "videos": [
+            {
+              "title": "Introduction to the French Defense ⎸Chess Openings",
+              "url": "https://www.youtube.com/watch?v=pig559oP5OM",
+              "channel": "Hanging Pawns",
+              "duration": "25 min",
+              "youtube_id": "pig559oP5OM",
+              "note": "The French (1.e4 e6, then d5) is the most reliable fighting defense against 1.e4 — Black gets a solid pawn chain and clear plans, at the cost of one famously bad bishop. Hanging Pawns explains the three main systems White can throw at you (Advance, Exchange, Tarrasch), Black's freeing ...c5 and ...f6 breaks, and the endgames that follow. It's slower than the Sicilian but far easier to play soundly — the perfect second Black defense."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middlegame-strategy",
+      "title": "Middlegame Strategy",
+      "description": "From development to ideas: how to find a plan, activate your pieces, use your pawns, and attack the king.",
+      "lessons": [
+        {
+          "id": "finding-a-plan",
+          "title": "How to Find a Plan",
+          "description": "The step-by-step method for turning a middlegame position into a concrete plan — instead of improvising move to move.",
+          "duration": "28 min",
+          "videos": [
+            {
+              "title": "Creating Strategic Plans | Chess Middlegames",
+              "url": "https://www.youtube.com/watch?v=9PrGtLmfsnQ",
+              "channel": "Hanging Pawns",
+              "duration": "28 min",
+              "youtube_id": "9PrGtLmfsnQ",
+              "note": "The question every improver asks: 'the opening is over, now what?' Hanging Pawns answers it with a real method — evaluate the position (structure, piece placement, king safety), find your worst piece and your best plan, then play toward it. The difference between a 900 and a 1400 is rarely tactics; it's that one player has a plan. Watch this before your next game and try to name your plan out loud on move 10."
+            }
+          ]
+        },
+        {
+          "id": "piece-activity",
+          "title": "Piece Activity & Coordination",
+          "description": "Active pieces beat passive ones — why the value of a piece depends on what it's doing, and how to make all of yours work.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Chess Strategy for Beginners - Piece Activity & Coordination | Beginner Level | IM Andrey Ostrovskiy",
+              "url": "https://www.youtube.com/watch?v=C5WDfEcKaMw",
+              "channel": "Chessfactor",
+              "duration": "11 min",
+              "youtube_id": "C5WDfEcKaMw",
+              "note": "A rook on a closed file and a rook on an open file are the same material and completely different pieces. IM Ostrovskiy explains what 'activity' actually means, why a knight on the rim is dim, and how pieces support each other. The practical rule: before a game, count how many of your pieces are doing something; aim for all of them, every time."
+            }
+          ]
+        },
+        {
+          "id": "pawn-structure",
+          "title": "Pawn Structure & the Center",
+          "description": "Pawns are the skeleton of the position — learn to read the structure and your plans almost write themselves.",
+          "duration": "26 min",
+          "videos": [
+            {
+              "title": "Understanding Pawn Structure | Chess Middlegames",
+              "url": "https://www.youtube.com/watch?v=Ed7YLNLm8iY",
+              "channel": "Hanging Pawns",
+              "duration": "26 min",
+              "youtube_id": "Ed7YLNLm8iY",
+              "note": "Philidor said pawns are the soul of chess, and this is the definitive beginner video on why: open, closed, and semi-open centers; pawn islands; weak squares; and how structure tells you where the game will be decided. Pawn structure is the language of middlegame plans — every plan from the previous lesson gets concrete once you can read the pawns."
+            }
+          ]
+        },
+        {
+          "id": "attacking-the-king",
+          "title": "Attacking the King",
+          "description": "When and how to go for the king — the six principles that separate attackers who succeed from those who throw material away.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "6 Attacking Principles That Separate 1000 from 2000 ELO",
+              "url": "https://www.youtube.com/watch?v=1T_vZN6TVpo",
+              "channel": "Chess Vibes",
+              "duration": "15 min",
+              "youtube_id": "1T_vZN6TVpo",
+              "note": "Attacking is a discipline, not a mood. Nelson Lopez's six principles — open the file, bring every attacker, don't rush, keep the defender out, decide before sacrificing — are the difference between winning attacks and random piece-throwing. The most important rule for beginners: only attack when you have more pieces aimed at the king than your opponent has defending it. Count before you commit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "endgames",
+      "title": "Endgames",
+      "description": "The endgame is where games are actually decided — learn these fundamentals and you'll win games you used to draw, and draw games you used to lose.",
+      "lessons": [
+        {
+          "id": "king-and-pawn-endgames",
+          "title": "King & Pawn Endgames",
+          "description": "The most common endgame on earth: the square of the pawn, opposition, and outflanking — in one clean lesson.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "EASY CHESS ENDGAMES: King & Pawns",
+              "url": "https://www.youtube.com/watch?v=mCsc24k-Q8M",
+              "channel": "GothamChess",
+              "duration": "12 min",
+              "youtube_id": "mCsc24k-Q8M",
+              "note": "King and pawn endings decide more club games than any other endgame, and this is the friendliest complete treatment: the square of the pawn (how to know instantly if a pawn can run), opposition, outflanking, and how to defend a pawn-down position. Watch it, then play out the positions on a board — these are rules of thumb that win real games."
+            }
+          ]
+        },
+        {
+          "id": "the-opposition",
+          "title": "The Opposition & Outflanking",
+          "description": "The king-versus-king dance that decides every pawn endgame — a Saint Louis Chess Club beginner class.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Opposition and Outflanking | Beginner Breakdown",
+              "url": "https://www.youtube.com/watch?v=68Td9byV1ro",
+              "channel": "Saint Louis Chess Club",
+              "duration": "10 min",
+              "youtube_id": "68Td9byV1ro",
+              "note": "From the Saint Louis Chess Club — the same lecture hall where world champions train — a proper beginner class on opposition: when kings face each other with an odd number of squares between them, the player who moved last has the advantage, and that advantage decides who queens first. Opposition is the single most repeated concept in endgame study, and this is the clearest classroom explanation of it."
+            }
+          ]
+        },
+        {
+          "id": "rook-endgames",
+          "title": "Rook Endgames: Lucena & Philidor",
+          "description": "The two positions that underpin every rook ending — how to win with the Lucena, how to draw with the Philidor.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Rook Endgames: Philidor and Luceana Positions",
+              "url": "https://www.youtube.com/watch?v=ylWUDOZi0xk",
+              "channel": "Remote Chess Academy",
+              "duration": "11 min",
+              "youtube_id": "ylWUDOZi0xk",
+              "note": "Rook endgames are the most common endgames in chess, and they all reduce to two positions: the Lucena (how the attacker forces a win by 'building a bridge' with the rook) and the Philidor (how the defender holds a draw with the rook on the 6th rank). GM Igor Smirnov's team teaches both with the exact techniques. Learn these two and you'll stop losing (and start winning) a huge share of your drawn-looking rook endings."
+            }
+          ]
+        },
+        {
+          "id": "good-bad-bishops",
+          "title": "Good Bishops, Bad Bishops & Minor Pieces",
+          "description": "Why a bishop can be worth more than a rook — or trapped behind its own pawns — and when to trade knights for bishops.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "What are Good and Bad Bishops? - Beginner to Chess Master #23",
+              "url": "https://www.youtube.com/watch?v=aEFLHE5E-F8",
+              "channel": "ChessNetwork",
+              "duration": "11 min",
+              "youtube_id": "aEFLHE5E-F8",
+              "note": "Jerry of ChessNetwork calls good-versus-bad bishops the most important strategic idea in chess, and this classic lesson shows why: a 'bad' bishop is locked behind its own pawns, a 'good' one ranges across the board. Learn to see it, and you'll know when to trade (your bad bishop for their good one) and when your opponent's structure means you're playing with an extra piece."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calculation-and-tactics",
+      "title": "Calculation & Deeper Tactics",
+      "description": "Think before you move: how to calculate, how to stop blundering, and the tactical motifs beyond the basics.",
+      "lessons": [
+        {
+          "id": "how-to-calculate",
+          "title": "How to Calculate",
+          "description": "The method behind finding the best move: candidate moves, forcing moves first, and thinking before you touch.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "How To Calculate In Chess? [5 Easy Tips]",
+              "url": "https://www.youtube.com/watch?v=o13lDg9JKUw",
+              "channel": "Remote Chess Academy",
+              "duration": "14 min",
+              "youtube_id": "o13lDg9JKUw",
+              "note": "GM Igor Smirnov's five tips for calculation: list candidate moves before choosing, look at checks/captures/threats first, calculate the opponent's best reply (not just yours), and compare lines before committing. Most beginners play the first move they see; this lesson is how you stop doing that. Practice by covering the board and working out forced lines in your head."
+            }
+          ]
+        },
+        {
+          "id": "stop-blundering",
+          "title": "Stop Blundering: The Anti-Blunder Check",
+          "description": "Ten practical habits that eliminate the one-move blunders that decide most beginner games.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "10 Useful Tips to Avoid Blunders in Chess | How to Blunder Less",
+              "url": "https://www.youtube.com/watch?v=3qGwYNBSaxA",
+              "channel": "Remote Chess Academy",
+              "duration": "14 min",
+              "youtube_id": "3qGwYNBSaxA",
+              "note": "Most beginner games are decided by a hanging piece, and this is the definitive fix: check what your opponent's last move threatens, do an anti-blunder check before every move of yours, and never play a move that hangs material. The habit that pays most: before you move, ask 'what is my opponent's best reply?' — if you can't answer, look again. One blunder avoided per game is worth a hundred rating points."
+            }
+          ]
+        },
+        {
+          "id": "deflection-and-decoys",
+          "title": "Deflection & Decoys",
+          "description": "Lure the defender off its post — the motifs that crack open apparently solid positions.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Trapping your Opponent with a Decoy | Chess Tactics | Improver Level | IM Kostya Kavutskiy",
+              "url": "https://www.youtube.com/watch?v=fRKLAJ0YF-s",
+              "channel": "Chessfactor",
+              "duration": "10 min",
+              "youtube_id": "fRKLAJ0YF-s",
+              "note": "IM Kostya Kavutskiy explains the two related motifs that unlock combinations: the decoy (luring a piece onto a bad square) and the deflection (forcing a defender off the square it protects) — and the crucial difference between them. These are the ideas behind most 'brilliant' moves you see in game analysis. After this, notice how often a winning combination is really just a deflection in disguise."
+            }
+          ]
+        },
+        {
+          "id": "sacrifices",
+          "title": "Sacrifices: When to Give Material",
+          "description": "Giving up material for an attack is a skill, not a gamble — learn what makes a sacrifice sound.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Everything you need to know about Sacrifices | Beginner Strategy | Beginner Level | IM Alex Astaneh",
+              "url": "https://www.youtube.com/watch?v=RABEMps2rUM",
+              "channel": "Chessfactor",
+              "duration": "12 min",
+              "youtube_id": "RABEMps2rUM",
+              "note": "IM Alex Astaneh covers what a sacrifice actually is, the different kinds (for the attack, for the initiative, to open the king), and — crucially for beginners — when a 'sacrifice' is really just a blunder. The rule of thumb: sacrifice only when you can count a concrete follow-up. This pairs perfectly with the attacking-principles lesson from the middlegame module."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practical-play",
+      "title": "Practical Play",
+      "description": "How to think during a game, manage the clock, analyze afterwards, and keep your head — the skills that turn knowledge into results.",
+      "lessons": [
+        {
+          "id": "thought-process",
+          "title": "Your Thought Process",
+          "description": "A repeatable way to think on every move — the Three Rooms method for organizing your chess mind.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How to Think in Chess: The Three Rooms Method Explained",
+              "url": "https://www.youtube.com/watch?v=IP9xeJ6dLyY",
+              "channel": "NM Robert Ramirez",
+              "duration": "11 min",
+              "youtube_id": "IP9xeJ6dLyY",
+              "note": "NM Robert Ramirez gives you a structure for every move: the Three Rooms — opening (principles and development), middlegame (find the plan, look for tactics), endgame (concrete calculation). Instead of staring at the board hoping, you'll know which room you're in and what to look for. Adopt this and your thinking becomes repeatable, which is what practice actually builds."
+            }
+          ]
+        },
+        {
+          "id": "analyzing-games",
+          "title": "How to Analyze Your Games",
+          "description": "The single highest-leverage habit in chess improvement: reviewing your own games the right way.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Analyze Your Chess Games (the simple way)",
+              "url": "https://www.youtube.com/watch?v=shma5hsckww",
+              "channel": "GM Noel Studer",
+              "duration": "11 min",
+              "youtube_id": "shma5hsckww",
+              "note": "GM Noel Studer — who coaches improvers professionally — explains the simple, brutal method: analyze WITHOUT the engine first, find the moment each game turned, and only then check what the engine says. Playing 100 games without analysis is like practicing a musical instrument with your eyes closed. Start the habit today: one game a day, five minutes, no engine until you've written down where you went wrong."
+            }
+          ]
+        },
+        {
+          "id": "time-management",
+          "title": "Time Management & the Clock",
+          "description": "Use your time like a strong player: fast on easy moves, slow when it matters, and never flag with a won position.",
+          "duration": "27 min",
+          "videos": [
+            {
+              "title": "Time Management In Chess",
+              "url": "https://www.youtube.com/watch?v=d_K8Xe3obMM",
+              "channel": "GothamChess",
+              "duration": "27 min",
+              "youtube_id": "d_K8Xe3obMM",
+              "note": "The deepest beginner trap in online chess: blitzing out moves and losing on time with a winning position. Levy's full lesson covers when to spend your time (complex positions, opponent's king on the run), when to save it (forced moves, opening theory you know), and how to avoid flagging. The takeaway: most moves in a game are easy — play them fast, and save your clock for the three moves per game that decide it."
+            }
+          ]
+        },
+        {
+          "id": "chess-psychology",
+          "title": "Chess Psychology & Tilt",
+          "description": "Why your rating drops after a bad loss, what tilt actually is, and how to protect your mindset.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "How To Improve Your Chess Psychology",
+              "url": "https://www.youtube.com/watch?v=mIZSNGPdxo8",
+              "channel": "GothamChess",
+              "duration": "15 min",
+              "youtube_id": "mIZSNGPdxo8",
+              "note": "Chess is 90% psychology at beginner level: one bad loss spirals into five, rating anxiety makes you play scared, and streaks convince you the game is rigged. Levy breaks down the psychology before, during, and after games — tilt management, why you should stop after two losses in a row, and how to separate your rating from your self-worth. Apply the stop-after-two-losses rule this week and watch your rating recover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "training-and-improvement",
+      "title": "Training & the Finish Line",
+      "description": "How to keep improving after this course: a real training routine, puzzles done right, a roadmap by rating — and a final project.",
+      "lessons": [
+        {
+          "id": "how-to-study",
+          "title": "How to Study Chess",
+          "description": "Every training method ranked and explained — so you spend your practice time on what actually works.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "12 Best Chess Training Methods Ranked and Explained",
+              "url": "https://www.youtube.com/watch?v=KXroUeRJV7g",
+              "channel": "Hanging Pawns",
+              "duration": "22 min",
+              "youtube_id": "KXroUeRJV7g",
+              "note": "There is enormous disagreement about how to study chess, and this video settles it: Hanging Pawns ranks all twelve methods (tactics, game analysis, endgames, opening study, books, engines...) by how much rating they actually produce per hour. The headline for you: tactics and game analysis crush everything else at your level. Build your weekly routine from the top of this list, not the bottom."
+            }
+          ]
+        },
+        {
+          "id": "puzzle-training",
+          "title": "Puzzles: The Right Way to Solve Them",
+          "description": "How to do tactics puzzles so they actually make you stronger — instead of just clicking until one works.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Chess Lesson # 68: Right Way To Solve Chess Puzzles",
+              "url": "https://www.youtube.com/watch?v=fuboCvpD7E4",
+              "channel": "NM Robert Ramirez",
+              "duration": "13 min",
+              "youtube_id": "fuboCvpD7E4",
+              "note": "Puzzles are the highest-return activity in chess, and this is the right way to do them: NM Robert Ramirez shows the method most improvers never learn — don't guess, don't click around; calculate the full line, find the refutation, then commit. Ten puzzles solved properly beat fifty solved by clicking. Set up a daily habit on Lichess or Chess.com and solve them the way this video teaches; this single habit will do more for your rating than everything else combined."
+            }
+          ]
+        },
+        {
+          "id": "improvement-roadmap",
+          "title": "Your Improvement Roadmap",
+          "description": "What to focus on at each rating range — from beginner to master — so you always know what to train next.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "5 Best Chess Training Methods For Each Rating Range (from beginner to master)",
+              "url": "https://www.youtube.com/watch?v=tg__xL8KlLo",
+              "channel": "Hanging Pawns",
+              "duration": "22 min",
+              "youtube_id": "tg__xL8KlLo",
+              "note": "The companion to the training-methods video: what actually moves the needle at YOUR rating. The mistake improvers make is training 1500-level content at 700 — this tells you exactly what to work on now, and what to add at 1000, 1200, 1500, and beyond. Set a realistic next milestone (one rating band up), and build your weekly routine from the previous lesson's list plus this lesson's priorities."
+            }
+          ]
+        },
+        {
+          "id": "capstone-opera-game",
+          "title": "Capstone: The Opera Game & Your First Full Game",
+          "description": "The final project: watch the most instructive game ever played, every move explained — then play and analyze a full game of your own.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Paul Morphy's Opera Game - Every Move Explained For Chess Beginners",
+              "url": "https://www.youtube.com/watch?v=oWA_GuZJpKg",
+              "channel": "Sam Copeland",
+              "duration": "16 min",
+              "youtube_id": "oWA_GuZJpKg",
+              "note": "The capstone: Paul Morphy's Opera Game (1858), the most instructive game ever played, with every move explained for beginners by Chess.com's head of content. Watch it and you'll see this entire course in one game — development, center control, castling, pins, sacrifices, and a final checkmate. Then the real final project: play a full game yourself (play at least 15 minutes per side, online or on a board), write down the moves, and analyze it using the method from Module 9. Congratulations — you're a chess player now. The course was the launchpad; your games are where the learning happens."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

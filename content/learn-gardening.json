@@ -1,0 +1,873 @@
+{
+  "id": "learn-gardening",
+  "title": "Learn Gardening",
+  "tagline": "The single best YouTube video for every gardening skill, sequenced into a real growing-season curriculum.",
+  "description": "Gardening is a practice, and every part of the practice — soil, compost, planning, seeds, watering, feeding, pests, pruning — has a right way to do it. This is a complete beginner-to-intermediate course built the Skillz way: for every topic we hunted down the single best YouTube video on the internet and sequenced it into a curriculum that follows the real rhythm of a growing season, from choosing your site in winter to saving seeds and eating from the garden in the fall. Each video comes with a note on what to focus on and why it's the one — from no-dig pioneer Charles Dowding and soil biologist Dr. Elaine Ingham to the market gardeners at No-Till Growers, plus university extension programs. You'll need a patch of ground (or some containers), a trowel, and the willingness to get your hands dirty — watching is only the first step.",
+  "category": "gardening",
+  "difficulty": "beginner",
+  "estimated_time": "18–24 hours",
+  "prerequisites": [],
+  "tags": ["gardening", "vegetables", "herbs", "soil", "compost", "organic", "seeds", "growing food", "beginner"],
+  "modules": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "description": "The lay of the land: where to put your garden, your climate, the growing method that fits you, and the few tools that matter.",
+      "lessons": [
+        {
+          "id": "sun-and-location",
+          "title": "Where to Put Your Garden: Sun & Location",
+          "description": "The single biggest factor in gardening success isn't soil or seeds — it's how much sun your spot gets. Learn to read your yard's light before you dig.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "How to Find the Best Spot for Plants (Sun Map Your Garden)",
+              "url": "https://www.youtube.com/watch?v=qDB5VOy7q1A",
+              "channel": "Gardener Scott",
+              "duration": "13 min",
+              "youtube_id": "qDB5VOy7q1A",
+              "note": "Gardener Scott walks you through mapping the sun across your yard — the skill that decides everything that follows. Most food crops need at least six hours of direct sun, and the difference between a spot that gets morning sun and one that gets afternoon sun matters more than beginners think. Do the mapping exercise for real: pick three potential spots and check them at different times of day before you build anything."
+            }
+          ]
+        },
+        {
+          "id": "zones-and-frost-dates",
+          "title": "Your Climate: Hardiness Zones & Frost Dates",
+          "description": "Two numbers run your entire garden: your hardiness zone and your frost dates. Here's what they mean and how to find yours.",
+          "duration": "23 min",
+          "videos": [
+            {
+              "title": "Understanding Plant Hardiness Zones",
+              "url": "https://www.youtube.com/watch?v=Tiok9VIVw64",
+              "channel": "Gardener Scott",
+              "duration": "17 min",
+              "youtube_id": "Tiok9VIVw64",
+              "note": "The clearest explanation of hardiness zones you'll find — what they measure (average coldest winter temperature), why they matter for perennials, and the big beginner trap: zones tell you about winter cold, not about when to plant vegetables. That's exactly why this pairs with the frost-dates video below."
+            },
+            {
+              "title": "Frost Dates 101 - What Are They & Why Do you Need To Know Them?",
+              "url": "https://www.youtube.com/watch?v=SFf5lvxi8ZU",
+              "channel": "Gardenerd",
+              "duration": "6 min",
+              "youtube_id": "SFf5lvxi8ZU",
+              "note": "Christy Wilhelmi (author of Veggie Garden Remix) explains last and first frost dates — the real calendar for vegetable gardening. The core lesson: your last spring frost date and first fall frost date are averages, not guarantees, so build in a buffer. Look yours up for your zip code (the Old Farmer's Almanac frost-date calculator is free) and write both dates where you'll see them all season."
+            }
+          ]
+        },
+        {
+          "id": "garden-styles",
+          "title": "Garden Styles: Raised Beds, In-Ground & Containers",
+          "description": "How and where you grow matters less than doing it well — but the decision shapes everything. Learn what actually trips up beginners.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "9 Beginner Raised Bed Garden Mistakes to Avoid",
+              "url": "https://www.youtube.com/watch?v=uCM0Tvp6Dko",
+              "channel": "Epic Gardening",
+              "duration": "14 min",
+              "youtube_id": "uCM0Tvp6Dko",
+              "note": "The most-watched raised bed video on YouTube, and the best teacher of the style-comparison lesson: Kevin walks through the nine mistakes that determine whether a raised bed (or any bed) succeeds — wrong location, undersized beds, poor soil mix, overwatering. The same principles apply to in-ground and container gardens, and the soil-mix section applies to all three. Pick one style to commit to for your first season and learn it well."
+            }
+          ]
+        },
+        {
+          "id": "essential-tools",
+          "title": "The Essential Tools (Start With Just 3)",
+          "description": "You don't need a shed full of gadgets. A cutting tool, a digging tool, and a watering tool cover 90% of your first season.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "12 Essential Gardening Tools for Beginner and Advanced Gardeners",
+              "url": "https://www.youtube.com/watch?v=8JwLnl-6l_g",
+              "channel": "Epic Gardening",
+              "duration": "16 min",
+              "youtube_id": "8JwLnl-6l_g",
+              "note": "The honest version of a tools video: Kevin starts by saying a beginner really only needs three — pruners, a trowel or hori-hori, and a watering can or hose — then shows the upgrades worth buying later. Don't buy the 12. Buy the 3, add a hand fork, and spend the money you save on seeds and compost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "soil",
+      "title": "Soil — The Foundation",
+      "description": "Everything starts here: what soil is, the life in it, its pH, and the no-dig approach that builds it instead of wrecking it.",
+      "lessons": [
+        {
+          "id": "what-is-soil",
+          "title": "What Soil Is & How to Read Yours",
+          "description": "Soil is sand, silt, clay, and life in a particular balance — and you can test your own in ten minutes with a jar and water.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Understanding Soil Types and Soil Texture (test your own soil)",
+              "url": "https://www.youtube.com/watch?v=AUhOBxVFcFk",
+              "channel": "Garden Fundamentals",
+              "duration": "9 min",
+              "youtube_id": "AUhOBxVFcFk",
+              "note": "Robert Pavlis — an award-winning author and the most science-literate gardening channel on YouTube — explains the three particle types (sand, silt, clay) and why the balance between them controls drainage, nutrients, and how easily plants root. He demonstrates the jar test and the feel test so you can identify your own soil type this weekend. Knowing your texture is the prerequisite for every soil fix later in this course."
+            }
+          ]
+        },
+        {
+          "id": "soil-food-web",
+          "title": "The Soil Food Web: Life Underground",
+          "description": "Your soil isn't dirt — it's a food web of bacteria, fungi, and critters that feed your plants. Meet the biologist who mapped it.",
+          "duration": "43 min",
+          "videos": [
+            {
+              "title": "What is the Soil Food Web? | Dr. Elaine Ingham | Soil Biology",
+              "url": "https://www.youtube.com/watch?v=vIQwy0Xn9AU",
+              "channel": "Dr. Elaine's Soil Food Web School",
+              "duration": "43 min",
+              "youtube_id": "vIQwy0Xn9AU",
+              "note": "Dr. Elaine Ingham is the world's leading soil biologist and the person who decoded how soil life feeds plants — this is the masterclass. Watch it in two chunks. The mental model to carry forever: healthy plants are fed by soil organisms, not directly by fertilizer, so your job as a gardener is to feed the soil food web. Everything in this course — compost, no-dig, not spraying — traces back to this video."
+            }
+          ]
+        },
+        {
+          "id": "soil-ph",
+          "title": "Soil pH: Why It Matters & How to Test It",
+          "description": "pH controls whether your plants can access nutrients at all. Two short videos: what it is, and the ten-minute home test.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "The Basics of Soil pH",
+              "url": "https://www.youtube.com/watch?v=nkYgJ2MPGsk",
+              "channel": "joegardenerTV",
+              "duration": "2 min",
+              "youtube_id": "nkYgJ2MPGsk",
+              "note": "Emmy-winning host Joe Lamp'l gives the two-minute version of why pH is the first number to know: most vegetables want roughly 6.0–7.0, and outside that range nutrients get 'locked out' no matter how much you fertilize. Short enough to rewatch before you buy anything."
+            },
+            {
+              "title": "DIY Soil pH Test - Garden Quickie Episode 114",
+              "url": "https://www.youtube.com/watch?v=OvWB86ngIds",
+              "channel": "The Ripe Tomato Farms",
+              "duration": "4 min",
+              "youtube_id": "OvWB86ngIds",
+              "note": "The practical half: a genuinely reliable home pH test using vinegar and baking soda, demonstrated step by step. Do this test on a few spots in your garden before your first season — if the results suggest acidity or alkalinity, the fix (lime or sulfur) is cheap and slow-acting, so start a year ahead."
+            }
+          ]
+        },
+        {
+          "id": "no-dig-soil-building",
+          "title": "Building Great Soil: The No-Dig Way",
+          "description": "The method that transformed gardening: stop digging, lay cardboard, add compost, and let soil life do the building.",
+          "duration": "28 min",
+          "videos": [
+            {
+              "title": "No-Dig Gardening for Beginners: Step-by-Step Guide with Cardboard and Compost",
+              "url": "https://www.youtube.com/watch?v=0LH6-w57Slw",
+              "channel": "Charles Dowding",
+              "duration": "28 min",
+              "youtube_id": "0LH6-w57Slw",
+              "note": "Charles Dowding pioneered no-dig and his 4.5-million-view guide is the definitive how-to: smother grass with cardboard, add a few inches of compost on top, and plant straight in. The key insight he repeats: digging destroys the soil structure and the fungal networks that feed plants, so the least work makes the best soil. Watch it now, then rewatch when you actually build your first bed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "compost",
+      "title": "Compost",
+      "description": "Turn kitchen scraps and leaves into the black gold that feeds your no-dig beds — from the science to the troubleshooting.",
+      "lessons": [
+        {
+          "id": "how-composting-works",
+          "title": "How Composting Works: The Science, Simply",
+          "description": "Compost isn't magic — it's a managed ecosystem of decomposers. Learn the recipe that gets it cooking.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Composting for Beginners | A Market Gardener's Guide",
+              "url": "https://www.youtube.com/watch?v=6Ti5g-AZiTs",
+              "channel": "No-Till Growers",
+              "duration": "20 min",
+              "youtube_id": "6Ti5g-AZiTs",
+              "note": "Jesse Frost runs one of the most respected organic market gardens in the US, and this is the most honest composting primer on YouTube — no magic additives, just the actual recipe that works at scale and at home. Focus on the ratio logic: roughly two to three parts 'browns' (dry, carbon-rich) to one part 'greens' (wet, nitrogen-rich), kept as moist as a wrung-out sponge. This is the reference video for the whole compost module."
+            }
+          ]
+        },
+        {
+          "id": "making-compost",
+          "title": "Making Compost: Build Your Pile",
+          "description": "Watch compost happen start to finish in a working garden — and learn the options, from simple heaps to bins.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "Composting from start to finish in different types of heap| Including a ground level wormery",
+              "url": "https://www.youtube.com/watch?v=MCftXbye1AA",
+              "channel": "Charles Dowding",
+              "duration": "16 min",
+              "youtube_id": "MCftXbye1AA",
+              "note": "The master at work: Dowding shows compost going from raw ingredients to finished, dark, crumbly compost in different setups — including a wormery for the impatient. The takeaways that save beginners: mix materials as you add them (don't build tidy layers), keep it covered so rain doesn't drown it, and give it time — six months to a year. His rule of thumb: if it smells, you've got the balance wrong."
+            }
+          ]
+        },
+        {
+          "id": "compost-troubleshooting",
+          "title": "Troubleshooting: Smelly, Slimy & Slow Compost",
+          "description": "Compost problems are almost always one of three fixes. Diagnose yours in five minutes.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "How to Fix Composting Problems: Smelly, Slimy or Slow Compost Bins",
+              "url": "https://www.youtube.com/watch?v=zVAbji0qNlw",
+              "channel": "GrowVeg",
+              "duration": "6 min",
+              "youtube_id": "zVAbji0qNlw",
+              "note": "GrowVeg's tidy little troubleshooting guide maps symptoms to causes: smells like rotten eggs → too wet or compacted, add dry browns and turn it; not heating up → too dry or not enough greens; slimy → too much of one thing, mix it. Bookmark this one — you will need it in month two, and it turns panic into a two-minute fix."
+            }
+          ]
+        },
+        {
+          "id": "using-compost",
+          "title": "Using Compost: How to Apply It",
+          "description": "Finished compost is a tool, not just a product — the quick ways to put it to work as mulch and soil feed.",
+          "duration": "9 min",
+          "videos": [
+            {
+              "title": "Composting in a few easy steps - quick ways to make and use compost in a no dig garden",
+              "url": "https://www.youtube.com/watch?v=TECfM93K36Y",
+              "channel": "Charles Dowding",
+              "duration": "9 min",
+              "youtube_id": "TECfM93K36Y",
+              "note": "The payoff of the whole module: Dowding shows how an inch or so of compost spread on the surface (never dug in) feeds the soil food web and replaces fertilizer. The image to keep: compost is a mulch that also feeds — you don't choose between the two. He also shows sifting and when compost is ready to use even when it's not fully broken down."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "planning-design",
+      "title": "Planning & Designing",
+      "description": "Great gardens are planned in winter, not improvised in spring: layout, calendar, companions, and rotation.",
+      "lessons": [
+        {
+          "id": "plan-your-first-garden",
+          "title": "Plan Your First Garden",
+          "description": "The complete first-time blueprint: what to grow, where, and in what order — before you buy a single seed.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "New Vegetable Garden: How To Get Started",
+              "url": "https://www.youtube.com/watch?v=NlS_dTDsHHQ",
+              "channel": "GrowVeg",
+              "duration": "18 min",
+              "youtube_id": "NlS_dTDsHHQ",
+              "note": "GrowVeg's Ben — the best garden planner on YouTube — walks through the beginner decisions in order: what to grow (start with crops you'll actually eat), how big a bed you need, and how to lay it out. The most valuable habit he models: write it all down before the season. Keep your first garden small and plan for success rather than ambition."
+            }
+          ]
+        },
+        {
+          "id": "garden-calendar",
+          "title": "The Gardener's Calendar: What to Plant When",
+          "description": "A ten-step framework for timing every job in your garden across the year — the calendar you build once and reuse forever.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "Plan Your 2025 Garden in 10 Easy Steps",
+              "url": "https://www.youtube.com/watch?v=vZ9ovcyfh2s",
+              "channel": "GrowVeg",
+              "duration": "10 min",
+              "youtube_id": "vZ9ovcyfh2s",
+              "note": "Ignore the year in the title — this framework is evergreen: ten steps from choosing crops to building a month-by-month planting schedule that matches your frost dates. The step most beginners skip (and most failures trace back to) is succession: thinking about what follows each crop in the same space. Do the exercise on paper; it takes an evening and saves a season."
+            }
+          ]
+        },
+        {
+          "id": "companion-planting",
+          "title": "Companion Planting: What Actually Works",
+          "description": "Not folklore — the science-based pairings that help, and the popular claims that don't hold up.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "Science-Based Companion Planting Combinations That WORK",
+              "url": "https://www.youtube.com/watch?v=mhr3REshTss",
+              "channel": "Epic Gardening",
+              "duration": "11 min",
+              "youtube_id": "mhr3REshTss",
+              "note": "Epic Gardening's Jacques separates companion-planting fact from garden-lore fiction: which pairings have real mechanisms (trap crops, scent masking, nitrogen fixing, attracting predators) and which are just tradition. The practical takeaway: don't plan your whole garden around companion charts — use the few proven combos, like basil near tomatoes and nasturtiums as a sacrificial trap crop."
+            }
+          ]
+        },
+        {
+          "id": "crop-rotation",
+          "title": "Crop Rotation, Made Simple",
+          "description": "Don't grow the same family in the same bed two years running. A color-coded system makes it effortless.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "The Step By Step Guide to Crop Rotation",
+              "url": "https://www.youtube.com/watch?v=64YapgN6G2w",
+              "channel": "GrowVeg",
+              "duration": "8 min",
+              "youtube_id": "64YapgN6G2w",
+              "note": "Ben's rainbow method is the simplest rotation system you'll find: divide your crops into four color-coded groups, and each year move each group to the next bed. The why matters too — rotation starves soil-borne diseases and pests that build up when the same family stays put. Draw your four beds and assign colors before spring planting; it's a ten-minute job that pays off every year after."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seeds-seedlings",
+      "title": "Seeds & Seedlings",
+      "description": "From packet to planting hole: starting seeds indoors, direct sowing, hardening off, and the seedling problems everyone hits.",
+      "lessons": [
+        {
+          "id": "starting-seeds-indoors",
+          "title": "Starting Seeds Indoors",
+          "description": "Get a head start on the season with the complete indoor seed-starting setup — lights, mix, cells, and timing.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "The Ultimate Beginner's Guide To STARTING SEEDS Indoors",
+              "url": "https://www.youtube.com/watch?v=IX3PxMbHUyM",
+              "channel": "The Millennial Gardener",
+              "duration": "18 min",
+              "youtube_id": "IX3PxMbHUyM",
+              "note": "One self-contained video covering everything: why seed-starting beats buying transplants, the equipment that matters (a shop light beats a windowsill, and here's why), planting depth, moisture, and when to start each crop relative to your last frost date. The biggest beginner lesson: most failures come from not enough light — plan your setup before the seeds arrive, not after they stretch."
+            }
+          ]
+        },
+        {
+          "id": "direct-sowing",
+          "title": "Direct Sowing vs Transplanting",
+          "description": "Some crops hate being moved and want to be sown where they'll grow. Learn which, when, and why.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "Direct Sow or Transplant (What Experts Gardeners Do)",
+              "url": "https://www.youtube.com/watch?v=hvj4pUDuq7k",
+              "channel": "Gardener Scott",
+              "duration": "13 min",
+              "youtube_id": "hvj4pUDuq7k",
+              "note": "Gardener Scott explains the decision rule that saves beginners from heartbreak: root crops like carrots and beets are almost always direct-sown (transplanting disturbs their taproots), while slow, warm-season crops like tomatoes benefit from an indoor head start. He also covers thinning — the step everyone skips and then wonders why their carrots are tiny."
+            }
+          ]
+        },
+        {
+          "id": "hardening-off",
+          "title": "Hardening Off & Transplanting",
+          "description": "The week-long acclimation that keeps indoor seedlings from dying of shock on their first day outside.",
+          "duration": "15 min",
+          "videos": [
+            {
+              "title": "Hardening Off Plants (Concerns & Tips)",
+              "url": "https://www.youtube.com/watch?v=tDigMsuGjl8",
+              "channel": "Gardener Scott",
+              "duration": "15 min",
+              "youtube_id": "tDigMsuGjl8",
+              "note": "The complete treatment of the step most beginners skip: gradually exposing seedlings to sun, wind, and temperature over about a week. Gardener Scott covers the three dangers (sunburn, wind desiccation, cold shock), the schedule, and how to transplant without breaking the root ball. Treat hardening off as a non-negotiable part of seed starting — it's the difference between thriving plants and survivors."
+            }
+          ]
+        },
+        {
+          "id": "seedling-problems",
+          "title": "Seedling Problems: Leggy & Damping Off",
+          "description": "Two nearly universal seedling failures — stretched, weak stems and sudden collapse — and how to prevent both.",
+          "duration": "13 min",
+          "videos": [
+            {
+              "title": "FIX LEGGY SEEDLINGS - Don't Start Over, Do THIS Instead!",
+              "url": "https://www.youtube.com/watch?v=MCra1u59gBY",
+              "channel": "Now Gardening",
+              "duration": "5 min",
+              "youtube_id": "MCra1u59gBY",
+              "note": "Leggy (stretched, pale, falling-over) seedlings are the #1 seed-starting failure, and the cause is almost always the same: not enough light, too close to germination. This video shows the fixes — brighter light, closer lights, airflow — and what to do with seedlings that are already leggy instead of tossing them."
+            },
+            {
+              "title": "Damping Off In Seedlings - 8 Ways You Can Prevent It",
+              "url": "https://www.youtube.com/watch?v=K7HAyNG_FSY",
+              "channel": "The Ripe Tomato Farms",
+              "duration": "8 min",
+              "youtube_id": "K7HAyNG_FSY",
+              "note": "Damping off — seedlings that look fine one day and collapse at the soil line the next — has no cure, only prevention. This covers the eight prevention levers: sterile mix, bottom watering, airflow, not over-sowing, and more. If you've never heard of it, you will; learn the prevention before you need it."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water-mulch",
+      "title": "Water & Mulch",
+      "description": "Most watering is done wrong — too often and too shallow. Learn the principles, the drip setup that automates it, and the mulch that makes it all easier.",
+      "lessons": [
+        {
+          "id": "watering-principles",
+          "title": "How Gardeners Really Water",
+          "description": "Deep, infrequent watering beats daily sprinkling — here's the when, how much, and what to prioritize.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Pro Gardeners Water Differently. Here's How.",
+              "url": "https://www.youtube.com/watch?v=ieHFpV8v9As",
+              "channel": "GrowVeg",
+              "duration": "12 min",
+              "youtube_id": "ieHFpV8v9As",
+              "note": "The principle that changes everything: water deeply and less often, so roots grow down instead of staying shallow and fragile. Ben covers when to water (morning beats evening), how to check whether you've watered enough (dig down two inches), and which plants to prioritize when water is short. The mental model — you're watering the soil, not the leaves — fixes more gardens than any other single lesson."
+            }
+          ]
+        },
+        {
+          "id": "drip-irrigation",
+          "title": "Drip Irrigation: Water on Autopilot",
+          "description": "A drip system delivers water to the roots, saves time and water, and keeps leaves dry — here's how to install one.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "DIY Drip Irrigation: The Ultimate Easy Beginners Guide On How To Install A Drip Irrigation System",
+              "url": "https://www.youtube.com/watch?v=SqPf4B9oD4U",
+              "channel": "Dee's Yard",
+              "duration": "22 min",
+              "youtube_id": "SqPf4B9oD4U",
+              "note": "The definitive beginner drip install: parts you need, how to design the layout, assembly, and a timer so watering happens without you. Drip beats overhead watering for three reasons — half the water waste, no fungal diseases from wet leaves, and consistent moisture that prevents blossom-end rot. Watch it in two chunks and sketch your bed layout before you buy parts."
+            }
+          ]
+        },
+        {
+          "id": "mulching",
+          "title": "Mulching: The Garden's Best Friend",
+          "description": "A layer of mulch suppresses weeds, holds moisture, and feeds soil life. Every mulch type, and when to use it.",
+          "duration": "27 min",
+          "videos": [
+            {
+              "title": "How to Use Every Mulch: The Ultimate Growers' Guide",
+              "url": "https://www.youtube.com/watch?v=SoF7Z6sWiEY",
+              "channel": "No-Till Growers",
+              "duration": "27 min",
+              "youtube_id": "SoF7Z6sWiEY",
+              "note": "Market gardener Jesse Frost's complete mulch guide: straw, wood chips, leaves, cardboard, compost, living mulches — what each is for, what it adds, and where it goes wrong. The key distinctions: wood chips break down slowly and suit paths and perennials, while straw and compost suit vegetable beds. Skip the marketing myths — this is how commercial growers actually use mulch. Watch in two chunks."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feeding",
+      "title": "Feeding Your Plants",
+      "description": "Fertilizer decoded: the NPK label, the best organic options, and a feeding system that doesn't overdo it.",
+      "lessons": [
+        {
+          "id": "fertilizer-npk",
+          "title": "Fertilizer Basics: NPK & Labels",
+          "description": "Those three numbers on every fertilizer bag actually mean something. Understand them before you buy anything.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Watch This Before Buying Fertilizer 🛑🚙🏬 Understand What NPK Really Means",
+              "url": "https://www.youtube.com/watch?v=nGhBnQz9dyI",
+              "channel": "Garden Fundamentals",
+              "duration": "12 min",
+              "youtube_id": "nGhBnQz9dyI",
+              "note": "Robert Pavlis cuts through fertilizer marketing to explain what NPK numbers actually represent, why nitrogen-heavy feeds grow leaves while phosphorus and potassium matter at other stages, and the trap of 'more is better.' The science lesson that reframes feeding: plants need the right nutrient at the right time — a balanced approach beats dumping 10-10-10 on everything."
+            }
+          ]
+        },
+        {
+          "id": "organic-fertilizers",
+          "title": "Organic Fertilizers: The Top Options",
+          "description": "A side-by-side review of the organic fertilizers worth using — and what each is best at.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "Which Organic Fertilizers Work Best?  The Top 5 Reviewed",
+              "url": "https://www.youtube.com/watch?v=RmAJoKDB_3Q",
+              "channel": "GrowVeg",
+              "duration": "8 min",
+              "youtube_id": "RmAJoKDB_3Q",
+              "note": "GrowVeg's Ben reviews the five organic fertilizers that actually earn their place — compost, aged manure, blood/fish/bone, seaweed, and kelp meal — and what each contributes. The honest takeaway: most home gardens need far less fertilizer than the bag implies, because compost and healthy soil already provide much of it. Treat fertilizer as a supplement, not the main course."
+            }
+          ]
+        },
+        {
+          "id": "feeding-system",
+          "title": "A Feeding System That Works",
+          "description": "How a professional grower feeds a garden all season — a practical system, not a recipe to follow blindly.",
+          "duration": "21 min",
+          "videos": [
+            {
+              "title": "Why I've Changed How I Fertilize My Garden",
+              "url": "https://www.youtube.com/watch?v=16ZzYmHnLNs",
+              "channel": "Jacques in the Garden",
+              "duration": "21 min",
+              "youtube_id": "16ZzYmHnLNs",
+              "note": "Jacques — Epic Gardening's head grower — explains his evolution from heavy fertilizing to a soil-first system: build the bed with amendments before planting, then feed lightly through the season. This is the philosophy that ties the module together: feed the soil, then the plants, and you'll fertilize far less than the internet tells you. Watch for the pre-planting amendment mix and the mid-season liquid feed schedule."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vegetables",
+      "title": "Growing Vegetables",
+      "description": "The main event — one best-in-class video per crop family, from tomatoes to potatoes.",
+      "lessons": [
+        {
+          "id": "tomatoes",
+          "title": "Tomatoes: Fruit, Not Leaves",
+          "description": "The most-grown vegetable in the world, and the most overgrown. The complete guide to growing fruit instead of foliage.",
+          "duration": "22 min",
+          "videos": [
+            {
+              "title": "Grow Lots of Tomatoes... Not Leaves // Complete Growing Guide",
+              "url": "https://www.youtube.com/watch?v=9w-7RoH_uic",
+              "channel": "Next Level Gardening",
+              "duration": "22 min",
+              "youtube_id": "9w-7RoH_uic",
+              "note": "The most-watched tomato growing video on YouTube (14+ million views) and the definitive one: how to turn a tomato plant into a tomato factory — the right containers or spacing, deep planting (bury the stem — it grows roots), consistent watering to prevent blossom-end rot, and the pruning that redirects energy to fruit. If you only watch one vegetable video in this course, make it this one."
+            }
+          ]
+        },
+        {
+          "id": "peppers",
+          "title": "Peppers: From Seedling to Harvest",
+          "description": "Peppers are slow starters and heavy finishers — here's how to get them to their full, sweet, prolific potential.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "My Pepper Growing Secrets For Huge Harvests",
+              "url": "https://www.youtube.com/watch?v=Ga4Yb4Z2YaM",
+              "channel": "Epic Gardening",
+              "duration": "11 min",
+              "youtube_id": "Ga4Yb4Z2YaM",
+              "note": "Kevin's pepper guide compresses years of experience: peppers love heat, need warm soil (don't rush them out), and reward consistent moisture plus the right fertilizer timing. The details that matter — start early indoors, harden off properly, and harvest peppers at the right maturity to keep production going. Peppers are the crop that teaches patience."
+            }
+          ]
+        },
+        {
+          "id": "greens-brassicas",
+          "title": "Leafy Greens & Brassicas",
+          "description": "Lettuce and its kin are fast, forgiving, and perfect for beginners — plus the tips that make broccoli, kale, and cabbage shine.",
+          "duration": "31 min",
+          "videos": [
+            {
+              "title": "How To Grow Perfect Lettuce Every Time! 🥬",
+              "url": "https://www.youtube.com/watch?v=fB4VDwbSu80",
+              "channel": "GrowVeg",
+              "duration": "12 min",
+              "youtube_id": "fB4VDwbSu80",
+              "note": "GrowVeg's lettuce masterclass — the crop every beginner should start with, because it's fast, forgiving, and cut-and-come-again. Key lessons: lettuce is a cool-season crop that bolts (turns bitter) in heat, so succession-plant every couple of weeks and provide afternoon shade in summer. The harvest technique — cut leaves, not the whole head — turns one plant into months of salads."
+            },
+            {
+              "title": "5 Tips For Growing BRASSICAS: Grow BETTER Broccoli, Kale, Cabbage & More!",
+              "url": "https://www.youtube.com/watch?v=_-zHV7Q4tb4",
+              "channel": "The Millennial Gardener",
+              "duration": "19 min",
+              "youtube_id": "_-zHV7Q4tb4",
+              "note": "The brassica family — broccoli, kale, cabbage, cauliflower, Brussels sprouts — shares one growth pattern and one set of problems, and this video teaches the family instead of a single crop. The two lessons that matter most: brassicas are cool-season crops (grow them in spring and fall, not summer) and they need steady, consistent growth or they bolt. The pest-management section previews the cabbage worm battle you'll face in module ten."
+            }
+          ]
+        },
+        {
+          "id": "root-crops",
+          "title": "Root Crops: Carrots & Beets",
+          "description": "The crops that test your soil prep — loose soil, no disturbance, and patience make perfect roots.",
+          "duration": "17 min",
+          "videos": [
+            {
+              "title": "Carrot Growing Masterclass: Perfect Carrots Every Time",
+              "url": "https://www.youtube.com/watch?v=hnAyYstikzQ",
+              "channel": "GrowVeg",
+              "duration": "17 min",
+              "youtube_id": "hnAyYstikzQ",
+              "note": "GrowVeg's deep-dive on the crop that humbles beginners: carrots need loose, stone-free soil, direct sowing, careful thinning, and consistent moisture — miss any one and you get stumpy, forked, or hairy roots. The same principles apply to beets and radishes, which are easier and great practice first. The sowing-and-thinning section is the one to pause and rewatch."
+            }
+          ]
+        },
+        {
+          "id": "squash-cucumbers",
+          "title": "Summer Squash & Cucumbers",
+          "description": "Zucchini plants that produce all summer start with one thing: female flowers that actually get pollinated. The complete guide.",
+          "duration": "44 min",
+          "videos": [
+            {
+              "title": "A Complete Guide to Growing Summer Squash & Zucchini: Planting, Watering, Fertilizing, & Pruning",
+              "url": "https://www.youtube.com/watch?v=LErEnN9X2Rg",
+              "channel": "Gary Pilarchik (The Rusted Garden)",
+              "duration": "44 min",
+              "youtube_id": "LErEnN9X2Rg",
+              "note": "Gary Pilarchik — the most experienced vegetable grower on YouTube — takes one crop family start to finish: planting, the pollination problem (why baby squash rot at the tip: no pollen), watering, feeding, pests like squash bugs, and harvesting. It's long on purpose, like a masterclass; watch in three chunks. The moment it clicks: zucchini are female flowers that need male pollen, and bees are your workforce."
+            }
+          ]
+        },
+        {
+          "id": "beans-peas",
+          "title": "Beans & Peas: The Easy Legumes",
+          "description": "The most beginner-friendly crops in the garden — they even make their own nitrogen. Grow them in abundance.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Bean Growing Masterclass: Grow Super-Fast Green Beans",
+              "url": "https://www.youtube.com/watch?v=Wf9y9lyv6ZI",
+              "channel": "GrowVeg",
+              "duration": "18 min",
+              "youtube_id": "Wf9y9lyv6ZI",
+              "note": "GrowVeg's complete bean masterclass: pole vs bush (pole = more yield per square foot up a trellis; bush = no support needed), when to sow, and the secret that makes beans the perfect confidence crop — they're fast, productive, and fix their own nitrogen with help from soil bacteria. The harvest tip: pick beans young and keep picking, and the plant keeps producing."
+            }
+          ]
+        },
+        {
+          "id": "potatoes",
+          "title": "Potatoes: What to Know Before You Plant",
+          "description": "Potatoes are easy and thrilling to harvest — but three decisions made at planting determine your whole crop.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "Watch This BEFORE You Plant Potatoes 🥔",
+              "url": "https://www.youtube.com/watch?v=BV6-PsToR6w",
+              "channel": "Epic Gardening",
+              "duration": "12 min",
+              "youtube_id": "BV6-PsToR6w",
+              "note": "The three pre-planting decisions that decide your potato harvest: seed potatoes vs grocery store spuds (always buy certified seed potatoes — store ones may carry disease), when to plant relative to frost, and how deep to plant them (the hilling that keeps tubers covered so they don't turn green). Potatoes are one of the most satisfying crops in the garden — get the setup right and the harvest is almost guaranteed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herbs",
+      "title": "Growing Herbs",
+      "description": "The kitchen workhorses: basil you can pinch all summer, Mediterranean perennials, and the herbs that bolt or take over if you blink.",
+      "lessons": [
+        {
+          "id": "basil",
+          "title": "Basil: Grow It, Pinch It, Harvest It",
+          "description": "Basil is the easiest herb to grow badly — the pinch that turns one plant into a bush.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to Grow Basil (Complete Guide to Harvest)",
+              "url": "https://www.youtube.com/watch?v=HMpGlnaAXcw",
+              "channel": "Gardener Scott",
+              "duration": "12 min",
+              "youtube_id": "HMpGlnaAXcw",
+              "note": "Gardener Scott takes basil from seed to harvest with the single most important technique in herb gardening: pinching off flower buds and cutting stems just above a leaf pair to force bushy growth. The rule to remember — never let basil flower if you want leaves — and the harvest method (cut stems, don't strip leaves) keep a few plants producing all summer."
+            }
+          ]
+        },
+        {
+          "id": "mediterranean-herbs",
+          "title": "Mediterranean Perennials: Rosemary, Thyme, Oregano & Sage",
+          "description": "The woody, sun-loving herbs that live for years — if you resist overwatering them.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "Mediterranean Herbs | How to Care For, Prune, and Propagate",
+              "url": "https://www.youtube.com/watch?v=cI6-A1qishc",
+              "channel": "Jacques in the Garden",
+              "duration": "20 min",
+              "youtube_id": "cI6-A1qishc",
+              "note": "Jacques covers the four Mediterranean perennials as a group, which is exactly how they should be grown: they share one need (lean, well-draining soil and little water) and one killer (overwatering). Learn the pruning that keeps them from going woody and leggy, and how to propagate new plants from cuttings — one rosemary becomes a hedge. The biggest mindset shift: for these herbs, neglect is love."
+            }
+          ]
+        },
+        {
+          "id": "cilantro-mint",
+          "title": "Cilantro & Mint: The Problem Children",
+          "description": "Cilantro bolts at the first heat wave; mint takes over the yard. Two videos that solve both.",
+          "duration": "20 min",
+          "videos": [
+            {
+              "title": "How to Grow Cilantro...And Stop It From BOLTING!",
+              "url": "https://www.youtube.com/watch?v=C4p3zsqPWkI",
+              "channel": "Epic Gardening",
+              "duration": "10 min",
+              "youtube_id": "C4p3zsqPWkI",
+              "note": "Cilantro's life plan is to go to seed, and it treats warm weather as the signal — this video shows the counter-strategy: grow it in cool weather, sow successions every few weeks, and harvest continuously so it never gets the chance to bolt. The cut-and-come-again method here keeps one cilantro plant producing for months instead of weeks."
+            },
+            {
+              "title": "How to Grow TONS of Mint (And Not Let it Take Over)",
+              "url": "https://www.youtube.com/watch?v=JRAJ3l2Mm4k",
+              "channel": "Epic Gardening",
+              "duration": "10 min",
+              "youtube_id": "JRAJ3l2Mm4k",
+              "note": "Mint is the only plant in this course you'll be told to contain: it spreads by runners and will happily claim the whole bed. The rule is simple and non-negotiable — mint grows in a pot, or in the ground with a buried container or barrier. Otherwise, this is the easiest herb you'll ever grow, and this video shows the aggressive harvesting that keeps it bushy and delicious."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pests-diseases",
+      "title": "Pests & Diseases",
+      "description": "The garden's problems, handled without nuking everything: principles, the common pests, fungal diseases, and the good bugs that fight for you.",
+      "lessons": [
+        {
+          "id": "organic-pest-control",
+          "title": "Organic Pest Control: The Principles",
+          "description": "Ten real, chemical-free ways to protect your garden — and the order to try them in.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "10 Organic Ways to Control Pests in the Garden",
+              "url": "https://www.youtube.com/watch?v=hXlSicZE9jI",
+              "channel": "Self Sufficient Me",
+              "duration": "16 min",
+              "youtube_id": "hXlSicZE9jI",
+              "note": "Mark from Self Sufficient Me — a working food garden in Australia — runs through ten organic controls from easiest to most aggressive: hand-picking, barriers and nets, companion planting, soap sprays, and more. The philosophy that matters more than any single method: most gardens need prevention, not warfare — healthy plants resist, and you manage pests before they become infestations."
+            }
+          ]
+        },
+        {
+          "id": "aphids",
+          "title": "Aphids & the Common Pests",
+          "description": "The most common garden pest, solved with strategy instead of spraying — and why the solution isn't what you'd expect.",
+          "duration": "14 min",
+          "videos": [
+            {
+              "title": "The Clever Way Smart Gardeners Eliminate Aphids",
+              "url": "https://www.youtube.com/watch?v=MBzprb_EjNk",
+              "channel": "GrowVeg",
+              "duration": "14 min",
+              "youtube_id": "MBzprb_EjNk",
+              "note": "GrowVeg's aphid video is clever because it starts with why aphids appear in the first place — stressed plants and missing predators — then shows the layered fix: knock them off with water, encourage the ladybugs and hoverflies that eat them, and only escalate to soap spray for heavy infestations. The takeaway that changes your garden: treat the cause, not just the symptom."
+            }
+          ]
+        },
+        {
+          "id": "plant-diseases",
+          "title": "Fungal Diseases: Blight & Mildew",
+          "description": "Yellowing, spotted, or powdery leaves are almost always a fungus — learn to identify and prevent the big ones.",
+          "duration": "12 min",
+          "videos": [
+            {
+              "title": "How to Prevent Tomato Plant Fungal Diseases (Leaf Examples & 4 Sprays)",
+              "url": "https://www.youtube.com/watch?v=oEmY2aHUuoA",
+              "channel": "Gary Pilarchik (The Rusted Garden)",
+              "duration": "12 min",
+              "youtube_id": "oEmY2aHUuoA",
+              "note": "Gary Pilarchik shows real diseased leaves so you can diagnose early blight, septoria, and other fungal diseases — then lays out the four sprays and the cultural practices (space plants, water at the base, prune lower leaves) that prevent them. The key lesson: most fungal disease is preventable with airflow and dry leaves; sprays are the backup, not the first line."
+            }
+          ]
+        },
+        {
+          "id": "beneficial-insects",
+          "title": "The Good Bugs: Pollinators & Predators",
+          "description": "The best pest control is free: attract the insects that pollinate your crops and eat your pests.",
+          "duration": "18 min",
+          "videos": [
+            {
+              "title": "Attract Good Bugs to the Garden! The best plants for pollinators & beneficials",
+              "url": "https://www.youtube.com/watch?v=U-B86l-mEs8",
+              "channel": "Growfully with Jenna",
+              "duration": "18 min",
+              "youtube_id": "U-B86l-mEs8",
+              "note": "Jenna lists the easy annuals that pull double duty — flowers that feed pollinators and attract the predatory insects (ladybugs, lacewings, parasitoid wasps) that eat aphids and caterpillars. This is where companion planting and pest control meet: plant a border of these flowers and your garden develops its own security force. She names specific plants — dill, alyssum, cosmos, calendula — so you can shop with a list."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pruning-maintenance",
+      "title": "Pruning & Maintenance",
+      "description": "The knife work and the weekly chores: four pruning cuts, tomato pruning, and the no-dig answer to weeds.",
+      "lessons": [
+        {
+          "id": "pruning-basics",
+          "title": "Pruning Basics: The Four Cuts",
+          "description": "Every pruning job, from shrubs to fruit, comes down to four cuts. Master them once, use them forever.",
+          "duration": "8 min",
+          "videos": [
+            {
+              "title": "4 Basic Pruning Cuts, Demonstrated & Explained!",
+              "url": "https://www.youtube.com/watch?v=YLYolsTjmKs",
+              "channel": "UC Marin Master Gardeners",
+              "duration": "8 min",
+              "youtube_id": "YLYolsTjmKs",
+              "note": "From a university extension program (UC Marin Master Gardeners): the four cuts — heading, thinning, renewal, and reduction — demonstrated on real plants. This is the foundation for everything pruning-related, taught properly instead of by vibes. The distinction that matters: thinning opens up a plant for light and air, while heading stimulates bushier growth — and knowing which you want is half the skill."
+            }
+          ]
+        },
+        {
+          "id": "pruning-tomatoes",
+          "title": "Pruning Tomatoes & Other Vegetables",
+          "description": "Remove the right suckers and your tomatoes grow fruit instead of jungle — the most useful pruning lesson in food gardening.",
+          "duration": "11 min",
+          "videos": [
+            {
+              "title": "How To Prune Tomatoes for Explosive Growth (The RIGHT Way)",
+              "url": "https://www.youtube.com/watch?v=341jxajzcjw",
+              "channel": "GrowVeg",
+              "duration": "11 min",
+              "youtube_id": "341jxajzcjw",
+              "note": "The complete tomato pruning lesson: identify the suckers (shoots in the joint where a branch meets the stem), remove them to direct energy into fruit, and know the crucial distinction — indeterminate (vining) tomatoes are pruned, determinate (bush) tomatoes are mostly left alone. The 'stop removing suckers' warning at the end is the counterpoint that keeps you from over-pruning. Pair this with the tomatoes lesson in module eight."
+            }
+          ]
+        },
+        {
+          "id": "weeding",
+          "title": "Weeds: The No-Dig Answer",
+          "description": "You don't have to fight weeds all season — the approach that makes them mostly a non-problem.",
+          "duration": "6 min",
+          "videos": [
+            {
+              "title": "Conquer Weeds the No-Dig Way: Insights from Charles Dowding",
+              "url": "https://www.youtube.com/watch?v=Mmv2zGfhG8w",
+              "channel": "Charles Dowding",
+              "duration": "6 min",
+              "youtube_id": "Mmv2zGfhG8w",
+              "note": "Charles Dowding's two-million-view answer to weeding: don't dig, don't hoe endlessly — mulch, and pull the few weeds that appear while they're small. The insight that changes the chore: most weed seeds are buried in the soil, and digging brings them to the surface to germinate. Stop digging, keep the soil covered, and weeding becomes a five-minute weekly stroll instead of a weekend war."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seeds-seasons",
+      "title": "Seeds & Seasons",
+      "description": "The closing circle: save your own seeds, stretch your season, and keep the garden producing into fall and beyond.",
+      "lessons": [
+        {
+          "id": "seed-saving",
+          "title": "Saving Your Own Seeds",
+          "description": "Your best plants can seed next year's garden — learn which seeds are easy to save and how to store them right.",
+          "duration": "10 min",
+          "videos": [
+            {
+              "title": "How to SAVE SEEDS: Seed saving TIPS and EXAMPLES",
+              "url": "https://www.youtube.com/watch?v=7gcWG3O4xc0",
+              "channel": "Growing In The Garden",
+              "duration": "10 min",
+              "youtube_id": "7gcWG3O4xc0",
+              "note": "Iowa garden educator and author Angela Judd makes seed saving approachable: start with the easy self-pollinators (beans, peas, tomatoes, lettuce), learn the difference between open-pollinated and hybrid seed (hybrids won't come true), and dry and store seeds properly — cool, dark, dry. Saving seed is the act that turns a garden into a tradition; start with beans, the easiest win."
+            }
+          ]
+        },
+        {
+          "id": "season-extension",
+          "title": "Extending the Season",
+          "description": "Start a month earlier and finish a month later — the structures and tricks that bend your frost dates.",
+          "duration": "16 min",
+          "videos": [
+            {
+              "title": "5 Ways To Start Gardening A Month Earlier",
+              "url": "https://www.youtube.com/watch?v=aaGHlAqoumI",
+              "channel": "Epic Gardening",
+              "duration": "16 min",
+              "youtube_id": "aaGHlAqoumI",
+              "note": "Kevin's five season-extension methods — cloches, cold frames, row covers, hoop houses, and choosing hardy crops — demonstrated from simplest to most elaborate. The principle to internalize: these are unheated greenhouses that trap daytime warmth and block frost, adding weeks at both ends of your season. Start with row covers and a cold frame; they're cheap and cover most of the benefit."
+            }
+          ]
+        },
+        {
+          "id": "fall-winter-garden",
+          "title": "The Fall & Winter Garden",
+          "description": "The season isn't over in August — the fall garden is often the most productive one, with fewer pests and cooler, easier weather.",
+          "duration": "44 min",
+          "videos": [
+            {
+              "title": "How To Plant An EASY Lazy Fall Garden: VERY DETAILED!",
+              "url": "https://www.youtube.com/watch?v=_d0sGoWws4A",
+              "channel": "The Millennial Gardener",
+              "duration": "44 min",
+              "youtube_id": "_d0sGoWws4A",
+              "note": "The definitive fall-garden guide, from a North Carolina grower: what to plant in late summer for a fall harvest, how to handle the heat and drought of August planting, and the crops that laugh at frost — kale, collards, lettuce, carrots, broccoli. Watch in two chunks before your summer garden peaks, so you're ready to replant beds as they empty. Fall is the season beginners discover second and love first."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
