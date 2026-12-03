@@ -6,6 +6,8 @@ Skillz is a learning platform that doesn't create content — it curates it. For
 
 No quizzes, no articles, no filler. Just the best videos, in the right order, with guidance.
 
+It's a static web app — plain HTML and JavaScript, no backend — built from the course JSON in `content/`.
+
 **27 courses · 277 modules · 1,105 lessons · 1,173 hand-picked videos.**
 
 ## The idea
