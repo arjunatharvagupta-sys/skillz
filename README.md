@@ -122,7 +122,9 @@ editor's internal database), `.git/`, `node_modules/`, `package*.json`, and prev
 sources are never copied or uploaded — secrets and repo internals can't leak. The
 script reads the API key from `~/.herenow/credentials` (or `HERENOW_API_KEY`, or
 `--api-key`); without a key it publishes an anonymous site that expires in 24h and
-prints a claim link.
+prints a claim link. No key is stored in this repo — bring your own: create one in
+the here.now dashboard and put it in `~/.herenow/credentials`, `HERENOW_API_KEY`,
+or pass `--api-key`.
 
 ## The content model
 
