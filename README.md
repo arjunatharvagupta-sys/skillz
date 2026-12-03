@@ -2,9 +2,11 @@
 
 > **Skillz organizes the best resources on the internet into structured, step-by-step learning paths.**
 
-Skillz is a learning platform that doesn't create content — it curates it. For every topic we hunt down the **single best YouTube video on the internet**, sequence the picks into a real curriculum, and annotate each video with what to focus on and why it's the one. The result feels like a course, not a playlist.
+Skillz is a learning platform that doesn't create content — it curates it. For every topic it hunts down the **single best YouTube video on the internet**, sequences the picks into a real curriculum, and annotates each video with what to focus on and why it's the one. The result feels like a course, not a playlist.
 
 No quizzes, no articles, no filler. Just the best videos, in the right order, with guidance.
+
+**27 courses · 277 modules · 1,105 lessons · 1,173 hand-picked videos.**
 
 ## The idea
 
@@ -12,21 +14,52 @@ No quizzes, no articles, no filler. Just the best videos, in the right order, wi
 - **Structure over feeds** — videos are sequenced into lessons and modules with a clear arc and a final project. It's a curriculum, not a watch-later list.
 - **Content is data** — courses are plain JSON. The frontend is a generic engine that renders *any* course. Growing the library is content work, never a rebuild.
 
-## Current status
+## The library
+
+Every course is a self-contained `content/learn-*.json` file. The counts below are read from those files.
+
+| Course | Modules | Lessons | Videos |
+| --- | ---: | ---: | ---: |
+| Learn American Football | 11 | 39 | 43 |
+| Learn American Sign Language | 10 | 40 | 41 |
+| Learn Arabic | 9 | 28 | 31 |
+| Learn Baseball | 10 | 43 | 43 |
+| Learn Basketball | 10 | 41 | 42 |
+| Learn Boxing | 10 | 38 | 40 |
+| Learn Chess | 10 | 40 | 43 |
+| Learn Cooking | 10 | 41 | 42 |
+| Learn First Aid | 10 | 40 | 41 |
+| Learn French | 10 | 43 | 48 |
+| Learn Gardening | 12 | 46 | 51 |
+| Learn German | 11 | 45 | 48 |
+| Learn Golf | 10 | 40 | 41 |
+| Learn Guitar | 10 | 40 | 53 |
+| Learn Hindi | 10 | 41 | 41 |
+| Learn Home Repair | 11 | 42 | 43 |
+| Learn Italian | 10 | 48 | 55 |
+| Learn Korean | 9 | 40 | 44 |
+| Learn Personal Finance | 10 | 40 | 42 |
+| Learn Photography | 11 | 42 | 42 |
+| Learn Piano | 10 | 38 | 43 |
+| Learn Public Speaking | 11 | 40 | 40 |
+| Learn Python | 10 | 40 | 40 |
+| Learn Russian | 11 | 42 | 43 |
+| Learn Soccer | 11 | 48 | 48 |
+| Learn Table Tennis | 10 | 40 | 45 |
+| Learn Tennis | 10 | 40 | 40 |
+
+The range is deliberate: skills you practise with your hands (guitar, piano, cooking, first aid), languages, sports, and a handful of professional and technical subjects. Same curation standard in all of them.
+
+## Build status
 
 | Piece | Status |
 | --- | --- |
 | Product concept | ✅ `docs/01-concept.md` |
 | Content schema v1 | ✅ `docs/02-content-schema.md` |
 | Design system (hand-drawn) | ✅ `docs/03-design-system.md` |
-| First course — **Learn Python** | ✅ 10 modules · 40 lessons · 40 verified videos → `content/learn-python.json` |
-| Second course — **Learn Tennis** | ✅ 10 modules · 40 lessons · 40 verified videos → `content/learn-tennis.json` |
-| Third course — **Learn Photography** | ✅ 11 modules · 42 lessons · 42 verified videos → `content/learn-photography.json` |
-| Fourth course — **Learn Basketball** | ✅ 10 modules · 41 lessons · 42 verified videos → `content/learn-basketball.json` |
-| Fifth course — **Learn Home Repair** | ✅ 11 modules · 42 lessons · 43 verified videos → `content/learn-home-repair.json` |
-| Fifth course — **Learn Boxing** | ✅ 10 modules · 38 lessons · 40 verified videos → `content/learn-boxing.json` |
-| UI mockup | ✅ functional SPA — Home landing / Courses library / Course overview / Lesson views / Search, YouTube embeds, per-course progress saved on device |
+| Content library | ✅ 27 courses, 277 modules, 1,105 lessons |
 | Frontend engine | ✅ V1: Home / Explore / Course / Lesson / Search |
+| UI mockup | ✅ functional SPA — Home landing / Courses library / Course overview / Lesson views / Search, YouTube embeds, per-course progress saved on device |
 | Progress & resume (localStorage) | 🚧 watched-lessons + continue + auto-advance work; resume-on-home card still to build |
 
 ## Repository layout
@@ -37,12 +70,10 @@ docs/
   02-content-schema.md   → the JSON schema every course follows
   03-design-system.md    → the hand-drawn visual language
 content/
-  learn-python.json      → Learn Python (40 curated videos)
-  learn-tennis.json      → Learn Tennis (40 curated videos)
-  learn-photography.json → Learn Photography (42 curated videos)
-  learn-basketball.json  → Learn Basketball (42 curated videos)
-  learn-home-repair.json → Learn Home Repair (43 curated videos)
-  learn-boxing.json      → Learn Boxing (40 curated videos)
+  learn-python.json      → one file per course (27 of them)
+  learn-guitar.json
+  learn-tennis.json
+  …                      → each named learn-<topic>.json
 preview/
   template.html          → the mockup source (SPA: Home / All lessons / Lesson)
   home.html              → built preview — run `npm run build:preview` to regenerate
@@ -57,11 +88,11 @@ package.json             → deps (drawably) + scripts
 ## Running the preview
 
 ```bash
-npm i          # installs drawably
+npm i                   # installs drawably
 npm run build:preview   # inlines every course in content/ and writes preview/home.html + index.html
 ```
 
-Then open `preview/home.html`. It's a fully functional mockup: browse all 40 lessons,
+Then open `preview/home.html`. It's a fully functional mockup: browse all 1,105 lessons,
 watch the embedded YouTube videos, tick lessons watched (progress bar updates live),
 and progress is saved in localStorage so it survives reloads. Videos **auto-advance**: when
 one ends, Skillz marks the lesson watched and moves you to the next lesson (a 🎉
@@ -79,7 +110,7 @@ routing needed (the app uses `#/` hash routes). The site is fully self-contained
 fonts, art, and drawably load from CDNs; course data is inlined at build time.
 
 ```bash
-npm run build:preview             # regenerate index.html + preview/home.html
+npm run build:preview                        # regenerate index.html + preview/home.html
 node scripts/publish-herenow.mjs --dry-run   # build dist/ and preview the exact manifest
 node scripts/publish-herenow.mjs             # publish dist/ (or --slug <slug> to update)
 ```
@@ -153,7 +184,7 @@ Full tokens and components: [`docs/03-design-system.md`](docs/03-design-system.m
 
 ## Adding a course
 
-1. Copy `content/learn-python.json` → `content/your-course.json`.
+1. Copy `content/learn-python.json` → `content/learn-your-course.json`.
 2. Fill in the course metadata (title, category, difficulty, estimated time, tags).
 3. For each topic: find **the best** video — not the popular one, not the convenient one. Verify the URL, and write a note saying what to focus on.
 4. Validate the file: it must parse as JSON, every `url` must be a YouTube watch link, and every `youtube_id` must match its URL.
@@ -163,11 +194,7 @@ Full tokens and components: [`docs/03-design-system.md`](docs/03-design-system.m
 ## Roadmap
 
 - [x] Concept, content schema, hand-drawn design system
-- [x] First course: Learn Python (40 curated videos)
 - [x] Frontend engine — Home, Explore, Course overview, Lesson view, Search
+- [x] Library growth — 27 courses shipped (target: 100)
 - [ ] Local progress + resume where you left off
-- [x] Second course: Learn Tennis (40 curated videos)
-- [x] Third course: Learn Photography (42 curated videos)
-- [x] Fourth course: Learn Basketball (42 curated videos)
-- [x] Fifth course: Learn Home Repair (43 curated videos)
-- [ ] Library growth: 5 → 20 → 100 courses (pure content work)
+- [ ] Public launch
